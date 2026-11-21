@@ -318,6 +318,10 @@
   sem versão nova**.
 - **R-VER-2 [Adopted]** Cada versão tem **snapshot congelado, imutável e citável**
   (`/q/<id>/v<ver>.html`); a página atual (`/q/<id>.html`) **sempre resolve** para a versão corrente.
+- **R-VER-2a [Adopted]** Número de versão pertence **só à resposta**: cada `version` aparece uma única vez em
+  `history`. Mudança no conjunto de claims que não reescreve a resposta (ex.: consolidação R-CLM-19) vai para
+  `events` (`{date, event, change, change_pt}`), sem número; a página a lista por data entre as versões como
+  "claims alterados (resposta inalterada)". A recompilação seguinte é que ganha a versão nova.
 - **R-VER-3 [Adopted]** Do snapshot dá para ir à **versão atual** e ao **histórico**; o atual lista
   todas as versões.
 
@@ -650,6 +654,9 @@
 
 ## Changelog
 
+- **2026-11-21** — **R-VER-2a**: as 42 entradas de consolidação do `history` repetiam o número da versão vigente
+  (ex.: SQ-039 com duas "1.3", de 17/11 e 20/11), porque `apply_consolidation.py` gravava `q["version"]` sem
+  incrementar. Movidas para `events`, sem número; o script passa a gravar lá. Nenhuma versão citável mudou.
 - **2026-11-20 (tarde)** — **`attach_findings.py`** (R-CLM-19): primeiro artigo anexado no formato novo, Amato ACM,
   Amato JLS, Benitti DA, J Vasc Bras 2026 (NHANES 2011-2018, 4.986 mulheres; EN 10.1590/1677-5449.202600752, PT
   …202600751 como `translation_ref`). Proposição nova SCR-LIP-000793 (menor prevalência cardiometabólica) e achados

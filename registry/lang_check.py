@@ -62,7 +62,7 @@ def scan():
             chk(q["id"], "outcome_pt", o.get("outcome_pt"), "pt")
             chk(q["id"], "outcome.note", o.get("note"), "en")
             chk(q["id"], "outcome.note_pt", o.get("note_pt"), "pt")
-        for h in (q.get("history") or []):
+        for h in (q.get("history") or []) + (q.get("events") or []):
             chk(q["id"], "history.change", h.get("change"), "en")
             chk(q["id"], "history.change_pt", h.get("change_pt"), "pt")
 

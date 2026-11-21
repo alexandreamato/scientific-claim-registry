@@ -78,12 +78,6 @@
         },
         {
           "version": "1.8",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 26 single-paper claims → 9 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 26 claims de artigo único → 9 proposições gerais; os resultados de cada estudo ficam como achados."
-        },
-        {
-          "version": "1.8",
           "date": "2026-11-17",
           "change": "This update added several supporting reviews and a two-case comparative analysis reinforcing lipedema/lymphedema distinctness, plus refining items (a coexistent lipedema+lymphedema case showing drainage reduces fluid but not lipedema fat, and a review emphasizing lipedema-obesity coexistence via a bidirectional adiposity-lymphatic loop).",
           "change_pt": "Esta atualização acrescentou várias revisões de apoio e uma análise comparativa de dois casos reforçando a distinção lipedema/linfedema, além de itens refinadores (um caso de lipedema+linfedema coexistentes mostrando que a drenagem reduz o líquido mas não a gordura do lipedema, e uma revisão enfatizando a coexistência lipedema-obesidade por um ciclo bidirecional adiposidade-função linfática).",
@@ -201,7 +195,15 @@
         ],
         "result": "consolidation/SQ-LIP-000001.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 26 single-paper claims → 9 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 26 claims de artigo único → 9 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000002",
@@ -272,12 +274,6 @@
           "change": "The answer was recompiled from the new general propositions (no new papers): it now reports a GRADE per proposition, rates hormonal-transition onset, family history and diagnostic delay as moderate and prevalence as low to very low, and adds the full prevalence spread (1:72,000 to 39%) and reasons for it.",
           "change_pt": "A resposta foi recompilada a partir das novas proposições gerais (sem artigos novos): agora informa o GRADE de cada proposição, classifica como moderados o início nas transições hormonais, a história familiar e o atraso diagnóstico, e como baixa a muito baixa a prevalência, e acrescenta a dispersão completa das estimativas (1:72.000 a 39%) e suas causas.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.7",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 25 single-paper claims → 9 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 25 claims de artigo único → 9 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.7",
@@ -390,7 +386,15 @@
         ],
         "result": "consolidation/SQ-LIP-000002.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 25 single-paper claims → 9 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 25 claims de artigo único → 9 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000003",
@@ -450,12 +454,6 @@
           "change": "The answer was recompiled from six consolidated propositions (no new papers), which places the moderate-GRADE thickness proposition and its limits first and drops MRI/CT/lymphoscintigraphy comparisons that are no longer part of this question's evidence base.",
           "change_pt": "A resposta foi recompilada a partir de seis proposições consolidadas (sem artigos novos), o que coloca em primeiro lugar a proposição de espessura de GRADE moderado e seus limites e retira as comparações com RM/TC/linfocintilografia, que não fazem mais parte da base de evidências desta pergunta.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.8",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 26 single-paper claims → 6 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 26 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.8",
@@ -576,7 +574,15 @@
         ],
         "result": "consolidation/SQ-LIP-000003.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 26 single-paper claims → 6 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 26 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000004",
@@ -640,12 +646,6 @@
           "change": "The evidence was consolidated into seven general propositions (underdiagnosis, diagnostic delay, low physician awareness, prevalence, questionnaires/clinical rules, imaging measures, and lack of a validated objective tool), surfacing a 2026 systematic review of 61 articles and a specialised-clinic finding that only 23% had a prior diagnosis; the conclusion is unchanged.",
           "change_pt": "As evidências foram consolidadas em sete proposições gerais (subdiagnóstico, atraso diagnóstico, baixo reconhecimento médico, prevalência, questionários/regras clínicas, medidas de imagem e falta de ferramenta objetiva validada), destacando uma revisão sistemática de 2026 com 61 artigos e o achado de que só 23% das pacientes de um ambulatório especializado tinham diagnóstico prévio; a conclusão não mudou.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.9",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 31 single-paper claims → 7 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 31 claims de artigo único → 7 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.9",
@@ -828,7 +828,15 @@
         ],
         "result": "consolidation/SQ-LIP-000004.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 31 single-paper claims → 7 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 31 claims de artigo único → 7 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000005",
@@ -874,12 +882,6 @@
           "change": "No new papers were added; the answer was recompiled from three consolidated propositions (frequent reporting, unadjusted excess versus comparison groups, and unresolved intrinsic-versus-subset question), now also registering the Beighton-based 31.59% figure and the 12.88 odds ratio alongside the ~50% review estimates.",
           "change_pt": "Nenhum artigo novo foi acrescentado; a resposta foi recompilada a partir de três proposições consolidadas (relato frequente, excesso não ajustado em relação a grupos de comparação e a questão em aberto entre característica intrínseca ou de subgrupo), registrando agora também a cifra de 31,59% pelo escore de Beighton e a razão de chances de 12,88 ao lado das estimativas de cerca de 50% das revisões.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.7",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 7 single-paper claims → 3 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 7 claims de artigo único → 3 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.7",
@@ -973,7 +975,15 @@
         ],
         "result": "consolidation/SQ-LIP-000005.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 7 single-paper claims → 3 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 7 claims de artigo único → 3 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000006",
@@ -1011,12 +1021,6 @@
           "change": "The answer was recompiled from the new consolidated proposition (R-CLM-19) without new papers, so the conclusion is unchanged: one low-grade primary study, restated by two very-low-grade reviews.",
           "change_pt": "A resposta foi recompilada a partir da nova proposição consolidada (R-CLM-19), sem artigos novos, de modo que a conclusão não mudou: um único estudo primário de baixo grau, repetido por duas revisões de grau muito baixo.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.5",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 3 single-paper claims → 1 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 3 claims de artigo único → 1 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.5",
@@ -1093,7 +1097,15 @@
         ],
         "result": "consolidation/SQ-LIP-000006.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 3 single-paper claims → 1 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 3 claims de artigo único → 1 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000007",
@@ -1138,12 +1150,6 @@
           "change": "The answer was recompiled from consolidated propositions (R-CLM-19) with no new papers; the conclusion is unchanged, the preprint and restated survey are no longer counted as independent evidence, and the overall grade is stated as low.",
           "change_pt": "A resposta foi recompilada a partir das proposições consolidadas (R-CLM-19), sem artigos novos; a conclusão não mudou, o preprint e a pesquisa repetida deixaram de contar como evidência independente e o grau geral passou a ser declarado como baixo.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.8",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 9 single-paper claims → 3 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 9 claims de artigo único → 3 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.8",
@@ -1246,7 +1252,15 @@
         ],
         "result": "consolidation/SQ-LIP-000007.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 9 single-paper claims → 3 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 9 claims de artigo único → 3 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000008",
@@ -1304,12 +1318,6 @@
           "change": "The answer was recompiled from the new general propositions (no new papers), now stating a GRADE per proposition and adding the null four-week Mediterranean diet series and the review-based peripheral QST finding as counterpoints.",
           "change_pt": "A resposta foi recompilada a partir das novas proposições gerais (sem artigos novos), agora com o GRADE de cada proposição e com a série nula de dieta mediterrânea de quatro semanas e o achado periférico do teste sensorial, citado em revisão, como contrapontos.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.9",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 28 single-paper claims → 6 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 28 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.9",
@@ -1438,7 +1446,15 @@
         ],
         "result": "consolidation/SQ-LIP-000008.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 28 single-paper claims → 6 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 28 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000009",
@@ -1494,12 +1510,6 @@
           "change": "Recompiled from five consolidated propositions (no new papers), the answer now makes visible the contradicting finding that a lipedema-like phenotype was not more prevalent in celiac autoimmunity and stresses the near-zero effect size of the HLA-DQ excess.",
           "change_pt": "Recompilada a partir de cinco proposições consolidadas (sem artigos novos), a resposta agora torna visível o achado contraditório de que o fenótipo semelhante ao lipedema não foi mais prevalente na autoimunidade celíaca e enfatiza o tamanho de efeito próximo de zero do excesso de HLA-DQ.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.3",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 6 single-paper claims → 5 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 6 claims de artigo único → 5 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.3",
@@ -1576,7 +1586,15 @@
         ],
         "result": "consolidation/SQ-LIP-000009.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 6 single-paper claims → 5 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 6 claims de artigo único → 5 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000010",
@@ -1648,12 +1666,6 @@
           "change": "The evidence was regrouped into six outcome-specific propositions, which makes the contradictions more visible: the adiposity-matched study showing no lipid differences and a BMI-matched cohort with higher LDL and inflammatory proteins now sit alongside the favorable findings, while the conclusion is unchanged.",
           "change_pt": "As evidências foram reagrupadas em seis proposições por desfecho, o que deixa as contradições mais visíveis: o estudo pareado por adiposidade sem diferença de lipídios e uma coorte pareada por IMC com LDL e proteínas inflamatórias maiores aparecem agora ao lado dos achados favoráveis, sem mudança na conclusão.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.6",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 15 single-paper claims → 6 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 15 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.6",
@@ -1804,7 +1816,15 @@
         ],
         "result": "consolidation/SQ-LIP-000010.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 15 single-paper claims → 6 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 15 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000011",
@@ -1877,12 +1897,6 @@
           "change": "No new papers were added; the answer was recompiled from nine consolidated propositions, now explicitly separating infiltration, macrophage phenotype, the contradicting downregulation signal, systemic markers and pain mechanisms, and flagging that the tissue-stiffness finding rests on a single preprint.",
           "change_pt": "Nenhum artigo novo foi acrescentado; a resposta foi recompilada a partir de nove proposições consolidadas, agora separando explicitamente infiltração, fenótipo dos macrófagos, o sinal contrário de redução das vias inflamatórias, marcadores sistêmicos e mecanismos da dor, e sinalizando que o achado de rigidez tecidual se apoia em um único preprint.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.8",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 31 single-paper claims → 9 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 31 claims de artigo único → 9 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.8",
@@ -2008,7 +2022,15 @@
         ],
         "result": "consolidation/SQ-LIP-000011.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 31 single-paper claims → 9 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 31 claims de artigo único → 9 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000012",
@@ -2087,12 +2109,6 @@
           "change": "The answer was recompiled from ten consolidated propositions (R-CLM-19) without new papers; the conclusion is unchanged, but each strand (hormonal timing, contraception, circulating hormones, tissue mechanism, family history, GWAS, heterogeneity, AKR1C1) now carries its own GRADE.",
           "change_pt": "A resposta foi recompilada a partir de dez proposições consolidadas (R-CLM-19), sem artigos novos; a conclusão não mudou, mas cada vertente (momento hormonal, contracepção, hormônios circulantes, mecanismo no tecido, história familiar, GWAS, heterogeneidade, AKR1C1) passa a ter seu próprio GRADE.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.12",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 30 single-paper claims → 10 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 30 claims de artigo único → 10 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.12",
@@ -2248,7 +2264,15 @@
         ],
         "result": "consolidation/SQ-LIP-000012.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 30 single-paper claims → 10 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 30 claims de artigo único → 10 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000013",
@@ -2319,12 +2343,6 @@
           "change": "The answer was recompiled from consolidated propositions (R-CLM-19) with no new papers; the conclusion is unchanged, and the earlier very-low safety grading is now framed as predating the RCT, while single-centre minor complications (seroma up to 18%, necrosis, sensory changes) are stated explicitly.",
           "change_pt": "A resposta foi recompilada a partir das proposições consolidadas (R-CLM-19), sem artigos novos; a conclusão não mudou, e a classificação anterior de segurança como muito baixa agora aparece como anterior ao ECR, enquanto as complicações menores de centros isolados (seroma até 18%, necrose, alterações sensitivas) ficam explícitas.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.10",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 27 single-paper claims → 9 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 27 claims de artigo único → 9 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.10",
@@ -2555,7 +2573,15 @@
         ],
         "result": "consolidation/SQ-LIP-000013.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 27 single-paper claims → 9 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 27 claims de artigo único → 9 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000014",
@@ -2615,12 +2641,6 @@
           "change": "The answer was recompiled from the new general propositions (no new papers), now organized by outcome with a GRADE for each and with the certainty-limiting systematic review stated explicitly.",
           "change_pt": "A resposta foi recompilada a partir das novas proposições gerais (sem artigos novos), agora organizada por desfecho, com o GRADE de cada um e com a revisão sistemática que limita a certeza citada de forma explícita.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.9",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 19 single-paper claims → 6 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 19 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.9",
@@ -2805,7 +2825,15 @@
         ],
         "result": "consolidation/SQ-LIP-000014.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 19 single-paper claims → 6 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 19 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000015",
@@ -2881,12 +2909,6 @@
           "change": "Recompiled from ten consolidated propositions (no new papers), the answer now foregrounds the RCT showing decongestive therapy plus exercise outperforming other protocols, adds newer meta-analytic and cohort figures on liposuction outcomes and minor complications, and keeps guideline divergence explicit.",
           "change_pt": "Recompilada a partir de dez proposições consolidadas (sem artigos novos), a resposta agora destaca o ECR em que a terapia descongestiva com exercício superou os outros protocolos, acrescenta números mais recentes de metanálises e coortes sobre desfechos e complicações menores da lipoaspiração e mantém explícita a divergência entre diretrizes.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.10",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 33 single-paper claims → 10 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 33 claims de artigo único → 10 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.10",
@@ -3097,7 +3119,15 @@
         ],
         "result": "consolidation/SQ-LIP-000015.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 33 single-paper claims → 10 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 33 claims de artigo único → 10 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000016",
@@ -3141,12 +3171,6 @@
           "change": "The claim set was consolidated into two general propositions (no clinical evidence; theoretical/in vitro rationale only) and a 2026 critical narrative review was surfaced as additional concordant support; the conclusion is unchanged.",
           "change_pt": "O conjunto de claims foi consolidado em duas proposições gerais (ausência de evidência clínica; justificativa apenas teórica/in vitro) e uma revisão narrativa crítica de 2026 passou a figurar como apoio concordante adicional; a conclusão não mudou.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.6",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 3 single-paper claims → 2 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 3 claims de artigo único → 2 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.6",
@@ -3268,7 +3292,15 @@
         ],
         "result": "consolidation/SQ-LIP-000016.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 3 single-paper claims → 2 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 3 claims de artigo único → 2 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000017",
@@ -3338,12 +3370,6 @@
           "change": "No new papers were added; the answer was recompiled from eight consolidated propositions, now separating imaging abnormalities, severity and duration gradients, lipolymphedema staging, the obesity explanation, the distinct-entity view, functional impairment and the reducible fluid component.",
           "change_pt": "Nenhum artigo novo foi acrescentado; a resposta foi recompilada a partir de oito proposições consolidadas, agora separando alterações de imagem, gradientes de gravidade e duração, estadiamento do lipolinfedema, a explicação pela obesidade, a visão de entidades distintas, o comprometimento funcional e o componente líquido redutível.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.6",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 32 single-paper claims → 8 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 32 claims de artigo único → 8 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.6",
@@ -3489,7 +3515,15 @@
         ],
         "result": "consolidation/SQ-LIP-000017.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 32 single-paper claims → 8 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 32 claims de artigo único → 8 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000018",
@@ -3560,12 +3594,6 @@
           "change": "The answer was recompiled from nine consolidated propositions (R-CLM-19) without new papers; the VTE analysis is now classified (adjusted OR 1.22 for lipedema), and the conclusion is otherwise unchanged.",
           "change_pt": "A resposta foi recompilada a partir de nove proposições consolidadas (R-CLM-19), sem artigos novos; a análise de TEV passou a estar classificada (OR ajustado de 1,22 para lipedema), e no mais a conclusão não mudou.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.7",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 17 single-paper claims → 9 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 17 claims de artigo único → 9 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.7",
@@ -3689,7 +3717,15 @@
         ],
         "result": "consolidation/SQ-LIP-000018.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 17 single-paper claims → 9 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 17 claims de artigo único → 9 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000019",
@@ -3754,12 +3790,6 @@
           "change": "The answer was recompiled from consolidated propositions (R-CLM-19) with no new papers; the milestones are unchanged, but the unverified status of the 1940, 1951 and 1964 primary items is now stated explicitly.",
           "change_pt": "A resposta foi recompilada a partir das proposições consolidadas (R-CLM-19), sem artigos novos; os marcos não mudaram, mas a condição de não verificados dos itens primários de 1940, 1951 e 1964 agora aparece de forma explícita.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.5",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 15 single-paper claims → 6 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 15 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.5",
@@ -3849,7 +3879,15 @@
         ],
         "result": "consolidation/SQ-LIP-000019.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 15 single-paper claims → 6 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 15 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000020",
@@ -3880,12 +3918,6 @@
           "change": "The answer was recompiled from the new general propositions (no new papers), now citing propositions rather than single-paper claims, adding the matched-control depression comparison (43.6% vs 18.5%) and flagging one preprint as low-weight.",
           "change_pt": "A resposta foi recompilada a partir das novas proposições gerais (sem artigos novos), agora com base nas proposições e não em afirmações de um só artigo, com a comparação de depressão contra controles pareados (43,6% contra 18,5%) e com um preprint marcado como de pouco peso.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.7",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 27 single-paper claims → 8 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 27 claims de artigo único → 8 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.7",
@@ -4075,7 +4107,15 @@
         ],
         "result": "consolidation/SQ-LIP-000020.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 27 single-paper claims → 8 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 27 claims de artigo único → 8 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000021",
@@ -4106,12 +4146,6 @@
           "change": "Recompiled from six consolidated propositions (no new papers), the answer now grades pain benefit as low and inconsistent rather than moderate, separates limb-volume evidence (moderate) from pain and symptom evidence, and adds post-liposuction CDT findings.",
           "change_pt": "Recompilada a partir de seis proposições consolidadas (sem artigos novos), a resposta agora classifica o benefício sobre a dor como de GRADE baixo e inconsistente, e não moderado, separa a evidência sobre volume do membro (moderada) da evidência sobre dor e sintomas e acrescenta os achados de TCD após lipoaspiração.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.7",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 21 single-paper claims → 6 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 21 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.7",
@@ -4301,7 +4335,15 @@
         ],
         "result": "consolidation/SQ-LIP-000021.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 21 single-paper claims → 6 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 21 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000022",
@@ -4332,12 +4374,6 @@
           "change": "The evidence was consolidated into nine general propositions, which brings the stage-versus-pain contradiction (rising pain with stage in 360 Italian women versus no difference in validated scores in 381 Swiss patients) and the unsettled status of pain as an obligatory criterion into explicit view; reliability statistics previously cited from single claims (dielectric constant ICC, MR kappa) are not in the current findings and were dropped.",
           "change_pt": "As evidências foram consolidadas em nove proposições gerais, o que deixa explícita a contradição entre estágio e dor (dor crescente com o estágio em 360 mulheres italianas versus nenhuma diferença nos escores validados em 381 pacientes suíças) e a questão não resolvida da dor como critério obrigatório; estatísticas de confiabilidade antes citadas a partir de claims isolados (ICC da constante dielétrica, kappa da RM) não constam dos achados atuais e foram retiradas.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.8",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 35 single-paper claims → 9 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 35 claims de artigo único → 9 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.8",
@@ -4505,7 +4541,15 @@
         ],
         "result": "consolidation/SQ-LIP-000022.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 35 single-paper claims → 9 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 35 claims de artigo único → 9 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000023",
@@ -4536,12 +4580,6 @@
           "change": "No new papers were added; the answer was recompiled from eight consolidated propositions, dropping details not present in the current evidence base and making explicit that lymphoscintigraphy does not separate lipedema from volume-matched obesity while DXA and MR lymphography offer partial, unvalidated discrimination.",
           "change_pt": "Nenhum artigo novo foi acrescentado; a resposta foi recompilada a partir de oito proposições consolidadas, retirando detalhes ausentes da base de evidências atual e deixando explícito que a linfocintilografia não separa o lipedema da obesidade pareada por volume, enquanto a DXA e a linfografia por RM oferecem discriminação parcial e não validada.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.7",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 29 single-paper claims → 8 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 29 claims de artigo único → 8 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.7",
@@ -4734,7 +4772,15 @@
         ],
         "result": "consolidation/SQ-LIP-000023.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 29 single-paper claims → 8 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 29 claims de artigo único → 8 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000024",
@@ -4766,12 +4812,6 @@
           "change": "The answer was recompiled from five consolidated propositions (R-CLM-19) without new papers; the bariatric thigh-volume cohort is now graded low with high risk of bias (previously described as moderate), leaving the diet cohort as the main moderate-grade evidence.",
           "change_pt": "A resposta foi recompilada a partir de cinco proposições consolidadas (R-CLM-19), sem artigos novos; a coorte bariátrica de volume da coxa passou a ter grau baixo com alto risco de viés (antes descrita como moderada), e a coorte de dieta ficou como a principal evidência de grau moderado.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.8",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 18 single-paper claims → 5 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 18 claims de artigo único → 5 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.8",
@@ -4961,7 +5001,15 @@
         ],
         "result": "consolidation/SQ-LIP-000024.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 18 single-paper claims → 5 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 18 claims de artigo único → 5 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000025",
@@ -4992,12 +5040,6 @@
           "change": "The answer was recompiled from consolidated propositions (R-CLM-19) with no new papers; the conclusion is unchanged, and details no longer present in the evidence findings (such as specific GWAS replication loci) were dropped rather than carried over.",
           "change_pt": "A resposta foi recompilada a partir das proposições consolidadas (R-CLM-19), sem artigos novos; a conclusão não mudou, e detalhes que não constam mais dos achados da base (como loci específicos de replicação do GWAS) foram retirados em vez de mantidos.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.8",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 19 single-paper claims → 8 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 19 claims de artigo único → 8 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.8",
@@ -5144,7 +5186,15 @@
         ],
         "result": "consolidation/SQ-LIP-000025.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 19 single-paper claims → 8 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 19 claims de artigo único → 8 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000026",
@@ -5176,12 +5226,6 @@
           "change": "The answer was recompiled from the new general propositions (no new papers), now separating pain, durability, quality of life, psychological outcomes and safety with a GRADE each, and adding stage-dependent durability and persistent sensory alterations.",
           "change_pt": "A resposta foi recompilada a partir das novas proposições gerais (sem artigos novos), agora separando dor, durabilidade, qualidade de vida, desfechos psicológicos e segurança, cada um com seu GRADE, e acrescentando a durabilidade dependente do estágio e as alterações persistentes de sensibilidade.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.3",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 21 single-paper claims → 8 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 21 claims de artigo único → 8 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.3",
@@ -5344,7 +5388,15 @@
         ],
         "result": "consolidation/SQ-LIP-000026.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 21 single-paper claims → 8 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 21 claims de artigo único → 8 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000027",
@@ -5376,12 +5428,6 @@
           "change": "Recompiled from eleven consolidated propositions (no new papers), the answer clarifies that the high-graded volume proposition rests on low-GRADE measurements, drops the indirect lymphedema-only finding, and adds the 12-year durability cohort and the psychological and complication context.",
           "change_pt": "Recompilada a partir de onze proposições consolidadas (sem artigos novos), a resposta esclarece que a proposição de volume com GRADE alto se apoia em medidas de GRADE baixo, retira o achado indireto obtido só em linfedema e acrescenta a coorte de durabilidade de 12 anos e o contexto psicológico e de complicações.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.3",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 20 single-paper claims → 11 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 20 claims de artigo único → 11 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.3",
@@ -5546,7 +5592,15 @@
         ],
         "result": "consolidation/SQ-LIP-000027.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 20 single-paper claims → 11 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 20 claims de artigo único → 11 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000028",
@@ -5578,12 +5632,6 @@
           "change": "The evidence was consolidated into eight propositions, adding to the visible base several 2024-2026 meta-analyses (10 studies/901 and 20 studies/1,785 patients), a cited RCT on early pain reduction, a non-randomised comparison with conservative treatment and a very-low-grade consensus claim that liposuction may prevent progression, without changing the conclusion that benefit is symptomatic and cure is not demonstrated.",
           "change_pt": "As evidências foram consolidadas em oito proposições, trazendo para a base visível várias metanálises de 2024-2026 (10 estudos/901 e 20 estudos/1.785 pacientes), um ECR citado sobre redução precoce da dor, uma comparação não randomizada com o tratamento conservador e uma afirmação de consenso de GRADE muito baixo de que a lipoaspiração pode prevenir a progressão, sem mudar a conclusão de que o benefício é sintomático e a cura não está demonstrada.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.3",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 16 single-paper claims → 8 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 16 claims de artigo único → 8 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.3",
@@ -5750,7 +5798,15 @@
         ],
         "result": "consolidation/SQ-LIP-000028.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 16 single-paper claims → 8 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 16 claims de artigo único → 8 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000029",
@@ -5783,12 +5839,6 @@
           "change": "No new papers were added; the answer was recompiled from seven consolidated propositions, dropping figures not present in the current evidence base (such as reader-agreement kappas and ultrasound accuracy) and adding an explicit overlap proposition showing that lymphatic and fluid signs also occur in lipedema.",
           "change_pt": "Nenhum artigo novo foi acrescentado; a resposta foi recompilada a partir de sete proposições consolidadas, retirando números ausentes da base de evidências atual (como os kappas de concordância entre leitores e a acurácia da ultrassonografia) e acrescentando uma proposição explícita de sobreposição, que mostra que sinais linfáticos e de líquido também ocorrem no lipedema.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.3",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 18 single-paper claims → 7 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 18 claims de artigo único → 7 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.3",
@@ -5917,7 +5967,15 @@
         ],
         "result": "consolidation/SQ-LIP-000029.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 18 single-paper claims → 7 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 18 claims de artigo único → 7 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000030",
@@ -5950,12 +6008,6 @@
           "change": "The answer was recompiled from seven consolidated propositions (R-CLM-19) without new papers; the conclusion is unchanged, with the typical-pattern and limited-specificity findings now each carrying moderate GRADE side by side.",
           "change_pt": "A resposta foi recompilada a partir de sete proposições consolidadas (R-CLM-19), sem artigos novos; a conclusão não mudou, e os achados de padrão típico e de especificidade limitada passam a ter, lado a lado, GRADE moderado.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.3",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 23 single-paper claims → 7 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 23 claims de artigo único → 7 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.3",
@@ -6080,7 +6132,15 @@
         ],
         "result": "consolidation/SQ-LIP-000030.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 23 single-paper claims → 7 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 23 claims de artigo único → 7 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000031",
@@ -6120,12 +6180,6 @@
           "change": "The answer was recompiled from consolidated propositions (R-CLM-19) with no new papers; the conclusion is unchanged, with the gynoid-mimicry caveat now carried by its own proposition and the NHANES diabetes finding stated alongside HOMA-IR.",
           "change_pt": "A resposta foi recompilada a partir das proposições consolidadas (R-CLM-19), sem artigos novos; a conclusão não mudou, e a ressalva de que o fenótipo ginoide pode imitar o lipedema passou a ter proposição própria, com o achado de diabetes do NHANES apresentado ao lado do HOMA-IR.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.3",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 12 single-paper claims → 4 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 12 claims de artigo único → 4 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.3",
@@ -6208,7 +6262,15 @@
         ],
         "result": "consolidation/SQ-LIP-000031.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 12 single-paper claims → 4 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 12 claims de artigo único → 4 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000032",
@@ -6241,12 +6303,6 @@
           "change": "The answer was recompiled from the new general propositions (no new papers), now weighting the high-GRADE RCT's 8% conservative-arm pain response more explicitly, separating edema from volume, and registering the integrative review that contradicts the MLD-alone trial.",
           "change_pt": "A resposta foi recompilada a partir das novas proposições gerais (sem artigos novos), agora dando peso mais explícito aos 8% de resposta da dor no braço conservador do ensaio de GRADE alto, separando edema de volume e registrando a revisão integrativa que contradiz o ensaio com DLM isolada.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.3",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 25 single-paper claims → 7 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 25 claims de artigo único → 7 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.3",
@@ -6409,7 +6465,15 @@
         ],
         "result": "consolidation/SQ-LIP-000032.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 25 single-paper claims → 7 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 25 claims de artigo único → 7 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000033",
@@ -6442,12 +6506,6 @@
           "change": "Recompiled from six consolidated propositions (no new papers), the answer now ties the high-GRADE diet review explicitly to its high risk of bias, adds the dissociation of pain from weight loss and the coexisting-obesity proposition, and keeps the absence of disease modification explicit.",
           "change_pt": "Recompilada a partir de seis proposições consolidadas (sem artigos novos), a resposta agora vincula explicitamente a revisão de dieta de GRADE alto ao alto risco de viés de seus estudos, acrescenta a dissociação entre dor e perda de peso e a proposição sobre obesidade associada, e mantém explícita a ausência de modificação da doença.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.2",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 16 single-paper claims → 6 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 16 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.2",
@@ -6590,7 +6648,15 @@
         ],
         "result": "consolidation/SQ-LIP-000033.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 16 single-paper claims → 6 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 16 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000034",
@@ -6623,12 +6689,6 @@
           "change": "The evidence was consolidated into six propositions, surfacing a 2026 controlled cross-sectional study (scores comparable to advanced cancer), a 2026 Italian study on body image and depression, a qualitative study and British best-practice guidance, while the conclusion (burden documented, psychosocial intervention effect untested) is unchanged.",
           "change_pt": "As evidências foram consolidadas em seis proposições, destacando um estudo transversal controlado de 2026 (escores comparáveis aos de câncer avançado), um estudo italiano de 2026 sobre imagem corporal e depressão, um estudo qualitativo e a orientação britânica de boas práticas, sem mudar a conclusão (carga documentada, efeito da intervenção psicossocial não testado).",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.2",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 15 single-paper claims → 6 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 15 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.2",
@@ -6752,7 +6812,15 @@
         ],
         "result": "consolidation/SQ-LIP-000034.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 15 single-paper claims → 6 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 15 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000035",
@@ -6786,12 +6854,6 @@
           "change": "No new papers were added; the answer was recompiled from five consolidated propositions, adding the 707-woman US survey and the 637-woman contraception survey figures, a separate genetics proposition on hormone-related pathways (AKR1C1, UK Biobank GWAS), and explicitly marking one unverified expert review and one preprint as carrying no weight.",
           "change_pt": "Nenhum artigo novo foi acrescentado; a resposta foi recompilada a partir de cinco proposições consolidadas, acrescentando os números do inquérito norte-americano com 707 mulheres e do inquérito sobre contracepção com 637 mulheres, uma proposição genética separada sobre vias relacionadas a hormônios (AKR1C1, GWAS do UK Biobank) e marcando explicitamente uma revisão de especialista não verificada e um preprint como sem peso.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.3",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 26 single-paper claims → 5 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 26 claims de artigo único → 5 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.3",
@@ -6892,7 +6954,15 @@
         ],
         "result": "consolidation/SQ-LIP-000035.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 26 single-paper claims → 5 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 26 claims de artigo único → 5 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000036",
@@ -6926,12 +6996,6 @@
           "change": "The answer was recompiled from eight consolidated propositions (R-CLM-19) without new papers; it now reports the Swiss (49.9%) and Italian (81.2%) family-history figures and grades each strand separately, with the conclusion unchanged.",
           "change_pt": "A resposta foi recompilada a partir de oito proposições consolidadas (R-CLM-19), sem artigos novos; passou a citar os números de história familiar da coorte suíça (49,9%) e da italiana (81,2%) e a graduar cada vertente separadamente, sem mudança na conclusão.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.3",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 26 single-paper claims → 8 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 26 claims de artigo único → 8 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.3",
@@ -7044,7 +7108,15 @@
         ],
         "result": "consolidation/SQ-LIP-000036.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 26 single-paper claims → 8 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 26 claims de artigo único → 8 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000037",
@@ -7077,12 +7149,6 @@
           "change": "The answer was recompiled from consolidated propositions (R-CLM-19) with no new papers; the conclusion is unchanged, the 83-woman delay cohort is now reported at its low grade, and the low sensitivity of the questionnaire behind the 12.3% prevalence estimate is made explicit.",
           "change_pt": "A resposta foi recompilada a partir das proposições consolidadas (R-CLM-19), sem artigos novos; a conclusão não mudou, a coorte de atraso com 83 mulheres passa a ser apresentada com seu grau baixo, e a baixa sensibilidade do questionário por trás da estimativa de 12,3% de prevalência fica explícita.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.2",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 23 single-paper claims → 6 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 23 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.2",
@@ -7177,7 +7243,15 @@
         ],
         "result": "consolidation/SQ-LIP-000037.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 23 single-paper claims → 6 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 23 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000038",
@@ -7210,12 +7284,6 @@
           "change": "The answer was recompiled from the new general propositions (no new papers): it flags the CART 100% accuracy as internal-derivation only, adds the variable QuASiL reliability and the Spanish 6-of-13 threshold, drops a symptom-threshold figure no longer in the base, and marks two disputed reviews as unverified.",
           "change_pt": "A resposta foi recompilada a partir das novas proposições gerais (sem artigos novos): marca a acurácia de 100% do CART como apenas da amostra de derivação, acrescenta a confiabilidade variável do QuASiL e o limiar espanhol de 6 de 13 sintomas, retira um dado de limiar de sintomas que não está mais na base e marca duas revisões contestadas como não verificadas.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.3",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 20 single-paper claims → 7 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 20 claims de artigo único → 7 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.3",
@@ -7318,7 +7386,15 @@
         ],
         "result": "consolidation/SQ-LIP-000038.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 20 single-paper claims → 7 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 20 claims de artigo único → 7 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000039",
@@ -7351,12 +7427,6 @@
           "change": "Recompiled from six consolidated propositions (no new papers), the answer now states explicitly that cohort evidence of conversion is lacking, updates the lymphoscintigraphy systematic review figures (311 patients, 11.8% secondary lymphedema), and adds the limited functional-impairment and fluid-component findings.",
           "change_pt": "Recompilada a partir de seis proposições consolidadas (sem artigos novos), a resposta agora afirma explicitamente que faltam coortes que documentem a conversão, atualiza os números da revisão sistemática de linfocintilografia (311 pacientes, 11,8% com linfedema secundário) e acrescenta os achados limitados sobre comprometimento funcional e componente de líquido.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.3",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 19 single-paper claims → 6 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 19 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.3",
@@ -7454,7 +7524,15 @@
         ],
         "result": "consolidation/SQ-LIP-000039.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 19 single-paper claims → 6 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 19 claims de artigo único → 6 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000040",
@@ -7487,12 +7565,6 @@
           "change": "The evidence was consolidated into seven propositions, adding visible nuance: the stage-function correlation is weak (r2=0.11), lymphedema shows worse function than lipedema, BMI tracks impairment within lipedema, and a 5-patient physical-therapy series is flagged as too small to inform reversibility; the conclusion is unchanged.",
           "change_pt": "As evidências foram consolidadas em sete proposições, deixando visíveis nuances: a correlação entre estágio e função é fraca (r2=0,11), o linfedema mostra função pior que o lipedema, o IMC acompanha o comprometimento dentro do lipedema, e uma série de 5 pacientes com fisioterapia é apontada como pequena demais para indicar reversibilidade; a conclusão não mudou.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.2",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 13 single-paper claims → 7 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 13 claims de artigo único → 7 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.2",
@@ -7627,7 +7699,15 @@
         ],
         "result": "consolidation/SQ-LIP-000040.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 13 single-paper claims → 7 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 13 claims de artigo único → 7 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000041",
@@ -7660,12 +7740,6 @@
           "change": "No new papers were added; the answer was recompiled from eight consolidated propositions, now registering the inconsistent evidence on whether psychological burden exceeds that of matched obesity, a separate fibromyalgia proposition, the conflicting lipedema-versus-lymphedema comparison, and flagging one pain finding as a preprint.",
           "change_pt": "Nenhum artigo novo foi acrescentado; a resposta foi recompilada a partir de oito proposições consolidadas, registrando agora a evidência inconsistente sobre se a carga psicológica supera a da obesidade pareada, uma proposição separada sobre fibromialgia, a comparação conflitante entre lipedema e linfedema, e sinalizando um achado sobre dor como preprint.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.2",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 25 single-paper claims → 8 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 25 claims de artigo único → 8 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.2",
@@ -7798,7 +7872,15 @@
         ],
         "result": "consolidation/SQ-LIP-000041.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 25 single-paper claims → 8 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 25 claims de artigo único → 8 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     },
     {
       "id": "SQ-LIP-000042",
@@ -7831,12 +7913,6 @@
           "change": "The answer was recompiled from nine consolidated propositions (R-CLM-19) without new papers; the conclusion is unchanged, but the BMI-independence and stage propositions are now explicitly graded very low because their studies conflict.",
           "change_pt": "A resposta foi recompilada a partir de nove proposições consolidadas (R-CLM-19), sem artigos novos; a conclusão não mudou, mas as proposições sobre independência do IMC e sobre estágio passam a ter GRADE muito baixo explícito, porque seus estudos se contradizem.",
           "engine": "claude-opus-5.5 (Claude Code subagent)"
-        },
-        {
-          "version": "1.2",
-          "date": "2026-11-20",
-          "change": "Claims consolidated (R-CLM-19): 26 single-paper claims → 9 general propositions; study results kept as findings.",
-          "change_pt": "Claims consolidados (R-CLM-19): 26 claims de artigo único → 9 proposições gerais; os resultados de cada estudo ficam como achados."
         },
         {
           "version": "1.2",
@@ -7956,7 +8032,15 @@
         ],
         "result": "consolidation/SQ-LIP-000042.json",
         "status": "clean"
-      }
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "event": "claims_consolidated",
+          "change": "Claims consolidated (R-CLM-19): 26 single-paper claims → 9 general propositions; study results kept as findings.",
+          "change_pt": "Claims consolidados (R-CLM-19): 26 claims de artigo único → 9 proposições gerais; os resultados de cada estudo ficam como achados."
+        }
+      ]
     }
   ]
 }

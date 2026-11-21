@@ -119,7 +119,9 @@ def main():
         q["claims"] = links
         q["consolidation"] = {"applied": TODAY, "from_claims": old_ids, "result": f"consolidation/{qid}.json",
                               "status": res["status"]}
-        q.setdefault("history", []).insert(0, {"version": q.get("version"), "date": TODAY,
+        # A claim-set change is NOT a new answer version (R-VER-2): the answer text is unchanged until
+        # it is recompiled, so it goes to `events`, never to the versioned `history`.
+        q.setdefault("events", []).append({"date": TODAY, "event": "claims_consolidated",
             "change": f"Claims consolidated (R-CLM-19): {len(old_ids)} single-paper claims → {len(links)} general "
                       f"propositions; study results kept as findings.",
             "change_pt": f"Claims consolidados (R-CLM-19): {len(old_ids)} claims de artigo único → {len(links)} "

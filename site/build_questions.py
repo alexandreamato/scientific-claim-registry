@@ -57,7 +57,7 @@ T = {
   "cite_h":"How to cite this version",
   "what_changed":"What changed in this version","sup_claims":"Consistent claims",
   "con_claims":"Conflicting claims","refctx_h":"Refining / contextual","major_unc":"Major uncertainty",
-  "verhist":"Version history","keyrefs":"Key references","allq":"← All questions",
+  "verhist":"Version history","claims_event":"claims changed (answer unchanged)","keyrefs":"Key references","allq":"← All questions",
   "none_idx":"None indexed yet.","view_ver":"view this version","cur_ver_link":"View current version →",
   "founding":"founding index","claims_word":"claims","updated":"updated",
   "cite_help":"Choose a format (Vancouver default). Citing a version captures the evidence state on that date; this page shows the current version — see ",
@@ -104,7 +104,7 @@ T = {
   "cite_h":"Como citar esta versão",
   "what_changed":"O que mudou nesta versão","sup_claims":"Claims consistentes",
   "con_claims":"Claims conflitantes","refctx_h":"Refinam / contextuais","major_unc":"Maior incerteza",
-  "verhist":"Histórico de versões","keyrefs":"Referências principais","allq":"← Todas as perguntas",
+  "verhist":"Histórico de versões","claims_event":"claims alterados (resposta inalterada)","keyrefs":"Referências principais","allq":"← Todas as perguntas",
   "none_idx":"Nenhum indexado ainda.","view_ver":"ver esta versão","cur_ver_link":"Ver a versão atual →",
   "founding":"índice fundador","claims_word":"claims","updated":"atualizado",
   "cite_help":"Escolha um formato (Vancouver é o padrão). Citar uma versão captura o estado da evidência naquela data; esta página mostra a versão atual — veja o ",
@@ -557,12 +557,19 @@ def build_lang(lang):
     <p class="small muted">{t["cite_help"]}<a href="#vh">{t["vhist_anchor"]}</a>.</p>
     <script>(function(){{var el=document.getElementById('cfmt');if(!el)return;var d=JSON.parse(el.textContent);var out=document.getElementById('citeout');var ks=Object.keys(d);function show(f){{out.textContent=d[f];}}document.querySelectorAll('.ctab').forEach(function(b){{b.addEventListener('click',function(){{document.querySelectorAll('.ctab').forEach(function(x){{x.classList.remove('active');}});b.classList.add('active');show(b.getAttribute('data-f'));}});}});var cp=document.getElementById('citecopy');if(cp)cp.addEventListener('click',function(){{navigator.clipboard.writeText(out.textContent).then(function(){{cp.textContent='Copied';setTimeout(function(){{cp.textContent='Copy';}},1500);}});}});show(ks[0]);}})();</script>
   </div>'''
-        vh_items = "".join(
+        rows = [(h.get("date", ""), 1,
             f'<li><span class="mono">{e(qid)} · v{h["version"]}</span> — {e(h["date"])} — '
             f'{e(hchange(h) or (t["founding"] + f" ({sup+con+oth} " + t["claims_word"] + ")"))} · '
             + (f'<a href="{prefix}/q/{qid}/v{h["version"]}.html">{t["view_ver"]}</a>'
                if h.get("version") in archived else f'<span class="muted">{t["ver_noarch"]}</span>')
-            + '</li>' for h in hist)
+            + '</li>') for h in hist]
+        # Unversioned claim-set events (R-CLM-19 consolidation) sit by date among the versions, newest first;
+        # on the same date the recompiled version comes above the event that triggered it (stable sort).
+        rows +=[(ev.get("date", ""), 0,
+                  f'<li class="vh-event"><span class="mono">{e(qid)} · {t["claims_event"]}</span> — '
+                  f'{e(ev.get("date", ""))} — {e(hchange(ev))}</li>') for ev in (q.get("events") or [])]
+        rows.sort(key=lambda r: (r[0], r[1]), reverse=True)
+        vh_items = "".join(r[2] for r in rows)
         verhist = f'<h2 id="vh">{t["verhist"]}</h2>\n  <ul class="verhist">{vh_items}</ul>'
         inner = f'''
   <h1 class="qtitle">{e(qtext)}</h1>
