@@ -2,7 +2,7 @@
   "registry": "SCR-LIP",
   "version": "0.1",
   "date": "2026-11-20",
-  "count": 730,
+  "count": 738,
   "claims": [
     {
       "id": "SCR-LIP-000001",
@@ -87566,6 +87566,534 @@
           "detail": "finding from DOI:10.1590/1677-5449.202600752 (supporting)"
         }
       ]
+    },
+    {
+      "id": "SCR-LIP-000794",
+      "statement": "This editorial argues that lipedema, unlike obesity, does not respond to caloric restriction or exercise, and contends that ineffective weight-loss advice contributes to stigma and disease progression in affected women.",
+      "statement_pt": "Este editorial argumenta que o lipedema, diferentemente da obesidade, não responde a restrição calórica nem a exercício, e sustenta que orientações ineficazes de perda de peso contribuem para o estigma e a progressão da doença em mulheres afetadas.",
+      "claim_type": "clinical_association",
+      "context": {
+        "population": "women with lipedema",
+        "condition": "lipedema",
+        "exposure": "caloric restriction and exercise / weight-loss guidance",
+        "comparator": "obesity",
+        "outcome": "disease response (fat distribution, pain, progression)",
+        "scope": "auto-ingested from Layer 1 surveillance"
+      },
+      "knowledge_state": "emerging",
+      "evidence_confidence": "very_low",
+      "evidence": [
+        {
+          "title": "Lipedema is not obesity—A call for clinical clarity",
+          "authors": "['Bukhari SF']",
+          "ref": "DOI:10.1016/j.jacl.2025.11.004",
+          "stance": "contradicting",
+          "study_design": "review",
+          "n": null,
+          "risk_of_bias": "unknown",
+          "grade": "very_low",
+          "year": 2026,
+          "amato_authored": false,
+          "quote": "Diferentemente da obesidade, o lipedema não responde a restrição calórica nem a exercício; mesmo assim, muitas pacientes recebem orientações de perda de peso ineficazes e desmoralizantes.",
+          "extraction_confidence": "high",
+          "note": "Opinion/editorial with no tested intervention; it asserts that diet and exercise do NOT resolve lipedema fat, challenging the affirmative notion that weight management manages the condition. On-topic and directionally opposing the affirmati",
+          "verification": {
+            "method": "dual-model",
+            "verifier_model": "anthropic/claude-sonnet-4-6",
+            "primary_model": "anthropic/claude-opus-4.8",
+            "quote_grounded": true,
+            "stance_agreed": true,
+            "faithful": true,
+            "verifier_stance": "contradicting",
+            "verdict": "verified",
+            "reason": "The article explicitly states that lipedema does not respond to caloric restriction or exercise, and that ineffective weight-loss guidance causes stigma and disease progression — directly matching the statement. The stance is 'contradicting",
+            "date": "2026-11-22"
+          }
+        }
+      ],
+      "relations": [],
+      "gaps": "Auto-ingested single source; not yet human-reviewed.",
+      "primary_amato_source": null,
+      "curators": [],
+      "provenance": {
+        "auto": true,
+        "engine": "anthropic/claude-opus-4.8",
+        "question": "SQ-LIP-000033",
+        "source": "library",
+        "ingested": "2026-11-22"
+      },
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "history": [
+        {
+          "date": "2026-11-22",
+          "event": "created",
+          "detail": "auto-ingested for SQ-LIP-000033"
+        }
+      ],
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "SCR-LIP-000795",
+      "statement": "In a 7-month trial of an anti-inflammatory low-carbohydrate high-fat diet, women with lipedema achieved ~12.9% weight loss (-10.8 kg), significant reductions in body fat and leg volume (-1395 to -1524 mL), greater ankle circumference reduction than controls (-1.0 vs -0.5 cm), and reduced pain (VAS 4.6 to 3.0).",
+      "statement_pt": "Em um estudo de 7 meses com dieta low-carb, high-fat de perfil anti-inflamatório, mulheres com lipedema alcançaram perda de peso de ~12,9% (-10,8 kg), reduções significativas de massa gorda e volume das pernas (-1395 a -1524 mL), maior redução da circunferência de tornozelo que os controles (-1,0 vs -0,5 cm) e redução da dor (VAS 4,6 para 3,0).",
+      "claim_type": "clinical_association",
+      "context": {
+        "population": "women with lipedema (n=56) vs women with overweight/obesity (n=57)",
+        "condition": "lipedema",
+        "exposure": "7-month anti-inflammatory low-carbohydrate high-fat (LCHF) diet",
+        "comparator": "overweight/obese women without lipedema on same diet",
+        "outcome": "body composition, leg volume, ankle circumference, pain (VAS)",
+        "scope": "auto-ingested from Layer 1 surveillance"
+      },
+      "knowledge_state": "emerging",
+      "evidence_confidence": "low",
+      "evidence": [
+        {
+          "title": "The Benefits of Low-Carbohydrate, High-Fat (LCHF) Diet on Body Composition, Leg Volume, and Pain in Women with Lipedema",
+          "authors": "['Jeziorek M', 'Chachaj A', 'Sowicz M', 'Adaszyńska A', 'Truszyński A', 'Putek J', 'Kujawa K', 'Szuba A']",
+          "ref": "DOI:10.1155/2023/5826630",
+          "stance": "supporting",
+          "study_design": "cohort",
+          "n": null,
+          "risk_of_bias": "unknown",
+          "grade": "low",
+          "year": 2023,
+          "amato_authored": false,
+          "quote": "Dor (VAS) no lipedema reduziu de 4,6 ± 2,6 para 3,0 ± 2,3 (p<0,001) após 7 meses de LCHF",
+          "extraction_confidence": "high",
+          "note": "Interventional dietary study directly testing the effect of a diet/weight management approach on lipedema outcomes, reporting significant improvements in weight, fat mass, leg volume, and pain.",
+          "verification": {
+            "method": "dual-model",
+            "verifier_model": "anthropic/claude-sonnet-4-6",
+            "primary_model": "anthropic/claude-opus-4.8",
+            "quote_grounded": false,
+            "stance_agreed": true,
+            "faithful": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "verified by verifier; quote not verbatim-grounded. All specific figures in the statement (7-month trial, ~12.9% weight loss, -10.8 kg, leg volume -1395 to -1524 mL, ankle circumference -1.0 vs -0.5 cm, VAS 4.6 to 3.0) are directly supported",
+            "date": "2026-11-22"
+          }
+        }
+      ],
+      "relations": [],
+      "gaps": "Auto-ingested single source; not yet human-reviewed.",
+      "primary_amato_source": null,
+      "curators": [],
+      "provenance": {
+        "auto": true,
+        "engine": "anthropic/claude-opus-4.8",
+        "question": "SQ-LIP-000033",
+        "source": "library",
+        "ingested": "2026-11-22"
+      },
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "history": [
+        {
+          "date": "2026-11-22",
+          "event": "created",
+          "detail": "auto-ingested for SQ-LIP-000033"
+        }
+      ],
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "SCR-LIP-000796",
+      "statement": "In a systematic review, higher BMI was associated with increased risk of lipedema symptom worsening (OR 1.24 [1.19-1.29]), and medical compression therapy using flat-knit garments and adaptive compression systems was identified as central to management.",
+      "statement_pt": "Em uma revisão sistemática, um IMC mais elevado foi associado a maior risco de agravamento dos sintomas do lipedema (OR 1,24 [1,19-1,29]), e a terapia de compressão médica com malhas de tecido plano e sistemas de compressão adaptáveis foi identificada como central no manejo.",
+      "claim_type": "clinical_association",
+      "context": {
+        "population": "patients with lipedema in the context of obesity",
+        "condition": "lipedema",
+        "exposure": "obesity/BMI and medical compression therapy",
+        "comparator": "lower BMI / standard care",
+        "outcome": "lipedema symptom worsening; role of compression therapy",
+        "scope": "auto-ingested from Layer 1 surveillance"
+      },
+      "knowledge_state": "emerging",
+      "evidence_confidence": "moderate",
+      "evidence": [
+        {
+          "title": "[Venous disease, lymphedema and lipedema in the context of obesity: an overview of obesity-associated risk and the relevance of medical compression therapy].",
+          "authors": "Sauer K, Zowe J, Rabe E, Riebeling A, Stücker M.",
+          "ref": "DOI:10.1055/a-2914-4027",
+          "stance": "refines",
+          "study_design": "review",
+          "n": null,
+          "risk_of_bias": "unknown",
+          "grade": "moderate",
+          "year": 2026,
+          "amato_authored": false,
+          "quote": "symptom worsening in lipedema (BMI, OR: 1.24 [1.19-1.29])",
+          "extraction_confidence": "moderate",
+          "note": "The review links higher BMI to worsening lipedema symptoms, implicating weight as a modifiable factor, and addresses compression therapy rather than directly testing diet/lifestyle interventions, so it qualifies/narrows the question's scope",
+          "verification": {
+            "method": "dual-model",
+            "verifier_model": "anthropic/claude-sonnet-4-6",
+            "primary_model": "anthropic/claude-opus-4.8",
+            "quote_grounded": true,
+            "stance_agreed": true,
+            "faithful": true,
+            "verifier_stance": "refines",
+            "verdict": "verified",
+            "reason": "The article directly reports OR 1.24 [1.19-1.29] for BMI and lipedema symptom worsening, and identifies MCT (flat-knit garments and MACs) as central to management, matching the statement exactly.",
+            "date": "2026-11-22"
+          }
+        }
+      ],
+      "relations": [],
+      "gaps": "Auto-ingested single source; not yet human-reviewed.",
+      "primary_amato_source": null,
+      "curators": [],
+      "provenance": {
+        "auto": true,
+        "engine": "anthropic/claude-opus-4.8",
+        "question": "SQ-LIP-000033",
+        "source": "MED",
+        "ingested": "2026-11-22"
+      },
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "history": [
+        {
+          "date": "2026-11-22",
+          "event": "created",
+          "detail": "auto-ingested for SQ-LIP-000033"
+        }
+      ],
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "SCR-LIP-000797",
+      "statement": "In a pilot case series of five women with lipedema and excess body weight, a multimodal intervention combining a low-carbohydrate Mediterranean diet, aerobic and resistance exercise, and (in four participants) tirzepatide was associated with weight loss of 7.7-17.1 kg, reduced lower-limb circumferences and subcutaneous fat thickness, and improved SF-36 bodily pain scores.",
+      "statement_pt": "Em uma série de casos piloto com cinco mulheres com lipedema e excesso de peso, uma intervenção multimodal combinando dieta mediterrânea com baixo teor de carboidratos, exercícios aeróbicos e de resistência e (em quatro participantes) tirzepatida foi associada a uma perda de peso de 7,7-17,1 kg, redução das circunferências dos membros inferiores e da espessura do tecido adiposo subcutâneo, e melhora dos escores de dor corporal do SF-36.",
+      "claim_type": "clinical_association",
+      "context": {
+        "population": "women with lipedema and excess body weight (n=5)",
+        "condition": "lipedema",
+        "exposure": "multimodal intervention: low-carbohydrate Mediterranean diet, exercise, and tirzepatide (in 4 of 5)",
+        "comparator": "—",
+        "outcome": "weight, body composition, limb circumference, SF-36 pain, pressure pain threshold",
+        "scope": "auto-ingested from Layer 1 surveillance"
+      },
+      "knowledge_state": "emerging",
+      "evidence_confidence": "very_low",
+      "evidence": [
+        {
+          "title": "A Multimodal Intervention Including Tirzepatide in Women with Lipedema and Excess Body Weight: A Pilot Case Series.",
+          "authors": "Kędzierska-Kapuza K, Samul-Jastrzębska J, Cygler M, Jerzak M, Franek E.",
+          "ref": "DOI:10.3390/jcm15218643",
+          "stance": "supporting",
+          "study_design": "case_series",
+          "n": null,
+          "risk_of_bias": "unknown",
+          "grade": "very_low",
+          "year": 2026,
+          "amato_authored": false,
+          "quote": "Weight loss among the five completers ranged from 7.7 to 17.1 kg. Body fat percentage decreased in four of five participants, whereas skeletal muscle mass decreased numerically in all four tirzepatide-treated participants. Lower-limb circumferences and subcutaneous adipose tissue thickness generally",
+          "extraction_confidence": "high",
+          "note": "The case series describes a diet/exercise/pharmacologic weight-management intervention in women with lipedema with observed weight loss and symptomatic improvement, directly bearing on the role of weight management and lifestyle; stance is ",
+          "verification": {
+            "method": "dual-model",
+            "verifier_model": "anthropic/claude-sonnet-4-6",
+            "primary_model": "anthropic/claude-opus-4.8",
+            "quote_grounded": true,
+            "stance_agreed": true,
+            "faithful": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "The abstract directly supports all specific claims in the statement: five women with lipedema and excess body weight, low-carbohydrate Mediterranean diet plus aerobic and resistance exercise, tirzepatide in four participants, weight loss ra",
+            "date": "2026-11-22"
+          }
+        }
+      ],
+      "relations": [],
+      "gaps": "Auto-ingested single source; not yet human-reviewed.",
+      "primary_amato_source": null,
+      "curators": [],
+      "provenance": {
+        "auto": true,
+        "engine": "anthropic/claude-opus-4.8",
+        "question": "SQ-LIP-000033",
+        "source": "MED",
+        "ingested": "2026-11-22"
+      },
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "history": [
+        {
+          "date": "2026-11-22",
+          "event": "created",
+          "detail": "auto-ingested for SQ-LIP-000033"
+        }
+      ],
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "SCR-LIP-000798",
+      "statement": "In a pilot study of 150 lipedema patients, 80% had relevant psychological distress in the 12 months preceding painful lipedema symptoms (pre-lipedema depression 30.7%, eating disorders 18.0%, 52% reporting prior sexual/physical abuse), and current mental disorders correlated with higher pain intensity (PTSD VASmax 8.38 vs 6.44, p=0.004); preliminary trauma psychotherapy reduced pain from VAS 8-10 to 1-2, refuting the claim that lipedema itself causes all mental disorders.",
+      "statement_pt": "Em estudo piloto com 150 pacientes com lipedema, 80% apresentavam distresse psicológico relevante nos 12 meses anteriores aos sintomas dolorosos (depressão pré-lipedema 30,7%, transtornos alimentares 18,0%, 52% relatando abuso sexual/físico prévio), e transtornos mentais atuais correlacionaram com maior intensidade de dor (TEPT VASmax 8,38 vs 6,44, p=0,004); psicoterapia de trauma preliminar reduziu a dor de VAS 8-10 para 1-2, refutando a tese de que o lipedema causa todos os transtornos mentais.",
+      "claim_type": "clinical_association",
+      "context": {
+        "population": "150 women with lipedema",
+        "condition": "lipedema",
+        "exposure": "psychological distress history and trauma-focused psychotherapy",
+        "comparator": "patients without current mental disorder; general German population",
+        "outcome": "lipedema pain intensity (VAS min/max); mental disorder prevalence",
+        "scope": "auto-ingested from Layer 1 surveillance"
+      },
+      "knowledge_state": "emerging",
+      "evidence_confidence": "low",
+      "evidence": [
+        {
+          "title": "Lipoedema and Pain: What is the role of the psyche? Results of a pilot study with 150 patients with Lipoedema",
+          "authors": "['Erbacher G', 'Bertsch T']",
+          "ref": "DOI:10.1055/a-1238-6657",
+          "stance": "refines",
+          "study_design": "cross_sectional",
+          "n": null,
+          "risk_of_bias": "unknown",
+          "grade": "low",
+          "year": 2020,
+          "amato_authored": false,
+          "quote": "Experiência clínica preliminar com TEPT: trauma psicoterapia isolada (antes do tratamento multidisciplinar) reduziu dor de VAS 8-10 para 3-4; com 1-3 sessões adicionais durante CDT, redução para VAS 1-2",
+          "extraction_confidence": "high",
+          "note": "The article directly addresses the psychosocial dimension of lipedema care, showing high psychiatric comorbidity, dose-response between psychiatric burden and pain, and preliminary benefit of trauma psychotherapy; it refines the question by",
+          "verification": {
+            "method": "dual-model",
+            "verifier_model": "anthropic/claude-sonnet-4-6",
+            "primary_model": "anthropic/claude-opus-4.8",
+            "quote_grounded": true,
+            "stance_agreed": true,
+            "faithful": true,
+            "verifier_stance": "refines",
+            "verdict": "verified",
+            "reason": "All specific figures in the statement (80%, 30.7%, 18.0%, 52% abuse, PTSD VASmax 8.38 vs 6.44 p=0.004, VAS reduction from 8-10 to 1-2 with trauma psychotherapy, refutation of lipedema-causes-all-mental-disorders claim) are directly present ",
+            "date": "2026-11-22"
+          }
+        }
+      ],
+      "relations": [],
+      "gaps": "Auto-ingested single source; not yet human-reviewed.",
+      "primary_amato_source": null,
+      "curators": [],
+      "provenance": {
+        "auto": true,
+        "engine": "anthropic/claude-opus-4.8",
+        "question": "SQ-LIP-000034",
+        "source": "library",
+        "ingested": "2026-11-22"
+      },
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "history": [
+        {
+          "date": "2026-11-22",
+          "event": "created",
+          "detail": "auto-ingested for SQ-LIP-000034"
+        }
+      ],
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "SCR-LIP-000799",
+      "statement": "In 112 women with lipedema, psychological flexibility (AAQ-II) and social connectedness (SCS-R) independently predicted quality of life beyond symptom severity, increasing explained variance by ΔR²=30.5% (total R²=44.4%); symptom severity did NOT predict life satisfaction while social connectedness did, supporting ACT and FAP as candidate psychosocial interventions.",
+      "statement_pt": "Em 112 mulheres com lipedema, a flexibilidade psicológica (AAQ-II) e a conectividade social (SCS-R) predisseram independentemente a qualidade de vida além da severidade dos sintomas, aumentando a variância explicada em ΔR²=30,5% (R² total=44,4%); a severidade dos sintomas NÃO predisse a satisfação com a vida, enquanto a conectividade social sim, apoiando ACT e FAP como intervenções psicossociais candidatas.",
+      "claim_type": "clinical_association",
+      "context": {
+        "population": "women with lipedema (n≈112, stages I-III)",
+        "condition": "lipedema",
+        "exposure": "psychological flexibility (ACT) and social connectedness (FAP constructs)",
+        "comparator": "symptom severity as predictor",
+        "outcome": "quality of life (WHOQOL-BREF) and life satisfaction (SWLS)",
+        "scope": "auto-ingested from Layer 1 surveillance"
+      },
+      "knowledge_state": "emerging",
+      "evidence_confidence": "low",
+      "evidence": [
+        {
+          "title": "Quality of life in women with lipoedema: a contextual behavioral approach",
+          "authors": "['Dudek JE', 'Białaszek W', 'Ostaszewski P']",
+          "ref": "DOI:10.1007/s11136-015-1080-x",
+          "stance": "supporting",
+          "study_design": "cross_sectional",
+          "n": null,
+          "risk_of_bias": "unknown",
+          "grade": "low",
+          "year": 2016,
+          "amato_authored": false,
+          "quote": "AAQ-II (B=0,12; β=0,26; p=0,004) e SCS-R (B=0,27; β=0,37; p<0,001) foram preditores independentes significativos — mesmo controlando para severidade de sintomas",
+          "extraction_confidence": "high",
+          "note": "Cross-sectional study showing psychosocial factors (psychological flexibility, social connectedness) independently predict QoL in lipedema beyond symptoms, and identifies ACT/FAP as candidate psychosocial interventions — directly supporting",
+          "verification": {
+            "method": "dual-model",
+            "verifier_model": "anthropic/claude-sonnet-4-6",
+            "primary_model": "anthropic/claude-opus-4.8",
+            "quote_grounded": false,
+            "stance_agreed": true,
+            "faithful": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "verified by verifier; quote not verbatim-grounded. All specific numbers (ΔR²=30.5%, total R²=44.4%, AAQ-II and SCS-R as independent predictors, symptom severity not predicting life satisfaction, SCS-R predicting SWLS) are directly present i",
+            "date": "2026-11-22"
+          }
+        }
+      ],
+      "relations": [],
+      "gaps": "Auto-ingested single source; not yet human-reviewed.",
+      "primary_amato_source": null,
+      "curators": [],
+      "provenance": {
+        "auto": true,
+        "engine": "anthropic/claude-opus-4.8",
+        "question": "SQ-LIP-000034",
+        "source": "library",
+        "ingested": "2026-11-22"
+      },
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "history": [
+        {
+          "date": "2026-11-22",
+          "event": "created",
+          "detail": "auto-ingested for SQ-LIP-000034"
+        }
+      ],
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "SCR-LIP-000800",
+      "statement": "A disease-specific Patient Benefit Index for lymphedema and lipedema (PBI-L) was developed and validated, yielding two subscales including 'daily life and psychological well-being' (14 items, Cronbach's alpha 0.87), with construct validity confirmed via correlations with disease-specific HRQoL (r=0.31) and quality of care (r=0.52).",
+      "statement_pt": "Um Índice de Benefício do Paciente específico para linfedema e lipedema (PBI-L) foi desenvolvido e validado, gerando duas subescalas, incluindo 'vida diária e bem-estar psicológico' (14 itens, alfa de Cronbach 0,87), com validade de construto confirmada por correlações com qualidade de vida específica da doença (r=0,31) e qualidade do cuidado (r=0,52).",
+      "claim_type": "clinical_association",
+      "context": {
+        "population": "patients with lymphedema and lipedema (n=301 cross-sectional; n=82 RCT)",
+        "condition": "lipedema",
+        "exposure": "PBI-L patient-reported treatment benefit instrument including psychological well-being subscale",
+        "comparator": "generic and disease-specific HRQoL instruments (EQ-5D-3L, FLQA-LK)",
+        "outcome": "psychometric validity, reliability, and responsiveness of treatment-benefit measurement",
+        "scope": "auto-ingested from Layer 1 surveillance"
+      },
+      "knowledge_state": "emerging",
+      "evidence_confidence": "moderate",
+      "evidence": [
+        {
+          "title": "Evaluation of Patient-relevant Outcomes of Lymphedema and Lipedema Treatment: Development and Validation of a New Benefit Tool",
+          "authors": "['Blome C', 'Augustin M', 'Heyer K', 'Knöfel J', 'Cornelsen H', 'Purwins S', 'Herberger K']",
+          "ref": "DOI:10.1016/j.ejvs.2013.10.009",
+          "stance": "context",
+          "study_design": "cross_sectional",
+          "n": null,
+          "risk_of_bias": "unknown",
+          "grade": "moderate",
+          "year": 2014,
+          "amato_authored": false,
+          "quote": "Two well-interpretable subscales were found with Cronbach's alpha >0.8 each. Global and subscale scores correlated with convergent criteria and with change in disease-specific HRQoL, but not with change in generic HRQoL.",
+          "extraction_confidence": "high",
+          "note": "The article develops a measurement instrument capturing patient-relevant benefit including a psychological well-being/daily-life subscale, which is on-topic for quality-of-life care in lipedema but is a validation study rather than a direct",
+          "verification": {
+            "method": "dual-model",
+            "verifier_model": "anthropic/claude-sonnet-4-6",
+            "primary_model": "anthropic/claude-opus-4.8",
+            "quote_grounded": true,
+            "stance_agreed": true,
+            "faithful": true,
+            "verifier_stance": "context",
+            "verdict": "verified",
+            "reason": "All specific details in the statement (PBI-L development and validation, two subscales, 'daily life and psychological well-being' with 14 items, Cronbach's alpha 0.87, r=0.31 with disease-specific HRQoL, r=0.52 with quality of care) are dir",
+            "date": "2026-11-22"
+          }
+        }
+      ],
+      "relations": [],
+      "gaps": "Auto-ingested single source; not yet human-reviewed.",
+      "primary_amato_source": null,
+      "curators": [],
+      "provenance": {
+        "auto": true,
+        "engine": "anthropic/claude-opus-4.8",
+        "question": "SQ-LIP-000034",
+        "source": "library",
+        "ingested": "2026-11-22"
+      },
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "history": [
+        {
+          "date": "2026-11-22",
+          "event": "created",
+          "detail": "auto-ingested for SQ-LIP-000034"
+        }
+      ],
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "SCR-LIP-000801",
+      "statement": "In 37 women with lipedema versus 36 with lymphedema, lipedema patients showed comparable moderate depression (PHQ-9 10.4 vs 11.4, p=0.384) and comparable global QoL (LYMQOL 5.47 vs 5.06, p=0.365), with BMI and disease duration correlating with depression and QoL in the lipedema group.",
+      "statement_pt": "Em 37 mulheres com lipedema versus 36 com linfedema, pacientes com lipedema apresentaram depressão moderada comparável (PHQ-9 10,4 vs 11,4, p=0,384) e QoL global comparável (LYMQOL 5,47 vs 5,06, p=0,365), com IMC e duração da doença correlacionados com depressão e QoL no grupo lipedema.",
+      "claim_type": "clinical_association",
+      "context": {
+        "population": "73 women with pure lipedema or lower-limb lymphedema",
+        "condition": "lipedema",
+        "exposure": "lipedema diagnosis (vs lymphedema)",
+        "comparator": "patients with lymphedema",
+        "outcome": "depression (PHQ-9), life satisfaction (LSI), functional status (LEFS), QoL (LYMQOL-Leg)",
+        "scope": "auto-ingested from Layer 1 surveillance"
+      },
+      "knowledge_state": "emerging",
+      "evidence_confidence": "low",
+      "evidence": [
+        {
+          "title": "The Comparative Evaluation of Depression, Life Satisfaction, and Quality of Life Between Female Patients with Lipedema and Lymphedema",
+          "authors": "['Yaman A', 'Borman P', 'Koyuncu EG', 'Aslan AB', 'Karasu AU', 'Pirinççi CŞ']",
+          "ref": "DOI:10.1089/lrb.2024.0117",
+          "stance": "supporting",
+          "study_design": "cross_sectional",
+          "n": null,
+          "risk_of_bias": "unknown",
+          "grade": "low",
+          "year": 2025,
+          "amato_authored": false,
+          "quote": "Pacientes com lipedema apresentam depressão e comprometimento da QoL comparáveis aos pacientes com linfedema — uma condição progressiva potencialmente grave.",
+          "extraction_confidence": "high",
+          "note": "The study directly measures psychosocial and quality-of-life burden in lipedema, finding significant depression and QoL impairment comparable to lymphedema, with BMI/disease duration correlating with outcomes, reinforcing the importance of ",
+          "verification": {
+            "method": "dual-model",
+            "verifier_model": "anthropic/claude-sonnet-4-6",
+            "primary_model": "anthropic/claude-opus-4.8",
+            "quote_grounded": false,
+            "stance_agreed": true,
+            "faithful": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "verified by verifier; quote not verbatim-grounded. All specific numbers cited in the statement (PHQ-9 10.4 vs 11.4, p=0.384; LYMQOL 5.47 vs 5.06, p=0.365; BMI and disease duration correlations with depression and QoL in lipedema) are direct",
+            "date": "2026-11-22"
+          }
+        }
+      ],
+      "relations": [],
+      "gaps": "Auto-ingested single source; not yet human-reviewed.",
+      "primary_amato_source": null,
+      "curators": [],
+      "provenance": {
+        "auto": true,
+        "engine": "anthropic/claude-opus-4.8",
+        "question": "SQ-LIP-000034",
+        "source": "library",
+        "ingested": "2026-11-22"
+      },
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "history": [
+        {
+          "date": "2026-11-22",
+          "event": "created",
+          "detail": "auto-ingested for SQ-LIP-000034"
+        }
+      ],
+      "license": "CC-BY-4.0"
     }
   ]
 }

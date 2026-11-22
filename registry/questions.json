@@ -6492,14 +6492,21 @@
         "lifestyle",
         "lipedema"
       ],
-      "current_answer": "Based on currently indexed evidence, weight management, diet and lifestyle are positioned as part of first-line conservative, multidisciplinary care of lipedema, but they are supportive and symptom-oriented, not demonstrated to modify the disease. Guidelines and consensus statements (German S1/S2k, Dutch, Italian, Brazilian Delphi; proposition graded high, knowledge state probable) recommend a healthy lifestyle with individualized weight control, calorie-adjusted, Mediterranean hypocaloric or ketogenic diets, graded low-impact, aquatic, aerobic and strength exercise, and compression within a multimodal program, with bariatric surgery reserved for high BMI (S2k); no single dietary protocol is established, and supervised rather than unsupervised dieting is advised. BY OUTCOME. (1) BODY WEIGHT/FAT MASS: a high-GRADE systematic review (9 studies, 269 women) found ketogenic and low-carbohydrate diets reduced weight and fat mass, and a scoping review reports positive effects on body composition, but 7 of 9 studies were at high risk of bias. (2) PAIN: the same review and a moderate-GRADE systematic review (ketogenic/RAD diets, compression and aquatic exercise, Grade 2A-2B) report pain reduction; in a low-carbohydrate pilot, VAS fell from 4.6 to 2.3 at week 7 and returned to baseline after stopping, so the benefit appears symptomatic and reversible; in one ketogenic pilot, pain reduction did not correlate with weight loss. (3) LIMB VOLUME: an RCT in severe lipedema (moderate GRADE) found decongestive therapy plus exercise superior to other protocols for limb volume, pain and SF-36 physical function; diet trials did not consistently reduce thigh size. (4) INFLAMMATION: the only low-risk RCT in the high-GRADE review found no significant hsCRP reduction, so an anti-inflammatory biochemical effect is not demonstrated. (5) LIPEDEMA-SPECIFIC RESPONSE: conventional weight loss often fails to improve lipedema fat and symptoms (low GRADE): in a survey of 257 people, only 20% of those trying weight-loss diets reported lipedema improvement despite 95% being overweight or obese, and a review attributes this to tissue inflammation and fibrosis. (6) COEXISTING OBESITY: obesity frequently coexists with lipedema and may aggravate its adipose abnormalities (low GRADE; donor BMI altered adipose stromal cell biology in vitro), supporting management of obesity as a distinct, interacting target. (7) DISEASE MODIFICATION: not demonstrated; reviews state diet alone does not reverse lipedema.",
-      "current_answer_pt": "Com base nas evidências indexadas até o momento, controle de peso, dieta e estilo de vida fazem parte do tratamento conservador e multidisciplinar de primeira linha do lipedema, mas são medidas de apoio e voltadas aos sintomas, sem modificação da doença demonstrada. Diretrizes e consensos (alemãs S1/S2k, holandesa, italiana, Delphi brasileiro; proposição de GRADE alto, estado provável) recomendam estilo de vida saudável com controle de peso individualizado, dietas ajustadas em calorias, mediterrânea hipocalórica ou cetogênica, exercício gradual de baixo impacto, aquático, aeróbico e de força, e compressão dentro de um programa multimodal, com cirurgia bariátrica reservada a IMC elevado (S2k); nenhum protocolo alimentar único está estabelecido, e recomenda-se dieta supervisionada, não por conta própria. POR DESFECHO. (1) PESO CORPORAL/MASSA GORDA: uma revisão sistemática de GRADE alto (9 estudos, 269 mulheres) concluiu que dietas cetogênicas e com baixo carboidrato reduziram peso e massa gorda, e uma revisão de escopo relata efeitos positivos na composição corporal, mas 7 dos 9 estudos tinham alto risco de viés. (2) DOR: a mesma revisão e uma revisão sistemática de GRADE moderado (dietas cetogênica/RAD, compressão e exercício aquático, Grau 2A-2B) relatam redução da dor; num piloto com baixo carboidrato, a EVA caiu de 4,6 para 2,3 na semana 7 e voltou ao basal após a interrupção, de modo que o benefício parece sintomático e reversível; num piloto cetogênico, a redução da dor não se correlacionou com a perda de peso. (3) VOLUME DO MEMBRO: um ECR em lipedema grave (GRADE moderado) concluiu que a terapia descongestiva com exercício foi superior a outros protocolos para volume do membro, dor e função física no SF-36; os estudos de dieta não reduziram de forma consistente o tamanho da coxa. (4) INFLAMAÇÃO: o único ECR de baixo risco de viés da revisão de GRADE alto não encontrou redução significativa da PCR-us, de modo que um efeito anti-inflamatório bioquímico não está demonstrado. (5) RESPOSTA ESPECÍFICA DO LIPEDEMA: a perda de peso convencional muitas vezes não melhora a gordura e os sintomas do lipedema (GRADE baixo): numa pesquisa com 257 pessoas, só 20% das que tentaram dietas de emagrecimento relataram melhora do lipedema, embora 95% tivessem sobrepeso ou obesidade, e uma revisão atribui isso à inflamação e à fibrose do tecido. (6) OBESIDADE ASSOCIADA: a obesidade coexiste com frequência com o lipedema e pode agravar suas alterações do tecido adiposo (GRADE baixo; o IMC da doadora alterou a biologia das células estromais adiposas in vitro), o que apoia tratar a obesidade como alvo distinto e interligado. (7) MODIFICAÇÃO DA DOENÇA: não demonstrada; revisões afirmam que a dieta sozinha não reverte o lipedema.",
-      "major_uncertainty": "Whether diet-related pain and fat-mass gains are durable and specific to lipedema tissue rather than general weight loss, given mostly high-risk-of-bias studies, the reversal of pain after stopping the diet and no demonstrated effect on inflammation or disease course.",
-      "major_uncertainty_pt": "Se os ganhos de dor e de massa gorda associados à dieta são duradouros e específicos do tecido do lipedema, e não apenas perda de peso geral, diante de estudos em sua maioria com alto risco de viés, do retorno da dor após parar a dieta e da ausência de efeito demonstrado sobre a inflamação ou a evolução da doença.",
-      "version": "1.3",
+      "current_answer": "Based on currently indexed evidence, weight management, diet and lifestyle are positioned as part of first-line conservative, multidisciplinary care of lipedema, but they are supportive and symptom-oriented and have NOT been demonstrated to modify or reverse the disease. Guidelines and consensus statements (German S1/S2k, Dutch, Italian, Brazilian Delphi; proposition graded high, knowledge state probable) recommend a healthy lifestyle with individualized weight control, calorie-adjusted/Mediterranean hypocaloric or ketogenic diets, graded low-impact, aquatic, aerobic and strength exercise, and compression within a multimodal program, with bariatric surgery reserved for high BMI; no single dietary protocol is established, and supervised rather than unsupervised dieting is advised. BY OUTCOME. (1) BODY WEIGHT/FAT MASS: a high-GRADE systematic review (9 studies, 269 women) found ketogenic and low-carbohydrate diets reduced weight and fat mass, and a 7-month low-carbohydrate high-fat cohort reported ~12.9% weight loss (-10.8 kg) with reduced body fat; evidence is consistent for weight reduction but 7 of 9 diet studies were at high risk of bias. (2) PAIN: systematic reviews (high and moderate GRADE; ketogenic/RAD diets, compression, aquatic exercise, Grade 2A-2B) report pain reduction, and the 2023 cohort showed VAS falling 4.6 to 3.0; however, in a low-carbohydrate pilot VAS fell from 4.6 to 2.3 then returned to baseline after stopping, and in one ketogenic pilot pain reduction did not correlate with weight loss, so the benefit appears symptomatic and reversible. (3) LIMB VOLUME: an RCT in severe lipedema (moderate GRADE) found decongestive therapy plus exercise superior for limb volume, pain and SF-36 physical function; the 2023 low-carbohydrate cohort reported reduced leg volume (-1395 to -1524 mL) and greater ankle circumference reduction than controls (low GRADE). (4) INFLAMMATION: the only low-risk RCT in the high-GRADE review found no significant hsCRP reduction, so an anti-inflammatory biochemical effect is not demonstrated. (5) LIPEDEMA-SPECIFIC RESPONSE: conventional weight loss often fails to improve lipedema fat and symptoms (low GRADE): in a survey of 257 people, only 20% of those trying weight-loss diets reported lipedema improvement despite 95% being overweight or obese; a very-low-GRADE editorial goes further, arguing lipedema does not respond to caloric restriction or exercise and that ineffective weight-loss advice may contribute to stigma — this is opinion with no tested intervention and does not override the trial-level evidence showing weight and symptom changes. (6) WEIGHT AS A MODIFIABLE FACTOR: a moderate-GRADE systematic review linked higher BMI to increased risk of symptom worsening (OR 1.24 [1.19-1.29]), supporting weight control as a target even though conventional dieting does not selectively remove lipedema fat; obesity frequently coexists with and may aggravate lipedema (low GRADE). (7) ADJUNCTIVE PHARMACOTHERAPY: a very-low-GRADE pilot case series (5 women) combining a low-carbohydrate Mediterranean diet, exercise and (in 4) tirzepatide reported weight loss and improved SF-36 bodily pain — hypothesis-generating only. (8) DISEASE MODIFICATION: not demonstrated; reviews consistently state diet alone does not reverse lipedema.",
+      "current_answer_pt": "Com base nas evidências atualmente indexadas, controle de peso, dieta e estilo de vida são posicionados como parte do cuidado conservador multidisciplinar de primeira linha do lipedema, mas são medidas de suporte e orientadas aos sintomas, e NÃO foi demonstrado que modifiquem ou revertam a doença. Diretrizes e consensos (alemão S1/S2k, holandês, italiano, Delphi brasileiro; proposição classificada como alta, estado de conhecimento provável) recomendam estilo de vida saudável com controle individualizado de peso, dietas hipocalóricas/mediterrânea ou cetogênica ajustadas às calorias, exercícios graduados de baixo impacto, aquáticos, aeróbicos e de força, e compressão dentro de um programa multimodal, com cirurgia bariátrica reservada para IMC elevado; nenhum protocolo dietético único está estabelecido, e recomenda-se dieta supervisionada. POR DESFECHO. (1) PESO/MASSA GORDA: uma revisão sistemática de alto GRADE (9 estudos, 269 mulheres) constatou que dietas cetogênicas e low-carb reduziram peso e massa gorda, e um estudo de coorte de 7 meses com dieta low-carb/high-fat relatou perda de ~12,9% (-10,8 kg); a evidência é consistente para redução de peso, mas 7 de 9 estudos tinham alto risco de viés. (2) DOR: revisões sistemáticas (GRADE alto e moderado; dietas cetogênicas/RAD, compressão, exercício aquático, Grade 2A-2B) relatam redução da dor, e a coorte de 2023 mostrou VAS caindo de 4,6 para 3,0; porém, em um piloto low-carb a VAS caiu de 4,6 para 2,3 e retornou ao basal após interrupção, e em um piloto cetogênico a redução da dor não se correlacionou com a perda de peso, então o benefício parece sintomático e reversível. (3) VOLUME DO MEMBRO: um ECR em lipedema grave (GRADE moderado) constatou que terapia descongestiva mais exercício foi superior para volume do membro, dor e função física SF-36; a coorte low-carb de 2023 relatou redução do volume da perna (-1395 a -1524 mL) e maior redução da circunferência do tornozelo que os controles (GRADE baixo). (4) INFLAMAÇÃO: o único ECR de baixo risco na revisão de alto GRADE não encontrou redução significativa de hsCRP, então um efeito anti-inflamatório bioquímico não está demonstrado. (5) RESPOSTA ESPECÍFICA DO LIPEDEMA: a perda de peso convencional frequentemente não melhora a gordura e os sintomas do lipedema (GRADE baixo): em pesquisa com 257 pessoas, apenas 20% das que tentaram dietas de emagrecimento relataram melhora, apesar de 95% terem sobrepeso ou obesidade; um editorial de GRADE muito baixo vai além, argumentando que o lipedema não responde à restrição calórica ou exercício e que conselhos ineficazes de emagrecimento podem contribuir para estigma — isso é opinião sem intervenção testada e não supera a evidência de nível de ensaio clínico. (6) PESO COMO FATOR MODIFICÁVEL: uma revisão sistemática de GRADE moderado associou IMC mais alto a maior risco de piora dos sintomas (OR 1,24 [1,19-1,29]), apoiando o controle de peso como alvo, mesmo que dietas convencionais não removam seletivamente a gordura do lipedema; a obesidade frequentemente coexiste e pode agravar o lipedema (GRADE baixo). (7) FARMACOTERAPIA ADJUVANTE: uma série de casos piloto de GRADE muito baixo (5 mulheres) combinando dieta mediterrânea low-carb, exercício e (em 4) tirzepatida relatou perda de peso e melhora da dor SF-36 — apenas gerador de hipóteses. (8) MODIFICAÇÃO DA DOENÇA: não demonstrada; revisões afirmam consistentemente que a dieta isolada não reverte o lipedema.",
+      "major_uncertainty": "Whether any diet/lifestyle approach alters the underlying disease course (versus providing transient symptomatic and weight benefit) remains undemonstrated; most diet studies are small and at high risk of bias, no single protocol is validated, durability of pain relief is doubtful, and emerging adjuncts like GLP-1/GIP agonists (tirzepatide) rest only on uncontrolled pilot data.",
+      "major_uncertainty_pt": "Permanece não demonstrado se qualquer abordagem de dieta/estilo de vida altera o curso subjacente da doença (versus fornecer benefício sintomático e de peso transitório); a maioria dos estudos dietéticos é pequena e com alto risco de viés, nenhum protocolo único está validado, a durabilidade do alívio da dor é duvidosa, e adjuvantes emergentes como agonistas GLP-1/GIP (tirzepatida) baseiam-se apenas em dados piloto não controlados.",
+      "version": "1.4",
       "created": "2026-06-02",
-      "updated": "2026-11-20",
+      "updated": "2026-11-22",
       "history": [
+        {
+          "version": "1.4",
+          "date": "2026-11-22",
+          "change": "This update added a 7-month low-carbohydrate high-fat cohort showing weight, fat, leg-volume and pain reductions, a moderate-GRADE review linking higher BMI to symptom worsening (OR 1.24), a very-low-GRADE pilot case series pairing diet/exercise with tirzepatide, and a contrarian editorial asserting lipedema does not respond to caloric restriction or exercise — reinforcing symptomatic/weight benefit and weight as a modifiable factor while leaving disease modification undemonstrated.",
+          "change_pt": "Esta atualização acrescentou uma coorte de 7 meses com dieta low-carb/high-fat mostrando reduções de peso, gordura, volume da perna e dor, uma revisão de GRADE moderado associando IMC mais alto à piora dos sintomas (OR 1,24), uma série de casos piloto de GRADE muito baixo combinando dieta/exercício com tirzepatida, e um editorial contrário afirmando que o lipedema não responde à restrição calórica ou exercício — reforçando o benefício sintomático/de peso e o peso como fator modificável, enquanto a modificação da doença permanece não demonstrada.",
+          "engine": "anthropic/claude-opus-4.8"
+        },
         {
           "version": "1.3",
           "date": "2026-11-20",
@@ -6552,6 +6559,22 @@
         {
           "id": "SCR-LIP-000757",
           "role": "supporting"
+        },
+        {
+          "id": "SCR-LIP-000794",
+          "role": "contradicting"
+        },
+        {
+          "id": "SCR-LIP-000795",
+          "role": "supporting"
+        },
+        {
+          "id": "SCR-LIP-000796",
+          "role": "refines"
+        },
+        {
+          "id": "SCR-LIP-000797",
+          "role": "supporting"
         }
       ],
       "related": [
@@ -6559,67 +6582,94 @@
       ],
       "outcomes": [
         {
-          "outcome": "Body weight and fat mass (low-carb/ketogenic diet)",
-          "outcome_pt": "Peso e massa gorda (dieta low-carb/cetogênica)",
+          "outcome": "Body weight / fat mass",
+          "outcome_pt": "Peso corporal / massa gorda",
           "direction": "reduced",
           "confidence": "moderate",
           "disease_modifying": false,
-          "note": "Systematic review of 9 studies; 7 at high risk of bias; lipedema fat often resistant.",
-          "note_pt": "Revisão sistemática de 9 estudos; 7 com alto risco de viés; gordura do lipedema muitas vezes resistente."
+          "note": "Ketogenic/low-carb diets reduce weight and fat; consistent across reviews but most studies high risk of bias.",
+          "note_pt": "Dietas cetogênicas/low-carb reduzem peso e gordura; consistente nas revisões, mas maioria com alto risco de viés."
         },
         {
-          "outcome": "Pain (diet)",
-          "outcome_pt": "Dor (dieta)",
-          "direction": "reduced",
-          "confidence": "low",
-          "disease_modifying": false,
-          "note": "Reduced in small studies; returned to baseline after stopping the diet.",
-          "note_pt": "Reduzida em estudos pequenos; voltou ao basal após parar a dieta."
-        },
-        {
-          "outcome": "Limb volume and pain (exercise plus decongestive therapy)",
-          "outcome_pt": "Volume do membro e dor (exercício com terapia descongestiva)",
+          "outcome": "Pain",
+          "outcome_pt": "Dor",
           "direction": "reduced",
           "confidence": "moderate",
           "disease_modifying": false,
-          "note": "One RCT in severe lipedema, superior to other protocols.",
-          "note_pt": "Um ECR em lipedema grave, superior a outros protocolos."
+          "note": "Reviews and a cohort report lower pain; benefit appears symptomatic and reversed after diet stops.",
+          "note_pt": "Revisões e uma coorte relatam menos dor; benefício parece sintomático e reverte ao parar a dieta."
+        },
+        {
+          "outcome": "Limb volume",
+          "outcome_pt": "Volume do membro",
+          "direction": "reduced",
+          "confidence": "moderate",
+          "disease_modifying": false,
+          "note": "Decongestive therapy plus exercise superior (RCT); low-carb cohort also reduced leg volume.",
+          "note_pt": "Terapia descongestiva mais exercício superior (ECR); coorte low-carb também reduziu volume da perna."
         },
         {
           "outcome": "Inflammation (hsCRP)",
-          "outcome_pt": "Inflamação (PCR-us)",
-          "direction": "no_effect",
-          "confidence": "low",
+          "outcome_pt": "Inflamação (hsCRP)",
+          "direction": "not_demonstrated",
+          "confidence": "high",
           "disease_modifying": false,
-          "note": "No significant reduction in the only low-risk RCT.",
-          "note_pt": "Sem redução significativa no único ECR de baixo risco de viés."
+          "note": "Only low-risk RCT in high-GRADE review found no significant hsCRP reduction.",
+          "note_pt": "Único ECR de baixo risco na revisão de alto GRADE não encontrou redução significativa de hsCRP."
         },
         {
-          "outcome": "Lipedema symptoms with conventional weight loss",
-          "outcome_pt": "Sintomas do lipedema com emagrecimento convencional",
-          "direction": "mixed",
+          "outcome": "Quality of life / physical function",
+          "outcome_pt": "Qualidade de vida / função física",
+          "direction": "improved",
           "confidence": "low",
           "disease_modifying": false,
-          "note": "Only 20% of dieters reported lipedema improvement in a survey.",
-          "note_pt": "Só 20% de quem fez dieta relatou melhora do lipedema numa pesquisa."
+          "note": "RCT and multimodal studies report improved SF-36 physical function and bodily pain scores.",
+          "note_pt": "ECR e estudos multimodais relatam melhora de função física e dor corporal no SF-36."
         },
         {
-          "outcome": "Disease modification",
-          "outcome_pt": "Modificação da doença",
+          "outcome": "Selective lipedema fat removal",
+          "outcome_pt": "Remoção seletiva da gordura do lipedema",
           "direction": "not_demonstrated",
           "confidence": "low",
-          "disease_modifying": true,
-          "note": "No evidence that diet or lifestyle reverses lipedema fat or alters disease course.",
-          "note_pt": "Sem evidência de que dieta ou estilo de vida revertam a gordura ou mudem a evolução do lipedema."
+          "disease_modifying": false,
+          "note": "Conventional weight loss often fails to remove lipedema fat; only ~20% report improvement.",
+          "note_pt": "Perda de peso convencional frequentemente não remove a gordura do lipedema; só ~20% relatam melhora."
+        },
+        {
+          "outcome": "BMI as risk/modifiable factor",
+          "outcome_pt": "IMC como fator de risco/modificável",
+          "direction": "increased",
+          "confidence": "moderate",
+          "disease_modifying": false,
+          "note": "Higher BMI associated with increased risk of symptom worsening (OR 1.24), supporting weight control.",
+          "note_pt": "IMC mais alto associado a maior risco de piora dos sintomas (OR 1,24), apoiando controle de peso."
+        },
+        {
+          "outcome": "Adjunctive GLP-1/GIP (tirzepatide) + lifestyle",
+          "outcome_pt": "GLP-1/GIP adjuvante (tirzepatida) + estilo de vida",
+          "direction": "improved",
+          "confidence": "very_low",
+          "disease_modifying": false,
+          "note": "Uncontrolled 5-woman pilot: weight loss and improved bodily pain; hypothesis-generating only.",
+          "note_pt": "Piloto não controlado de 5 mulheres: perda de peso e melhora da dor; apenas gerador de hipóteses."
+        },
+        {
+          "outcome": "Disease modification / cure",
+          "outcome_pt": "Modificação da doença / cura",
+          "direction": "not_demonstrated",
+          "confidence": "low",
+          "disease_modifying": false,
+          "note": "Reviews consistently state diet/lifestyle alone does not reverse or cure lipedema.",
+          "note_pt": "Revisões afirmam consistentemente que dieta/estilo de vida isolados não revertem nem curam o lipedema."
         }
       ],
       "compiled_by": {
-        "model": "claude-opus-5.5 (Claude Code subagent)",
-        "mode": "agent",
-        "date": "2026-11-20"
+        "model": "anthropic/claude-opus-4.8",
+        "label": "Claude Opus 4.8",
+        "date": "2026-11-22"
       },
-      "bottom_line": "Guidelines recommend diet, weight control and exercise as first-line care for lipedema, and low-carbohydrate or ketogenic diets are linked to weight loss, less fat mass and less pain, while exercise combined with decongestive therapy reduced leg volume and pain in one trial. Most diet studies are small and at high risk of bias, pain can return when the diet stops, ordinary weight loss often does not shrink lipedema fat, and no diet or lifestyle change has been shown to reverse the disease.",
-      "bottom_line_pt": "As diretrizes recomendam dieta, controle de peso e exercício como primeira linha no lipedema, e dietas com baixo carboidrato ou cetogênicas estão associadas a perda de peso, menos massa gorda e menos dor, enquanto o exercício junto com terapia descongestiva reduziu volume das pernas e dor num ensaio. A maioria dos estudos de dieta é pequena e tem alto risco de viés, a dor pode voltar quando a dieta para, o emagrecimento comum muitas vezes não reduz a gordura do lipedema e nenhuma mudança de dieta ou estilo de vida demonstrou reverter a doença.",
+      "bottom_line": "Diet, weight control and exercise can help people with lipedema lose weight and body fat, reduce pain and limb volume, and are recommended as first-line supportive care alongside compression. They do not cure or reverse the disease, the pain benefit seems to fade when the diet stops, and conventional weight loss often fails to remove the lipedema fat itself.",
+      "bottom_line_pt": "Dieta, controle de peso e exercício podem ajudar pessoas com lipedema a perder peso e gordura corporal, reduzir dor e volume do membro, e são recomendados como cuidado de suporte de primeira linha junto com a compressão. Eles não curam nem revertem a doença, o benefício sobre a dor parece desaparecer quando a dieta é interrompida, e a perda de peso convencional frequentemente não remove a própria gordura do lipedema.",
       "first_mention": {
         "year": 1995,
         "ref": "DOI:10.1177/000331979504600103",
@@ -6675,14 +6725,21 @@
         "supportive care",
         "lipedema"
       ],
-      "current_answer": "Based on currently indexed evidence, psychosocial support is recommended as one component of multidisciplinary lipedema care, but its effect as an intervention has not been tested. NEED / BURDEN (moderate GRADE): a meta-analysis found SF-36/RAND-36 reduced in all domains versus norms, with the largest deficits in energy/fatigue (43.5 vs 59.4), bodily pain (51.8 vs 77.4) and role physical (51.1 vs 82.4) and smaller deficits in emotional well-being (64.2 vs 73.2); cross-sectional studies from the Netherlands, Sweden, Italy and elsewhere report RAND-36 scores 15-35 points below women of the same age, in several dimensions comparable to advanced cancer, and anxiety/depression in up to 42% (self-reported depression 13.5% in the Swedish survey). Depressive symptoms, distress and body-image dissatisfaction are more frequent than in women without lipedema and correlate with lower quality of life (r about -0.65 to -0.75; low GRADE, cross-sectional, causal direction unknown). Health-related stigma is higher than in the general female population and correlates negatively with all RAND-36 domains, while perceived social support correlates positively with HRQoL (single cross-sectional study, low GRADE). A qualitative study links the QoL impact to symptom burden, social judgement and healthcare challenges. RECOMMENDATIONS (moderate GRADE, knowledge state probable): the Dutch guideline lists psychosocial support as one of four conservative pillars; the German S2k guideline includes psychosocial support in multidisciplinary care; British best-practice guidance and a 113-expert Delphi consensus endorse multidisciplinary care addressing physical and mental health; the BAAPS/BAPRAS consensus requires preoperative psychological assessment before liposuction. These rest on expert consensus, not on trials of psychosocial interventions. EFFECT OF PSYCHOSOCIAL CARE: not demonstrated; no indexed study measures whether psychological or social interventions improve depression, anxiety, stigma or quality of life in lipedema. Quality-of-life improvement in the indexed evidence is tied to physical treatment, chiefly liposuction (all SF-36 and WHOQOL-BREF domains improved in 76 women; a systematic review gives tumescent liposuction a Grade 1 recommendation for sustained QoL improvement), from largely uncontrolled studies.",
-      "current_answer_pt": "Com base nas evidências indexadas até o momento, o apoio psicossocial é recomendado como um dos componentes do cuidado multidisciplinar do lipedema, mas seu efeito como intervenção não foi testado. NECESSIDADE / CARGA (GRADE moderado): uma metanálise encontrou SF-36/RAND-36 reduzido em todos os domínios em relação às normas, com os maiores déficits em energia/fadiga (43,5 vs 59,4), dor corporal (51,8 vs 77,4) e limitação física (51,1 vs 82,4) e déficits menores em bem-estar emocional (64,2 vs 73,2); estudos transversais da Holanda, Suécia, Itália e outros países relatam escores RAND-36 de 15 a 35 pontos abaixo dos de mulheres da mesma idade, em várias dimensões comparáveis aos de câncer avançado, e ansiedade/depressão em até 42% (depressão autorrelatada em 13,5% no inquérito sueco). Sintomas depressivos, sofrimento psicológico e insatisfação com a imagem corporal são mais frequentes que em mulheres sem lipedema e se correlacionam com pior qualidade de vida (r de cerca de -0,65 a -0,75; GRADE baixo, transversal, direção causal desconhecida). O estigma relacionado à saúde é maior que na população feminina geral e se correlaciona negativamente com todos os domínios do RAND-36, enquanto o apoio social percebido se correlaciona positivamente com a qualidade de vida (um único estudo transversal, GRADE baixo). Um estudo qualitativo associa o impacto na qualidade de vida à carga de sintomas, ao julgamento social e às dificuldades no sistema de saúde. RECOMENDAÇÕES (GRADE moderado, estado do conhecimento provável): a diretriz holandesa lista o apoio psicossocial como um dos quatro pilares conservadores; a diretriz alemã S2k inclui o apoio psicossocial no cuidado multidisciplinar; a orientação britânica de boas práticas e um consenso Delphi com 113 especialistas endossam o cuidado multidisciplinar voltado à saúde física e mental; o consenso BAAPS/BAPRAS exige avaliação psicológica pré-operatória antes da lipoaspiração. Essas recomendações se apoiam em consenso de especialistas, não em ensaios de intervenções psicossociais. EFEITO DO CUIDADO PSICOSSOCIAL: não demonstrado; nenhum estudo indexado mede se intervenções psicológicas ou sociais melhoram depressão, ansiedade, estigma ou qualidade de vida no lipedema. A melhora da qualidade de vida nas evidências indexadas está ligada ao tratamento físico, principalmente à lipoaspiração (todos os domínios do SF-36 e do WHOQOL-BREF melhoraram em 76 mulheres; uma revisão sistemática dá à lipoaspiração tumescente recomendação Grau 1 para melhora sustentada da qualidade de vida), a partir de estudos em grande parte sem grupo controle.",
-      "major_uncertainty": "There are no intervention studies of psychosocial care in lipedema, so its effect on depression, anxiety, stigma or quality of life is unknown; the burden data are cross-sectional and cannot show whether distress follows from symptoms, from stigma or from both, and guideline recommendations rest on expert consensus.",
-      "major_uncertainty_pt": "Não há estudos de intervenção sobre cuidado psicossocial no lipedema, então seu efeito sobre depressão, ansiedade, estigma ou qualidade de vida é desconhecido; os dados de carga são transversais e não mostram se o sofrimento decorre dos sintomas, do estigma ou de ambos, e as recomendações das diretrizes se apoiam em consenso de especialistas.",
-      "version": "1.3",
+      "current_answer": "Based on currently indexed evidence, psychosocial support and quality-of-life care are recommended as components of multidisciplinary lipedema care, and the psychosocial burden is now well documented, but no trial has yet tested whether a psychosocial intervention improves outcomes. BURDEN / NEED (moderate GRADE for HRQoL deficit): a meta-analysis found SF-36/RAND-36 reduced in all domains versus norms, with the largest deficits in energy/fatigue (43.5 vs 59.4), bodily pain (51.8 vs 77.4) and role physical (51.1 vs 82.4) and smaller deficits in emotional well-being (64.2 vs 73.2); cross-sectional studies from the Netherlands, Sweden, Italy and elsewhere report RAND-36 scores 15-35 points below women of the same age, in several dimensions comparable to advanced cancer, and anxiety/depression in up to 42% (self-reported depression 13.5% in the Swedish survey). Depressive symptoms, distress and body-image dissatisfaction are more frequent than in women without lipedema and correlate with lower quality of life (r about -0.65 to -0.75; low GRADE, cross-sectional, causal direction unknown). A comparison with lymphedema (37 vs 36 women) found comparable moderate depression (PHQ-9 10.4 vs 11.4) and comparable global QoL (LYMQOL), with BMI and disease duration correlating with both. Health-related stigma is higher than in the general female population and correlates negatively with all RAND-36 domains, while perceived social support correlates positively with HRQoL (single cross-sectional study, low GRADE). PSYCHOSOCIAL ANTECEDENTS / TARGETS: a pilot study (150 patients, low GRADE, preliminary) reported that 80% had psychological distress in the year before lipedema pain onset (pre-lipedema depression 30.7%, eating disorders 18.0%, 52% reporting prior sexual/physical abuse), with current mental disorders correlating with higher pain (PTSD VASmax 8.38 vs 6.44) — challenging the assumption that lipedema alone causes all psychiatric morbidity; a cross-sectional study (112 women, low GRADE) found psychological flexibility and social connectedness independently predicted QoL beyond symptom severity (ΔR²=30.5%), with symptom severity NOT predicting life satisfaction, nominating ACT and FAP as candidate interventions. RECOMMENDATIONS (moderate GRADE, knowledge state probable): the Dutch guideline lists psychosocial support as one of four conservative pillars; the German S2k guideline includes psychosocial support in multidisciplinary care; British best-practice guidance and a 113-expert Delphi consensus endorse multidisciplinary care addressing physical and mental health; the BAAPS/BAPRAS consensus requires preoperative psychological assessment before liposuction. These rest on expert consensus, not on trials of psychosocial interventions. A disease-specific Patient Benefit Index (PBI-L, moderate GRADE validation study) exists with a 'daily life and psychological well-being' subscale, providing a tool to measure such benefit. EFFECT OF A PSYCHOSOCIAL INTERVENTION: not demonstrated — no controlled study measures whether psychological or social interventions improve depression, anxiety, stigma or quality of life in lipedema; the only interventional signal is uncontrolled preliminary trauma psychotherapy reducing pain from VAS 8-10 to 1-2 in the pilot study (very weak, hypothesis-generating only). Quality-of-life improvement in the indexed evidence is tied to PHYSICAL treatment, chiefly liposuction (all SF-36 and WHOQOL-BREF domains improved in 76 women; systematic reviews give tumescent liposuction a Grade 1 recommendation for sustained QoL improvement), from largely uncontrolled studies.",
+      "current_answer_pt": "Com base nas evidências atualmente indexadas, o apoio psicossocial e o cuidado com a qualidade de vida são recomendados como componentes do cuidado multidisciplinar do lipedema, e a carga psicossocial está agora bem documentada, mas nenhum ensaio testou se uma intervenção psicossocial melhora os desfechos. CARGA / NECESSIDADE (GRADE moderado para o déficit de QVRS): uma metanálise encontrou SF-36/RAND-36 reduzidos em todos os domínios versus normas, com os maiores déficits em energia/fadiga (43,5 vs 59,4), dor corporal (51,8 vs 77,4) e aspecto físico (51,1 vs 82,4) e déficits menores em bem-estar emocional (64,2 vs 73,2); estudos transversais da Holanda, Suécia, Itália e outros relatam escores RAND-36 15-35 pontos abaixo de mulheres da mesma idade, em várias dimensões comparáveis ao câncer avançado, e ansiedade/depressão em até 42% (depressão autorrelatada 13,5% na pesquisa sueca). Sintomas depressivos, sofrimento e insatisfação com a imagem corporal são mais frequentes do que em mulheres sem lipedema e se correlacionam com menor qualidade de vida (r cerca de -0,65 a -0,75; GRADE baixo, transversal, direção causal desconhecida). Uma comparação com linfedema (37 vs 36 mulheres) encontrou depressão moderada comparável (PHQ-9 10,4 vs 11,4) e QV global comparável (LYMQOL), com IMC e duração da doença correlacionando-se com ambos. O estigma relacionado à saúde é maior do que na população feminina geral e correlaciona-se negativamente com todos os domínios do RAND-36, enquanto o apoio social percebido correlaciona-se positivamente com a QVRS (único estudo transversal, GRADE baixo). ANTECEDENTES / ALVOS PSICOSSOCIAIS: um estudo piloto (150 pacientes, GRADE baixo, preliminar) relatou que 80% tinham sofrimento psicológico no ano anterior ao início da dor do lipedema (depressão pré-lipedema 30,7%, transtornos alimentares 18,0%, 52% relatando abuso sexual/físico prévio), com transtornos mentais atuais correlacionando-se com maior dor (TEPT VASmax 8,38 vs 6,44) — desafiando a suposição de que o lipedema sozinho causa toda a morbidade psiquiátrica; um estudo transversal (112 mulheres, GRADE baixo) encontrou que flexibilidade psicológica e conexão social previram independentemente a QV além da gravidade dos sintomas (ΔR²=30,5%), com a gravidade dos sintomas NÃO prevendo satisfação com a vida, nomeando ACT e FAP como intervenções candidatas. RECOMENDAÇÕES (GRADE moderado, estado de conhecimento provável): a diretriz holandesa lista o apoio psicossocial como um dos quatro pilares conservadores; a diretriz alemã S2k inclui apoio psicossocial no cuidado multidisciplinar; as diretrizes britânicas de boas práticas e um consenso Delphi de 113 especialistas endossam o cuidado multidisciplinar abordando saúde física e mental; o consenso BAAPS/BAPRAS exige avaliação psicológica pré-operatória antes da lipoaspiração. Estes se baseiam em consenso de especialistas, não em ensaios de intervenções psicossociais. Existe um Índice de Benefício do Paciente específico para a doença (PBI-L, estudo de validação GRADE moderado) com uma subescala de 'vida diária e bem-estar psicológico', fornecendo uma ferramenta para medir tal benefício. EFEITO DE UMA INTERVENÇÃO PSICOSSOCIAL: não demonstrado — nenhum estudo controlado mede se intervenções psicológicas ou sociais melhoram depressão, ansiedade, estigma ou qualidade de vida no lipedema; o único sinal intervencionista é a psicoterapia de trauma preliminar não controlada reduzindo a dor de VAS 8-10 para 1-2 no estudo piloto (muito fraco, apenas gerador de hipóteses). A melhora da qualidade de vida nas evidências indexadas está ligada ao tratamento FÍSICO, principalmente lipoaspiração (todos os domínios do SF-36 e WHOQOL-BREF melhoraram em 76 mulheres; revisões sistemáticas dão à lipoaspiração tumescente uma recomendação Grau 1 para melhora sustentada da QV), de estudos em grande parte não controlados.",
+      "major_uncertainty": "Whether any psychosocial intervention (e.g., ACT, trauma psychotherapy, social-support programmes) actually improves depression, anxiety, stigma or quality of life in lipedema is untested in controlled trials; the direction of the association between psychiatric morbidity and lipedema (cause, consequence or shared mechanism) also remains unresolved, with one pilot suggesting psychiatric burden may precede symptom onset.",
+      "major_uncertainty_pt": "Se qualquer intervenção psicossocial (ex.: ACT, psicoterapia de trauma, programas de apoio social) realmente melhora depressão, ansiedade, estigma ou qualidade de vida no lipedema não foi testado em ensaios controlados; a direção da associação entre morbidade psiquiátrica e lipedema (causa, consequência ou mecanismo compartilhado) também permanece não resolvida, com um piloto sugerindo que a carga psiquiátrica pode preceder o início dos sintomas.",
+      "version": "1.4",
       "created": "2026-06-02",
-      "updated": "2026-11-20",
+      "updated": "2026-11-22",
       "history": [
+        {
+          "version": "1.4",
+          "date": "2026-11-22",
+          "change": "This update added evidence on psychosocial antecedents and treatment targets — a pilot study showing psychiatric distress often precedes lipedema pain onset (with uncontrolled trauma psychotherapy reducing pain) and a study showing psychological flexibility and social connectedness predict QoL beyond symptoms (nominating ACT/FAP) — plus a validated disease-specific benefit index and a lymphedema comparison, but still no controlled trial of a psychosocial intervention.",
+          "change_pt": "Esta atualização adicionou evidências sobre antecedentes psicossociais e alvos de tratamento — um estudo piloto mostrando que o sofrimento psiquiátrico frequentemente precede o início da dor do lipedema (com psicoterapia de trauma não controlada reduzindo a dor) e um estudo mostrando que flexibilidade psicológica e conexão social preveem a QV além dos sintomas (nomeando ACT/FAP) — além de um índice de benefício validado específico da doença e uma comparação com linfedema, mas ainda nenhum ensaio controlado de intervenção psicossocial.",
+          "engine": "anthropic/claude-opus-4.8"
+        },
         {
           "version": "1.3",
           "date": "2026-11-20",
@@ -6735,6 +6792,22 @@
         {
           "id": "SCR-LIP-000652",
           "role": "context"
+        },
+        {
+          "id": "SCR-LIP-000798",
+          "role": "refines"
+        },
+        {
+          "id": "SCR-LIP-000799",
+          "role": "supporting"
+        },
+        {
+          "id": "SCR-LIP-000800",
+          "role": "context"
+        },
+        {
+          "id": "SCR-LIP-000801",
+          "role": "supporting"
         }
       ],
       "related": [
@@ -6742,49 +6815,67 @@
       ],
       "outcomes": [
         {
-          "outcome": "Quality of life (psychosocial care)",
-          "outcome_pt": "Qualidade de vida (cuidado psicossocial)",
+          "outcome": "Quality of life (burden documented)",
+          "outcome_pt": "Qualidade de vida (carga documentada)",
+          "direction": "reduced",
+          "confidence": "moderate",
+          "disease_modifying": false,
+          "note": "HRQoL reduced across physical/psychological/social domains vs norms; meta-analysis + multiple cohorts.",
+          "note_pt": "QVRS reduzida nos domínios físico/psicológico/social vs normas; metanálise + múltiplas coortes."
+        },
+        {
+          "outcome": "Depression / distress / body image (burden documented)",
+          "outcome_pt": "Depressão / sofrimento / imagem corporal (carga documentada)",
+          "direction": "increased",
+          "confidence": "low",
+          "disease_modifying": false,
+          "note": "More frequent than in women without lipedema; correlates with lower QoL; cross-sectional, causality unknown.",
+          "note_pt": "Mais frequentes que em mulheres sem lipedema; correlaciona-se com menor QV; transversal, causalidade desconhecida."
+        },
+        {
+          "outcome": "Effect of psychosocial intervention on QoL/mental health",
+          "outcome_pt": "Efeito de intervenção psicossocial na QV/saúde mental",
           "direction": "not_demonstrated",
           "confidence": "very_low",
           "disease_modifying": false,
-          "note": "No intervention study of psychosocial support in lipedema.",
-          "note_pt": "Nenhum estudo de intervenção com apoio psicossocial no lipedema."
+          "note": "No controlled trial; psychosocial support recommended on consensus only, not tested as an intervention.",
+          "note_pt": "Nenhum ensaio controlado; apoio psicossocial recomendado por consenso, não testado como intervenção."
         },
         {
-          "outcome": "Depression / anxiety (psychosocial care)",
-          "outcome_pt": "Depressão / ansiedade (cuidado psicossocial)",
-          "direction": "not_demonstrated",
+          "outcome": "Trauma psychotherapy on pain (preliminary)",
+          "outcome_pt": "Psicoterapia de trauma na dor (preliminar)",
+          "direction": "improved",
           "confidence": "very_low",
           "disease_modifying": false,
-          "note": "Burden documented cross-sectionally; effect of treating it untested.",
-          "note_pt": "Carga documentada em estudos transversais; efeito de tratá-la não testado."
+          "note": "Uncontrolled pilot: pain VAS 8-10 to 1-2; hypothesis-generating only, not confirmed.",
+          "note_pt": "Piloto não controlado: dor VAS 8-10 para 1-2; apenas gerador de hipóteses, não confirmado."
         },
         {
-          "outcome": "Stigma (psychosocial care)",
-          "outcome_pt": "Estigma (cuidado psicossocial)",
-          "direction": "not_demonstrated",
-          "confidence": "very_low",
+          "outcome": "Psychological flexibility / social connectedness as QoL predictors",
+          "outcome_pt": "Flexibilidade psicológica / conexão social como preditores de QV",
+          "direction": "improved",
+          "confidence": "low",
           "disease_modifying": false,
-          "note": "Stigma linked to lower QoL in one survey; no intervention tested.",
-          "note_pt": "Estigma associado a pior qualidade de vida num inquérito; nenhuma intervenção testada."
+          "note": "Cross-sectional: predict QoL beyond symptom severity (ΔR²=30.5%); nominate ACT/FAP as targets, not yet trialed.",
+          "note_pt": "Transversal: preveem QV além da gravidade dos sintomas (ΔR²=30,5%); nomeiam ACT/FAP como alvos, ainda não ensaiados."
         },
         {
-          "outcome": "Quality of life (liposuction)",
-          "outcome_pt": "Qualidade de vida (lipoaspiração)",
+          "outcome": "Quality of life via liposuction (physical treatment)",
+          "outcome_pt": "Qualidade de vida via lipoaspiração (tratamento físico)",
           "direction": "improved",
           "confidence": "moderate",
           "disease_modifying": false,
-          "note": "Improved after liposuction, mostly uncontrolled studies; context, not psychosocial care.",
-          "note_pt": "Melhora após lipoaspiração, em estudos majoritariamente sem controle; contexto, não cuidado psicossocial."
+          "note": "SF-36/WHOQOL domains improved; Grade 1 recommendation, but mostly uncontrolled studies; symptom-level.",
+          "note_pt": "Domínios SF-36/WHOQOL melhoraram; recomendação Grau 1, mas estudos em geral não controlados; nível sintomático."
         }
       ],
       "compiled_by": {
-        "model": "claude-opus-5.5 (Claude Code subagent)",
-        "mode": "agent",
-        "date": "2026-11-20"
+        "model": "anthropic/claude-opus-4.8",
+        "label": "Claude Opus 4.8",
+        "date": "2026-11-22"
       },
-      "bottom_line": "Women with lipedema have clearly lower quality of life and more depression, distress and stigma than other women, and guidelines recommend including psychological and social support in their care. No study has yet tested whether such support actually improves mood or quality of life in lipedema; the measured quality-of-life gains come from physical treatments, mainly liposuction.",
-      "bottom_line_pt": "Mulheres com lipedema têm qualidade de vida claramente pior e mais depressão, sofrimento e estigma que outras mulheres, e as diretrizes recomendam incluir apoio psicológico e social no cuidado. Nenhum estudo testou ainda se esse apoio melhora de fato o humor ou a qualidade de vida no lipedema; os ganhos de qualidade de vida medidos vêm de tratamentos físicos, principalmente a lipoaspiração.",
+      "bottom_line": "The evidence clearly shows women with lipedema suffer substantial reductions in quality of life, more depression and distress, and higher stigma, and all major guidelines recommend including psychosocial support in care. It does not yet show that any psychological or social treatment actually improves these outcomes, since no controlled trial of a psychosocial intervention has been done.",
+      "bottom_line_pt": "As evidências mostram claramente que mulheres com lipedema sofrem reduções substanciais na qualidade de vida, mais depressão e sofrimento, e maior estigma, e todas as principais diretrizes recomendam incluir apoio psicossocial no cuidado. Ainda não mostram que qualquer tratamento psicológico ou social realmente melhore esses desfechos, pois nenhum ensaio controlado de intervenção psicossocial foi realizado.",
       "first_mention": {
         "year": 2004,
         "ref": "DOI:10.1046/j.1439-0353.2004.04051.x",
