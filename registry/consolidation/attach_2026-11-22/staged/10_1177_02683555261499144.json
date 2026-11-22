@@ -1,0 +1,88 @@
+{
+ "paper": {
+  "ref": "DOI:10.1177/02683555261499144",
+  "title": "The relationship between sleep quality and pain, fatigue, and mood in individuals with lipedema",
+  "authors": "Kesiktaş N, Ersoy S, Şirin Ahısha B",
+  "year": 2026,
+  "journal": "Phlebology",
+  "study_design": "cross_sectional",
+  "n": 60,
+  "risk_of_bias": "high",
+  "grade": "very_low"
+ },
+ "new_propositions": [
+  {
+   "key": "NEW1",
+   "qid": "SQ-LIP-000041",
+   "role": "supporting",
+   "statement": "Self-reported sleep quality may be poorer in women with lipedema than in healthy women.",
+   "statement_pt": "A qualidade do sono autorreferida pode ser pior em mulheres com lipedema do que em mulheres saudáveis.",
+   "claim_type": "clinical_association"
+  }
+ ],
+ "rows": [
+  {
+   "target": "NEW1",
+   "qid": "SQ-LIP-000041",
+   "stance": "supporting",
+   "quote": "Sleep quality was significantly poorer in the lipedema group (p < 0.001).",
+   "quote_location": "Abstract, Results; Table 2",
+   "finding": "Cross-sectional comparison of 30 women with lipedema and 30 healthy female controls: PSQI total 8.6 ± 2.7 vs 4.6 ± 3.5 (p < 0.001), with all components worse except sleep medication use; within lipedema, PSQI correlated with BDI (r = 0.489, p = 0.006) and BAI (r = 0.386, p = 0.035) but not with pain, BMI or stage.",
+   "note": "Controls not matched for BMI (36.9 vs 25.9) or age; undiagnosed sleep apnea not screened; self-reported PSQI only; small single-centre sample.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in source; numbers, group and stance checked against source and proposition wording."
+   }
+  },
+  {
+   "target": "SCR-LIP-000787",
+   "qid": "SQ-LIP-000042",
+   "stance": "supporting",
+   "quote": "Individuals with lipedema had significantly higher BDI, BAI, and FSS scores than controls (all p < 0.001 except BDI, p = 0.001).",
+   "quote_location": "Abstract, Results; Table 2",
+   "finding": "In 30 women with lipedema versus 30 healthy female controls, BDI was 19.5 ± 11.4 vs 9.5 ± 8.4 (p = 0.001) and BAI 20.1 ± 11.7 vs 8.2 ± 6.7 (p < 0.001).",
+   "note": "Cross-sectional; controls of much lower BMI and not described as to origin, so differences may reflect adiposity.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in source; numbers, group and stance checked against source and proposition wording."
+   }
+  },
+  {
+   "target": "SCR-LIP-000789",
+   "qid": "SQ-LIP-000042",
+   "stance": "contradicting",
+   "quote": "However, in our study, pain severity was not associated with depression, anxiety, sleep quality, or fatigue.",
+   "quote_location": "Discussion; Table 3",
+   "finding": "Among 30 women with lipedema (VAS pain 72.3 ± 21.4), pain severity did not correlate with BDI (r = 0.139, p = 0.463) or BAI (r = 0.000, p = 1.000).",
+   "note": "Small sample, limited power; authors cite sample size as a possible explanation.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "contradicting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in source; numbers, group and stance checked against source and proposition wording."
+   }
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "paper": {
+  "ref": "DOI:10.1177/15578585261508682",
+  "title": "Underdiagnosis, Psychosocial Burden, and Treatment Expectations in Lipedema: A Cross-Sectional Observational Study in an Italian Clinical Population",
+  "authors": "Troyer LRA, Fiorini G",
+  "year": 2026,
+  "journal": "Lymphatic Research and Biology",
+  "study_design": "cross_sectional",
+  "n": 100,
+  "risk_of_bias": "high",
+  "grade": "very_low"
+ },
+ "new_propositions": [
+  {
+   "key": "NEW1",
+   "qid": "SQ-LIP-000022",
+   "role": "refines",
+   "statement": "Pain or tenderness on palpation is reported to be absent in a minority of women diagnosed with lipedema.",
+   "statement_pt": "A dor ou sensibilidade à palpação é relatada como ausente em uma minoria das mulheres diagnosticadas com lipedema.",
+   "claim_type": "definitional"
+  }
+ ],
+ "rows": [
+  {
+   "target": "SCR-LIP-000763",
+   "qid": "SQ-LIP-000037",
+   "stance": "supporting",
+   "quote": "Overall, 85% of patients had no previous diagnosis, and 63% had discovered the condition online.",
+   "quote_location": "Abstract, Methods and Results; Tables 2 and 3",
+   "finding": "In a single-center cross-sectional survey of 100 consecutive women seen at a private Italian lipedema clinic, 85% (85/100) had no prior lipedema diagnosis and only 14% had learned of it from a physician, the same share as from a beautician or masseuse; undiagnosed women were more common under 45 years (88.2%) than at 45-65 years (66.7%; OR 0.267, 95% CI 0.076-0.940, p = 0.047).",
+   "note": "Convenience sample of a specialist clinic largely reached through internet searches, which may inflate the undiagnosed share; time to diagnosis not recorded; diagnostic criteria not described.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim and numbers confirmed in source; stance and fit appropriate."
+   }
+  },
+  {
+   "target": "SCR-LIP-000592",
+   "qid": "SQ-LIP-000035",
+   "stance": "supporting",
+   "quote": "overall, 55% place onset at pubertal or pre-pubertal age.",
+   "quote_location": "Results, Onset of lipedema; Table 4",
+   "finding": "Self-reported onset among 100 women: 43% from puberty, 12% since childhood, 22% in adulthood and 18% unsure; onset after pregnancy and childbirth (2%), hormonal treatment (2%) or menopause (1%) was rarely reported.",
+   "note": "Cross-sectional self-report subject to recall bias; supports puberty onset but gives little support for pregnancy or menopause.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Fixed: original quote broke on a hyphenated line break ('child-/hood'); trimmed to the verbatim second clause (43%/12% figures remain in finding, grounded in Results and Table 4)."
+   }
+  },
+  {
+   "target": "SCR-LIP-000595",
+   "qid": "SQ-LIP-000002",
+   "stance": "supporting",
+   "quote": "Notably, 55% of patients had a BMI within the normal range (18.5–24.9 kg/m2), and only 13% met criteria for clinical obesity",
+   "quote_location": "Results, Demographic characteristics; Table 1",
+   "finding": "Among 100 women with lipedema at a specialist clinic (mean BMI 25.2 ± 4.8 kg/m2, range 18.0-38.5), 55% had normal BMI, 1% were underweight, 31% overweight and 13% obese.",
+   "note": "Single-center convenience sample; weight and height self-reported in an online questionnaire; lipedema diagnostic criteria not described.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim and numbers confirmed in source; stance and fit appropriate."
+   }
+  },
+  {
+   "target": "NEW1",
+   "qid": "SQ-LIP-000022",
+   "stance": "supporting",
+   "quote": "The 24% of patients reporting no pain on palpation indicates that this symptom was not universal in our sample; as disease stage was not recorded, the reasons for this heterogeneity cannot be determined.",
+   "quote_location": "Results, Pain on palpation; Table 6",
+   "finding": "Of 100 women diagnosed with lipedema by the clinic physician, 24% reported no pain when limbs were touched, 30% mild, 37% moderate and 9% intense pain on palpation.",
+   "note": "Self-reported pain on palpation, not examined tenderness; diagnosis by a single physician without stated criteria; stage not recorded.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "refines",
+    "verdict": "verified",
+    "reason": "Quote verbatim (Results, Pain on palpation); 24%/30%/37%/9% grounded. Searched propositions.md for pain/painless/tenderness in all questions: no near-twin (SCR-LIP-000704 lists tenderness as a criterion but does not address its absence in a minority), so the new proposition is kept as refines."
+   }
+  },
+  {
+   "target": "SCR-LIP-000704",
+   "qid": "SQ-LIP-000022",
+   "stance": "supporting",
+   "quote": "91% of the sample reports the appearance of spontaneous bruising in the arms and lower limbs (Fig. 2).",
+   "quote_location": "Results, Spontaneous bruising; Table 5",
+   "finding": "Spontaneous bruising of the limbs was self-reported by 91% of 100 women with lipedema (68% occasionally, 23% constantly), and the authors propose it as an accessible clinical clue to be evaluated in diagnostic studies.",
+   "note": "No comparison group, so the specificity of bruising for lipedema cannot be assessed; self-report.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim and numbers confirmed in source; stance and fit appropriate."
+   }
+  },
+  {
+   "target": "SCR-LIP-000758",
+   "qid": "SQ-LIP-000034",
+   "stance": "context",
+   "quote": "Avoidance of exposing the legs or arms in public was reported by 77.8%, and 59.6% reported frequent sadness, melancholy, or anger.",
+   "quote_location": "Abstract, Methods and Results; Tables 9 and 10",
+   "finding": "In 100 women at a lipedema clinic, 77.8% avoided exposing legs or arms in public, 59.6% frequently felt sad, melancholic or angry about their condition, 69% reported an impact on relationships and 84% envied other women's bodies.",
+   "note": "Non-validated author-developed items that do not measure depression or quality of life; no comparison group, so it does not test whether distress is greater than in women without lipedema.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "context",
+    "verdict": "verified",
+    "reason": "Quote verbatim and numbers confirmed in source; stance and fit appropriate."
+   }
+  },
+  {
+   "target": "SCR-LIP-000695",
+   "qid": "SQ-LIP-000020",
+   "stance": "supporting",
+   "quote": "Spearman’s correlation analysis showed a significant positive association between pain on palpation and frequency of sadness/anger (q = 0.304, p = 0.005) and between public body-avoidance behavior and impact on interpersonal relationships (q = 0.421, p < 0.001).",
+   "quote_location": "Results, Self-reported emotional distress",
+   "finding": "Cross-sectional correlation in 100 women with lipedema: self-reported pain on palpation correlated with frequency of sadness or anger (Spearman ρ = 0.304, p = 0.005).",
+   "note": "Single non-validated mood item mixing sadness, melancholy and anger; unadjusted, multiple tests without correction. The source text renders the Spearman coefficient symbol as 'q' (extraction artifact for rho).",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim and numbers confirmed in source; stance and fit appropriate."
+   }
+  }
+ ]
+}

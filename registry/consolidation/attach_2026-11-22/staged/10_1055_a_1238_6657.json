@@ -1,0 +1,101 @@
+{
+ "paper": {
+  "ref": "DOI:10.1055/a-1238-6657",
+  "title": "Lipoedema and Pain: What is the role of the psyche? Results of a pilot study with 150 patients with Lipoedema",
+  "authors": "Erbacher G, Bertsch T",
+  "year": 2020,
+  "journal": "Phlebologie",
+  "study_design": "cross_sectional",
+  "n": 150,
+  "risk_of_bias": "high",
+  "grade": "very_low",
+  "supersedes": "SCR-LIP-000798"
+ },
+ "new_propositions": [
+  {
+   "key": "NEW1",
+   "qid": "SQ-LIP-000042",
+   "role": "refines",
+   "statement": "Psychological distress and mental disorders are reported to often precede lipedema symptom onset, suggesting they are not solely a consequence of lipedema.",
+   "statement_pt": "Sofrimento psicológico e transtornos mentais são relatados como frequentemente anteriores ao início dos sintomas do lipedema, sugerindo que não são apenas consequência da doença.",
+   "claim_type": "clinical_association",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "NEW1: 22 words, no digits, one idea, hedged, no near-duplicate in propositions.md; PT correct."
+   }
+  }
+ ],
+ "rows": [
+  {
+   "target": "NEW1",
+   "qid": "SQ-LIP-000042",
+   "stance": "supporting",
+   "quote": "In this way, exactly 80 % (n = 120) of the women diagnosed with lipoedema showed relevant psychological stress that was already present in the 12-month period before the development of lipoedema-associated symptoms.",
+   "quote_location": "Results, Psychological stress that precedes the development of typical lipoedema pain",
+   "finding": "In a single-centre pilot study of 150 inpatients with lipoedema assessed by semi-structured psychotherapist interviews (ICD-10), 80% (n = 120) had relevant psychological stress in the 12 months before lipoedema-associated symptoms (depressive disorders 30.7% vs 8.4% 12-month prevalence in German women; eating disorders 18.0% vs 0.1%); lipoedema was the primary trigger of a current mental disorder in only one patient (0.7%).",
+   "note": "Retrospective timing reconstructed with patients (recall bias), interviews not blinded, no control group, inpatient sample with 46% grade 3 obesity; comparison with population prevalence is external, not matched.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote, numbers, table values grounded. Softened note: 'non-blinded single interviewer' replaced by 'interviews not blinded' (single interviewer not stated in text)."
+   }
+  },
+  {
+   "target": "SCR-LIP-000785",
+   "qid": "SQ-LIP-000042",
+   "stance": "supporting",
+   "quote": "The results of the diagnostic investigation of current mental health disorders given in ▶ Table 4 show that 26 % of the 150 patients with lipoedema still suffered from depression, 14.7 % from an eating disorder with binge eating, 5.3 % from PTSD, and 3.3 % from anxiety disorders at the time of the study.",
+   "quote_location": "Results, Current mental health disorders (confirmed ICD 10 F diagnoses); Table 4",
+   "finding": "Cross-sectional interview study of 150 lipoedema inpatients: 26% had a current ICD-10 depressive disorder (18.5% with BMI < 40 vs 34.8% with BMI ≥ 40 kg/m²).",
+   "note": "Clinical interview diagnoses, not screening-instrument severity; uncontrolled, highly obese inpatient sample.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim; 26%, 18.5 vs 34.8 BMI split grounded (Table 4). Clinical-interview diagnoses, not screening scales; proposition fits as frequent depression."
+   }
+  },
+  {
+   "target": "SCR-LIP-000789",
+   "qid": "SQ-LIP-000042",
+   "stance": "refines",
+   "quote": "Patients with lipoedema who were suffering from the after-effects of trauma (PTSD) had very significantly higher maximum pain scores than patients who did not have this clinical disorder (with PTSD: mean = 8.38 ± 1.85 vs without PTSD: mean = 6.44 ± 1.80; p = 0.004).",
+   "quote_location": "Results, Statistical relationship between the current mental health disorders and the current maximum and minimum pain in everyday life",
+   "finding": "Among 150 lipoedema inpatients, any current depression, anxiety, eating disorder or PTSD was associated with higher maximum pain (VAS 6.95 vs 6.32, p = 0.046), driven most by PTSD (8.38 vs 6.44, p = 0.004); depression was associated only with higher minimum pain (3.08 vs 2.31, p = 0.048) and anxiety disorder showed no significant difference.",
+   "note": "Cross-sectional, exploratory, no correction for multiple comparisons; BMI also predicted VASmax.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "refines",
+    "verdict": "verified",
+    "reason": "Quote verbatim; VAS values and p grounded; anxiety null and depression only VASmin as stated. Refines appropriate (mixed result)."
+   }
+  }
+ ]
+}

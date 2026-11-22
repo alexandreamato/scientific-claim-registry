@@ -1,0 +1,23 @@
+{
+  "paper": {
+    "ref": "DOI:10.70773/revistatopicos/793769940",
+    "title": "Tratamento do lipedema de forma não invasiva: associação do frio, microcorrentes e ultrassom",
+    "authors": "Lizot M, Ruiz da Silva C",
+    "year": 2026,
+    "journal": "Rev Tópicos",
+    "study_design": "case_series",
+    "n": 5,
+    "risk_of_bias": "high",
+    "grade": "very_low"
+  },
+  "new_propositions": [],
+  "rows": [],
+  "skip_reason": "Uncontrolled case series of 5 patients whose only outcome is unstandardized before/after photographs, with no quantitative measurement of pain, volume, circumference, tissue thickness or adverse events; the authors themselves state the visual differences cannot be taken as evidence of clinical improvement, so the paper neither supports nor contradicts any efficacy or safety proposition.",
+  "skip_verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "date": "2026-11-22",
+    "verdict": "skip confirmed",
+    "reason": "Source is a 5-patient uncontrolled series with unstandardised photographs only; authors state the visual differences are not evidence of clinical improvement; no proposition on cryolipolysis/microcurrent/ultrasound therapy exists to attach context to."
+  }
+}

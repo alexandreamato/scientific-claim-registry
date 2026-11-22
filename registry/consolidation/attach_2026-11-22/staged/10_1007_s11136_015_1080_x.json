@@ -1,0 +1,80 @@
+{
+ "paper": {
+  "ref": "DOI:10.1007/s11136-015-1080-x",
+  "title": "Quality of life in women with lipoedema: a contextual behavioral approach",
+  "authors": "Dudek JE, Białaszek W, Ostaszewski P",
+  "year": 2016,
+  "journal": "Quality of Life Research",
+  "study_design": "cross_sectional",
+  "n": 120,
+  "risk_of_bias": "moderate",
+  "grade": "very_low",
+  "supersedes": "SCR-LIP-000799"
+ },
+ "new_propositions": [],
+ "rows": [
+  {
+   "target": "SCR-LIP-000791",
+   "qid": "SQ-LIP-000042",
+   "stance": "supporting",
+   "quote": "Multiple hierarchical regression analyses showed that a higher level of QOL was predicted by higher levels of psychological flexibility and social connectedness, while controlling for symptom severity. Higher level of SWL was predicted only by higher level of social connectedness.",
+   "quote_location": "Abstract, Results",
+   "finding": "Internet-based cross-sectional survey of 120 women with self-reported lipoedema: after symptom severity (13.9% of WHOQOL-BREF variance), adding psychological flexibility (AAQ-II, β = 0.26, p = 0.004) and social connectedness (SCS-R, β = 0.37, p < 0.001) raised explained variance to 44.4%; only social connectedness predicted life satisfaction (p = 0.044).",
+   "note": "Recruited from online support groups, no formal diagnosis required, unvalidated symptom-severity scale, cross-sectional.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim from abstract; 13.9%, 44.4%, betas, p=0.044 grounded."
+   }
+  },
+  {
+   "target": "SCR-LIP-000694",
+   "qid": "SQ-LIP-000041",
+   "stance": "supporting",
+   "quote": "Women who were more open to experience, more present with their experiences (both pleasant and painful) and more engaged in their lives reported higher QOL.",
+   "quote_location": "Discussion",
+   "finding": "In 120 online-recruited women with lipoedema, higher psychological flexibility (AAQ-II) was independently associated with higher WHOQOL-BREF quality of life (B = 0.12, p = 0.004) controlling for symptom severity, but not with life satisfaction (p = 0.17).",
+   "note": "Self-reported diagnosis; cross-sectional association only.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim; B=0.12 p=0.004 and SWLS p=0.17 (Table 4) grounded."
+   }
+  },
+  {
+   "target": "SCR-LIP-000780",
+   "qid": "SQ-LIP-000041",
+   "stance": "refines",
+   "quote": "As we expected, individuals with higher levels of symptom severity reported lower QOL. However, no connection was found between symptom severity and SWL.",
+   "quote_location": "Discussion",
+   "finding": "In 120 women with self-reported lipoedema, a nine-item symptom-severity score correlated with lower WHOQOL-BREF quality of life (r = -0.38) but not with life satisfaction (r = -0.16; regression p = 0.11).",
+   "note": "Custom symptom-severity scale without psychometric validation; association depends on the quality-of-life measure used.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "refines",
+    "verdict": "verified",
+    "reason": "Quote verbatim; r=-0.38 WHOQOL-BREF, r=-0.16 SWLS (Table 3), p=0.11 grounded; refines fits (QoL yes, SWL no)."
+   }
+  }
+ ]
+}

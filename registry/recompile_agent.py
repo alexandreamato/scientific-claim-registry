@@ -2,6 +2,8 @@
 """Agent-mode twin of `loop.py --recompile-only` (no API spend): the same compiler prompt is written to a file,
 a Claude Code subagent writes the JSON answer, and this script applies it exactly as loop.py would.
   python3 recompile_agent.py prep QID [QID...]       → consolidation/work/QID.answer_prompt.md
+  python3 recompile_agent.py prep --since DATE QID…  → same, but NEWLY ADDED lists the findings added on/after DATE
+                                                       (attach_findings.py) instead of the consolidation note
   python3 recompile_agent.py apply QID FILE.json [model_label]   (writes questions.json + db.sync)"""
 import json, os, sys
 import loop, db
@@ -17,15 +19,37 @@ def load():
     return qd, {c["id"]: c for c in cd["claims"]}
 
 
-def prep(qid):
+def newly_added(q, by_id, since):
+    """NEWLY ADDED section built from the data: findings attached on/after `since` to this question's propositions,
+    and old single-paper claims of this question retired into propositions on that date."""
+    lines = []
+    for l in q["claims"]:
+        c = by_id.get(l["id"], {})
+        tag = " (new proposition)" if c.get("created", "") >= since else ""
+        for e in c.get("evidence", []):
+            if e.get("added", "") >= since:
+                lines.append(f'- ({e.get("stance")}) {e.get("ref")} [{e.get("study_design")}, grade {e.get("grade")}] → '
+                             f'{l["id"]}{tag} "{c.get("statement")}": {e.get("finding")}')
+    for c in by_id.values():
+        if (c.get("status") == "superseded"
+                and any(h.get("event") == "consolidated" and h.get("date", "") >= since for h in c.get("history", []))
+                and set(c.get("superseded_by", [])) & {l["id"] for l in q["claims"]}):
+            lines.append(f'- (restructure) the single-paper claim {c["id"]} was retired; its study now appears as a '
+                         f'finding under {", ".join(c.get("superseded_by", []))} (R-CLM-19), not as new evidence.')
+    return "\n".join(lines) or "- (none under this question's propositions)"
+
+
+def prep(qid, since=None):
     qd, by_id = load()
     q = next(x for x in qd["questions"] if x["id"] == qid)
     base = [loop.claim_brief(by_id.get(l["id"], {}), l["role"]) for l in q["claims"]]
     n = sum(len(c["evidence"]) for c in base)
+    new = (newly_added(q, by_id, since) if since else
+           '- (context) The claim set was restructured: single-paper claims were '
+           'consolidated into general propositions, each backed by several study-level findings (R-CLM-19). '
+           'No new papers were added; recompile the answer from the propositions and their findings.')
     user = (f'QUESTION ({q["id"]}): {q["text"]}\n\nPRIOR ANSWER: {q.get("current_answer", "")}\n\n'
-            'NEWLY ADDED this update:\n- (context) The claim set was restructured: single-paper claims were '
-            'consolidated into general propositions, each backed by several study-level findings (R-CLM-19). '
-            'No new papers were added; recompile the answer from the propositions and their findings.\n\n'
+            f'NEWLY ADDED this update:\n{new}\n\n'
             f'FULL ACCUMULATED EVIDENCE BASE ({len(base)} claims, {n} articles — compile from ALL of it):\n'
             + json.dumps(base, ensure_ascii=False) + "\n\n"
             'Return JSON with keys: current_answer, current_answer_pt, bottom_line (2 plain sentences: '
@@ -65,7 +89,10 @@ def apply(qid, path, model="claude-code-subagent"):
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "prep":
-        for x in sys.argv[2:]:
-            prep(x)
+        args = sys.argv[2:]; since = None
+        if args[:1] == ["--since"]:
+            since, args = args[1], args[2:]
+        for x in args:
+            prep(x, since)
     elif cmd == "apply":
         apply(*sys.argv[2:])

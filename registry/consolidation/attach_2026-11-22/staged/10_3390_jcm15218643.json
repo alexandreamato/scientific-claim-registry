@@ -1,0 +1,68 @@
+{
+ "paper": {
+  "ref": "DOI:10.3390/jcm15218643",
+  "title": "A Multimodal Intervention Including Tirzepatide in Women with Lipedema and Excess Body Weight: A Pilot Case Series.",
+  "authors": "Kędzierska-Kapuza K, Samul-Jastrzębska J, Cygler M, Jerzak M, Franek E",
+  "year": 2026,
+  "journal": "Journal of Clinical Medicine",
+  "study_design": "case_series",
+  "n": 5,
+  "risk_of_bias": "high",
+  "grade": "very_low",
+  "supersedes": "SCR-LIP-000797"
+ },
+ "new_propositions": [
+  {
+   "key": "NEW1",
+   "qid": "SQ-LIP-000033",
+   "role": "refines",
+   "statement": "Evidence for incretin-based weight-loss drugs such as tirzepatide in lipedema is limited and largely uncontrolled.",
+   "statement_pt": "As evidências sobre medicamentos para perda de peso baseados em incretinas, como a tirzepatida, no lipedema são limitadas e em grande parte não controladas.",
+   "claim_type": "therapeutic"
+  }
+ ],
+ "rows": [
+  {
+   "target": "NEW1",
+   "qid": "SQ-LIP-000033",
+   "stance": "supporting",
+   "quote": "This ambispective pilot case series provides preliminary, hypothesis-generating observations on a multimodal intervention that included tirzepatide in four of five women with lipedema and excess body weight. The observed changes cannot be attributed to tirzepatide or interpreted as a lipedema-specific effect because all participants received concurrent dietary, exercise, and supplementation interventions, and the participant who declined pharmacotherapy was not a comparator or control.",
+   "quote_location": "Abstract, Conclusions",
+   "finding": "Single-centre ambispective pilot case series of five women with lipedema and excess weight (22-25 weeks of low-carbohydrate Mediterranean diet and exercise, with tirzepatide 2.5-7.5 mg weekly added in four for 14-16 weeks); the authors call the findings preliminary and hypothesis-generating and state changes cannot be attributed to tirzepatide or to a lipedema-specific effect, so the series itself illustrates the limited, uncontrolled evidence base.",
+   "note": "Weight loss of 7.7-17.1 kg in the five completers is not attributable to tirzepatide (diet/exercise phase first; one non-drug participant; no control). Original NEW1 ('tirzepatide may reduce weight in lipedema', supporting) was not supported by this paper and was replaced by an evidence-landscape proposition.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": false,
+    "verifier_stance": "supporting (of the reworded proposition)",
+    "verdict": "verified",
+    "reason": "Original efficacy proposition ungrounded because authors disclaim attribution to tirzepatide; reworded NEW1 (<=25 words, no digits, no twin) and quote replaced with the verbatim consecutive Conclusions sentences."
+   }
+  },
+  {
+   "target": "SCR-LIP-000755",
+   "qid": "SQ-LIP-000033",
+   "stance": "context",
+   "quote": "Lower-limb circumferences and subcutaneous adipose tissue thickness generally decreased, although the magnitude and distribution of changes differed between participants.",
+   "quote_location": "Abstract, Results",
+   "finding": "In this five-woman uncontrolled case series (diet, exercise and, in four, tirzepatide), lower-limb circumferences and subcutaneous adipose tissue thickness generally decreased, though magnitude and distribution varied between participants; the abstract describes only descriptive per-case changes.",
+   "note": "Changed from contradicting to context by verifier: n=5, no comparator, concurrent multimodal intervention including a drug, and circumference/thickness changes are not a test of whether conventional weight-loss approaches fail; the authors state changes cannot be interpreted as lipedema-specific. The abstract background also restates resistance to conventional weight loss as an existing premise.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": false,
+    "verifier_stance": "context",
+    "verdict": "verified",
+    "reason": "Quote verbatim; 'contradicting' from an uncontrolled n=5 series with tirzepatide is unjustified (tirzepatide is not conventional, no control); stance -> context."
+   }
+  }
+ ]
+}

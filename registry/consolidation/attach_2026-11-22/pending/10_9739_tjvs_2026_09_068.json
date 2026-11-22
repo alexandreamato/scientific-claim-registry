@@ -1,0 +1,88 @@
+{
+  "paper": {
+    "ref": "DOI:10.9739/tjvs.2026.09.068",
+    "title": "Physiotherapy approaches in lipedema: A narrative review",
+    "authors": "Celik S, Sakizli Erdal E, Keser I",
+    "year": 2026,
+    "journal": "Turk J Vasc Surg",
+    "study_design": "review",
+    "n": 19,
+    "risk_of_bias": "high",
+    "grade": "very_low"
+  },
+  "new_propositions": [
+    {
+      "key": "NEW1",
+      "qid": "SQ-LIP-000015",
+      "role": "refines",
+      "statement": "Physiotherapy for lipedema is recommended to be individualized according to disease stage, predominant symptoms, lymphatic status, functional capacity and comorbidities.",
+      "statement_pt": "Recomenda-se individualizar a fisioterapia no lipedema conforme o estágio da doença, os sintomas predominantes, o estado linfático, a capacidade funcional e as comorbidades.",
+      "claim_type": "therapeutic"
+    }
+  ],
+  "rows": [
+    {
+      "target": "SCR-LIP-000752",
+      "qid": "SQ-LIP-000032",
+      "stance": "supporting",
+      "quote": "However, the evidence is limited by small sample sizes, heterogeneous intervention protocols, variable treatment durations and outcome measures, and a limited number of randomized controlled trials.",
+      "quote_location": "Conclusion",
+      "finding": "Narrative review of 19 studies of physiotherapy in women with lipedema (randomized controlled trials, pilot studies, uncontrolled clinical studies and postgraduate theses, sample sizes 5 to 405 women); the authors' own appraisal is that the evidence is limited by small samples, heterogeneous protocols and few randomized controlled trials.",
+      "note": "Non-systematic search (PubMed, Google Scholar, Turkish thesis centre; 28 records), no risk-of-bias assessment; the upper sample size of 405 is the LIPLEG protocol, which has no published results.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-22",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "refines",
+        "verdict": "verified",
+        "reason": "Quote verbatim (Conclusion); 19 studies, 28 records, 5-405 women confirmed; review's own appraisal of evidence quality, not a restated primary result."
+      }
+    },
+    {
+      "target": "SCR-LIP-000750",
+      "qid": "SQ-LIP-000032",
+      "stance": "supporting",
+      "quote": "The available evidence suggests that physiotherapy interventions may improve pain, limb volume, quality of life, and functional outcomes in women with lipedema.",
+      "quote_location": "Conclusion",
+      "finding": "Narrative synthesis of 19 heterogeneous physiotherapy studies (compression, exercise, MLD, CDT, pneumatic compression and device-assisted modalities) concluding that physiotherapy may improve pain, limb volume, quality of life and function in women with lipedema; no pooled estimate or risk-of-bias assessment.",
+      "note": "Review-level conclusion that overlaps the primary studies it summarizes; two authors co-authored one included trial (Sakizli Erdal 2026).",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-22",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "rejected",
+        "reason": "Review-level conclusion merely restates the primary studies it summarises (R-CLM-19: republication does not count) and adds no contribution of its own; would double-count evidence already attached to SCR-LIP-000750."
+      }
+    },
+    {
+      "target": "NEW1",
+      "qid": "SQ-LIP-000015",
+      "stance": "supporting",
+      "quote": "Therefore, physiotherapy should be individualized according to disease stage and severity, predominant symptoms, lymphatic status, functional capacity, physical activity level, and comorbidities.",
+      "quote_location": "Conclusion",
+      "finding": "Explicit position of the review authors, supported by a framework (Table 3) mapping clinical problems such as predominant pain, increased limb volume, lipolymphedema, fibrosis and reduced functional capacity to physiotherapy approaches.",
+      "note": "Expert opinion within a narrative review; not tested empirically.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-22",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "refines",
+        "verdict": "verified",
+        "reason": "Quote verbatim (Conclusion); individualisation is the authors' own explicit position, framed by Table 3; new proposition has 20 words, no digits, no twin in propositions.md."
+      }
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+ "paper": {
+  "ref": "DOI:10.23736/S0392-9590.26.05571-9",
+  "title": "International ultrasound protocol for the diagnostic evaluation of lipedema: anatomical, fascial and microvascular criteria",
+  "authors": "Cardoso Oliveira N, Barros FS, Storino J, Pusic J, Agüero Wagner C, Santos FR, Henriques Lyra P",
+  "year": 2026,
+  "journal": "International Angiology",
+  "study_design": "expert_opinion",
+  "n": null,
+  "risk_of_bias": "high",
+  "grade": "very_low"
+ },
+ "new_propositions": [
+  {
+   "key": "NEW1",
+   "qid": "SQ-LIP-000003",
+   "role": "supporting",
+   "statement": "Thickening of the superficial and deep fasciae on ultrasound is proposed as a feature of lipedema, although reference values are not established.",
+   "statement_pt": "O espessamento das fáscias superficial e profunda à ultrassonografia é proposto como característica do lipedema, embora não haja valores de referência estabelecidos.",
+   "claim_type": "diagnostic"
+  }
+ ],
+ "rows": [
+  {
+   "target": "NEW1",
+   "qid": "SQ-LIP-000003",
+   "stance": "supporting",
+   "quote": "Thickening greater than two standard deviations above reference values or asymmetry >20% between contralateral limbs in the absence of other pathology is considered abnormal.",
+   "quote_location": "Materials and methods, Proposal of criteria for fascial abnormality",
+   "finding": "Expert-based protocol from a seven-author Latin American multidisciplinary group proposes measuring superficial and deep fascial thickness at the standard points, with thickening >2 standard deviations above reference or >20% asymmetry between limbs considered abnormal; it states that normal superficial fascia is about 0.6 to 1.0 mm and that definitive fascial cutoffs do not yet exist.",
+   "note": "Expert opinion without formal consensus method or validation; proposed fascial criteria have no diagnostic accuracy data.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in source; numbers, group and stance checked against source and proposition wording."
+   }
+  },
+  {
+   "target": "SCR-LIP-000598",
+   "qid": "SQ-LIP-000003",
+   "stance": "supporting",
+   "quote": "Loss of lobular uniformity of the subcutaneous tissue, thickened or tortuous fibrous septa, hyperechoic nodules with or without a central anechoic area (steatonecrosis), posterior acoustic shadowing, or heterogeneous echotexture.",
+   "quote_location": "Materials and methods, Qualitative criteria",
+   "finding": "Expert-based ultrasound protocol proposes qualitative criteria for lipedema tissue (loss of lobular uniformity, thickened or tortuous septa, hyperechoic nodules with or without anechoic centre, heterogeneous echotexture) alongside standardized lower-limb (A-D) and upper-limb (1-6) measurement points and a structured worksheet.",
+   "note": "Proposal only; no patient sample, blinding or interobserver agreement measured.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in source; numbers, group and stance checked against source and proposition wording."
+   }
+  },
+  {
+   "target": "SCR-LIP-000599",
+   "qid": "SQ-LIP-000003",
+   "stance": "context",
+   "quote": "Microvascular assessment represents a functional component of this protocol, aimed at identifying inflammatory activity and microangiopathic patterns associated with lipedema.",
+   "quote_location": "Results, Circulation and microcirculation",
+   "finding": "The expert protocol incorporates high-sensitivity Doppler (Micro Flow Imaging) for subcutaneous microvascular flow, illustrating a low-resistance pattern (resistive index <0.7), and elastography as a complement, stating isolated stiffness is not sufficient for diagnosis.",
+   "note": "Microvascular findings come from the authors' earlier published work and illustrative images, not from a study in this paper.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "context",
+    "verdict": "verified",
+    "reason": "Quote verbatim in source; numbers, group and stance checked against source and proposition wording."
+   }
+  },
+  {
+   "target": "SCR-LIP-000708",
+   "qid": "SQ-LIP-000022",
+   "stance": "supporting",
+   "quote": "In addition, this protocol represents an expert-based framework and has not yet undergone formal prospective validation, which is necessary to confirm its diagnostic accuracy and reproducibility across different populations.",
+   "quote_location": "Discussion, Limitations of the study",
+   "finding": "The authors of an expert-based ultrasound protocol for lipedema state it has not been prospectively validated and that definitive international standardization of fascial points and cutoffs is still lacking, so its diagnostic accuracy and reproducibility remain to be confirmed.",
+   "note": "Explicit position of the protocol authors; expert opinion.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in source; numbers, group and stance checked against source and proposition wording."
+   }
+  }
+ ]
+}

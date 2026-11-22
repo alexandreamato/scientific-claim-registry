@@ -3,13 +3,16 @@
 
 The staged file (written in a session; checked by an independent verifier subagent) holds the paper's metadata,
 optionally new propositions, and one row per placement:
-  {"paper": {ref, title, authors, year, study_design, n, risk_of_bias, grade, translation_ref?, journal?},
+  {"paper": {ref, title, authors, year, study_design, n, risk_of_bias, grade, translation_ref?, journal?, supersedes?},
    "new_propositions": [{"key": "NEW", "qid", "role", "statement", "statement_pt", "claim_type"?}],
    "rows": [{"target": "SCR-LIP-…|NEW", "qid", "stance", "quote", "quote_location"?, "finding", "note"?,
              "verification": {...}}]}
 Guards: the DOI must resolve (loop.verify_ref); the grade is capped by the library grade (R-CLM-13); a proposition
 ≤25 words without numbers (consolidate.NUMBER); a paper already under a target is not added twice; only rows whose
-verification verdict is "verified" are written. A new proposition is linked to its question. The proposition's
+verification verdict is "verified" are written.
+`paper.supersedes` names an old single-paper claim of the same paper (pre-R-CLM-19 format): it is kept, never
+deleted (R-CLM-9), gets `superseded_by` = the propositions that received the finding, leaves every question and
+becomes `status: superseded`. A staged file with `skip_reason` and no rows only retires that old claim. A new proposition is linked to its question. The proposition's
 grade follows R-CLM-11 (best supporting grade, one level down if contradicted by equal or higher certainty).
   python3 attach_findings.py STAGED.json [--commit]        (without --commit: dry run)"""
 import json, os, sys, datetime, collections
@@ -50,6 +53,12 @@ def main():
         s = np_["statement"]
         if len(s.split()) > 25 or NUMBER.search(s):
             sys.exit(f"proposition fails R-CLM-19 format: {s}")
+        twin = next((c for c in cd["claims"] if norm(c["statement"]) == norm(s) and c.get("status") != "superseded"), None)
+        if twin:  # same wording staged from several papers (R-OBJ-7: no twin propositions) → reuse it
+            newmap[np_["key"]] = twin["id"]
+            if not any(l["id"] == twin["id"] for l in Q[np_["qid"]]["claims"]):
+                Q[np_["qid"]]["claims"].append({"id": twin["id"], "role": np_["role"]})
+            print(f"reuse {twin['id']} ({np_['qid']}): {s}"); continue
         seq += 1; cid = f"SCR-LIP-{seq:06d}"
         C[cid] = {"id": cid, "statement": s, "statement_pt": np_.get("statement_pt", ""),
                   "claim_type": np_.get("claim_type", "epidemiological"), "context": np_.get("context", {}),
@@ -63,12 +72,14 @@ def main():
         Q[np_["qid"]]["claims"].append({"id": cid, "role": np_["role"]})
         print(f"new {cid} ({np_['qid']}, {np_['role']}): {s}")
     touched = collections.defaultdict(set)
-    for r in st["rows"]:
+    present = collections.defaultdict(set)
+    for r in st.get("rows", []):
         cid = newmap.get(r["target"], r["target"]); c = C[cid]
         v = r.get("verification") or {}
         if v.get("verdict") != "verified":
             print(f"skip {cid}: verification {v.get('verdict')}"); continue
         if norm(P["ref"]) in {norm(e.get("ref")) for e in c["evidence"]}:
+            present[r["qid"]].add(cid)  # already a finding there (e.g. from the consolidation): still a home
             print(f"skip {cid}: {P['ref']} already there"); continue
         art = {"doi": doi, "year": P.get("year"), "title": P.get("title")}
         g = loop.design_cap(loop.cap_grade(P.get("grade", "low"), art), P.get("study_design"))
@@ -93,6 +104,20 @@ def main():
                                             "detail": f"finding from {P['ref']} ({r['stance']})"})
         touched[r["qid"]].add(cid)
         print(f"+ {cid} ← {P['ref']} [{r['stance']}] {r['finding'][:110]}")
+    old = P.get("supersedes")
+    if old:
+        o = C[old]; into = sorted({cid for d_ in (touched, present) for s_ in d_.values() for cid in s_})
+        if norm(P["ref"]) not in {norm(e.get("ref")) for e in o["evidence"]}:
+            sys.exit(f"{old} is not a claim of {P['ref']}")
+        for q in qd["questions"]:
+            if any(l["id"] == old for l in q["claims"]):
+                q["claims"] = [l for l in q["claims"] if l["id"] != old]; touched[q["id"]]
+        o["superseded_by"] = sorted(set(o.get("superseded_by", [])) | set(into)); o["status"] = "superseded"
+        o["updated"] = TODAY
+        o.setdefault("history", []).append({"date": TODAY, "event": "consolidated",
+            "detail": (f"pre-R-CLM-19 single-paper claim; finding moved to {', '.join(into)}" if into else
+                       f"pre-R-CLM-19 single-paper claim retired: {st.get('skip_reason') or 'no verified placement'}")})
+        print(f"~ {old} superseded by {', '.join(into) or '(nothing: retired)'}")
     for qid in touched:
         Q[qid]["updated"] = TODAY
     if not commit:

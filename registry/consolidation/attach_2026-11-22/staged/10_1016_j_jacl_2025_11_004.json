@@ -1,0 +1,59 @@
+{
+ "paper": {
+  "ref": "DOI:10.1016/j.jacl.2025.11.004",
+  "title": "Lipedema is not obesity—A call for clinical clarity",
+  "authors": "Bukhari SF",
+  "year": 2026,
+  "journal": "Journal of Clinical Lipidology",
+  "study_design": "expert_opinion",
+  "n": null,
+  "risk_of_bias": "high",
+  "grade": "very_low",
+  "supersedes": "SCR-LIP-000794"
+ },
+ "new_propositions": [],
+ "rows": [
+  {
+   "target": "SCR-LIP-000764",
+   "qid": "SQ-LIP-000037",
+   "stance": "supporting",
+   "quote": "Medical education has done little to correct this bias. Lipedema is rarely covered in curricula, and is largely absent from differential diagnosis training.",
+   "quote_location": "Letter to the Editor, fourth paragraph",
+   "finding": "Letter to the editor by a medical student (no primary data) arguing that lipedema is rarely taught in medical curricula or differential-diagnosis training, leaving clinicians unprepared to recognise it; she calls for inclusion in core curricula and GP training to distinguish it from obesity and lymphedema.",
+   "note": "Opinion piece without data; uncited author position. The diet/exercise-resistance statement in the letter is cited to another paper and is not attached here.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim (letter, 4th paragraph); opinion-only support for low clinician awareness, correctly labelled; authors/design/grade ok."
+   }
+  },
+  {
+   "target": "SCR-LIP-000710",
+   "qid": "SQ-LIP-000037",
+   "stance": "supporting",
+   "quote": "Despite clear clinical distinctions, lipedema continues to be mistaken for obesity.This leads to stigma, delayed care and worsening of disease.",
+   "quote_location": "Letter to the Editor, first paragraph",
+   "finding": "Opinion letter asserting that lipedema continues to be mistaken for obesity, with resulting stigma, delayed care and disease worsening; no primary data are presented.",
+   "note": "Expert/advocacy opinion only; adds no new data on misdiagnosis frequency.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim (first paragraph, 'obesity.This' as in source); assertion without data, caveat stated; fits misdiagnosis proposition."
+   }
+  }
+ ]
+}

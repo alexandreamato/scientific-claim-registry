@@ -1,0 +1,101 @@
+{
+ "paper": {
+  "ref": "DOI:10.1155/2023/5826630",
+  "title": "The Benefits of Low-Carbohydrate, High-Fat (LCHF) Diet on Body Composition, Leg Volume, and Pain in Women with Lipedema",
+  "authors": "Jeziorek M, Chachaj A, Sowicz M, Adaszyńska A, Truszyński A, Putek J, Kujawa K, Szuba A",
+  "year": 2023,
+  "journal": "Journal of Obesity",
+  "study_design": "cohort",
+  "n": 52,
+  "risk_of_bias": "moderate",
+  "grade": "low",
+  "supersedes": "SCR-LIP-000795"
+ },
+ "new_propositions": [],
+ "rows": [
+  {
+   "target": "SCR-LIP-000659",
+   "qid": "SQ-LIP-000014",
+   "stance": "supporting",
+   "quote": "Both groups experienced a similar weight reduction, amounting to 12.9% compared to the baseline (−10.8 kg vs. −11.9 kg; *p* = 0.14, for lipedema and women with overweight/obesity, respectively). Te most reduction was in body fat mass.",
+   "quote_location": "Abstract",
+   "finding": "Prospective non-randomised single-centre study: 113 women enrolled (56 lipedema, 57 overweight/obesity), 52 completed 7 months of an anti-inflammatory LCHF diet; weight fell by 10.8 kg in lipedema vs 11.9 kg in the overweight/obesity comparison group (p=0.14), mostly as body fat mass (median -7.4 kg in lipedema).",
+   "note": "No non-diet control; substantial attrition with completer-only analysis.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim; numbers match abstract/Table 4 (n=28 lipedema, 24 comparison completers; fat mass -7.4 kg median; leg volume within-group p<0.001, between-group p=0.93/0.94); attrition 113->52 grounded."
+   }
+  },
+  {
+   "target": "SCR-LIP-000661",
+   "qid": "SQ-LIP-000014",
+   "stance": "supporting",
+   "quote": "Lipedema participants showed signifcantly reduced pain levels following the LCHF diet (4.6 ± 2.6 vs 3.0 ± 2.3; *p* < 0*.*001).",
+   "quote_location": "Abstract",
+   "finding": "Among 28 women with lipedema completing 7 months of LCHF diet, VAS leg pain fell from 4.6 ± 2.6 to 3.0 ± 2.3 (p<0.001).",
+   "note": "Uncontrolled for pain (pain not compared with a lipedema group without diet); unblinded, completers only.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim; numbers match abstract/Table 4 (n=28 lipedema, 24 comparison completers; fat mass -7.4 kg median; leg volume within-group p<0.001, between-group p=0.93/0.94); attrition 113->52 grounded."
+   }
+  },
+  {
+   "target": "SCR-LIP-000660",
+   "qid": "SQ-LIP-000014",
+   "stance": "supporting",
+   "quote": "Notably, the women with lipedema and overweight/obesity experienced signifcant reductions in body weight, body fat mass, and leg volume.",
+   "quote_location": "Discussion",
+   "finding": "Calculated leg volume decreased significantly within both the lipedema (n=28) and overweight/obesity (n=24) groups after 7 months of LCHF diet, with no significant between-group difference.",
+   "note": "Leg volume estimated from circumferences (truncated-cone formula); non-randomised, completers only.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim; numbers match abstract/Table 4 (n=28 lipedema, 24 comparison completers; fat mass -7.4 kg median; leg volume within-group p<0.001, between-group p=0.93/0.94); attrition 113->52 grounded."
+   }
+  },
+  {
+   "target": "SCR-LIP-000721",
+   "qid": "SQ-LIP-000024",
+   "stance": "context",
+   "quote": "Interestingly, there were no signifcant diferences between the lipedema and patients with overweight/obesity, except for ankle circumferences, which decreased more signifcantly in the lipedema group.",
+   "quote_location": "Results",
+   "finding": "After 7 months of an LCHF diet in a non-randomised prospective study (28 women with lipedema and 24 with overweight/obesity completing), weight loss was similar (-10.8 vs -11.9 kg), and reductions in median fat mass (-7.4 vs -9.3 kg, p=0.18), thigh circumference (-5.9 cm in both) and calculated leg volume (about -1395 vs -1443 mL left leg, p=0.93) did not differ between groups; only ankle circumference fell more in lipedema (-1.0 vs -0.5 cm, p<0.01).",
+   "note": "Downgraded from supporting to context by verifier: the proposition claims leg adipose tissue falls in proportion to fat loss elsewhere, but the study measured no regional (leg) fat; leg volume is calculated from circumferences and includes non-fat tissue, and proportionality within the body was not tested. The between-group similarity is only indirect background. LCHF diet specifically; completers only.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": false,
+    "verifier_stance": "context",
+    "verdict": "verified",
+    "reason": "Quote verbatim and numbers grounded, but fit with the 'proportional to fat loss elsewhere' wording is indirect (no leg fat measured); stance changed supporting -> context and finding/note rewritten."
+   }
+  }
+ ]
+}

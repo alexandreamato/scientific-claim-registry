@@ -654,6 +654,19 @@
 
 ## Changelog
 
+- **2026-11-22** — **Varredura semanal pausada e artigos novos da biblioteca.** A rotina de domingo (`loop.py`)
+  gravou 8 claims no formato anterior ao R-CLM-19 (SCR-LIP-000794 a 801: um artigo, 30-67 palavras, com números)
+  e recompilou SQ-033/034 com eles. O envio falhou (o rsync do launchd é o openrsync, que recusa `--chmod`) e o log
+  disse "deployed" mesmo assim. `cron_retractions.sh` agora usa o rsync do Homebrew, só escreve "deployed" se o
+  envio der certo e deixa a varredura desligada até ela passar pelo `attach_findings.py` (`SCR_LEGACY_SWEEP=1`
+  religa). Os 8 claims viraram achados em proposições (`paper.supersedes`: ficam `superseded`, nunca apagados) e
+  entraram 11 dos 19 artigos novos da biblioteca (6 de fora por não serem sobre lipedema, 1 série de 5 casos só com fotos,
+  e a revisão de fisioterapia de Celik 2026, cujo DOI impresso ainda não está registrado, em `pending/`). Dez
+  proposições novas (SCR-LIP-000802 a 811), três delas sobre ondas de choque, reaproveitadas entre artigos quando
+  a redação é idêntica. Extração por subagente Opus, verificação por Sonnet com contexto limpo (60 linhas
+  aprovadas, 1 recusada por contar de novo os estudos primários de uma revisão). `loop.verify_ref` passa a
+  consultar a Crossref quando a editora por trás do doi.org responde 404 ou não responde (Thieme). 25 respostas
+  recompiladas; `recompile_agent.py prep --since DATA` monta o "NEWLY ADDED" a partir dos achados do dia.
 - **2026-11-21** — **R-VER-2a**: as 42 entradas de consolidação do `history` repetiam o número da versão vigente
   (ex.: SQ-039 com duas "1.3", de 17/11 e 20/11), porque `apply_consolidation.py` gravava `q["version"]` sem
   incrementar. Movidas para `events`, sem número; o script passa a gravar lá. Nenhuma versão citável mudou.

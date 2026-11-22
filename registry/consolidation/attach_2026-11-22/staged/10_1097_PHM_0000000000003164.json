@@ -1,0 +1,167 @@
+{
+ "paper": {
+  "ref": "DOI:10.1097/PHM.0000000000003164",
+  "title": "Multidimensional Comparative Effectiveness of Extracorporeal Shock Wave Therapy and Complex Decongestive Therapy in Lipedema: A Randomized Controlled Trial",
+  "authors": "Türköz MD, Kasap Z, Keleş B",
+  "year": 2026,
+  "journal": "American Journal of Physical Medicine & Rehabilitation",
+  "study_design": "rct",
+  "n": 33,
+  "risk_of_bias": "high",
+  "grade": "low"
+ },
+ "new_propositions": [
+  {
+   "key": "NEW1",
+   "qid": "SQ-LIP-000032",
+   "role": "supporting",
+   "statement": "Extracorporeal shock wave therapy may be associated with reduced pain and limb volume or circumference in lipedema.",
+   "statement_pt": "A terapia por ondas de choque extracorpóreas pode estar associada à redução da dor e do volume ou da circunferência dos membros no lipedema.",
+   "claim_type": "therapeutic"
+  },
+  {
+   "key": "NEW2",
+   "qid": "SQ-LIP-000032",
+   "role": "refines",
+   "statement": "Extracorporeal shock wave therapy may reduce subcutaneous fat thickness or regional fat mass in lipedema.",
+   "statement_pt": "A terapia por ondas de choque extracorpóreas pode reduzir a espessura do tecido adiposo subcutâneo ou a massa gorda regional no lipedema.",
+   "claim_type": "therapeutic"
+  },
+  {
+   "key": "NEW3",
+   "qid": "SQ-LIP-000032",
+   "role": "refines",
+   "statement": "Adding extracorporeal shock wave therapy to conservative decongestive treatment may further reduce limb volume and pain in lipedema.",
+   "statement_pt": "A adição de terapia por ondas de choque extracorpóreas ao tratamento descongestivo conservador pode reduzir ainda mais o volume dos membros e a dor no lipedema.",
+   "claim_type": "therapeutic"
+  }
+ ],
+ "rows": [
+  {
+   "target": "NEW1",
+   "qid": "SQ-LIP-000032",
+   "stance": "supporting",
+   "quote": "Additionally, all three groups showed significant improvements in lower extremity volume, pain intensity, pressure pain threshold, and quality of life (p<0.05), with no significant differences between the groups (p>0.05).",
+   "quote_location": "Abstract, Results",
+   "finding": "Single-centre RCT in 33 women with lipedema (11 per arm: radial ESWT, CDT, ESWT+CDT; six sessions over two weeks): lower-limb volume, NRS pain, pressure pain threshold and Nottingham Health Profile improved within all arms, with no between-arm differences, assessed two weeks after treatment.",
+   "note": "No untreated or sham control; co-interventions (diet, exercise, compression garments) advised to all; retrospectively registered (2025-03-18, recruitment April 2023 to April 2024); per-protocol analysis; small n; two-week follow-up only.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verdict": "verified",
+    "verifier_stance": "supporting",
+    "reason": "Quote found verbatim in source; numbers and attribution match; limitation stated."
+   }
+  },
+  {
+   "target": "NEW2",
+   "qid": "SQ-LIP-000032",
+   "stance": "supporting",
+   "quote": "Total and lower extremity fat mass decreased significantly only in the ESWT and ESWT+CDT groups (p<0.05), although the magnitude of improvement was small and not superior to that of CDT alone (p>0.05).",
+   "quote_location": "Abstract, Results",
+   "finding": "In this RCT (n=33), DXA total and lower-limb fat mass fell within the ESWT and ESWT+CDT arms but not with CDT alone; the reductions were small and not superior to CDT in between-group comparison.",
+   "note": "Within-group change only; no sham control; diet and exercise advised to all participants; baseline imbalance in BMI between arms.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verdict": "verified",
+    "verifier_stance": "supporting",
+    "reason": "Quote verbatim; within-group fat mass fall only in ESWT arms, small and not superior to CDT, as stated."
+   }
+  },
+  {
+   "target": "NEW3",
+   "qid": "SQ-LIP-000032",
+   "stance": "contradicting",
+   "quote": "In this randomized controlled study, ESWT, CDT, and combined ESWT + CDT all resulted in significant improvements in pain, lover-limb volume, pressure pain threshold, and health-related quality of life, with no significant differences between them.",
+   "quote_location": "Conclusions",
+   "finding": "In this RCT (n=33, 11 per arm), combined ESWT plus CDT did not improve pain or lower-limb volume more than CDT alone; all arms improved similarly, so no added benefit of ESWT was shown.",
+   "note": "Underpowered (11 per arm), two-week follow-up, no sham control, high risk of bias; absence of difference does not exclude a small added effect.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verdict": "verified",
+    "verifier_stance": "contradicting",
+    "reason": "Row added by verifier to cover the add-on proposition NEW3 (same wording as in the Rodoplu file); quote verbatim (source typo 'lover-limb' preserved)."
+   }
+  },
+  {
+   "target": "SCR-LIP-000699",
+   "qid": "SQ-LIP-000021",
+   "stance": "supporting",
+   "quote": "Similarly, in our study, CDT significantly reduced lower limb volume, improved pain intensity and pressure pain threshold measurements, and enhanced health-related quality of life.",
+   "quote_location": "Discussion",
+   "finding": "In the CDT-alone arm (11 women, six sessions over two weeks), lower-limb volume decreased significantly from baseline at two weeks after treatment.",
+   "note": "CDT components not described; compression garments advised to all arms; no untreated control; short follow-up.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verdict": "verified",
+    "verifier_stance": "supporting",
+    "reason": "Quote found verbatim in source; numbers and attribution match; limitation stated."
+   }
+  },
+  {
+   "target": "SCR-LIP-000700",
+   "qid": "SQ-LIP-000021",
+   "stance": "supporting",
+   "quote": "NRS decreased significantly in all three groups (p<0.05).",
+   "quote_location": "Results",
+   "finding": "Pain (NRS) decreased significantly within the CDT-alone arm, as in the ESWT arms, with no between-arm differences in this 33-patient RCT.",
+   "note": "Patient-reported outcome in unblinded patients; no sham or untreated control; regression to the mean and co-interventions not separable.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verdict": "verified",
+    "verifier_stance": "supporting",
+    "reason": "Quote found verbatim in source; numbers and attribution match; limitation stated."
+   }
+  },
+  {
+   "target": "SCR-LIP-000702",
+   "qid": "SQ-LIP-000021",
+   "stance": "supporting",
+   "quote": "No significant changes in the fat mass parameters were observed in the CDT group.",
+   "quote_location": "Results",
+   "finding": "With CDT alone, lower-limb volume decreased while DXA total and limb fat mass did not change significantly, consistent with decongestion without change in adipose tissue.",
+   "note": "Two-week course and follow-up; small arm (11 women).",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verdict": "verified",
+    "verifier_stance": "supporting",
+    "reason": "Quote found verbatim in source; numbers and attribution match; limitation stated."
+   }
+  }
+ ]
+}

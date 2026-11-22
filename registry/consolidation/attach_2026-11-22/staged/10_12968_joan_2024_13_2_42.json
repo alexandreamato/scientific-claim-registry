@@ -1,0 +1,75 @@
+{
+ "paper": {
+  "ref": "DOI:10.12968/joan.2024.13.2.42",
+  "title": "The effects of shock waves and deep oscillations on lipoedema",
+  "authors": "Pérez Zapata LA, Curro Millán F, Peña Fernández RM, Siegel Almendras SJ, Araneda Fuentes MJ, Oyarzún Gallardo MJ, Valentim da Silva RM, Meyer PF",
+  "year": 2024,
+  "journal": "Journal of Aesthetic Nursing",
+  "study_design": "cohort",
+  "n": 33,
+  "risk_of_bias": "high",
+  "grade": "very_low"
+ },
+ "new_propositions": [
+  {
+   "key": "NEW1",
+   "qid": "SQ-LIP-000032",
+   "role": "supporting",
+   "statement": "Extracorporeal shock wave therapy may be associated with reduced pain and limb volume or circumference in lipedema.",
+   "statement_pt": "A terapia por ondas de choque extracorpóreas pode estar associada à redução da dor e do volume ou da circunferência dos membros no lipedema.",
+   "claim_type": "therapeutic"
+  },
+  {
+   "key": "NEW2",
+   "qid": "SQ-LIP-000032",
+   "role": "refines",
+   "statement": "Extracorporeal shock wave therapy may reduce subcutaneous fat thickness or regional fat mass in lipedema.",
+   "statement_pt": "A terapia por ondas de choque extracorpóreas pode reduzir a espessura do tecido adiposo subcutâneo ou a massa gorda regional no lipedema.",
+   "claim_type": "therapeutic"
+  }
+ ],
+ "rows": [
+  {
+   "target": "NEW1",
+   "qid": "SQ-LIP-000032",
+   "stance": "supporting",
+   "quote": "The final comparison showed a significant reduction in the perimetry of the treated side compared to the control side in all groups, respectively, control x OC (p=0.04), control x deep oscillations (p=0.02) and control x OC+ deep oscillations (p=0.001).",
+   "quote_location": "Results",
+   "finding": "Non-randomised three-arm experimental study of 33 women (deep oscillation, radial shock wave, or both; five weekly sessions to the right leg, left leg as control): perimetry of the treated leg was lower than the control leg at the end in all arms, most in the combined arm.",
+   "note": "Allocation and lipedema diagnostic criteria not described; no blinding; units not reported and implausible magnitudes; control limb also changed; no pain outcome and no follow-up after the last session.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verdict": "verified",
+    "verifier_stance": "supporting",
+    "reason": "Quote found verbatim in source; numbers and attribution match; limitation stated."
+   }
+  },
+  {
+   "target": "NEW2",
+   "qid": "SQ-LIP-000032",
+   "stance": "context",
+   "quote": "A reduction in the hypodermis can be observed in the group that performed OC + deep oscillations when comparing the initial and final time points (p=0.03) and when comparing with the other groups (p=0.04).",
+   "quote_location": "Results, Table 3",
+   "finding": "Ultrasound hypodermis thickness decreased only when shock wave was combined with deep oscillation; shock wave alone showed no significant change in any skin layer.",
+   "note": "Very low certainty: non-randomised, unblinded, units not reported, multiple uncorrected comparisons and internal inconsistencies between tables, text and conclusion. Stance changed to context by verifier: the reduction occurred only in the combined arm, and shock wave alone showed no change, so it does not test ESWT alone.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verdict": "verified",
+    "verifier_stance": "context",
+    "reason": "Stance changed from refines to context: effect was in the combined arm only; quote verbatim."
+   }
+  }
+ ]
+}

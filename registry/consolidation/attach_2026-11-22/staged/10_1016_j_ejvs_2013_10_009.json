@@ -1,0 +1,48 @@
+{
+ "paper": {
+  "ref": "DOI:10.1016/j.ejvs.2013.10.009",
+  "title": "Evaluation of Patient-relevant Outcomes of Lymphedema and Lipedema Treatment: Development and Validation of a New Benefit Tool",
+  "authors": "Blome C, Augustin M, Heyer K, Knöfel J, Cornelsen H, Purwins S, Herberger K",
+  "year": 2014,
+  "journal": "Eur J Vasc Endovasc Surg",
+  "study_design": "validation",
+  "n": 301,
+  "risk_of_bias": "moderate",
+  "grade": "low",
+  "supersedes": "SCR-LIP-000800"
+ },
+ "new_propositions": [
+  {
+   "key": "NEW1",
+   "qid": "SQ-LIP-000034",
+   "role": "context",
+   "statement": "Disease-specific patient-reported instruments measuring treatment benefit are reported to be valid and responsive in mixed lymphedema and lipedema samples.",
+   "statement_pt": "Instrumentos específicos de desfecho relatado pelo paciente que medem o benefício do tratamento são relatados como válidos e responsivos em amostras mistas de linfedema e lipedema.",
+   "claim_type": "diagnostic"
+  }
+ ],
+ "rows": [
+  {
+   "target": "NEW1",
+   "qid": "SQ-LIP-000034",
+   "stance": "supporting",
+   "quote": "Two well-interpretable subscales were found with Cronbach's alpha >0.8 each. Global and subscale scores correlated with convergent criteria and with change in disease-specific HRQoL, but not with change in generic HRQoL.",
+   "quote_location": "Abstract, Results",
+   "finding": "Psychometric validation of the PBI-L in a cross-sectional sample of 301 edema patients (33.6% lipedema or lipolymphedema) and 82 lymphedema patients from a randomized trial: two subscales with Cronbach's alpha 0.87 and 0.82; the global score correlated with disease-specific health state (r = .50) and patient-rated quality of care (r = .52), and with change in FLQA-LK over 19 days (r = -.34, p = .003) but not with change in generic EQ-5D-3L (r = -.01 to -.09).",
+   "note": "Lipedema was not analysed separately and the longitudinal sample had lymphedema only; reliability assessed only as internal consistency; both studies funded by compression manufacturers (medi, 3M).",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim from abstract; numbers (alpha 0.87/0.82, r .50/.52, FLQA-LK r -.34 p .003, EQ-5D -.01 to -.09, 33.6% lipedema/lipolymphedema, n 301 and 82 lymphedema-only trial, 19 days, industry funding) confirmed in full text. New proposition context-level, no twin."
+   }
+  }
+ ],
+ "paper_verification": "Checked: validation design, n 301 cross-sectional (+82 trial), moderate bias, low grade (library N2) plausible; authors complete. Note: NEW1 row stance 'supporting' with proposition role 'context' is as in EXTRACT format; unchanged."
+}

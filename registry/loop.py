@@ -49,6 +49,15 @@ def verify_ref(doi, pmid):
                 return f"DOI:{d}"   # resolved to a publisher that blocks HEAD → DOI is real
         except Exception:
             pass
+        # A 404 or timeout can come from the PUBLISHER behind the redirect (Thieme answers HEAD with 404 for
+        # real DOIs), not from doi.org: ask Crossref whether the DOI is registered before calling it unresolvable.
+        try:
+            req = urllib.request.Request("https://api.crossref.org/works/" + urllib.parse.quote(d),
+                                         headers={"User-Agent": "SCR-loop/0.1 (scientificclaims.org)"})
+            urllib.request.urlopen(req, timeout=15)
+            return f"DOI:{d}"
+        except Exception:
+            pass
     if pmid and str(pmid).isdigit():
         return f"PMID:{pmid}"
     return None

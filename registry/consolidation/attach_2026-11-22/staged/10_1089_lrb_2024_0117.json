@@ -1,0 +1,80 @@
+{
+ "paper": {
+  "ref": "DOI:10.1089/lrb.2024.0117",
+  "title": "The Comparative Evaluation of Depression, Life Satisfaction, and Quality of Life Between Female Patients with Lipedema and Lymphedema",
+  "authors": "Yaman A, Borman P, Koyuncu EG, Aslan AB, Karasu AU, Pirinççi CŞ",
+  "year": 2025,
+  "journal": "Lymphatic Research and Biology",
+  "study_design": "cross_sectional",
+  "n": 73,
+  "risk_of_bias": "moderate",
+  "grade": "very_low",
+  "supersedes": "SCR-LIP-000801"
+ },
+ "new_propositions": [],
+ "rows": [
+  {
+   "target": "SCR-LIP-000784",
+   "qid": "SQ-LIP-000041",
+   "stance": "contradicting",
+   "quote": "PHQ-9 (mean:11.4 vs. 10.4) and overall QoL scores (mean: 5.06 vs. 5.47) were similar between groups, while LEFS (mean: 44 vs. 62) and LSI scores (mean: 11.5 vs. 14.3) were worse in patients with lymphedema than in a lipedema group.",
+   "quote_location": "Abstract, Results; Table 2",
+   "finding": "Retrospective single-centre cross-sectional comparison of 37 women with pure lipedema and 36 with lower-limb lymphedema (Turkish rehabilitation unit): overall LYMQOL-Leg QoL was similar (lipedema 5.47 vs lymphedema 5.06, p = 0.365), appearance identical (2.47 vs 2.47, p = 0.959) and emotion not different (p = 0.073), while the symptom domain was worse in lymphedema (lymphedema 2.72 vs lipedema 2.31, p = 0.042), as were function (LEFS, p = 0.001) and life satisfaction (LSI, p = 0.022).",
+   "note": "Small sample; LYMQOL-Leg not validated for lipedema; lipolymphedema excluded.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "contradicting",
+    "verdict": "verified",
+    "reason": "Quote verbatim; numbers grounded in Table 2. Fixed finding: group order was inconsistent (now labelled lipedema vs lymphedema explicitly). Contradicting is correct: lipedema not worse on symptom/appearance/emotion."
+   }
+  },
+  {
+   "target": "SCR-LIP-000785",
+   "qid": "SQ-LIP-000042",
+   "stance": "supporting",
+   "quote": "In our study, the mean overall score for the PHQ-9 was 10.4, indicating a moderate severity level.",
+   "quote_location": "Discussion",
+   "finding": "In 37 women with pure lipedema at a Turkish rehabilitation unit, mean PHQ-9 was 10.4 (range 4-23), similar to 36 lymphedema patients (11.4, p = 0.384).",
+   "note": "Methods label PHQ-9 10-14 as minor depression; patients with psychiatric conditions were excluded; no healthy control.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim; 10.4 (4-23) vs 11.4, p=0.384 grounded."
+   }
+  },
+  {
+   "target": "SCR-LIP-000775",
+   "qid": "SQ-LIP-000040",
+   "stance": "supporting",
+   "quote": "The findings also indicated a significant relationship between BMI and LEFS in the group with lipedema and a correlation between disease duration and PHQ-9 scores in the same group",
+   "quote_location": "Results; Table 4",
+   "finding": "Within 37 women with lipedema, higher BMI correlated with worse lower-extremity function (LEFS r = -0.415, p = 0.013).",
+   "note": "Unadjusted bivariate correlation in a small cross-sectional sample; abstract misprints r as -0.041.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim; BMI-LEFS r=-0.415 (Table 4), p=0.013 (abstract) grounded; direction taken from table."
+   }
+  }
+ ]
+}

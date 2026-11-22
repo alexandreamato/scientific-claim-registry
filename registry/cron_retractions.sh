@@ -57,7 +57,12 @@ QIDS=( $(python3 -c "import json;print(' '.join(sorted(q['id'] for q in json.loa
 N=${#QIDS[@]}
 PTR=$(cat .contra_rotation 2>/dev/null || echo 0)
 SWEPT=""
-if ! python3 -c "import sys, ingest; sys.exit(0 if ingest.provider() else 1)" 2>/dev/null; then
+# PAUSED 2026-11-22. loop.py still writes the pre-R-CLM-19 format (one long single-paper claim per study,
+# with numbers in the statement), so the 22/11 run added 8 claims that had to be converted by hand into
+# findings. Until the sweep goes through attach_findings.py it only runs when explicitly opted in.
+if [ "${SCR_LEGACY_SWEEP:-0}" != "1" ]; then
+  echo "  ⚠ contradiction sweep PAUSED (loop.py writes pre-R-CLM-19 claims); rotation kept at $PTR (${QIDS[$PTR]}). New papers: attach_findings.py." >> "$LOG"
+elif ! python3 -c "import sys, ingest; sys.exit(0 if ingest.provider() else 1)" 2>/dev/null; then
   echo "  ⚠ NO LLM KEY on $(scutil --get ComputerName 2>/dev/null || hostname): sweep SKIPPED, rotation kept at $PTR (${QIDS[$PTR]}). Restore ~/.config/scr_openrouter_token." >> "$LOG"
 else
   DONE=0
@@ -89,9 +94,13 @@ if [ "$BEFORE" != "$AFTER" ]; then
   python3 build_questions.py >> "$LOG" 2>&1
   python3 build_site.py >> "$LOG" 2>&1
   python3 build_home.py >> "$LOG" 2>&1
-  rsync -az --delete --chmod=D755,F644 --exclude='.inbox' --exclude='*.py' --exclude='deploy.md' --exclude='CLAUDE.md' \
+  # launchd's PATH finds /usr/bin/rsync first, which on macOS is openrsync and rejects --chmod
+  # ("invalid argument"): on 2026-11-22 the upload failed while the log still said "deployed".
+  RSYNC=/opt/homebrew/bin/rsync; [ -x "$RSYNC" ] || RSYNC=rsync
+  DEPLOY_OK=1
+  "$RSYNC" -az --delete --chmod=D755,F644 --exclude='.inbox' --exclude='*.py' --exclude='deploy.md' --exclude='CLAUDE.md' \
         --exclude='.git' --exclude='.claude' -e "ssh -p 22 -o StrictHostKeyChecking=accept-new" \
-        ./ "$DEST" >> "$LOG" 2>&1
+        ./ "$DEST" >> "$LOG" 2>&1 || DEPLOY_OK=0
   CF="${SCR_CF_TOKEN:-$( [ -f "$HOME/.config/scr_cf_token" ] && cat "$HOME/.config/scr_cf_token" )}"
   # Fallback: the author's purge-only token (~/.config/cloudflare/purge.env), which also covers this zone.
   if [ -z "$CF" ] && [ -f "$HOME/.config/cloudflare/purge.env" ]; then
@@ -104,7 +113,8 @@ if [ "$BEFORE" != "$AFTER" ]; then
       "https://api.cloudflare.com/client/v4/zones/$ZONE/purge_cache" \
       --data '{"purge_everything":true}' >> "$LOG" 2>&1
   fi
-  echo "  deployed." >> "$LOG"
+  if [ "$DEPLOY_OK" = 1 ]; then echo "  deployed." >> "$LOG"
+  else echo "  ⚠ DEPLOY FAILED: rsync error above — the site was NOT updated." >> "$LOG"; fi
 else
   echo "  no changes; nothing to deploy." >> "$LOG"
 fi

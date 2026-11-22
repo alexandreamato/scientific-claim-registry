@@ -1,0 +1,88 @@
+{
+ "paper": {
+  "ref": "DOI:10.1177/02683555261499777",
+  "title": "Venous reflux and CEAP clinical class in patients with lipedema: Prevalence, duplex ultrasonographic patterns, and clinical associations",
+  "authors": "Gümrük Aslan S, Akın Yavuzel A, Gündoğdu O",
+  "year": 2026,
+  "journal": "Phlebology",
+  "study_design": "cross_sectional",
+  "n": 70,
+  "risk_of_bias": "high",
+  "grade": "very_low"
+ },
+ "new_propositions": [
+  {
+   "key": "NEW1",
+   "qid": "SQ-LIP-000018",
+   "role": "refines",
+   "statement": "More advanced lipedema stage may be weakly associated with a higher clinical class of coexisting chronic venous disease.",
+   "statement_pt": "Estágios mais avançados de lipedema podem se associar fracamente a uma classe clínica mais alta da doença venosa crônica coexistente.",
+   "claim_type": "clinical_association"
+  }
+ ],
+ "rows": [
+  {
+   "target": "SCR-LIP-000679",
+   "qid": "SQ-LIP-000018",
+   "stance": "supporting",
+   "quote": "CVI was identified in 38 of 70 patients (54.3%; 95% confidence interval, 41.9%-66.3%). Venous reflux predominantly involved the superficial system, with GSV reflux as the most frequent segment-specific finding, whereas deep venous reflux was uncommon.",
+   "quote_location": "Abstract, Results",
+   "finding": "In a retrospective single-centre cohort of 70 adults with lipedema with venous duplex reports (of 120 screened), pathological reflux (labelled CVI) was found in 38 (54.3%; 95% CI 41.9%-66.3%), mainly superficial (40.0%; great saphenous vein 38.6%) with deep reflux in 2.9%; CEAP classes were C0 40.0%, C1 32.9%, C2 21.4%, C3 5.7% and no C4-C6.",
+   "note": "No control group; 50 of 120 excluded, mostly for missing duplex (selection toward suspected venous disease); 'CVI' here means duplex reflux, not CEAP C3-C6.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in source; numbers, group and stance checked against source and proposition wording."
+   }
+  },
+  {
+   "target": "NEW1",
+   "qid": "SQ-LIP-000018",
+   "stance": "supporting",
+   "quote": "increasing lipedema stage showed a weak positive association with higher CEAP clinical class.",
+   "quote_location": "Abstract, Results; Results, Table 3",
+   "finding": "In 70 patients with lipedema, lipedema stage correlated weakly with CEAP clinical class (Spearman ρ = 0.256, p = 0.032; exact linear trend p = 0.028), while stage was not associated with presence of reflux (p = 0.434) or individual reflux patterns.",
+   "note": "Exploratory, unadjusted for multiple comparisons; authors call it hypothesis-generating; few advanced stages (stage 4 n=1); edema overlap between lipedema and C3 may inflate the association.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in source; numbers, group and stance checked against source and proposition wording."
+   }
+  },
+  {
+   "target": "SCR-LIP-000681",
+   "qid": "SQ-LIP-000018",
+   "stance": "context",
+   "quote": "the present cross-sectional data therefore support coexistence rather than causality.",
+   "quote_location": "Discussion",
+   "finding": "Retrospective cohort of 70 patients without a matched control group; age, BMI and lipedema stage were not independently associated with reflux in multivariable analysis (adjusted OR per stage 1.598, 95% CI 0.710-3.597; model p = 0.382), and the authors state the study cannot establish whether reflux is more frequent in lipedema than in the general population.",
+   "note": "Does not test whether venous function is a primary feature of lipedema; uncontrolled.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "context",
+    "verdict": "verified",
+    "reason": "Quote trimmed to the clean verbatim span (original span crossed an OCR artifact 'reflux ux' in the markdown); finding and context stance checked against source."
+   }
+  }
+ ]
+}

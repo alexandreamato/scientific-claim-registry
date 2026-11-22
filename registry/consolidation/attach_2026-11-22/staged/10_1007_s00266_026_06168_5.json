@@ -1,0 +1,99 @@
+{
+  "paper": {
+    "ref": "DOI:10.1007/s00266-026-06168-5",
+    "title": "The Reduction Surgery To Decrease Pain in Lipedema: A Study with Patients From Celip—Specialized Lipedema Center",
+    "authors": "Manfrim HDT, Manfrim CM, Amaro CR, Patrício A, Bertoncelo VL, do Amaral JPZ, Daronch OT",
+    "year": 2026,
+    "journal": "Aesthetic Plastic Surgery",
+    "study_design": "case_series",
+    "n": 26,
+    "risk_of_bias": "high",
+    "grade": "very_low"
+  },
+  "new_propositions": [],
+  "rows": [
+    {
+      "target": "SCR-LIP-000651",
+      "qid": "SQ-LIP-000026",
+      "stance": "supporting",
+      "quote": "The mean QuASiL score was 81.04 ± 5.37 points prior to lipedema reduction surgery, and it dropped to 37.88 ± 3.01 points six months and 35.00 ± 2.95 points twelve months later.",
+      "quote_location": "Results",
+      "finding": "Single-centre prospective uncontrolled before-after series of 26 women with stage 2-3 lipedema undergoing power-assisted liposuction with Renuvion and/or Morpheus: QuASiL fell from 81.04 ± 5.37 to 35.00 ± 2.95 and pain (0-10) from 7.81 ± 0.50 to 2.77 ± 0.36 at 12 months (Friedman p<0.001; values are mean ± SEM). Uncontrolled, small sample, outcomes self-reported and assessed by the operating centre.",
+      "note": "Pain score is an unvalidated 0-10 adaptation of one QuASiL item. Authors' lifestyle-modification conclusion was not tested statistically.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-22",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Quote verbatim in source; numbers and attribution checked; limitation stated."
+      }
+    },
+    {
+      "target": "SCR-LIP-000651",
+      "qid": "SQ-LIP-000013",
+      "stance": "supporting",
+      "quote": "the pain scale score was significantly lower six and twelve months after surgery than it was prior to surgery (Friedman test, p<0.001; Dunn’s post-test, p<0.05)",
+      "quote_location": "Results",
+      "finding": "In 26 women with lipedema followed 12 months after power-assisted liposuction, pain (0-10) dropped from 7.81 ± 0.50 preoperatively to 3.46 ± 0.29 at 6 months and 2.77 ± 0.36 at 12 months (mean ± SEM; Friedman p<0.001). Uncontrolled single-centre case series with no loss to follow-up.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-22",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Quote verbatim in source; numbers and attribution checked; limitation stated."
+      }
+    },
+    {
+      "target": "SCR-LIP-000656",
+      "qid": "SQ-LIP-000013",
+      "stance": "supporting",
+      "quote": "Two patients (7.69%) had partial dehiscence on thigh scar. One of the patients (3.84%) presented with knee irregularities. Two patients (7.69%) developed slight flaccidity, one in the thighs and the other in the knees. One (3.84%) developed a seroma in the calf.",
+      "quote_location": "Results",
+      "finding": "Among 26 women undergoing power-assisted liposuction (aspirate 2.90 to 12.00 L), 6 (23.08%) had minor complications (partial thigh scar dehiscence, knee irregularity, slight flaccidity, one calf seroma); no major complications were reported, and aspirated volume was not associated with complications. Small uncontrolled series.",
+      "note": "Absence of major complications is inferred from the complete list; the paper does not explicitly report a zero rate of major events.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-22",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Quote verbatim in source; numbers and attribution checked; limitation stated."
+      }
+    },
+    {
+      "target": "SCR-LIP-000722",
+      "qid": "SQ-LIP-000027",
+      "stance": "supporting",
+      "quote": "In our study, there was no correlation between the amount of liters aspirated in the areas affected by lipedema and the improvement in symptomatic assessment",
+      "quote_location": "Discussion",
+      "finding": "In 26 women after power-assisted liposuction (mean aspirate 6.59 ± 0.37 L), the volume aspirated did not correlate with improvement in QuASiL symptom scores, although pain and symptoms improved. Uncontrolled series; correlation statistics not reported.",
+      "note": "Aspirated volume is a proxy for adipose volume removed, not a measured change in limb volume.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-22",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Quote verbatim in source; numbers and attribution checked; limitation stated."
+      }
+    }
+  ]
+}

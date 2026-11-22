@@ -1,0 +1,96 @@
+{
+ "paper": {
+  "ref": "DOI:10.1177/02683555261499797",
+  "title": "Clinical and ultrasonographic effects of extracorporeal shock wave therapy in patients with lipedema: A prospective study",
+  "authors": "Özyiğit E, Ün Oğuzhanasıltürk D, Özyiğit Ö, Zure M",
+  "year": 2026,
+  "journal": "Phlebology",
+  "study_design": "case_series",
+  "n": 40,
+  "risk_of_bias": "high",
+  "grade": "very_low"
+ },
+ "new_propositions": [
+  {
+   "key": "NEW1",
+   "qid": "SQ-LIP-000032",
+   "role": "supporting",
+   "statement": "Extracorporeal shock wave therapy may be associated with reduced pain and limb volume or circumference in lipedema.",
+   "statement_pt": "A terapia por ondas de choque extracorpóreas pode estar associada à redução da dor e do volume ou da circunferência dos membros no lipedema.",
+   "claim_type": "therapeutic"
+  },
+  {
+   "key": "NEW2",
+   "qid": "SQ-LIP-000032",
+   "role": "refines",
+   "statement": "Extracorporeal shock wave therapy may reduce subcutaneous fat thickness or regional fat mass in lipedema.",
+   "statement_pt": "A terapia por ondas de choque extracorpóreas pode reduzir a espessura do tecido adiposo subcutâneo ou a massa gorda regional no lipedema.",
+   "claim_type": "therapeutic"
+  }
+ ],
+ "rows": [
+  {
+   "target": "NEW1",
+   "qid": "SQ-LIP-000032",
+   "stance": "supporting",
+   "quote": "Results: VAS scores decreased from 8.45 at T0 to 5.45 at T1 and 4.17 at T2, while PROMIS scores decreased from 25.3 to 16.2 and 14.3, respectively (both p < .001).",
+   "quote_location": "Abstract, Results",
+   "finding": "Prospective single-arm study of 40 women with lipedema given six sessions of radial ESWT to the index limb: VAS pain fell from 8.45 to 4.17 at 4-week follow-up, and calf circumference fell from 41.8 to 40.3 cm and thigh circumference from 55.0 to 54.0 cm (both p < .001).",
+   "note": "Uncontrolled (no untreated or sham group); selection required leg pain (regression to the mean); complete-case analysis (3 of 43 excluded); 4-week follow-up; circumference changes of about one centimetre.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verdict": "verified",
+    "verifier_stance": "supporting",
+    "reason": "Quote found verbatim in source; numbers and attribution match; limitation stated."
+   }
+  },
+  {
+   "target": "NEW2",
+   "qid": "SQ-LIP-000032",
+   "stance": "supporting",
+   "quote": "Medial calf SCFT decreased from 16.5 to 15.2 and 15.1 mm, and medial thigh SCFT from 21.0 to 18.2 and 18.1 mm (both p < .001).",
+   "quote_location": "Abstract, Results",
+   "finding": "In this uncontrolled before-after study (n=40), ultrasound subcutaneous fat thickness decreased at the medial calf (16.5 to 15.1 mm) and medial thigh (21.0 to 18.1 mm) by 4 weeks after radial ESWT.",
+   "note": "No control group; blinding of the sonographer to time point not verifiable; ultrasound does not establish tissue histology.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verdict": "verified",
+    "verifier_stance": "supporting",
+    "reason": "Quote found verbatim in source; numbers and attribution match; limitation stated."
+   }
+  },
+  {
+   "target": "SCR-LIP-000601",
+   "qid": "SQ-LIP-000003",
+   "stance": "context",
+   "quote": "Median tissue echogenicity decreased from 3 at baseline to 2 at both post-treatment assessments (p < .001).",
+   "quote_location": "Abstract, Results",
+   "finding": "Ultrasound subcutaneous fat thickness and a semi-quantitative echogenicity score (0 to 3) were used as treatment-monitoring outcomes in 40 women receiving radial ESWT.",
+   "note": "The echogenicity scale is visual, observer-dependent and not validated; the study does not test diagnostic accuracy.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verdict": "verified",
+    "verifier_stance": "context",
+    "reason": "Quote found verbatim in source; numbers and attribution match; limitation stated."
+   }
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "paper": {
+  "ref": "DOI:10.1055/a-2914-4027",
+  "title": "[Venous disease, lymphedema and lipedema in the context of obesity: an overview of obesity-associated risk and the relevance of medical compression therapy].",
+  "authors": "Sauer K, Zowe J, Rabe E, Riebeling A, Stücker M",
+  "year": 2026,
+  "journal": "Deutsche medizinische Wochenschrift",
+  "study_design": "review",
+  "n": null,
+  "risk_of_bias": "high",
+  "grade": "very_low",
+  "supersedes": "SCR-LIP-000796"
+ },
+ "new_propositions": [],
+ "rows": [
+  {
+   "target": "SCR-LIP-000756",
+   "qid": "SQ-LIP-000033",
+   "stance": "context",
+   "quote": "(a) Obesity increases the risk of venous disease (OR: 10.22 [7.67-13.62]), lymphedema (OR: 6.7 [2.1-23.0]) and symptom worsening in lipedema (BMI, OR: 1.24 [1.19-1.29]).",
+   "quote_location": "Abstract, Results",
+   "finding": "Review with a systematic MEDLINE search for obesity-associated risk reports an OR of 1.24 [1.19-1.29] for symptom worsening in lipedema with BMI (abstract does not state the per-unit scale, source study or adjustment).",
+   "note": "Downgraded from supporting to context by verifier: the abstract reports symptom worsening with higher BMI, not frequency of coexistence or effect on adipose tissue abnormalities, which the proposition states. Abstract only (German article); OR taken from studies found by the search, not new data.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": false,
+    "verifier_stance": "context",
+    "verdict": "verified",
+    "reason": "Quote verbatim from abstract; OR correct; proposition concerns coexistence and adipose abnormalities, paper gives symptom worsening only, so stance supporting -> context."
+   }
+  },
+  {
+   "target": "SCR-LIP-000666",
+   "qid": "SQ-LIP-000015",
+   "stance": "context",
+   "quote": "(b) MCT is central in management of these conditions, especially flat-knit garments and medical adaptive compression systems (MACs).",
+   "quote_location": "Abstract, Results",
+   "finding": "Abstract states that, in venous disease, lymphedema and lipedema in the context of obesity, medical compression therapy (flat-knit garments, medical adaptive compression systems) is central to management and should be integrated into obesity disease-management programmes; this role was derived from current publications and guidelines.",
+   "note": "Downgraded to context by verifier: the paper is a review, not a guideline; its statement covers compression only, not diet, weight control or exercise as first-line care, and 'these conditions' is not lipedema-specific. Abstract only.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": false,
+    "verifier_stance": "context",
+    "verdict": "verified",
+    "reason": "Quote verbatim; proposition is about what guidelines recommend (diet, weight, exercise, compression); review only restates compression position for three conditions, so supporting -> context and finding corrected to say 'these conditions'."
+   }
+  }
+ ]
+}

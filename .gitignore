@@ -73,3 +73,7 @@ registry/consolidation/work/*
 !registry/consolidation/work/twins.json
 !registry/consolidation/work/twins_reasons.md
 registry/consolidation/run_all.log
+
+# attach_findings work inputs: built from the private library records (official abstracts, curator notes, local paths)
+registry/consolidation/attach_*/papers/
+registry/consolidation/attach_*/propositions.md

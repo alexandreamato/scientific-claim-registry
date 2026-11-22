@@ -1,0 +1,78 @@
+{
+  "paper": {
+    "ref": "DOI:10.12659/AJCR.954921",
+    "title": "Sequential Management of Stage 3/Type III Lipedema With a Ketogenic Dietary Phase Followed by Adjunctive Photothermal Biomodulated Autologous Platelet-Rich Plasma: A Descriptive Case Report",
+    "authors": "Bové Farré I, Falcomer M, de Cabo Bové N",
+    "year": 2026,
+    "journal": "American Journal of Case Reports",
+    "study_design": "case_report",
+    "n": 1,
+    "risk_of_bias": "high",
+    "grade": "very_low"
+  },
+  "new_propositions": [],
+  "rows": [
+    {
+      "target": "SCR-LIP-000659",
+      "qid": "SQ-LIP-000014",
+      "stance": "supporting",
+      "quote": "During the dietary phase, body weight decreased from 103.4 to 74.8 kg, BMI from 37.1 to 26.8 kg/m2, fat mass from 47.2 to 25.7 kg, and visceral fat level from 12 to 7 (Figure 3)",
+      "quote_location": "Treatment Outcomes",
+      "finding": "Single retrospective case of a 47-year-old woman with stage 3/type III lipedema and obesity: a 7-month individualised ketogenic, normoprotein diet reduced weight from 103.4 to 74.8 kg (-27.7%) and BIA fat mass from 47.2 to 25.7 kg (-45.6%), with lean mass falling from 56.2 to 49.1 kg. Single uncontrolled case; diet poorly specified.",
+      "note": "Industry-funded APC and medical writing (Meta Cell Technology, maker of the PRP photobiomodulation device used in the second phase).",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-22",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Quote verbatim in source; numbers and attribution checked; limitation stated."
+      }
+    },
+    {
+      "target": "SCR-LIP-000660",
+      "qid": "SQ-LIP-000014",
+      "stance": "context",
+      "quote": "Subcutaneous fat (mm)\n32\n14\n-56.3",
+      "quote_location": "Table 1 (Ultrasonography; baseline, end of dietary phase, percentage change)",
+      "finding": "In the same single case, ultrasound subcutaneous fat thickness at the trochanteric region fell from 32 to 14 mm (-56.3%) during the 7-month ketogenic phase. Single case, no limb volume or circumference measured, ultrasound reproducibility not assessed.",
+      "note": "Authors caution that most measures reflect generalised adiposity rather than lipedema-specific tissue.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-22",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": false,
+        "verifier_stance": "context",
+        "verdict": "verified",
+        "reason": "Quote and numbers verified; stance changed from supporting to context: single trochanteric ultrasound thickness in obesity, no limb fat/volume/circumference measured and authors say it reflects generalised adiposity."
+      }
+    },
+    {
+      "target": "SCR-LIP-000661",
+      "qid": "SQ-LIP-000014",
+      "stance": "context",
+      "quote": "VAS pain decreased from 9/10 at baseline to 5/10 at the final assessment. Because pain was not assessed at the end of the dietary phase, the timing of pain improvement and the contribution of each phase cannot be determined.",
+      "quote_location": "Treatment Outcomes",
+      "finding": "Pain fell from 9/10 to 5/10 over 11 months of ketogenic diet followed by PRP injections plus continued diet, but pain was not measured at the end of the dietary phase, so the change cannot be attributed to the diet. Single uncontrolled case.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-22",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "context",
+        "verdict": "verified",
+        "reason": "Quote verbatim in source; numbers and attribution checked; limitation stated."
+      }
+    }
+  ]
+}

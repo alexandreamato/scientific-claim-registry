@@ -1,0 +1,37 @@
+{
+  "paper": {
+    "ref": "DOI:10.1055/s-0029-1238196",
+    "title": "Vibrationstraining bei Lipödem der Beine",
+    "authors": "Mathiske-Schmidt K, Schwarze D, Jahr S, Taufmann I, Armbrecht G, Reißhauer A",
+    "year": 2009,
+    "journal": "Phys Rehab Kur Med",
+    "study_design": "rct",
+    "n": 44,
+    "risk_of_bias": "high",
+    "grade": "very_low"
+  },
+  "new_propositions": [],
+  "rows": [
+    {
+      "target": "SCR-LIP-000750",
+      "qid": "SQ-LIP-000032",
+      "stance": "supporting",
+      "quote": "Das Vibrationstraining (n=27) und die Venengymnastik (n=17) zeigten bezüglich der Schmerzlinderung signifikante Verbesserungen im Therapieverlauf. Die Druckschmerzschwelle konnte erhöht werden. Die Auswertung der Fragebögen zu Hämatomneigung und Schmerzempfinden ergab in der Interventionsgruppe eine signifikante Beschwerdelinderung im Therapieverlauf.",
+      "quote_location": "Congress abstract, Ergebnisse",
+      "finding": "Prospective randomized trial in women with leg lipedema comparing Galileo vibration-assisted strength training (n=27) with conventional leg-muscle-pump exercise (n=17), 12 sessions each; both arms showed significant within-group pain relief and a higher pressure pain threshold, and the vibration arm showed significant relief on bruising-tendency and pain questionnaires.",
+      "note": "One-page congress abstract: no effect sizes, p values or between-group comparison, no untreated control, randomization and dropouts not described, and the declared volume outcome is not reported.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-22",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Quote verbatim from abstract; n=27+17=44, 12 sessions, caveats (no between-group comparison, volume not reported) correct; supporting fits SCR-LIP-000750 (pain reduction with exercise-type conservative therapy); authors list and grade OK."
+      }
+    }
+  ]
+}

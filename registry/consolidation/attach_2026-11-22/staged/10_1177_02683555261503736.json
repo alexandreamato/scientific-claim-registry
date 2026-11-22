@@ -1,0 +1,67 @@
+{
+ "paper": {
+  "ref": "DOI:10.1177/02683555261503736",
+  "title": "Long-term effects of Dermagold100® therapy in lipedema and lymphedema treatment: A 5-year prospective longitudinal study",
+  "authors": "Rodoplu O",
+  "year": 2026,
+  "journal": "Phlebology",
+  "study_design": "rct",
+  "n": 150,
+  "risk_of_bias": "high",
+  "grade": "very_low"
+ },
+ "new_propositions": [
+  {
+   "key": "NEW3",
+   "qid": "SQ-LIP-000032",
+   "role": "refines",
+   "statement": "Adding extracorporeal shock wave therapy to conservative decongestive treatment may further reduce limb volume and pain in lipedema.",
+   "statement_pt": "A adição de terapia por ondas de choque extracorpóreas ao tratamento descongestivo conservador pode reduzir ainda mais o volume dos membros e a dor no lipedema.",
+   "claim_type": "therapeutic"
+  }
+ ],
+ "rows": [
+  {
+   "target": "NEW3",
+   "qid": "SQ-LIP-000032",
+   "stance": "supporting",
+   "quote": "Among participants with lipedema, limb volume reduction at 60 months was 33.2% with Dermagold100® + CDT compared with 15.8% with CDT alone, while among those with lymphedema, the corresponding reductions were 31.8% and 16.6%, respectively.",
+   "quote_location": "Discussion; Table 6",
+   "finding": "Single-centre open-label trial described as block-randomised 2:1 (150 patients, 94 with stage II-III lipedema; 100 focused ESWT plus CDT vs 50 CDT alone): in the lipedema subgroup, limb volume reduction at 60 months was 33.2 ± 8.1% vs 15.8 ± 6.5% (p<0.001). Unblinded assessors, no trial registration, lipedema and lymphedema pooled in the primary analysis.",
+   "note": "Serious integrity concerns: recruitment until December 2021 with study end in November 2025 is incompatible with 60-month follow-up for 93% of participants; many references unrelated to the claims they support. Inclusion required inter-limb volume difference, atypical for symmetric lipedema.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verdict": "verified",
+    "verifier_stance": "supporting",
+    "reason": "Retargeted from the single-agent NEW1 to the add-on proposition NEW3 (ESWT plus CDT vs CDT), which is what the trial compared. Quote verbatim; unregistered, unblinded, with integrity concern on 60-month chronology (grade very_low)."
+   }
+  },
+  {
+   "target": "NEW3",
+   "qid": "SQ-LIP-000032",
+   "stance": "supporting",
+   "quote": "VAS pain score\n2.5 ± 1.1\n4.8 ± 1.5\n<0.001",
+   "quote_location": "Table 6 (lipedema columns: treatment, control, p-value)",
+   "finding": "In the lipedema subgroup (n = 94) at 60 months, VAS pain was 2.5 ± 1.1 with ESWT plus CDT vs 4.8 ± 1.5 with CDT alone (p<0.001); baseline VAS in the whole sample was 6.8 vs 6.7. Open-label, unblinded pain assessment, single centre, unregistered.",
+   "note": "Same integrity concerns as the volume row (implausible follow-up chronology).",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-22",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verdict": "verified",
+    "verifier_stance": "supporting",
+    "reason": "Retargeted from the single-agent NEW1 to the add-on proposition NEW3 (ESWT plus CDT vs CDT), which is what the trial compared. Quote verbatim; unregistered, unblinded, with integrity concern on 60-month chronology (grade very_low)."
+   }
+  }
+ ]
+}
