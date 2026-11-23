@@ -110,6 +110,14 @@
   de domínio + phrasing canônico equivalente** (estende o juiz R-Q-5 de *intra* para *inter*-host) são ligadas
   `sameAs` e resolvíveis juntas. Federação **não fragmenta** a tese; o tecido global emerge da resolução (como
   web/Wikidata sameAs, DOI, nanopub/Trusty — R-MR-2 "construir sobre"). **Pré-requisito da Fase 4.**
+- **R-ID-12 [Proposed]** **O código de claim identifica a PROPOSIÇÃO (o sentido), fixada por um núcleo de
+  identidade: população, intervenção/exposição, desfecho e relação.** Redação, evidência, grau e estado mudam em
+  versões (R-ID-7) sob o mesmo código. Mudança de núcleo exige código novo, e o antigo recebe `superseded_by`.
+  Mistura de duas proposições gera split em dois códigos; duplicata gera merge com alias. Teste: "uma citação
+  antiga deste código ainda aponta para a mesma afirmação?" Ver `identidade-e-contribuicao.md` §1.
+- **R-ID-13 [Proposed]** **Cada versão de claim tem uma impressão digital de conteúdo** (hash da forma canônica,
+  no estilo nanopub/Trusty URI). A citação completa é `SCR-LIP-000730 v3 · sha256:…`: o nome dá estabilidade e o
+  hash dá prova verificável sem confiar no servidor.
 
 ## 3. Ciclo de vida do código (alocação)
 
@@ -123,6 +131,15 @@
   (+ sign-off humano opcional, Layer 2). O número final **não** depende de comitê.
 - **R-ALLOC-5 [Adopted]** Contadores canônicos são **monotônicos** por escopo `(prefixo,domínio)`,
   semeados do maior SEQ existente; drafts têm contador próprio e são descartáveis.
+- **R-ALLOC-6 [Proposed]** **Uma única função de emissão, usada por toda ferramenta.** Nenhuma ferramenta cria
+  número por "maior SEQ + 1". Toda criação passa por rascunho → validação (bem-formado + deduplicação pelo núcleo
+  R-ID-12) → promote/merge/reject, com trava sobre o contador. Enquanto houver um único operador, a autoridade de
+  emissão é o repositório (criar número = commit no `main`). Um serviço online de emissão só é necessário quando
+  houver criação externa (R-CONTRIB-1).
+  > **Nota de honestidade (2026-11-23):** R-ALLOC-1 e R-ALLOC-2 estão `[Adopted]` e implementadas em `db.py`,
+  > mas o pipeline nunca as usou: `id_requests` tem zero linhas, e `loop.py`, `attach_findings.py` e
+  > `apply_consolidation.py` criam número por "max + 1". Até a R-ALLOC-6 ser executada, o status real delas é
+  > "implementado, não em uso".
 
 ## 4. Claims (unidade de evidência)
 
@@ -667,6 +684,17 @@
   sociedade médica) que financia e cura (L2) seu domínio, enquanto o host mantém os trilhos e a neutralidade (L1
   segue *registra-não-arbitra*). Generaliza o founder-steward (R-GOV-3) para **multi-steward**. Prova de tese =
   **um domínio não-Amato** stewarded por terceiro (ex.: `SQ-CAR-…`) — vale mais que mais perguntas de lipedema.
+- **R-CONTRIB-7 [Proposed]** **Contribuição externa é TIPADA, não comentário livre, e ninguém edita direto.**
+  - Tipos: falta um artigo, achado errado, trecho errado, proposição mal formulada, grau errado,
+    retratação/errata/conflito de interesse, e concordo/discordo/ressalvo.
+  - Cada contribuição vira tarefa para o pipeline neutro. O que se confere no texto do artigo é aplicado com
+    crédito (ORCID) no histórico.
+  - Opinião vai para a Layer 2, exibida à parte, e nunca muda o estado do conhecimento.
+  - Vale a verificabilidade, não o voto.
+  - Entrada inicial sem app: Issues do GitHub com um modelo por tipo, lidas pelo `submit.py process`.
+- **R-CONTRIB-8 [Proposed]** **Direito de resposta do autor do estudo.** O autor de um artigo citado pode
+  contestar como o estudo foi representado. A contestação é verificada contra o artigo como qualquer outra e
+  fica visível ao lado do achado.
 - **R-CONTRIB-6 [Proposed]** **Padrão aberto + serviços em volta — NÃO fechar o protocolo.** Sustentabilidade vem
   de serviços **ao redor** de um padrão aberto, não de ser dono dele (HTTP/git/DOI/ORCID venceram abertos).
   Fechar o protocolo **mata a neutralidade que é o moat**. O protocolo e o **read público ficam abertos para
@@ -677,6 +705,17 @@
 
 ## Changelog
 
+- **2026-11-23** — **Identidade do claim e contribuição externa (ideia, sem app).** O autor perguntou como um
+  claim ganha código fixo, se isso deveria ser automático ou online, e se comentários de fora ajudariam.
+  - **Diagnóstico:** a alocação temporário → final (R-ALLOC-1/2) existe em `db.py`, mas nunca foi usada. Três
+    ferramentas criam número por "max + 1", e nunca se definiu o que o código identifica.
+  - **Propostas:**
+    - R-ID-12: o código identifica a proposição, fixada por um núcleo de identidade;
+    - R-ID-13: impressão digital de conteúdo por versão;
+    - R-ALLOC-6: uma função de emissão; o repositório é a autoridade enquanto houver um operador;
+    - R-CONTRIB-7: contribuição tipada e verificável, entrando por Issues do GitHub;
+    - R-CONTRIB-8: direito de resposta do autor do estudo.
+  - Desenho e decisões em aberto em `docs/spec/identidade-e-contribuicao.md`.
 - **2026-11-22 (noite)** — **R-CLM-20 e R-CLM-21: recalibração do GRADE pelo desenho do estudo.** O autor
   perguntou como um artigo de Bruno & D'Antimi tinha feito o SCR-LIP-000730 `probable`. Dois defeitos: o estado foi
   herdado de um claim de eficácia com 8 artigos (agora R-CLM-21), e o grau `moderate` vinha do teto N3 lido como

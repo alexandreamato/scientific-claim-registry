@@ -173,6 +173,8 @@ Ciclo automático: **retrieval → classify → promove/corrobora → recompila 
 - `spec/methodology.md` — **fluxogramas Mermaid** (modelo de objeto/camadas · loop de vigilância · criação de perguntas · higiene contínua)
 - `spec/consensus-ingestion.md` — **padrão R-AI-10**: ingestão de reading lists do Consensus via subagentes (fan-out) + `resolve_dois.py`
 - `spec/decentralization.md` — **mapa para tirar o sistema da dependência do autor/laptop**: fases laptop→portável→server→federável, com custos/obstáculos (Fase 1 = portabilidade/bus-factor, recomendada primeiro)
+- `spec/identidade-e-contribuicao.md` — **o que o código de claim identifica** (núcleo de identidade, R-ID-12), impressão
+  digital por versão (R-ID-13), emissão única (R-ALLOC-6) e contribuição externa tipada (R-CONTRIB-7/8); ideia em desenvolvimento
 - `spec/id-allocation.md` (formato infinito + ciclo temp→validado→final) · `spec/claim-schema.md`
   (modelo de dados da claim) · `spec/governance-model.md` (= Layer 2 opcional)
 - `glossary.md` · `roadmap.md` · `one-pager.md`
