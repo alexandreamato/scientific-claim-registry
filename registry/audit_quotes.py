@@ -21,8 +21,9 @@ def n(s):  # same normalisation as the staging checkers (check_staged.py, fix_qu
     s = re.sub(r"\[\[?([^\]]*)\]?\]\([^)]*\)", r"[\1]", s)
     s = re.sub(r"\u00ad\s*", "", s); s = re.sub(r"--\s*page\s*\d+\s*--", " ", s, flags=re.I)
     s = re.sub(r"[‐‑‒–—]", "-", s); s = re.sub(r"[“”]", '"', s); s = re.sub(r"[‘’]", "'", s)
+    s = re.sub(r"\s+", " ", s)  # collapse first: a hyphen before a NEWLINE ("dis-\nease") must join too
     s = re.sub(r"(\w)- (\w)", r"\1\2", s)  # line-break hyphenation ("dis- tress")
-    return re.sub(r"\s+", " ", s).strip().lower()
+    return s.strip().lower()
 
 
 def flat(x):

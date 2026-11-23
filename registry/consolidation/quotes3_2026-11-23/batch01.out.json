@@ -1,0 +1,172 @@
+[
+ {
+  "ref": "DOI:10.1055/a-2530-5875",
+  "claim": "SCR-LIP-000578",
+  "i": 3,
+  "quote": "The current research indicates that lipedema appears to be a clinical entity related to genetic factors and fat distribution, although distinct from lymphedema and obesity.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "Only the Europe PMC abstract is available; the finding matches it."
+ },
+ {
+  "ref": "DOI:10.1055/a-2530-5875",
+  "claim": "SCR-LIP-000602",
+  "i": 4,
+  "quote": "Lipedema is an adipose tissue disorder that principally affects women and is frequently misidentified as obesity or lymphedema.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "Abstract only; 'likely underdiagnosed' is also in the abstract's closing sentence."
+ },
+ {
+  "ref": "DOI:10.1055/a-2530-5875",
+  "claim": "SCR-LIP-000710",
+  "i": 2,
+  "quote": "Lipedema is an adipose tissue disorder that principally affects women and is frequently misidentified as obesity or lymphedema.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "finding": "Narrative review: lipedema is frequently misidentified as obesity or lymphedema and is a poorly characterized, likely underdiagnosed disorder; recognizing it as a distinct condition is important for management.",
+  "reason": "Old quote (review aim) did not ground the finding; the abstract does not state that lipedema is 'diagnosed clinically', so the finding was reworded to the abstract."
+ },
+ {
+  "ref": "DOI:10.1002/oby.24281",
+  "claim": "SCR-LIP-000581",
+  "i": 3,
+  "quote": "this study illustrates how vascular pathology potentially impacts lipedema adipose tissue independent of the presence of obesity (Figure 1).",
+  "quote_location": "Commentary, main text",
+  "finding_ok": true,
+  "reason": "Old quote spanned PDF hyphenation breaks; replaced with an unbroken span of the same passage."
+ },
+ {
+  "ref": "DOI:10.1002/oby.24281",
+  "claim": "SCR-LIP-000640",
+  "i": 1,
+  "quote": "this group also discovered severe structural dysfunction described by degeneration of the endothelial cell barrier and adipocyte protrusions into the capillary lumen only in lipedema-affected adipose tissue.",
+  "quote_location": "Commentary, main text",
+  "finding_ok": true,
+  "reason": "Old quote broke on the hyphenated 'trans-mission'; same sentence quoted from after the break."
+ },
+ {
+  "ref": "PMID:42249859",
+  "claim": "SCR-LIP-000586",
+  "i": 0,
+  "quote": "No statistically significant between group differences were observed in complete blood count parameters after correction for multiple comparisons, although PDW and MPV were numerically higher in the lipedema group.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "Abstract only (Europe PMC); quote is verbatim there."
+ },
+ {
+  "ref": "DOI:10.1111/dth.14534",
+  "claim": "SCR-LIP-000592",
+  "i": 1,
+  "quote": "The majority of affected lipedema patients reported a disease onset during puberty (n=62; 59%) or pregnancy (n=22; 21%).",
+  "quote_location": "Results, Onset, development and morphology",
+  "finding_ok": false,
+  "finding": "Retrospective questionnaire study of 106 women after liposuction: onset at puberty in 59% (n=62) and pregnancy in 21% (n=22); positive family history 73%, upper-extremity involvement 61%; obesity, hypothyroidism, migraine and depression more prevalent than in non-lipedema populations. No matched control group.",
+  "reason": "Article reports 59%, 21%, 73%, 61% (58.5/20.8/72.6 are recomputed fractions not stated in the text)."
+ },
+ {
+  "ref": "DOI:10.1111/dth.14534",
+  "claim": "SCR-LIP-000620",
+  "i": 3,
+  "quote": "A diagnosed migraine was reported in 23% of the examined patients (n=24). The number of migraine attacks per month could be significantly reduced by surgical treatment (Fig.5, p=0.0002).",
+  "quote_location": "Results, Lipedema and migraine",
+  "finding_ok": false,
+  "finding": "In 106 women undergoing liposuction for lipedema, 23% (n=24; 22.6% in the Discussion) had a diagnosed migraine, higher than in the German female population (15.6%); after surgery 67% (n=16) reported improved intensity or frequency and monthly attacks fell (p=0.0002). Retrospective, self-reported, no matched controls.",
+  "reason": "The article gives 67% and p=0.0002 for migraine, not 66.7% and p<0.0001."
+ },
+ {
+  "ref": "DOI:10.1111/dth.14534",
+  "claim": "SCR-LIP-000722",
+  "i": 2,
+  "quote": "It is currently difficult to estimate to what extent the symptom improvement can be reduced to a simple reduction in BMI46 or whether other regulatory mechanisms are more important.",
+  "quote_location": "Discussion",
+  "finding_ok": false,
+  "finding": "Retrospective questionnaire study of 106 women after multistage liposuction: median BMI fell by 2.7 kg/m2 (p<0.0001) and pain decreased significantly (p<0.0001); the authors state it is unclear to what extent symptom improvement reflects BMI reduction rather than other mechanisms. No matched control group.",
+  "reason": "The recorded finding (no correlation between liposuction volume and symptom reduction; 51.6% vs 25.3% by BMI 35) is not in this article and likely belongs to another study; finding rewritten to what this article reports. Reviewer may consider whether the row still fits the proposition. | verifier fix: Numbers correct, but the study does not test dissociation of pain from BMI; authors only say it is unclear how much improvement is due to BMI reduction. Background, not a test.",
+  "stance": "context",
+  "stance_reason": "Numbers correct, but the study does not test dissociation of pain from BMI; authors only say it is unclear how much improvement is due to BMI reduction. Background, not a test."
+ },
+ {
+  "ref": "DOI:10.2458/lymph.4838",
+  "claim": "SCR-LIP-000594",
+  "i": 1,
+  "quote": "In our sample, diagnosis of lipedema was performed very late after the onset of the symptoms (approximately 25.5 years) due to unawareness and lack of knowledge among professionals.",
+  "quote_location": "Discussion",
+  "finding_ok": false,
+  "finding": "Prospective cohort of 138 consecutive women with lipedema: time from reported symptom onset to diagnosis was more than 25 years (approximately 25.5 years); family history in 85% and puberty-related onset in 57% (median age at onset 14.8 years). Single specialist unit.",
+  "reason": "The article does not call the delay a median; it says 'more than 25 years' / 'approximately 25.5 years'."
+ },
+ {
+  "ref": "DOI:10.1007/s00266-026-05988-9",
+  "claim": "SCR-LIP-000596",
+  "i": 9,
+  "quote": "Furthermore, a 2021 study proposed specific dermal thickness cutoff values for diagnosing lipedema using ultrasound: • 8.4 mm in the lateral leg region • 11.7 mm in the pretibial region • 17.9 mm in the thigh region",
+  "quote_location": "Diagnosis section (bulleted list)",
+  "finding_ok": true,
+  "reason": "Old quote was the Portuguese ficha; the review's own wording of the cited cutoffs is quoted."
+ },
+ {
+  "ref": "DOI:10.1007/s00266-025-05192-1",
+  "claim": "SCR-LIP-000596",
+  "i": 10,
+  "quote": "Figure A shows the ultrasound characteristics of subcutaneous tissue in a patient with lipedema: it is characterized by increased echogenicity of the fat located below Scarpa's fascia and by the presence of fibrous septa, which appear thickened and irregular.",
+  "quote_location": "Figure 4 legend",
+  "finding_ok": false,
+  "finding": "Retrospective series of 327 women treated for lipedema: in abdominal lipedema, ultrasound showed increased echogenicity of fat below Scarpa's fascia with thickened, irregular fibrous septa and reduced compressibility, used as a major criterion in a proposed diagnostic algorithm; subcutaneous thickness was not measured.",
+  "reason": "NOT RELEVANT: the article reports echogenicity and septal changes, not hyperechoic nodules or increased subcutaneous thickness, and gives no thickness measurement or cutoff, so it does not bear on a thickness-based proposition."
+ },
+ {
+  "ref": "DOI:10.1016/j.remn.2018.06.008",
+  "claim": "SCR-LIP-000603",
+  "i": 0,
+  "quote": "Los síntomas de lipedema comenzaron a la edad media de 20,4 años (DE: 12,65), aunque el diagnóstico clínico se realizó a la edad media de 46,5 años (DE: 15,30), con un retraso de 26,1 años desde el inicio de la clínica.",
+  "quote_location": "Resultados, Características de la población a estudio",
+  "finding_ok": true,
+  "reason": "Old quote had broken tilde glyphs from the markdown; quoted from the clean PDF text."
+ },
+ {
+  "ref": "DOI:10.1016/j.remn.2018.06.008",
+  "claim": "SCR-LIP-000762",
+  "i": 1,
+  "quote": "Los síntomas de lipedema comenzaron a la edad media de 20,4 años (DE: 12,65), aunque el diagnóstico clínico se realizó a la edad media de 46,5 años (DE: 15,30), con un retraso de 26,1 años desde el inicio de la clínica.",
+  "quote_location": "Resultados, Características de la población a estudio",
+  "finding_ok": true,
+  "reason": "Same as above, from the clean PDF text."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2022.0010",
+  "claim": "SCR-LIP-000607",
+  "i": 3,
+  "quote": "Our studies have shown the differences in superficial lymph flow and water concentration between lipedema and normal limbs. Data proove the usefulness of ICG lymphography, skin water concentration and skin and subcutaneous tissue elasticity measurements in diagnosing lipedema.",
+  "quote_location": "Abstract, Conclusion",
+  "finding_ok": true,
+  "reason": "Old quote was half-translated into Portuguese."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2022.0010",
+  "claim": "SCR-LIP-000715",
+  "i": 0,
+  "quote": "There were 16 (47%) dilated and 9 (26%) tortuous LV images in the lipedema group compared with 1 (4.3%) ( p = 0.0005), and none ( p = 0.0078) in the control group, respectively.",
+  "quote_location": "Results, Lymphoscintigraphy",
+  "finding_ok": true,
+  "reason": "Old quote was half-translated; dilated/tortuous vessels quoted from Results."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2022.0010",
+  "claim": "SCR-LIP-000737",
+  "i": 3,
+  "quote": "(3) The higher number of abnormal LV images at all limb levels and during each observation stage with a statistically significant number of foggy and dilated. (4) Statistically significant higher fluorescent intensity in all limb levels. Skin water concentration was higher in the feet in lipedema",
+  "quote_location": "Abstract, Methods and Results",
+  "finding_ok": true,
+  "reason": "Old quote was half-translated."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2022.0010",
+  "claim": "SCR-LIP-000742",
+  "i": 2,
+  "quote": "ICG lymphography revealed: (1) Slower lymph flow in lipedema patients; after 3 minutes of feet movement in a horizontal position, the ICG-dyed lymph reached the upper calf level in 8% of lipedema patients compared with 56% in the control group",
+  "quote_location": "Abstract, Methods and Results",
+  "finding_ok": true,
+  "reason": "Old quote was half-translated."
+ }
+]

@@ -137,7 +137,8 @@ def _chat_json(system, user, model=None):
                                      headers={"Authorization": f"Bearer {_openrouter_key()}",
                                               "Content-Type": "application/json",
                                               "X-Title": "Scientific Claim Registry"})
-        with urllib.request.urlopen(req, timeout=120) as r:
+        # 300 s: the sweep sends a whole article (≈30k tokens) to Opus; 120 s timed out on long papers.
+        with urllib.request.urlopen(req, timeout=300) as r:
             d = json.loads(r.read())
         return _loads_lenient(_extract_json(d["choices"][0]["message"]["content"]))
     if prov == "anthropic":

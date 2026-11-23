@@ -1,0 +1,154 @@
+[
+ {
+  "ref": "DOI:10.1177/02683555261418968",
+  "title": "Lipedema symptoms are not influenced by endothermal ablation in patients with varicose veins",
+  "markdown": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/markdown/Reyes_2026_endothermal_ablation.md",
+  "pdf": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/Reyes_2026_endothermal_ablation.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000686",
+    "i": 0,
+    "statement": "In people with chronic venous insufficiency, concomitant lipedema is associated with smaller quality-of-life gains after endovenous ablation, and lipedema symptoms persist after treatment.",
+    "stance": "supporting",
+    "finding": "Prospective cohort of 48 patients (32 CVI alone, 16 CVI plus lipedema): baseline CIVIQ-20 was worse with lipedema (median 61.0 vs 46.0, p=.001) and improvement 3 months after endothermal ablation was smaller (4.0 vs 13.5 points, p=.012); lipedema status independently predicted worse postoperative CIVIQ-20. Paresthesia was numerically more frequent with lipedema (25.0% vs 18.8% at 1 month; p>.05). Small sample, 3-month follow-up; lipedema-specific symptoms were not measured as a separate outcome.",
+    "old_quote": "However, the magnitude of improvement was greater in CVI alone (median reduction: 13.5 [19.5 to 5.0]) than in CVI plus lipedema (4.0 [7.0 to 1.5]; p = .012)."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2023.0038",
+  "title": "Prevalence of Fibromyalgia Syndrome in Women with Lipedema and Its Effect on Anxiety, Depression, and Quality of Life",
+  "markdown": "/Users/alexandreamato/lipedema/Comorbidades/markdown/Cagliyan_2024_fibromyalgia_syndrome_lipedema.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1089_lrb_2023_0038.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000695",
+    "i": 2,
+    "statement": "Pain and core physical symptoms are associated with poorer mental health and quality of life in lipedema.",
+    "stance": "refines",
+    "finding": "Among 354 women, 35% met fibromyalgia criteria; they had higher anxiety (13.11 vs 9.87) and depression (10.23 vs 8.26) and lower SF-12 physical and mental scores (p<0.001).",
+    "old_quote": "The mean anxiety and depression scores of Group 1 were significantly higher compared with Group 2 (13.11 ± 4.2 vs. 9.87 ± 4.65, 10.23 ± 3.79 vs. 8.26 ± 4.15, respectively, p < 0.001). The mental and physical subgroup scores of SF-12 (35.37 ± 8.59 vs. 42.55 ± 10.15, 35.27 ± 8.49 vs. 40.38 ± 11.36, re"
+   },
+   {
+    "claim": "SCR-LIP-000782",
+    "i": 0,
+    "statement": "Comorbid fibromyalgia may be associated with further reduced quality of life and more anxiety and depression in lipedema.",
+    "stance": "supporting",
+    "finding": "In 354 women, those with fibromyalgia (35%) had higher anxiety (13.11 vs 9.87) and depression (10.23 vs 8.26) and lower SF-12 physical (35.37 vs 42.55) and mental (35.27 vs 40.38) scores (p<0.001).",
+    "old_quote": "The mean anxiety and depression scores of Group 1 were significantly higher compared with Group 2 (13.11 ± 4.2 vs. 9.87 ± 4.65, 10.23 ± 3.79 vs. 8.26 ± 4.15, respectively, p < 0.001). The mental and physical subgroup scores of SF-12 (35.37 ± 8.59 vs. 42.55 ± 10.15, 35.27 ± 8.49 vs. 40.38 ± 11.36, re"
+   },
+   {
+    "claim": "SCR-LIP-000789",
+    "i": 1,
+    "statement": "Greater pain burden in lipedema, including comorbid fibromyalgia, is associated with more depressive and anxiety symptoms.",
+    "stance": "supporting",
+    "finding": "In 354 women with lipedema, 35% met fibromyalgia criteria; those with fibromyalgia had higher anxiety (13.11 vs 9.87) and depression (10.23 vs 8.26) scores and lower SF-12 mental scores (all p<0.001).",
+    "old_quote": "The mean anxiety and depression scores of Group 1 were significantly higher compared with Group 2 (13.11 ± 4.2 vs. 9.87 ± 4.65, 10.23 ± 3.79 vs. 8.26 ± 4.15, respectively, p < 0.001). The mental and physical subgroup scores of SF-12 (35.37 ± 8.59 vs. 42.55 ± 10.15, 35.27 ± 8.49 vs. 40.38 ± 11.36, re"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1007/s12020-026-04723-3",
+  "title": "Dual-Energy X-Ray absorptiometry based differentiation of lipoedema and familial partial lipodystrophy from general obesity in women.",
+  "markdown": null,
+  "pdf": null,
+  "rows": [
+   {
+    "claim": "SCR-LIP-000711",
+    "i": 3,
+    "statement": "DXA regional fat indices, such as leg fat relative to total fat or a low trunk-to-leg fat ratio, may help discriminate lipedema from controls.",
+    "stance": "supporting",
+    "finding": "In 72 women, lower trunk fat/leg fat ratio best distinguished lipedema from general obesity (AUC 0.964); total fat >=43.5% separated lipedema from familial partial lipodystrophy (AUC 0.990).",
+    "old_quote": "Lipoedema was best distinguished by a lower trunk fat mass (FM)/leg FM ratio (AUC: 0.964; p < 0.001)."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1111/cob.12588",
+  "title": "Differentiation of lipoedema from bilateral lower limb lymphoedema by imaging assessment of indocyanine green lymphography",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Mackie_2023_Differentiation_lipoedema_bilateral_lymphoedema.md",
+  "pdf": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/Mackie_2023_Differentiation_lipoedema_bilateral_lymphoedema.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000714",
+    "i": 0,
+    "statement": "Dermal backflow is rare or absent in lipedema on lymphatic imaging, which may help distinguish it from lymphedema.",
+    "stance": "supporting",
+    "finding": "In 40 women, ICG lymphography classified 85% as normal lymphatics with linear vessels and no dermal backflow, distinguishable from the extensive backflow of bilateral lymphedema.",
+    "old_quote": "ICG lymphography demonstrou capacidade de diferenciar visualmente o padrão de lipedema (vasos lineares, sem backflow ou backflow mínimo localizado) do linfedema bilateral (backflow dérmico extenso cobrindo praticamente toda a perna)"
+   },
+   {
+    "claim": "SCR-LIP-000742",
+    "i": 0,
+    "statement": "Indocyanine green or near-infrared lymphography can distinguish lipedema, showing linear vessels without dermal backflow, from lymphedema with extensive dermal backflow.",
+    "stance": "supporting",
+    "finding": "In 40 women with clinical lipedema, ICG lymphography classified 85% as MDACC stage 0 with linear vessels without backflow, distinguishable from extensive dermal backflow of bilateral lymphedema; only 5% had lymphedema.",
+    "old_quote": "ICG lymphography demonstrou capacidade de diferenciar visualmente o padrão de lipedema (vasos lineares, sem backflow ou backflow mínimo localizado) do linfedema bilateral (backflow dérmico extenso cobrindo praticamente toda a perna)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1159/000511044",
+  "title": "Leg Volume in Patients with Lipoedema following Bariatric Surgery",
+  "markdown": "/Users/alexandreamato/lipedema/Dieta e Nutrição/markdown/Jodok_2020_Leg Volume in Patients with Lipoedema following Bariatric Surgery.md",
+  "pdf": "/Users/alexandreamato/lipedema/Dieta e Nutrição/Jodok_2020_Leg Volume in Patients with Lipoedema following Bariatric Surgery.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000719",
+    "i": 8,
+    "statement": "Lipedema limb fat and disproportion are often reported to persist after bariatric surgery despite substantial overall weight loss.",
+    "stance": "contradicting",
+    "finding": "Cohort (mean BMI 48.5): bariatric surgery reduced adjusted thigh volume by 33.4% at first follow-up, comparable to 37.0% in controls (p>0.999); greater reduction with BMI >=50 and correlated with excess BMI loss.",
+    "old_quote": "O volume da coxa diminuiu significativamente em ambos os grupos após a cirurgia bariátrica. Redução ajustada do volume da coxa: 33,4% no lipedema vs 37,0% nos controles no 1º seguimento"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.2337/db24-0890",
+  "title": "Adipose Tissue Biology and Effect of Weight Loss in Women With Lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Vincenza_2025_Adipose Tissue Biology and Effect of Weight Loss in Women With Lipedema.md",
+  "pdf": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/Vincenza_2025_Adipose Tissue Biology and Effect of Weight Loss in Women With Lipedema.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000721",
+    "i": 0,
+    "statement": "Diet-induced weight loss may reduce leg adipose tissue in lipedema roughly in proportion to fat loss elsewhere in the body.",
+    "stance": "supporting",
+    "finding": "Women with obesity and lipedema: ~9% diet-induced weight loss reduced leg and abdominal fat mass by similar relative amounts and improved insulin sensitivity; inflammation and fibrosis markers did not change.",
+    "old_quote": "Reduções relativas similares de massa de gordura abdominal e de pernas após perda de peso — TSAT NÃO foi resistente à perda de peso"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1002/osp4.580",
+  "title": "Effect of a ketogenic diet on pain and quality of life in patients with lipedema: The LIPODIET pilot study",
+  "markdown": "/Users/alexandreamato/lipedema/Literatura Complementar/markdown/Sorlie_2021_Ketogenic.md",
+  "pdf": "/Users/alexandreamato/lipedema/Acervo Geral/Sorlie_2021_Ketogenic.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000722",
+    "i": 0,
+    "statement": "Changes in lipedema pain may be dissociated from changes in body weight or adipose volume.",
+    "stance": "supporting",
+    "finding": "7-week ketogenic diet pilot: weight loss -4.6 kg with reduced waist (-4.3 cm) and hip (-2.2 cm) but no significant thigh reduction (p=0.20); pain reduction did not correlate with weight loss (r=0.283, p=0.46).",
+    "old_quote": "INDEPENDÊNCIA peso-dor: SEM correlação entre perda de peso e redução de dor na semana 7 (r=0,283, p=0,46) — efeito da cetose dissociado do emagrecimento"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.3390/ijms23126621",
+  "title": "Current Mechanistic Understandings of Lymphedema and Lipedema: Tales of Fluid, Fat, and Fibrosis",
+  "markdown": "/Users/alexandreamato/lipedema/Comorbidades/markdown/Bailey_2022_Current Mechanistic Understandings of Lymphedema and Lipedema Tales of.md",
+  "pdf": "/Users/alexandreamato/lipedema/Comorbidades/Bailey_2022_Current Mechanistic Understandings of Lymphedema and Lipedema Tales of.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000725",
+    "i": 3,
+    "statement": "Pedigree data in lipedema are most consistent with autosomal dominant inheritance with sex limitation and reduced penetrance in males.",
+    "stance": "supporting",
+    "finding": "Narrative review describes a hereditary component with autosomal dominant familial inheritance and shared and distinct genetic markers with lymphedema.",
+    "old_quote": "GENÉTICA DO LIPEDEMA: her"
+   }
+  ]
+ }
+]

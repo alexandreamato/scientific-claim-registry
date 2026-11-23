@@ -1,0 +1,178 @@
+[
+ {
+  "ref": "DOI:10.1177/02683555211015887",
+  "title": "Standard of care for lipedema in the United States",
+  "markdown": "/Users/alexandreamato/lipedema/Revisões e Guidelines/markdown/Karen_2021_Standard of care for lipedema in the United States.md",
+  "pdf": "/Users/alexandreamato/lipedema/Revisões e Guidelines/Karen_2021_Standard of care for lipedema in the United States.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000609",
+    "i": 2,
+    "statement": "Joint hypermobility is frequently reported among women with lipedema.",
+    "stance": "supporting",
+    "finding": "US standard-of-care consensus guideline lists joint hypermobility in about 50% of women with lipedema as a comorbidity, consistent with hypermobile Ehlers-Danlos syndrome.",
+    "old_quote": "Hypermobile joints were present in 50% of women with lipedema consistent with a connective tissue disease, such as hypermobile Ehlers Danlos Syndrome."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1007/s13555-018-0241-6",
+  "title": "Exploration of Patient Characteristics and Quality of Life in Patients with Lipoedema Using a Survey",
+  "markdown": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/markdown/Jeroen_2018_Exploration of Patient Characteristics and Quality of Life in Patients with Lipo.md",
+  "pdf": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/Jeroen_2018_Exploration of Patient Characteristics and Quality of Life in Patients with Lipo.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000616",
+    "i": 5,
+    "statement": "Fibromyalgia is frequently reported to co-occur with lipedema in cross-sectional studies, although reported frequencies vary widely between samples.",
+    "stance": "supporting",
+    "finding": "In a survey of lipedema patients, fibromyalgia was among the most frequently reported comorbidities (n=14); comorbidities were associated with reduced quality of life.",
+    "old_quote": "Comorbidades relatadas em 92 casos (56,4–57,1%); mais frequentes: doença cardíaca (n=35), doença da tireoide (n=19), fibromialgia (n=14), diabetes mellitus (n=9), doença intestinal (n=8), asma (n=8), linfedema (n=5)"
+   },
+   {
+    "claim": "SCR-LIP-000691",
+    "i": 1,
+    "statement": "Health-related quality of life in lipedema is reduced across physical, psychological and social domains compared with population norms or healthy controls.",
+    "stance": "supporting",
+    "finding": "RAND-36 total 59.3 vs 74.9 in the Dutch female population (p<0.001) and EQ-5D-3L 66.1 vs 85; 42.0% reported anxiety/depression and 74.1% pain/discomfort.",
+    "old_quote": "RAND-36 total 59,3 vs 74,9 na média feminina holandesa (p < 0,001); todas as 9 dimensões significativamente reduzidas exceto 'health change'"
+   },
+   {
+    "claim": "SCR-LIP-000785",
+    "i": 5,
+    "statement": "Depressive symptoms are frequently reported in women with lipedema, often reaching moderate or greater severity on screening instruments.",
+    "stance": "supporting",
+    "finding": "In a Dutch survey, 42.0% of lipedema patients reported anxiety/depression on EQ-5D-3L and RAND-36 total was 59.3 vs 74.9 in the general female population (p<0.001).",
+    "old_quote": "RAND-36 total 59,3 vs 74,9 na média feminina holandesa (p < 0,001); todas as 9 dimensões significativamente reduzidas exceto 'health change'"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1177/15578585261508256",
+  "title": "Multidimensional Assessment of Pain and Related Factors In Lipedema: A Controlled Clinical Study.",
+  "markdown": null,
+  "pdf": null,
+  "rows": [
+   {
+    "claim": "SCR-LIP-000619",
+    "i": 1,
+    "statement": "Neuropathic pain features are frequently reported in lipedema and may be more common in advanced stages.",
+    "stance": "supporting",
+    "finding": "In 20 women with lipedema vs 20 healthy controls, lipedema patients showed clinically relevant pain and neuropathic pain features (VAS, LANSS, DN4); LANSS correlated with VAS (rho=0.529).",
+    "old_quote": "Patients with lipedema demonstrated clinically relevant pain and neuropathic pain features."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.7759/cureus.93788",
+  "title": "The IgG Paradox in Lipedema: More Food Sensitivities, Less Antibody Production",
+  "markdown": "/Users/alexandreamato/lipedema/Pessoal/markdown/amato_2025_igg-paradox.md",
+  "pdf": "/Users/alexandreamato/lipedema/Dieta e Nutrição/Alexandre_2025_The IgG Paradox in Lipedema More Food Sensitivities, Less Antibody Production.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000625",
+    "i": 0,
+    "statement": "Food-specific IgG reactivity to gluten-containing cereals appears similar in women with lipedema and in comparison women.",
+    "stance": "supporting",
+    "finding": "In 234 women, barley IgG positivity was 93.8% in lipedema vs 93.2% in comparators; positive food reactions were slightly but not significantly more numerous (p=0.186) while total IgG was markedly lower (1747 vs 2975 AU; p<0.001).",
+    "old_quote": "cevada/barley 93,8% vs 93,2%"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.7759/cureus.104222",
+  "title": "Exploring the Immunological Shield Hypothesis: A Population-Based Exploration of Phenotypic Divergence Between Lipedema and Celiac Disease Autoimmunity",
+  "markdown": "/Users/alexandreamato/lipedema/Pessoal/markdown/Amato_2026_Exploring the Immunological Shield Hypothesis.md",
+  "pdf": "/Users/alexandreamato/lipedema/Fisiopatologia/Alexandre_2026_Exploring the Immunological Shield Hypothesis A Population-Based Exploration of .pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000628",
+    "i": 0,
+    "statement": "Diabetes is reported less frequently in lipedema and lipedema-like peripheral fat distribution than in comparison groups, although adiposity matching is limited.",
+    "stance": "supporting",
+    "finding": "In a population-based NHANES analysis, the DXA-defined lipedema phenotype was associated with lower diabetes prevalence (1.8% vs 8.1%; OR 0.21; 95%CI 0.08-0.51; p<0.001).",
+    "old_quote": "fenótipo lipedema fortemente protetor contra diabetes (prevalência 1,8% vs 8,1%; OR 0,21; IC95% 0,08-0,51; p<0,001)"
+   },
+   {
+    "claim": "SCR-LIP-000747",
+    "i": 3,
+    "statement": "DXA regional fat measures are used in lipedema studies as descriptive variables or as proxy definitions of a lipedema-like phenotype.",
+    "stance": "supporting",
+    "finding": "The same DXA-defined lipedema-like phenotype was associated with lower diabetes prevalence (1.8% vs 8.1%; OR 0.21) in an exploratory population analysis.",
+    "old_quote": "fenótipo lipedema fortemente protetor contra diabetes (prevalência 1,8% vs 8,1%; OR 0,21; IC95% 0,08-0,51; p<0,001)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1016/j.jss.2020.03.055",
+  "title": "Adipose Tissue Hypertrophy, An Aberrant Biochemical Profile and Distinct Gene Expression in Lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/Gunther_2020_Adipose Tissue Hypertrophy, An Aberrant Biochemical Profile and Distin.md",
+  "pdf": "/Users/alexandreamato/lipedema/Fisiopatologia/Gunther_2020_Adipose Tissue Hypertrophy, An Aberrant Biochemical Profile and Distin.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000636",
+    "i": 3,
+    "statement": "Systemic inflammatory markers are inconsistently elevated in lipedema.",
+    "stance": "contradicting",
+    "finding": "Systemic IL-6, IL-18, lipocalin-2 and leptin did not differ from controls, despite increased tissue CD45+ (45.7 vs 28) and CD68+ (19.5 vs 12.3) cells without CD3+ increase.",
+    "old_quote": "Infiltrado imune aumentado no lipedema: CD45+ total C 28±7,8 vs L 45,7±7,2 células/campo (P<0,001; 1,62×); CD68+ macrófagos C 12,3±3,7 vs L 19,5±6,8 células/campo (P=0,01; 1,58×); CD3+ células T SEM diferença"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.53347/rid-217362",
+  "title": "Lower limb lipoedema - male patient",
+  "markdown": null,
+  "pdf": null,
+  "rows": [
+   {
+    "claim": "SCR-LIP-000643",
+    "i": 1,
+    "statement": "Altered estrogen signalling in affected adipose tissue, including an imbalanced estrogen receptor pattern and local aromatase activity, is proposed as a lipedema mechanism.",
+    "stance": "context",
+    "finding": "Encyclopaedic entry reproducing the same systematic review conclusion: lipedema appears multifactorial, driven primarily by hormonal dysregulation, especially estrogen.",
+    "old_quote": "O lipedema aparece como condição multifatorial primariamente impulsionada por desregulação hormonal — especialmente envolvendo estrogênio — junto a componentes metabólicos e possivelmente genéticos."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1097/prs.0000000000010392",
+  "title": "Lipedema: The Use of Cultured Adipocytes for Identification of Diagnostic Markers",
+  "markdown": "/Users/alexandreamato/lipedema/Literatura Complementar/markdown/Ernst_2023_Use.md",
+  "pdf": null,
+  "rows": [
+   {
+    "claim": "SCR-LIP-000649",
+    "i": 0,
+    "statement": "Adipose-derived cells from lipedema may show upregulated adipogenic gene expression compared with controls of similar weight.",
+    "stance": "supporting",
+    "finding": "Cultured adipocytes from nonobese lipedema donors showed upregulated adipogenic gene expression versus nonobese controls; BMI also affected expression; other genes did not differ.",
+    "old_quote": "in vitro differentiated adipocytes from nonobese lipedema donors showed significant upregulation of adipogenic gene expression compared with nonobese controls. All other genes tested were expressed equally in lipedema and nonlipedema adipocytes."
+   },
+   {
+    "claim": "SCR-LIP-000756",
+    "i": 1,
+    "statement": "Obesity frequently coexists with lipedema and may aggravate its adipose tissue abnormalities.",
+    "stance": "supporting",
+    "finding": "In cultured adipose stromal cells, adiponectin/leptin ratio was reduced and myofibroblast-like cells increased in obese vs nonobese lipedema donors; adipogenic gene expression affected by BMI.",
+    "old_quote": "The adiponectin/leptin ratio was significantly reduced in adipocytes from obese lipedema donors compared with their nonobese lipedema counterparts."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1111/j.1365-2133.2011.10566.x",
+  "title": "Tumescent liposuction in lipoedema yields good long-term results",
+  "markdown": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/markdown/Schmeller_2012_Tumescent_liposuction_in_lipoedema_yields.md",
+  "pdf": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/Schmeller_2012_Tumescent_liposuction_in_lipoedema_yields.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000654",
+    "i": 3,
+    "statement": "Improvements after liposuction for lipedema are reported to persist for years without clinically relevant deterioration.",
+    "stance": "supporting",
+    "finding": "In 112 patients, tumescent liposuction yielded sustained reductions in pain, edema and need for conservative therapy at long-term follow-up.",
+    "old_quote": "surgical therapy with tumescent liposuction has only been used for about 10years and long-term results are unknown"
+   }
+  ]
+ }
+]

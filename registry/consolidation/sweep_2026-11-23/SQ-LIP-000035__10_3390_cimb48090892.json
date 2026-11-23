@@ -1,0 +1,80 @@
+{
+ "paper": {
+  "ref": "DOI:10.3390/cimb48090892",
+  "title": "Molecular Distinctions, Diagnosis, and Mechanism-Based Therapies in Lipedema and Obesity.",
+  "authors": "Güney YE, Demiralay SÇ, Keser İ.",
+  "year": 2026,
+  "journal": "Current Issues in Molecular Biology",
+  "study_design": "narrative_review",
+  "n": null,
+  "risk_of_bias": "high",
+  "grade": "very_low"
+ },
+ "new_propositions": [],
+ "rows": [
+  {
+   "target": "SCR-LIP-000592",
+   "qid": "SQ-LIP-000035",
+   "stance": "supporting",
+   "quote": "These processes help explain why lipedema symptoms often become more\nsevere during periods of hormonal change such as puberty, pregnancy and menopause.",
+   "quote_location": "Section 3 (Clinical Overview and Epidemiology)",
+   "finding": "Narrative review proposing a mechanistic framework in which shifts in ERα/ERβ balance and estrogen–NF-κB interaction explain why lipedema symptoms worsen at puberty, pregnancy and menopause. Position restated by authors, not original data; high risk of bias.",
+   "note": "Narrative review; mechanisms described as hypothesis-generating by the authors.",
+   "verification": {
+    "method": "two-model (API)",
+    "primary_model": "Claude Opus 4.8",
+    "verifier_model": "Claude Sonnet 4.6",
+    "date": "2026-11-23",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote is verbatim (page 4). The sentence is the review's own explanatory conclusion ('These processes help explain why…'), not a restatement of a single cited study. Fits SCR-LIP-000592 (hormonal transitions worsening lipedema). Grade very_low appropriate for narrative review."
+   }
+  },
+  {
+   "target": "SCR-LIP-000643",
+   "qid": "SQ-LIP-000035",
+   "stance": "supporting",
+   "quote": "In individuals with lipedema, fat\ntissue shows higher aromatase activity, which increases the conversion of androgens into\nestrogen and results in elevated estrogen levels in the affected areas [48]. This elevation\nenhances Estrogen Receptor Alpha (ERα) signaling in adipocytes, promoting adipogenesis\nand the expression of lipogenic genes (e.g., lipoprotein lipase [LPL], Peroxisome proliferator-\nactivated receptor gamma [PPARγ]).",
+   "quote_location": "Section 3 (Clinical Overview and Epidemiology)",
+   "finding": "Narrative review proposing that lipedema-affected adipose tissue shows increased local aromatase activity, elevated local estrogen and enhanced ERα signalling driving adipogenesis, with shifts in ERα/ERβ balance. Synthesis of prior literature, not original measurement; high risk of bias.",
+   "note": "Authors explicitly label such mechanisms as requiring human validation.",
+   "verification": {
+    "method": "two-model (API)",
+    "primary_model": "Claude Opus 4.8",
+    "verifier_model": "Claude Sonnet 4.6",
+    "date": "2026-11-23",
+    "quote_grounded": false,
+    "faithful": false,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "rejected",
+    "reason": "EXTRACT rule 7: the first sentence of the quote ends with citation marker [48] (Katzer et al. 2021), meaning the aromatase/ERα claim is attributed to another study, not the review's own position. No verbatim trimming can rescue the core claim, which originates from ref [48]. | code check: review quote cites another study (EXTRACT rule 7)"
+   }
+  },
+  {
+   "target": "SCR-LIP-000760",
+   "qid": "SQ-LIP-000035",
+   "stance": "supporting",
+   "quote": "Transcriptomic and proteomic data show enrichment in gene sets as-\nsociated with estrogen signaling, inflammation and extracellular matrix (ECM) remodeling.",
+   "quote_location": "Section 3 (Clinical Overview and Epidemiology)",
+   "finding": "Narrative review reporting that transcriptomic/proteomic data in lipedema show enrichment of gene sets associated with estrogen signalling, supporting involvement of hormone-related pathways. Secondary synthesis of other studies; high risk of bias.",
+   "note": "Review-level synthesis, not primary genetic data from this paper.",
+   "verification": {
+    "method": "two-model (API)",
+    "primary_model": "Claude Opus 4.8",
+    "verifier_model": "Claude Sonnet 4.6",
+    "date": "2026-11-23",
+    "quote_grounded": true,
+    "faithful": false,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "rejected",
+    "reason": "EXTRACT rule 7: the quote reports what 'transcriptomic and proteomic data show' — i.e., results from other studies (refs [46,47] = Ishaq et al. 2022 and Streubel et al. 2024). The review is summarising those studies' findings, not stating its own position or framework."
+   }
+  }
+ ],
+ "source_kind": "fulltext"
+}

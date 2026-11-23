@@ -1,0 +1,170 @@
+[
+ {
+  "ref": "DOI:10.1007/s00266-025-05456-w",
+  "claim": "SCR-LIP-000656",
+  "i": 4,
+  "quote": "Twelve-month hypoesthesia was seen in 3.3% (Control), 5% (Stage I), 15% (Stage II), and 25% (Stage III).",
+  "quote_location": "Abstract, Discussion",
+  "finding_ok": true,
+  "reason": "Old quote had a typo (Stage II for Stage I); replaced with the abstract sentence."
+ },
+ {
+  "ref": "DOI:10.1007/s00266-025-05456-w",
+  "claim": "SCR-LIP-000730",
+  "i": 0,
+  "quote": "Lower-leg liposuction in lipedema provides significant symptomatic and functional relief, with consistently high satisfaction despite persistent sensory changes in Stage II-III disease.",
+  "quote_location": "Abstract, Conclusion",
+  "finding_ok": true,
+  "reason": "Abstract conclusion, verbatim."
+ },
+ {
+  "ref": "DOI:10.3389/fnut.2024.1484612",
+  "claim": "SCR-LIP-000660",
+  "i": 0,
+  "quote": "A significant reduction in calf SAT area, calf circumference, and pain was observed in the LCD group only.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "Old quote is in the Europe PMC abstract (no full text in library); kept."
+ },
+ {
+  "ref": "DOI:10.1111/ddg.15513",
+  "claim": "SCR-LIP-000665",
+  "i": 2,
+  "quote": "Several professional groups are involved in the treatment of patients with lipedema. All of these need to comprehend the complexity of the disease manifestation and must include psychosocial distress in patient management.",
+  "quote_location": "Introduction",
+  "finding_ok": true,
+  "reason": "Old quote was the Portuguese ficha."
+ },
+ {
+  "ref": "DOI:10.1111/ddg.15513",
+  "claim": "SCR-LIP-000666",
+  "i": 7,
+  "quote": "The basis for weight reduction in coincident obesity shall always be a combination of nutrition, exercise and, if necessary, behavioral therapeutic measures and include both the phase of weight reduction and the long-term stabilization.",
+  "quote_location": "Recommendations 10.1-10.5 (Nutrition and weight management)",
+  "finding_ok": true,
+  "reason": "Old quote was the Portuguese ficha."
+ },
+ {
+  "ref": "DOI:10.1111/ddg.15513",
+  "claim": "SCR-LIP-000748",
+  "i": 4,
+  "quote": "The following aspects for indication of surgical therapy by liposuction in lipedema on legs and/or arms shall be considered: ∙ documented refractory pain – no improvement despite conservative therapy",
+  "quote_location": "Recommendations on liposuction (indication)",
+  "finding_ok": true,
+  "reason": "Old quote was the Portuguese ficha."
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000005952",
+  "claim": "SCR-LIP-000667",
+  "i": 0,
+  "quote": "These results suggest that liposuction can be a viable treatment alternative to compression therapy for lipedema in patients whose compression therapy has not been helpful.",
+  "quote_location": "Abstract, Conclusions",
+  "finding_ok": false,
+  "reason": "Old finding (stepwise algorithm, tumescent/water/power-assisted recommendation) is not in the article.",
+  "finding": "Scoping review of 13 studies (1,204 patients, none randomized) found reduced compression use, self-reported improvements in pain, mobility, bruising and quality of life, and low rates of serious adverse events after liposuction; it concludes liposuction can be a viable alternative when compression therapy has not helped, with insufficient evidence for patients first presenting with lipedema."
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000005952",
+  "claim": "SCR-LIP-000700",
+  "i": 1,
+  "quote": "Although CDT can potentially enhance volume reduction and improve pain and mobility in lipedema, its practicality is hindered by its time-consuming nature, high cost, and the necessity for ongoing provider involvement to sustain results.",
+  "quote_location": "Introduction",
+  "finding_ok": false,
+  "reason": "Old finding (exercise and pneumatic compression reduce pain and edema) is not in the article; the support is a background statement only. | verifier fix: CDT statement is background in a liposuction review (hedged 'can potentially'); it does not test pain reduction, so stance should be context.",
+  "finding": "Scoping review on liposuction whose background describes complete decongestive therapy (manual lymphatic drainage and compression) as the current gold standard, able to potentially reduce volume and improve pain and mobility, but time-consuming and costly; exercise and pneumatic compression are not assessed.",
+  "stance": "context",
+  "stance_reason": "CDT statement is background in a liposuction review (hedged 'can potentially'); it does not test pain reduction, so stance should be context."
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000005952",
+  "claim": "SCR-LIP-000748",
+  "i": 3,
+  "quote": "Liposuction shows promise as a lipedema treatment, especially for those unresponsive to CDT.",
+  "quote_location": "Discussion",
+  "finding_ok": false,
+  "reason": "Old finding (stepwise algorithm, pneumatic compression/exercise) is not in the article.",
+  "finding": "Scoping review of 13 studies (none randomized) describes complete decongestive therapy as the current standard treatment and concludes liposuction is a viable alternative for patients whose compression therapy has not helped; evidence is insufficient for patients first presenting with lipedema."
+ },
+ {
+  "ref": "DOI:10.51731/cjht.2022.413",
+  "claim": "SCR-LIP-000667",
+  "i": 5,
+  "quote": "A 2022 UK guideline recommends that the liposuction procedure for treatment of lipedema should only be used in the context of research because of inadequate efficacy and safety data.",
+  "quote_location": "Key Messages",
+  "finding_ok": true,
+  "reason": "Old quote was the Portuguese ficha."
+ },
+ {
+  "ref": "DOI:10.51731/cjht.2022.413",
+  "claim": "SCR-LIP-000750",
+  "i": 3,
+  "quote": "Although conservative treatment can alleviate the symptoms, it does not achieve long-lasting benefits and cannot prevent progression of the disease.",
+  "quote_location": "Context and Policy Issues",
+  "finding_ok": false,
+  "reason": "Old finding listed MLD, which the article does not name (it says manual therapy); components corrected.",
+  "finding": "Health technology review (2 guidelines, no comparative studies): standard conservative therapy (lifestyle counselling, nutritional guidance, manual therapy, compression garments, pneumatic compression, home exercise) can alleviate symptoms but does not achieve long-lasting benefits or prevent progression; the UK guideline restricts liposuction to research, while the US guideline sees it as the only technique removing abnormal tissue."
+ },
+ {
+  "ref": "DOI:10.7759/cureus.97213",
+  "claim": "SCR-LIP-000670",
+  "i": 0,
+  "quote": "After applying inclusion/exclusion criteria, no studies - randomized, observational, or otherwise - were identified that evaluated the use of gestrinone for lipedema.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "Old quote was the Portuguese ficha."
+ },
+ {
+  "ref": "DOI:10.1002/oby.23458",
+  "claim": "SCR-LIP-000676",
+  "i": 1,
+  "quote": "This research suggests that lymphatic failure is not involved in the etiology of early-stage lipedema, although it likely plays a role in lipolymphedema.",
+  "quote_location": "Study Importance",
+  "finding_ok": true,
+  "reason": "Old quote was a paraphrase of this sentence."
+ },
+ {
+  "ref": "DOI:10.1002/oby.23458",
+  "claim": "SCR-LIP-000770",
+  "i": 1,
+  "quote": "This research suggests that lymphatic failure is not involved in the etiology of early-stage lipedema, although it likely plays a role in lipolymphedema.",
+  "quote_location": "Study Importance",
+  "finding_ok": true,
+  "reason": "Old quote was a paraphrase of this sentence."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2021.0039",
+  "claim": "SCR-LIP-000677",
+  "i": 4,
+  "quote": "Participants with Stage 1-2 lipedema and early Stage 0-1 lymphedema (n = 5, age = 38.4 ± 13.4 years, body mass index = 27.2 ± 4.3 kg/m2) underwent nine visits of physical therapy in 6 weeks for management of symptoms impacting functional mobility and QoL.",
+  "quote_location": "Abstract, Methods and Results",
+  "finding_ok": true,
+  "reason": "Old quote is verbatim in the abstract (italic n tag); kept."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2021.0039",
+  "claim": "SCR-LIP-000770",
+  "i": 9,
+  "quote": "Participants with Stage 1-2 lipedema and early Stage 0-1 lymphedema (n = 5, age = 38.4 ± 13.4 years, body mass index = 27.2 ± 4.3 kg/m2) underwent nine visits of physical therapy in 6 weeks for management of symptoms impacting functional mobility and QoL.",
+  "quote_location": "Abstract, Methods and Results",
+  "finding_ok": true,
+  "reason": "Old quote is verbatim in the abstract; kept."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2021.0039",
+  "claim": "SCR-LIP-000773",
+  "i": 2,
+  "quote": "Primary symptomatology measures of function using PSFS revealed a clinically significant mean change of 3.8 pre- versus post-treatment",
+  "quote_location": "Results, Function",
+  "finding_ok": true,
+  "reason": "PSFS result sentence; numbers in parentheses omitted because the ± signs are corrupted in both texts."
+ },
+ {
+  "ref": "DOI:10.4103/jpgm.jpgm_273_25",
+  "claim": "SCR-LIP-000679",
+  "i": 4,
+  "quote": "We present two cases: Two middle-aged women reported longstanding bilateral lower limb swelling, pain, and varicose veins, without significant comorbidities.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "Old quote was the Portuguese ficha."
+ }
+]

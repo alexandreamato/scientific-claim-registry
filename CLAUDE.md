@@ -99,7 +99,8 @@ Ciclo automático: **retrieval → classify → promove/corrobora → recompila 
   Europe PMC (`--source europepmc|all`) e **lista de DOIs** (`--doi-file`, p/ reading lists do Consensus).
 - **Busca-por-contradição SEMPRE (R-AI-12):** todo run também roda `gather_contra` (Europe PMC null/negativo +
   semântica contrária) p/ não viesar o corpo de evidência. Classify endurecido (R-AI-11) rotula contradição.
-  Automação: cron varre 2 perguntas/semana caçando contradição.
+  Automação: cron varre 2 perguntas/semana caçando contradição — desde 23/11/2026 pelo **`sweep.py`** (R-AI-15:
+  formato R-CLM-19, Opus prepara + Sonnet verifica, trecho conferido no artigo por código; `SCR_SWEEP=0` pausa).
 - **LLM (R-AI-6):** agnóstico — OpenRouter→**Opus 4.8** (default) > Anthropic > OpenAI. Chave em
   `~/.config/scr_openrouter_token` (única chave ativa; OpenAI/Cloudflare removidas).
 - **Comandos:** `loop.py <SQ-id> [--source library|europepmc|all] [--doi-file f] [--accept N]

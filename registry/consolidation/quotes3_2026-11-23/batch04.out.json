@@ -1,0 +1,108 @@
+[
+ {
+  "ref": "DOI:10.1177/02683555261418968",
+  "claim": "SCR-LIP-000686",
+  "i": 0,
+  "quote": "However, the magnitude of improvement was greater in CVI alone (median reduction: −13.5 [−19.5 to −5.0]) than in CVI plus lipedema (−4.0 [−7.0 to −1.5]; p = .012).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "old quote lost the minus signs; same sentence restored verbatim; finding numbers match abstract, Table 3 (paresthesia p=0.711) and regression"
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2023.0038",
+  "claim": "SCR-LIP-000695",
+  "i": 2,
+  "quote": "The presence of FMS with lipedema was found to be associated with more anxiety and depression in this patient group, and it was also found to negatively affect QoL.",
+  "quote_location": "Discussion",
+  "finding_ok": false,
+  "finding": "Cross-sectional online survey of 354 women with lipedema: 124 (35%) met ACR 2016 fibromyalgia criteria; they had higher HADS depression (13.11 vs 9.87) and anxiety (10.23 vs 8.26) scores and lower SF-12 physical (35.37 vs 42.55) and mental (35.27 vs 40.38) scores (p<0.001). Survey of members of the Turkish Society of Lymphedema with physician-diagnosed lipedema; fibromyalgia by self-administered ACR 2016 worksheet; no causal inference.",
+  "reason": "recorded finding swapped anxiety and depression values; Results text and Table 3 give depression 13.11 vs 9.87 and anxiety 10.23 vs 8.26 | verifier fix: Numbers right; 'self-reported diagnosis' is wrong: article excludes self-diagnosed, requires physician diagnosis."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2023.0038",
+  "claim": "SCR-LIP-000782",
+  "i": 0,
+  "quote": "Considering the QoL, we found a lower QoL in the FMS group both physically and mentally. The mean SF-12 physical score was 35.37 – 8.59 in Group 1 and 42.55 – 10.15 in Group 2 ( p << 0.001).",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "finding": "Cross-sectional online survey of 354 women with lipedema: 124 (35%) met ACR 2016 fibromyalgia criteria; they had higher HADS depression (13.11 vs 9.87) and anxiety (10.23 vs 8.26) scores and lower SF-12 physical (35.37 vs 42.55) and mental (35.27 vs 40.38) scores (p<0.001). Survey of members of the Turkish Society of Lymphedema with physician-diagnosed lipedema; fibromyalgia by self-administered ACR 2016 worksheet; no causal inference.",
+  "reason": "anxiety/depression values swapped in recorded finding (Table 3: depression 13.11 vs 9.87, anxiety 10.23 vs 8.26) | verifier fix: Numbers right; 'self-reported diagnosis' is wrong: article excludes self-diagnosed, requires physician diagnosis."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2023.0038",
+  "claim": "SCR-LIP-000789",
+  "i": 1,
+  "quote": "The mean score was 13.11 – 4.2 in Group 1 and 9.87 – 4.65 in Group 2 for depression and 10.23 – 3.79 in Group 1 and 8.26 – 4.15 in Group 2 for anxiety ( p < 0.001).",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "finding": "Cross-sectional online survey of 354 women with lipedema: 124 (35%) met ACR 2016 fibromyalgia criteria; they had higher HADS depression (13.11 vs 9.87) and anxiety (10.23 vs 8.26) scores and lower SF-12 mental scores (35.27 vs 40.38) (p<0.001). Survey of members of the Turkish Society of Lymphedema with physician-diagnosed lipedema; fibromyalgia by self-administered ACR 2016 worksheet; no causal inference.",
+  "reason": "anxiety/depression values swapped in recorded finding (Results and Table 3) | verifier fix: Numbers right; 'self-reported diagnosis' is wrong: article excludes self-diagnosed, requires physician diagnosis."
+ },
+ {
+  "ref": "DOI:10.1007/s12020-026-04723-3",
+  "claim": "SCR-LIP-000711",
+  "i": 3,
+  "quote": "Lipoedema was best distinguished by a lower trunk fat mass (FM)/leg FM ratio (AUC: 0.964; p < 0.001).",
+  "quote_location": "Abstract, Results (Europe PMC)",
+  "finding_ok": false,
+  "finding": "Retrospective DXA study of 72 women equally allocated to lipoedema, familial partial lipodystrophy (FPLD), obesity and normal-weight controls: lipoedema was best distinguished by a lower trunk FM/leg FM ratio (AUC 0.964), and total fat >=43.5% discriminated lipoedema from FPLD (AUC 0.990). Authors call the indices exploratory, not diagnostic criteria.",
+  "reason": "abstract does not say the 0.964 AUC is versus general obesity specifically; no full text available, quote from Europe PMC abstract (old quote is verbatim there)"
+ },
+ {
+  "ref": "DOI:10.1111/cob.12588",
+  "claim": "SCR-LIP-000714",
+  "i": 0,
+  "quote": "Thirty-four women (85.0%) were determined by ICG lymphography as MDACC ICG Stage 0 representing normal lymphatics.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "retrospective series of 40 women; comparison with bilateral lymphoedema is from archival images (Figures 4-5)"
+ },
+ {
+  "ref": "DOI:10.1111/cob.12588",
+  "claim": "SCR-LIP-000742",
+  "i": 0,
+  "quote": "For ICG lymphography imaging, linear lymphatic vessels and absence of dermal backflow were identified in 63 legs (87.5%) of 34 women (85%)",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "2/40 (5%) diagnosed with lymphoedema per Discussion"
+ },
+ {
+  "ref": "DOI:10.1159/000511044",
+  "claim": "SCR-LIP-000719",
+  "i": 8,
+  "quote": "Adjusted thigh volume reduction amounted to 33.4 and 37.0% in the lipoedema and control groups at the 1st follow-up, and 30.4 and 34.7% at the 2nd follow-up, respectively (lipoedema vs. control p > 0.999 for both).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "finding": "Retrospective cohort of 31 women with lipoedema (mean BMI 48.5) and 14 controls with distal leg lymphoedema after sleeve gastrectomy or Roux-en-Y bypass: adjusted thigh volume fell 33.4% vs 37.0% at first follow-up (p>0.999), correlated with excess BMI loss; reduction in BMI >=50 (44.4%) vs 35-50 (33.2%) did not differ significantly (p=0.43). Circumference-based volumetry; symptoms not assessed.",
+  "reason": "recorded finding said reduction was greater with BMI >=50, but the subgroup difference was not significant (p=0.43); added n and comparator"
+ },
+ {
+  "ref": "DOI:10.2337/db24-0890",
+  "claim": "SCR-LIP-000721",
+  "i": 0,
+  "quote": "Weight loss improved insulin sensitivity and decreased total fat mass, with similar relative reductions in abdominal and leg fat masses, but without changes in markers of inflammation and fibrosis.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "n=9 in weight-loss study; no non-lipedema comparator in Study 2"
+ },
+ {
+  "ref": "DOI:10.1002/osp4.580",
+  "claim": "SCR-LIP-000722",
+  "i": 0,
+  "quote": "No correlation was found between WL and changes in pain at week seven (r = 0.283, p = 0.460).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "finding": "Single-arm pilot in 9 women: a 7-week ketogenic (LCHF) diet gave weight loss of -4.6 kg with reduced waist (-4.3 cm) and hip (-2.2 cm) but no significant thigh change (p=0.200); pain fell but did not correlate with weight loss at week 7 (r=0.283, p=0.46), although at week 13 weight loss and pain change were correlated (r=0.695, p=0.04) as pain returned to baseline. Very small, uncontrolled.",
+  "reason": "numbers correct but recorded finding omitted the week-13 positive correlation (r=0.695, p=0.04) reported in the Discussion, which bears on the dissociation proposition"
+ },
+ {
+  "ref": "DOI:10.3390/ijms23126621",
+  "claim": "SCR-LIP-000725",
+  "i": 3,
+  "quote": "It is thought to pass from parent to offspring in either X-linked dominant inheritance or autosomal dominant inheritance with sex limitation, with the latter being more likely",
+  "quote_location": "Section on lipedema genetics",
+  "finding_ok": false,
+  "finding": "Narrative review (no primary data): citing pedigree studies (Child et al. 2010), states lipedema is thought to be inherited as X-linked dominant or autosomal dominant with sex limitation, the latter more likely; also notes AKR1C1 and PIT1 variants in single families. Reduced male penetrance is not discussed.",
+  "reason": "recorded 'shared and distinct genetic markers with lymphedema' is not stated in the review"
+ }
+]

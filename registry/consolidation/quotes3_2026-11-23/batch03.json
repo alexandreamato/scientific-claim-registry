@@ -1,0 +1,218 @@
+[
+ {
+  "ref": "DOI:10.1007/s00266-025-05456-w",
+  "title": "Cutaneous Sensory Alterations After Lower Limb Liposuction for Lipedema: A Comparative Study with Aesthetic Liposuction Patients",
+  "markdown": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/markdown/Bruno_2025_Cutaneous_Sensory_Liposuction_Lipedema.md",
+  "pdf": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/Bruno_2025_Cutaneous_Sensory_Liposuction_Lipedema.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000656",
+    "i": 4,
+    "statement": "Major complications after liposuction for lipedema are uncommon, while minor complications such as seroma and hematoma occur more often.",
+    "stance": "refines",
+    "finding": "Comparative cohort vs aesthetic liposuction: leg liposuction for lipedema gave significant symptomatic and functional relief with high satisfaction, but persistent cutaneous sensory alterations in stages II–III.",
+    "old_quote": "Twelvemonth hypoesthesia was seen in 3.3% (Control), 5% (Stage II), 15% (Stage II), and 25% (Stage III)."
+   },
+   {
+    "claim": "SCR-LIP-000730",
+    "i": 0,
+    "statement": "Persistent cutaneous sensory alterations may follow leg liposuction for lipedema, particularly in more advanced stages.",
+    "stance": "supporting",
+    "finding": "Comparative study (versus aesthetic liposuction) found leg liposuction for lipedema gave significant symptomatic and functional relief with consistently high satisfaction, despite persistent sensory alterations in stages II-III.",
+    "old_quote": "Lower-leg liposuction in lipedema provides significant symptomatic and functional relief, with consistently high satisfaction despite persistent sensory changes in Stage II–III disease. Disease severity and aspirated volume, not technique, are the main determinants of post-operative hypoesthesia."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.3389/fnut.2024.1484612",
+  "title": "The effect of a low-carbohydrate diet on subcutaneous adipose tissue in females with lipedema",
+  "markdown": null,
+  "pdf": null,
+  "rows": [
+   {
+    "claim": "SCR-LIP-000660",
+    "i": 0,
+    "statement": "Ketogenic or low-carbohydrate diets are associated with reductions in lipedema-affected limb fat, leg volume and limb circumferences.",
+    "stance": "supporting",
+    "finding": "In an 8-week RCT of 13 women, a 1,200 kcal low-carbohydrate diet reduced calf subcutaneous adipose tissue area, calf circumference and pain, not seen with an isoenergetic low-fat diet.",
+    "old_quote": "A significant reduction in calf SAT area, calf circumference, and pain was observed in the LCD group only."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1111/ddg.15513",
+  "title": "S2k guideline lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Revisões e Guidelines/markdown/Gabriele_2024_S2k guideline lipedema.md",
+  "pdf": "/Users/alexandreamato/lipedema/Revisões e Guidelines/Gabriele_2024_S2k guideline lipedema.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000665",
+    "i": 2,
+    "statement": "Guidelines and consensus statements recommend multidisciplinary lipedema care that includes psychosocial support or psychological assessment alongside physical treatment.",
+    "stance": "supporting",
+    "finding": "S2k guideline with 60 recommendations advocates multidisciplinary management combining compression, MLD, exercise, diet, weight management, psychosocial support, bariatric surgery when indicated and liposuction, and recommends against diuretics.",
+    "old_quote": "Avaliação abrangente de todas as estratégias diagnósticas e terapêuticas disponíveis, incluindo compressão, drenagem linfática, nutrição, lipoaspiração e cirurgia bariátrica 60 recomendações formais acordadas em diagnóstico, opções terapêuticas conservadoras e cirúrgicas, fatores psicossociais e aut"
+   },
+   {
+    "claim": "SCR-LIP-000666",
+    "i": 7,
+    "statement": "Guidelines and consensus statements recommend conservative management, including diet, weight control, exercise and compression, as first-line care for lipedema.",
+    "stance": "supporting",
+    "finding": "S2k guideline: 60 recommendations for multidisciplinary management combining compression, lymphatic drainage, exercise, Mediterranean hypocaloric or ketogenic diet, weight management and bariatric surgery at high BMI.",
+    "old_quote": "Avaliação abrangente de todas as estratégias diagnósticas e terapêuticas disponíveis, incluindo compressão, drenagem linfática, nutrição, lipoaspiração e cirurgia bariátrica 60 recomendações formais acordadas em diagnóstico, opções terapêuticas conservadoras e cirúrgicas, fatores psicossociais e aut"
+   },
+   {
+    "claim": "SCR-LIP-000748",
+    "i": 4,
+    "statement": "Guidelines and expert consensus recommend conservative therapy as first-line lipedema management, reserving liposuction for symptoms that persist despite it.",
+    "stance": "supporting",
+    "finding": "S2k guideline with 60 recommendations: multidisciplinary care combining compression (flat-knit, intermittent pneumatic compression for pain), lymphatic drainage, exercise, diet and psychosocial support; liposuction surgical method of choice; diuretics advised against.",
+    "old_quote": "Avaliação abrangente de todas as estratégias diagnósticas e terapêuticas disponíveis, incluindo compressão, drenagem linfática, nutrição, lipoaspiração e cirurgia bariátrica 60 recomendações formais acordadas em diagnóstico, opções terapêuticas conservadoras e cirúrgicas, fatores psicossociais e aut"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000005952",
+  "title": "Liposuction as a Treatment for Lipedema: A Scoping Review",
+  "markdown": "/Users/alexandreamato/lipedema/Literatura Complementar/markdown/BejarChapa_2024_Liposuction.md",
+  "pdf": "/Users/alexandreamato/lipedema/Literatura Complementar/BejarChapa_2024_Liposuction.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000667",
+    "i": 0,
+    "statement": "Liposuction is recommended by many guidelines for selected patients with persistent symptoms despite conservative care, although some restrict it to research settings.",
+    "stance": "supporting",
+    "finding": "Scoping review recommends a gradual individualized approach: optimized conservative therapy, then tumescent, water- or power-assisted liposuction when indicated, with acceptable complication rates.",
+    "old_quote": "Abordagem gradual e individualizada é recomendada: conservador otimizado → cirurgia quando indicada"
+   },
+   {
+    "claim": "SCR-LIP-000700",
+    "i": 1,
+    "statement": "Decongestive and compression-based conservative therapy is reported to reduce pain in lipedema, although the supporting evidence is limited and inconsistent.",
+    "stance": "supporting",
+    "finding": "Scoping review describing CDT as the gold-standard conservative treatment and reporting that compression, exercise and pneumatic compression reduce pain and edema and improve patient-reported outcomes.",
+    "old_quote": "Terapia compressiva, exercício e compressão pneumática reduzem dor e edema e melhoram desfechos relatados pelo paciente"
+   },
+   {
+    "claim": "SCR-LIP-000748",
+    "i": 3,
+    "statement": "Guidelines and expert consensus recommend conservative therapy as first-line lipedema management, reserving liposuction for symptoms that persist despite it.",
+    "stance": "supporting",
+    "finding": "Review recommends a stepwise individualised approach: optimised conservative therapy (compression, exercise, pneumatic compression), which reduces pain and edema, then reduction surgery in selected patients.",
+    "old_quote": "Abordagem gradual e individualizada é recomendada: conservador otimizado → cirurgia quando indicada"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.51731/cjht.2022.413",
+  "title": "Liposuction for Lipedema: 2022 Update",
+  "markdown": "/Users/alexandreamato/lipedema/Acervo Geral/markdown/CADTH_2022_Liposuction.md",
+  "pdf": "/Users/alexandreamato/lipedema/Acervo Geral/CADTH_2022_Liposuction.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000667",
+    "i": 5,
+    "statement": "Liposuction is recommended by many guidelines for selected patients with persistent symptoms despite conservative care, although some restrict it to research settings.",
+    "stance": "contradicting",
+    "finding": "Update found no controlled comparative liposuction trials and divergent guidelines: one restricts liposuction to research, another recommends conservative care first and liposuction as the only way to remove abnormal tissue.",
+    "old_quote": "Tratamento conservador (compressão, MLD, exercício, nutrição) alivia sintomas mas NÃO previne progressão; lipoaspiração é único método para remover tecido anormal (consenso US, contestado pelo UK)"
+   },
+   {
+    "claim": "SCR-LIP-000750",
+    "i": 3,
+    "statement": "Conservative therapy, including compression and exercise, is associated with reduced pain and related symptoms in lipedema.",
+    "stance": "refines",
+    "finding": "Health technology update: conservative treatment (compression, MLD, exercise, nutrition) relieves symptoms but does not prevent progression; guidelines diverge on liposuction, which is the only method removing abnormal tissue.",
+    "old_quote": "Tratamento conservador (compressão, MLD, exercício, nutrição) alivia sintomas mas NÃO previne progressão; lipoaspiração é único método para remover tecido anormal (consenso US, contestado pelo UK)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.7759/cureus.97213",
+  "title": "Lack of Scientific Evidence for the Use of Gestrinone in the Treatment of Lipedema: A Systematic Review",
+  "markdown": "/Users/alexandreamato/lipedema/Pessoal/markdown/amato_2025_gestrinone-review.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_7759_cureus_97213.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000670",
+    "i": 0,
+    "statement": "No clinical study has evaluated gestrinone in lipedema, so its use as a lipedema treatment lacks direct clinical evidence.",
+    "stance": "supporting",
+    "finding": "PRISMA systematic review found zero eligible trials, observational studies or case reports of gestrinone (including subcutaneous implants) for lipedema; SBEM and the Brazilian Lipedema Association oppose its use.",
+    "old_quote": "0 estudos elegíveis incluídos"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1002/oby.23458",
+  "title": "Lymphatic function and anatomy in early stages of lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/John_2022_Lymphatic function and anatomy in early stages of lipedema.md",
+  "pdf": "/Users/alexandreamato/lipedema/Fisiopatologia/John_2022_Lymphatic function and anatomy in early stages of lipedema.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000676",
+    "i": 1,
+    "statement": "Lymphatic dysfunction in lipedema may be more pronounced in severe disease or with longer disease duration.",
+    "stance": "supporting",
+    "finding": "In early-stage lipedema, near-infrared fluorescence imaging showed dilated vessels and increased propulsion without dermal backflow; lymphatic failure absent early but likely contributes to lipolymphedema.",
+    "old_quote": "The lymphatic failure is NOT involved in the etiology of early lipedema, although it likely contributes to progression to lipolymphedema."
+   },
+   {
+    "claim": "SCR-LIP-000770",
+    "i": 1,
+    "statement": "Lipo-lymphedema is frequently described as an advanced stage or complication of lipedema attributed to chronic lymphatic overload, though cohort evidence of conversion is lacking.",
+    "stance": "refines",
+    "finding": "NIRF imaging in early-stage lipedema: dilated vessels and increased propulsion without dermal backflow; lymphatic failure absent in early disease but likely contributes to progression to lipolymphedema.",
+    "old_quote": "The lymphatic failure is NOT involved in the etiology of early lipedema, although it likely contributes to progression to lipolymphedema."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2021.0039",
+  "title": "Physical Therapy in Women with Early Stage Lipedema: Potential Impact of Multimodal Manual Therapy, Compression, Exercise, and Education Interventions",
+  "markdown": "/Users/alexandreamato/lipedema/Exercício Físico/markdown/Donahue_2021_Physical_Therapy_in_Women_with.md",
+  "pdf": "/Users/alexandreamato/lipedema/Exercício Físico/Donahue_2021_Physical_Therapy_in_Women_with.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000677",
+    "i": 4,
+    "statement": "Functional impairment in lipedema appears to worsen with advancing stage and lipolymphedema, though quantitative data are limited.",
+    "stance": "context",
+    "finding": "In 5 women with early lipedema and early lymphedema, multimodal physical therapy reduced pain (VAS 4.6 to 0.0) and improved function (PSFS 4.5 to 8.3).",
+    "old_quote": "Participants with Stage 1-2 lipedema and early Stage 0-1 lymphedema (n = 5, age = 38.4 ± 13.4 years, body mass index = 27.2 ± 4.3 kg/m2) underwent nine visits of physical therapy in 6 weeks for management of symptoms impacting functional mobility and QoL."
+   },
+   {
+    "claim": "SCR-LIP-000770",
+    "i": 9,
+    "statement": "Lipo-lymphedema is frequently described as an advanced stage or complication of lipedema attributed to chronic lymphatic overload, though cohort evidence of conversion is lacking.",
+    "stance": "context",
+    "finding": "Five women with early lipedema had concurrent early-stage lymphedema at enrolment in a physical therapy study (pain VAS 4.6 to 0.0 after therapy).",
+    "old_quote": "Participants with Stage 1-2 lipedema and early Stage 0-1 lymphedema (n = 5, age = 38.4 ± 13.4 years, body mass index = 27.2 ± 4.3 kg/m2) underwent nine visits of physical therapy in 6 weeks for management of symptoms impacting functional mobility and QoL."
+   },
+   {
+    "claim": "SCR-LIP-000773",
+    "i": 2,
+    "statement": "Lipedema is associated with reduced lower-limb strength, function and mobility compared with women without lipedema.",
+    "stance": "context",
+    "finding": "Uncontrolled study of 5 women with early lipedema and early lymphedema enrolled for symptoms impacting functional mobility; physical therapy improved PSFS from 4.5 to 8.3.",
+    "old_quote": "Participants with Stage 1-2 lipedema and early Stage 0-1 lymphedema (n = 5, age = 38.4 ± 13.4 years, body mass index = 27.2 ± 4.3 kg/m2) underwent nine visits of physical therapy in 6 weeks for management of symptoms impacting functional mobility and QoL."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.4103/jpgm.jpgm_273_25",
+  "title": "Report of two cases of lipedema: An under-recognized, misdiagnosed, and under-reported disorder in India",
+  "markdown": "/Users/alexandreamato/lipedema/Casos Clínicos/markdown/Kuttiatt_2025_Report.md",
+  "pdf": "/Users/alexandreamato/lipedema/Casos Clínicos/Kuttiatt_2025_Report.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000679",
+    "i": 4,
+    "statement": "Varicose veins, telangiectasias and chronic venous disease are reported in a variable and sometimes large proportion of people with lipedema.",
+    "stance": "supporting",
+    "finding": "Both patients in a two-case report of lipedema had bilateral varicose veins.",
+    "old_quote": "Ambas as pacientes tinham varizes bilaterais associadas, confirmando associação descrita na literatura (Földi 2000; Amato 2022)"
+   }
+  ]
+ }
+]

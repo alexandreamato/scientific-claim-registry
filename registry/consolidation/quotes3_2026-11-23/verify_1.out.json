@@ -1,0 +1,151 @@
+[
+ {
+  "ref": "DOI:10.1055/a-2530-5875",
+  "claim": "SCR-LIP-000710",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "Abstract states frequently misidentified as obesity or lymphedema, likely underdiagnosed."
+ },
+ {
+  "ref": "DOI:10.1111/dth.14534",
+  "claim": "SCR-LIP-000592",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "59%/21%/73%/61% and comorbidities confirmed in article."
+ },
+ {
+  "ref": "DOI:10.1111/dth.14534",
+  "claim": "SCR-LIP-000620",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "23% n=24, 15.6% German women, 67% n=16, p=0.0002 confirmed."
+ },
+ {
+  "ref": "DOI:10.1111/dth.14534",
+  "claim": "SCR-LIP-000722",
+  "i": 2,
+  "verdict": "fix",
+  "reason": "Numbers correct, but the study does not test dissociation of pain from BMI; authors only say it is unclear how much improvement is due to BMI reduction. Background, not a test.",
+  "finding": "Retrospective questionnaire study of 106 women after multistage liposuction: median BMI fell by 2.7 kg/m2 (p<0.0001) and pain decreased significantly (p<0.0001); the authors state it is unclear to what extent symptom improvement reflects BMI reduction rather than other mechanisms. No matched control group.",
+  "stance": "context"
+ },
+ {
+  "ref": "DOI:10.2458/lymph.4838",
+  "claim": "SCR-LIP-000594",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Table 1/text: 25.5 years mean, 85% family history, 57.2% puberty, median onset 14.8 confirmed."
+ },
+ {
+  "ref": "DOI:10.1007/s00266-025-05192-1",
+  "claim": "SCR-LIP-000596",
+  "i": 10,
+  "verdict": "rejected",
+  "reason": "Article reports echogenicity and septal thickening on ultrasound; no subcutaneous thickness measurement or cutoff, so it does not bear on the thickness proposition."
+ },
+ {
+  "ref": "DOI:10.1177/15578585261508256",
+  "claim": "SCR-LIP-000619",
+  "i": 1,
+  "verdict": "fix",
+  "reason": "Finding faithful to abstract, but no stage-related differences in neuropathic measures, so the 'more common in advanced stages' part is not supported; stance should be refines.",
+  "finding": "Cross-sectional controlled study of 20 women with lipedema and 20 age-matched healthy controls; VAS, LANSS and DN4 were assessed only in the lipedema group, which showed clinically relevant pain and neuropathic pain features, with LANSS correlated with VAS (rho=0.529, p=0.017); no stage-related differences in VAS, LANSS or DN4 were observed. Small sample.",
+  "stance": "refines"
+ },
+ {
+  "ref": "DOI:10.7759/cureus.93788",
+  "claim": "SCR-LIP-000625",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "234 participants incl. 80 men; barley 93.8 vs 93.2%, 14.8 vs 12.6 p=0.186, total IgG 1747.1 vs 2974.8 confirmed."
+ },
+ {
+  "ref": "DOI:10.53347/rid-217362",
+  "claim": "SCR-LIP-000643",
+  "i": 1,
+  "verdict": "rejected",
+  "reason": "Radiopaedia case (rID 217362): one 50-year-old male, ultrasound only; nothing on estrogen, receptors or aromatase. Checked the page."
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000005952",
+  "claim": "SCR-LIP-000667",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "13 studies, 1204 patients, none RCT, conclusion on liposuction after failed compression confirmed (review conclusion, not a guideline; acceptable support)."
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000005952",
+  "claim": "SCR-LIP-000700",
+  "i": 1,
+  "verdict": "fix",
+  "reason": "CDT statement is background in a liposuction review (hedged 'can potentially'); it does not test pain reduction, so stance should be context.",
+  "finding": "Scoping review on liposuction whose background describes complete decongestive therapy (manual lymphatic drainage and compression) as the current gold standard, able to potentially reduce volume and improve pain and mobility, but time-consuming and costly; exercise and pneumatic compression are not assessed.",
+  "stance": "context"
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000005952",
+  "claim": "SCR-LIP-000748",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "CDT as standard, liposuction viable if unresponsive, insufficient evidence for first presenting confirmed."
+ },
+ {
+  "ref": "DOI:10.51731/cjht.2022.413",
+  "claim": "SCR-LIP-000750",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "Conservative components, 'alleviate symptoms but not long-lasting', UK vs US guideline positions confirmed."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2023.0038",
+  "claim": "SCR-LIP-000695",
+  "i": 2,
+  "verdict": "fix",
+  "reason": "Numbers right; 'self-reported diagnosis' is wrong: article excludes self-diagnosed, requires physician diagnosis.",
+  "finding": "Cross-sectional online survey of 354 women with lipedema: 124 (35%) met ACR 2016 fibromyalgia criteria; they had higher HADS depression (13.11 vs 9.87) and anxiety (10.23 vs 8.26) scores and lower SF-12 physical (35.37 vs 42.55) and mental (35.27 vs 40.38) scores (p<0.001). Survey of members of the Turkish Society of Lymphedema with physician-diagnosed lipedema; fibromyalgia by self-administered ACR 2016 worksheet; no causal inference."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2023.0038",
+  "claim": "SCR-LIP-000782",
+  "i": 0,
+  "verdict": "fix",
+  "reason": "Numbers right; 'self-reported diagnosis' is wrong: article excludes self-diagnosed, requires physician diagnosis.",
+  "finding": "Cross-sectional online survey of 354 women with lipedema: 124 (35%) met ACR 2016 fibromyalgia criteria; they had higher HADS depression (13.11 vs 9.87) and anxiety (10.23 vs 8.26) scores and lower SF-12 physical (35.37 vs 42.55) and mental (35.27 vs 40.38) scores (p<0.001). Survey of members of the Turkish Society of Lymphedema with physician-diagnosed lipedema; fibromyalgia by self-administered ACR 2016 worksheet; no causal inference."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2023.0038",
+  "claim": "SCR-LIP-000789",
+  "i": 1,
+  "verdict": "fix",
+  "reason": "Numbers right; 'self-reported diagnosis' is wrong: article excludes self-diagnosed, requires physician diagnosis.",
+  "finding": "Cross-sectional online survey of 354 women with lipedema: 124 (35%) met ACR 2016 fibromyalgia criteria; they had higher HADS depression (13.11 vs 9.87) and anxiety (10.23 vs 8.26) scores and lower SF-12 mental scores (35.27 vs 40.38) (p<0.001). Survey of members of the Turkish Society of Lymphedema with physician-diagnosed lipedema; fibromyalgia by self-administered ACR 2016 worksheet; no causal inference."
+ },
+ {
+  "ref": "DOI:10.1007/s12020-026-04723-3",
+  "claim": "SCR-LIP-000711",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "Abstract: 72 women, four groups, trunk FM/leg FM AUC 0.964, total fat >=43.5% AUC 0.990 vs FPLD, exploratory."
+ },
+ {
+  "ref": "DOI:10.1159/000511044",
+  "claim": "SCR-LIP-000719",
+  "i": 8,
+  "verdict": "verified",
+  "reason": "31 lipoedema (20 SG+9 RYGB+2 OAGB) vs 14 controls, 33.4 vs 37.0% p>0.999, BMI subgroups 44.4 vs 33.2 p=0.43 confirmed; contradicting stance reasonable."
+ },
+ {
+  "ref": "DOI:10.1002/osp4.580",
+  "claim": "SCR-LIP-000722",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "n=9, -4.6 kg, r=0.283 p=0.46 week 7, r=0.695 p=0.04 week 13, pain back to baseline confirmed."
+ },
+ {
+  "ref": "DOI:10.3390/ijms23126621",
+  "claim": "SCR-LIP-000725",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "Review cites Child 2010; X-linked dominant or AD with sex limitation (latter more likely); AKR1C1, PIT1 confirmed."
+ }
+]

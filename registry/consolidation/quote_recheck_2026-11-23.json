@@ -1,0 +1,30 @@
+{
+ "stats": {
+  "rows": 862,
+  "md": 714,
+  "pdf": 57,
+  "epmc": 89,
+  "fail": 2,
+  "no_quote": 15
+ },
+ "fails": [
+  {
+   "claim": "SCR-LIP-000586",
+   "i": 0,
+   "ref": "PMID:42249859",
+   "quote": "No statistically significant between group differences were observed in complete blood count parameters after correction for multiple comparisons, although PDW and MPV were numerically higher in the lipedema group.",
+   "in_archived_markdown": [],
+   "markdown": []
+  },
+  {
+   "claim": "SCR-LIP-000609",
+   "i": 2,
+   "ref": "DOI:10.1177/02683555211015887",
+   "quote": "Hypermobile joints were present in ∼50% of women with lipedema consistent with a connective tissue dis- ease, such as hypermobile Ehlers Danlos Syndrome.",
+   "in_archived_markdown": [],
+   "markdown": [
+    "Revisões e Guidelines/markdown/Karen_2021_Standard of care for lipedema in the United States.md"
+   ]
+  }
+ ]
+}

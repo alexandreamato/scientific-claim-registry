@@ -1,0 +1,124 @@
+[
+ {
+  "ref": "DOI:10.1177/02683555211015887",
+  "claim": "SCR-LIP-000609",
+  "i": 2,
+  "quote": "Hypermobile joints were present in ∼50% of women with lipedema consistent with a connective tissue dis- ease, such as hypermobile Ehlers Danlos Syndrome.",
+  "quote_location": "Section 1.9, Comorbidities",
+  "finding_ok": true,
+  "reason": "Consensus statement 1.9 states ~50% hypermobile joints, consistent with hEDS. Quote keeps the PDF's line-break hyphen ('dis- ease'); the markdown copy has a corrupted '~' glyph."
+ },
+ {
+  "ref": "DOI:10.1007/s13555-018-0241-6",
+  "claim": "SCR-LIP-000616",
+  "i": 5,
+  "quote": "Most common were cardiac disease (N = 35), thyroid disease (N = 19), fibromyalgia (N = 14), diabetes mellitus (N = 9), bowel disease (N = 8), asthma (N = 8) and lymphoedema (N = 5). Patients with comorbidities had significantly lower quality of life",
+  "quote_location": "Results, Comorbidities",
+  "finding_ok": true,
+  "reason": "Fibromyalgia n=14 among reported comorbidities; comorbidities associated with lower QoL."
+ },
+ {
+  "ref": "DOI:10.1007/s13555-018-0241-6",
+  "claim": "SCR-LIP-000691",
+  "i": 1,
+  "quote": "The mean EQ-5D-3L score was 66.1 (N = 162; -20.4 to 100) in lipoedema patients, while the general Dutch population reports a mean EQ5D-3L score of 85",
+  "quote_location": "Results, Quality of Life",
+  "finding_ok": true,
+  "reason": "RAND-36 59.3 vs 74.9 (abstract), EQ-5D 66.1 vs 85, 42.0% anxiety/depression and 74.1% pain/discomfort all in Results."
+ },
+ {
+  "ref": "DOI:10.1007/s13555-018-0241-6",
+  "claim": "SCR-LIP-000785",
+  "i": 5,
+  "quote": "Lastly, anxiety or depression was mentioned in 42.0 %, with 1.2 % reporting to be extremely anxious or depressed.",
+  "quote_location": "Results, Quality of Life (EQ-5D-3L dimensions)",
+  "finding_ok": true,
+  "reason": "42.0% anxiety/depression on EQ-5D-3L; RAND-36 59.3 vs 74.9 in abstract."
+ },
+ {
+  "ref": "DOI:10.1177/15578585261508256",
+  "claim": "SCR-LIP-000619",
+  "i": 1,
+  "quote": "Patients with lipedema demonstrated clinically relevant pain and neuropathic pain features.",
+  "quote_location": "Abstract, Conclusion",
+  "finding_ok": false,
+  "finding": "Cross-sectional controlled study of 20 women with lipedema and 20 age-matched healthy controls; VAS, LANSS and DN4 were assessed only in the lipedema group, which showed clinically relevant pain and neuropathic pain features, with LANSS correlated with VAS (rho=0.529, p=0.017); no stage-related differences in VAS, LANSS or DN4 were observed. Small sample.",
+  "reason": "Source is the Europe PMC abstract (no full text). Pain scales were not compared with controls, and the abstract reports no stage-related differences in neuropathic measures (relevant to the 'advanced stages' part of the proposition). | verifier fix: Finding faithful to abstract, but no stage-related differences in neuropathic measures, so the 'more common in advanced stages' part is not supported; stance should be refines.",
+  "stance": "refines",
+  "stance_reason": "Finding faithful to abstract, but no stage-related differences in neuropathic measures, so the 'more common in advanced stages' part is not supported; stance should be refines."
+ },
+ {
+  "ref": "DOI:10.7759/cureus.93788",
+  "claim": "SCR-LIP-000625",
+  "i": 0,
+  "quote": "The most prevalent food reactivities across all groups were barley with 93.8% in lipedema patients, 93.2% in control women, and 98.8% in men",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "finding": "Retrospective cross-sectional study of 234 participants (80 women with lipedema, 74 women without lipedema, 80 men): barley IgG positivity was 93.8% in lipedema vs 93.2% in comparison women; positive food reactions were non-significantly more numerous (14.8 vs 12.6; p=0.186) while total IgG was markedly lower (1747.1 vs 2974.8 AU; p<0.001). Single-center convenience sample.",
+  "reason": "Recorded finding said '234 women'; the 234 participants include 80 men (154 women)."
+ },
+ {
+  "ref": "DOI:10.7759/cureus.104222",
+  "claim": "SCR-LIP-000628",
+  "i": 0,
+  "quote": "| Diabetes (any type)           | 8.10%                  | 1.80%                      | 0.21 (0.08-0.51) | <0.001  |",
+  "quote_location": "Results, Secondary analysis table (Table 7)",
+  "finding_ok": true,
+  "reason": "NHANES 2011-2014, DXA-defined phenotype (n=283) vs non-lipedema (n=2,547)."
+ },
+ {
+  "ref": "DOI:10.7759/cureus.104222",
+  "claim": "SCR-LIP-000747",
+  "i": 3,
+  "quote": "lipedema phenotype was defined as leg-to-trunk fat ratio of >90th percentile via DXA.",
+  "quote_location": "Abstract, Methods",
+  "finding_ok": true,
+  "reason": "DXA leg-to-trunk fat ratio used as proxy phenotype definition; diabetes OR 0.21 in secondary analysis table."
+ },
+ {
+  "ref": "DOI:10.1016/j.jss.2020.03.055",
+  "claim": "SCR-LIP-000636",
+  "i": 3,
+  "quote": "Serum analysis showed an aberrant lipid metabolism without changes in the circulating adipokines.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "Library full text is a Portuguese translation; quote taken from the English Europe PMC abstract. Numbers (IL-6, IL-18, lipocalin-2, leptin n.s.; CD45+ 45.7 vs 28; CD68+ 19.5 vs 12.3; CD3+ unchanged) are in the Results."
+ },
+ {
+  "ref": "DOI:10.53347/rid-217362",
+  "claim": "SCR-LIP-000643",
+  "i": 1,
+  "quote": "",
+  "quote_location": "",
+  "finding_ok": false,
+  "finding": "Radiopaedia case report of a single 50-year-old male with probable lower-limb lipedema describing ultrasound findings (thickened, lobulated hypodermis with disrupted curvilinear septa); it contains no data or discussion on estrogen signalling.",
+  "reason": "NOT RELEVANT: the source is a Radiopaedia ultrasound case of one male patient (checked on radiopaedia.org/cases/217362); it says nothing about estrogen, receptors or aromatase, and is not an encyclopaedic entry reproducing a systematic review. No library text, PDF or Europe PMC abstract exists, so no quote can be verified."
+ },
+ {
+  "ref": "DOI:10.1097/prs.0000000000010392",
+  "claim": "SCR-LIP-000649",
+  "i": 0,
+  "quote": "However, in vitro differentiated adipocytes from nonobese lipedema donors showed significant upregulation of adipogenic gene expression compared with nonobese controls.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "Matches abstract results and conclusion (BMI also affects expression)."
+ },
+ {
+  "ref": "DOI:10.1097/prs.0000000000010392",
+  "claim": "SCR-LIP-000756",
+  "i": 1,
+  "quote": "The significantly reduced adiponectin/leptin ratio and the increased occurrence of myofibroblast-like cells in obese lipedema adipocyte cultures underscores the importance of attention to the co-occurrence of lipedema and obesity.",
+  "quote_location": "Abstract, Conclusions",
+  "finding_ok": true,
+  "reason": "Reduced adiponectin/leptin ratio and more myofibroblast-like cells in obese vs nonobese lipedema donors."
+ },
+ {
+  "ref": "DOI:10.1111/j.1365-2133.2011.10566.x",
+  "claim": "SCR-LIP-000654",
+  "i": 3,
+  "quote": "In conclusion, tumescent liposuction in lipoedema is a highly effective method with long-term benefit concerning body shape, together with a significant improvement of pain, oedema, bruising and restriction of movement.",
+  "quote_location": "Discussion, conclusion",
+  "finding_ok": true,
+  "reason": "112 of 164 patients re-evaluated after mean 3 years 8 months; 22.4% no longer needed conservative therapy. Old quote was the background sentence ('long-term results are unknown'), not the result."
+ }
+]

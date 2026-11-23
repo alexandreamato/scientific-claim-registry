@@ -456,6 +456,25 @@
   (caveat R-SITE-13). Custo baixo (2 loops/semana). **A rotação só avança sobre perguntas cujo loop terminou com
   sucesso (exit 0);** sem chave de LLM a varredura é **pulada com ⚠ no log e o ponteiro não se move** — "varrer"
   sem rodar não conta como varrer.
+- **R-AI-15 [Adopted]** **A varredura semanal é o `sweep.py`, no formato R-CLM-19, com dois modelos e trecho do
+  artigo (desde 2026-11-23; substitui o `loop.py` no cron, pausado em 22/11).** Para cada pergunta da rotação:
+  1. **Busca:** a mesma do loop (biblioteca + Europe PMC + busca de contradição, R-AI-12), seguida da triagem de
+     relevância.
+  2. **Preparação:** o modelo principal (`prompts/sweep_extract.md`) prepara as linhas contra as proposições
+     existentes, lendo o **texto do artigo**: markdown, PDF ou resumo do Europe PMC. Nunca a ficha; o
+     `abstractText` de candidato da biblioteca É a ficha e não entra.
+  3. **Checagem por código:** alvos e vínculos; proposição nova com até 25 palavras e sem dígitos; trecho literal
+     no artigo; em revisão narrativa, trecho com marcador de citação é recusado (regra 7).
+  4. **Verificação:** um **modelo diferente** (`prompts/sweep_verify.md`) confere fidelidade, stance, nível de
+     encaixe e a regra da revisão. A correção que ele fizer passa de novo pela checagem do passo 3.
+  5. **Gravação:** só linhas `verified` que passaram no código vão para o `attach_findings.py`, com o grau sob
+     teto da biblioteca e do desenho (R-CLM-13/20).
+  6. **Recompilação:** `recompile_agent.py api`, com as mesmas checagens do modo subagente (chaves, nenhum
+     travessão, nenhuma confiança acima do melhor grau das proposições).
+
+  Todo arquivo preparado fica em `consolidation/sweep_<data>/`. Para pausar sem editar o script:
+  `SCR_SWEEP=0`. No primeiro teste real (SQ-LIP-000035), a revisão de Güney 2026 rendeu 1 linha aceita e 2
+  recusadas: transcriptômica ligada a uma proposição de variante genética, e citação de outro estudo.
 - **R-AI-13 [Adopted]** **Proveniência ao nível da frase (quote grounding).** Verificar que o **DOI resolve**
   (R-AI-4) prova que a *fonte existe*, **não** que a claim é **fiel** à fonte. Por isso todo item de evidência
   carrega um **`quote`**: um trecho **verbatim** (≤300 caracteres) do abstract/ficha que **fundamenta a stance e o
@@ -705,6 +724,36 @@
 
 ## Changelog
 
+- **2026-11-23 (noite)** — **Reconferência de todos os trechos contra o artigo.**
+  - A biblioteca refez 266 markdowns (números perdidos pelo Marker; ± e − em fontes Math Pi sem Unicode).
+    `check_quotes_all.py` então conferiu os 864 trechos ativos contra markdown, PDF e resumo do Europe PMC.
+  - **60 não estavam no artigo:**
+    - 8 vinham de markdown corrompido;
+    - 52 eram texto de versões antigas da ficha, 11 deles em português. O `audit_quotes.py` não os via, porque só
+      procura na ficha atual.
+  - **Reparo** (`consolidation/quotes3_2026-11-23/`): 4 subagentes Opus tiraram o trecho de novo do artigo, e um
+    verificador Sonnet independente aprovou 12 linhas, corrigiu 6 e rejeitou 2.
+  - **19 achados corrigidos.** Por exemplo:
+    - ansiedade e depressão estavam trocadas em três linhas de Cagliyan 2024;
+    - "234 mulheres" eram 80 mulheres com lipedema, 74 sem lipedema e 80 homens;
+    - números arredondados que não estão no artigo;
+    - um resultado de outro estudo;
+    - "diagnóstico autodeclarado" num estudo que exige diagnóstico médico.
+  - **Três stances corrigidas e duas linhas removidas** para `removed_evidence`, com o motivo: o caso do
+    Radiopaedia sob a proposição de estrogênio, e o estudo de lipedema abdominal sob a proposição de espessura.
+  - **21 respostas recompiladas** (subagentes, checadas por `recompile_agent.problems`).
+  - **Mudanças na rotina:** o cron passa a rodar `check_quotes_all.py`, e a normalização junta a hifenização de
+    quebra de linha também quando a quebra é `\n`.
+- **2026-11-23 (tarde)** — **Varredura semanal religada (R-AI-15).**
+  - O `sweep.py` substitui o `loop.py` no cron. O loop estava pausado desde 22/11 porque gravava claims no
+    formato antigo e conferia o trecho na ficha.
+  - O pipeline dos subagentes passa a rodar por API, com dois modelos (Opus 4.8 prepara, Sonnet 4.6 verifica),
+    trecho conferido no artigo por código e recompilação checada.
+  - Duas regras novas no código, achadas no primeiro teste: em revisão, trecho com citação de outro estudo é
+    recusado; o verificador exige o mesmo nível entre achado e proposição.
+  - Tempo-limite do OpenRouter de 120 para 300 s.
+  - `check_quotes_all.py` reconfere todos os trechos ativos contra o artigo, depois da troca de 266 markdowns na
+    biblioteca.
 - **2026-11-23** — **Identidade do claim e contribuição externa (ideia, sem app).** O autor perguntou como um
   claim ganha código fixo, se isso deveria ser automático ou online, e se comentários de fora ajudariam.
   - **Diagnóstico:** a alocação temporário → final (R-ALLOC-1/2) existe em `db.py`, mas nunca foi usada. Três

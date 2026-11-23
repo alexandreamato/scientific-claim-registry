@@ -1,0 +1,218 @@
+[
+ {
+  "ref": "DOI:10.1055/a-2530-5875",
+  "title": "Lipedema: Clinical Features, Diagnosis, and Management",
+  "markdown": null,
+  "pdf": null,
+  "rows": [
+   {
+    "claim": "SCR-LIP-000578",
+    "i": 3,
+    "statement": "Lipedema is a clinical entity distinct from obesity and lymphedema, although the three conditions can coexist.",
+    "stance": "supporting",
+    "finding": "Narrative review stated lipedema appears to be a clinical entity related to genetic factors and fat distribution, distinct from lymphedema and obesity, while noting scarce high-quality trials.",
+    "old_quote": "the current research indicates that lipedema appears to be a clinical entity related to genetic factors and fat distribution, although distinct from lymphedema and obesity"
+   },
+   {
+    "claim": "SCR-LIP-000602",
+    "i": 4,
+    "statement": "Lipedema is frequently reported to be underdiagnosed or misdiagnosed, most often as obesity or lymphedema.",
+    "stance": "supporting",
+    "finding": "Review describes lipedema as frequently misidentified and likely underdiagnosed.",
+    "old_quote": "despite frequent misdiagnosis, enhanced recognition, and research into customized therapeutic strategies for this poorly characterized but likely underdiagnosed disorder represent promising steps forward"
+   },
+   {
+    "claim": "SCR-LIP-000710",
+    "i": 2,
+    "statement": "Lipedema is frequently misdiagnosed as obesity or lymphedema.",
+    "stance": "supporting",
+    "finding": "Review: lipedema is diagnosed clinically and differentiated from obesity and lymphedema, but remains poorly characterized and frequently misdiagnosed.",
+    "old_quote": "This review aimed to examine the existing literature on the epidemiology, pathogenesis, clinical presentation, differential diagnosis, and treatments for lipedema."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1002/oby.24281",
+  "title": "Vascular remodeling of adipose tissue in lipedema: endothelial dysfunction as an emerging culprit in a mysterious disease",
+  "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/Allerton_2025_vascular_remodeling_adipose_lipedema.md",
+  "pdf": "/Users/alexandreamato/lipedema/Fisiopatologia/Allerton_2025_vascular_remodeling_adipose_lipedema.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000581",
+    "i": 3,
+    "statement": "Lipedema adipose tissue is reported to show histological and molecular features that differ from control tissue of similar body mass and from lymphedema.",
+    "stance": "supporting",
+    "finding": "Commentary on histopathology in normal-BMI early-stage lipedema: macrophage infiltration only in affected areas, endothelial and pericyte hyperproliferation and barrier degeneration, indicating pathology independent of obesity.",
+    "old_quote": "Only adipocytes from lipedema-affected areas show increased accumulation of CD68+ macrophages similar to patients with obesity. Collectively, this study illustrates how vascular pathology potentially impacts lipedema adipose tissue independent of the presence of obesity"
+   },
+   {
+    "claim": "SCR-LIP-000640",
+    "i": 1,
+    "statement": "Microvascular dysfunction and tissue sodium accumulation are proposed contributors to inflammation and pain in lipedema tissue.",
+    "stance": "supporting",
+    "finding": "Histopathology and electron microscopy in normal-BMI stage 1-2 lipedema: CD68+ macrophages only in affected areas, endothelial/pericyte hyperproliferation, endothelial barrier degeneration, calcium and collagen deposits.",
+    "old_quote": "Using transmission electron microscopy, this group also discovered severe structural dysfunction described by degeneration of the endothelial cell barrier and adipocyte protrusions into the capillary lumen only in lipedema-affected adipose tissue."
+   }
+  ]
+ },
+ {
+  "ref": "PMID:42249859",
+  "title": "Hematological Profiles in Women with Lipedema: Exploratory Analysis of Platelet Distribution Width and Mean Platelet Volume. .",
+  "markdown": null,
+  "pdf": null,
+  "rows": [
+   {
+    "claim": "SCR-LIP-000586",
+    "i": 0,
+    "statement": "Routine blood count parameters may not distinguish women with lipedema from controls.",
+    "stance": "supporting",
+    "finding": "In 45 women with lipedema vs 40 age-matched (not BMI-matched) controls, no complete blood count parameter differed significantly after multiple-comparison correction; PDW and MPV only numerically higher.",
+    "old_quote": "No statistically significant between group differences were observed in complete blood count parameters after correction for multiple comparisons, although PDW and MPV were numerically higher in the lipedema group."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1111/dth.14534",
+  "title": "Disease progression and comorbidities in lipedema patients: A 10‐year retrospective analysis",
+  "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/Unknown_– a 10-year retrospective analysis.md",
+  "pdf": "/Users/alexandreamato/lipedema/Fisiopatologia/Unknown_– a 10-year retrospective analysis.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000592",
+    "i": 1,
+    "statement": "Lipedema onset or worsening is frequently reported at female hormonal transitions, especially puberty, and also pregnancy and menopause.",
+    "stance": "supporting",
+    "finding": "In 106 female liposuction patients, pubertal onset 58.5%, pregnancy 20.8%, family history 72.6%, upper-limb involvement 61.3%; hypothyroidism, migraine and depression elevated.",
+    "old_quote": "Onset puberal em 58,5%; gravidez 20,8%; história familiar positiva em 72,6%; envolvimento de membros superiores em 61,3%"
+   },
+   {
+    "claim": "SCR-LIP-000620",
+    "i": 3,
+    "statement": "Other chronic pain conditions, such as joint pain, arthritis and migraine, are frequently reported as comorbidities of lipedema.",
+    "stance": "supporting",
+    "finding": "22.6% of lipedema patients undergoing liposuction had a prior migraine diagnosis; 66.7% of them reported reduced intensity or frequency after surgery (p<0.0001).",
+    "old_quote": "Migrânea: 22,6% tinham diagnóstico prévio; 66,7% delas relataram redução em intensidade e/ou frequência das crises pós-op (p<0,0001)"
+   },
+   {
+    "claim": "SCR-LIP-000722",
+    "i": 2,
+    "statement": "Changes in lipedema pain may be dissociated from changes in body weight or adipose volume.",
+    "stance": "refines",
+    "finding": "Multistage liposuction cohort: BMI fell by median 2.7 kg/m2; liposuction volume did not correlate with symptom reduction, and BMI <=35 had greater symptom reduction (51.6% vs 25.3%) than BMI >35.",
+    "old_quote": "Redução do IMC em 2,7 kg/m² (IQR 1,1-5,2) e do tamanho de meia compressiva em 2 (IQR 2-4) após 20 meses, mantidos estáveis até 34 meses (sem reganho; p>0,9999)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.2458/lymph.4838",
+  "title": "PREVALENCE OF CLINICAL MANIFESTATIONS AND ORTHOPEDIC ALTERATIONS IN PATIENTS WITH LIPEDEMA: A PROSPECTIVE COHORT STUDY",
+  "markdown": "/Users/alexandreamato/lipedema/Prevalência e Epidemiologia/markdown/Forner_Cordero_2021_Prevalence.md",
+  "pdf": "/Users/alexandreamato/lipedema/Prevalência e Epidemiologia/Forner_Cordero_2021_Prevalence.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000594",
+    "i": 1,
+    "statement": "Lipedema is frequently underrecognised, with diagnosis often delayed for many years after symptom onset.",
+    "stance": "supporting",
+    "finding": "In 138 patients, 85% family history, 57% puberty-related onset (median 14.8 years), and median diagnostic delay over 25 years.",
+    "old_quote": "História familiar em 85% das pacientes (média 1,1 parentes de 1º grau e 1,3 de 2º grau) Início relacionado à puberdade em 57% — janela hormonal estrogênica confirmada como gatilho prevalente"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1007/s00266-026-05988-9",
+  "title": "The Utility of Ultrasound in the Management of Lipedema: Preoperative, Intraoperative, and Postoperative Applications",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Bruno_2026_Utility.md",
+  "pdf": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/Bruno_2026_Utility.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000596",
+    "i": 9,
+    "statement": "Increased subcutaneous thickness on ultrasound is associated with lipedema and may discriminate affected limbs from non-lipedema limbs using site-specific cutoffs.",
+    "stance": "context",
+    "finding": "Review compiles sonographic criteria (thickened hyperechoic subcutis, preserved dermis), cites cutoffs of 8.4, 11.7 and 17.9 mm, and a severity classification by subcutaneous thickness (<20, 20-30, >30 mm).",
+    "old_quote": "Valores de corte de espessura dérmica para diagnóstico de lipedema (Amato ACM 2021, ref. 5): 8,4 mm na região lateral da perna; 11,7 mm na região pré-tibial; 17,9 mm na coxa."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1007/s00266-025-05192-1",
+  "title": "Abdominal Lipedema: Clinical Diagnosis and Management Through a Proposed Diagnostic Algorithm",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Bruno_2025_Abdominal.md",
+  "pdf": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/Bruno_2025_Abdominal.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000596",
+    "i": 10,
+    "statement": "Increased subcutaneous thickness on ultrasound is associated with lipedema and may discriminate affected limbs from non-lipedema limbs using site-specific cutoffs.",
+    "stance": "supporting",
+    "finding": "In abdominal lipedema, ultrasound showed hyperechoic nodules and increased subcutaneous thickness, replicating the lower-limb pattern, used within a proposed diagnostic algorithm.",
+    "old_quote": "Ultrassonografia mostrou nódulos hiperecoicos no tecido adiposo abdominal e aumento da espessura subcutânea, replicando o padrão descrito para membros inferiores"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1016/j.remn.2018.06.008",
+  "title": "Hallazgos linfogammagráficos en pacientes con lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/FornerCordero_2018_hallazgos_linfogammagraficos_lipedema.md",
+  "pdf": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/FornerCordero_2018_hallazgos_linfogammagraficos_lipedema.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000603",
+    "i": 0,
+    "statement": "Diagnosis of lipedema is frequently delayed, often by decades after symptom onset and after multiple consultations.",
+    "stance": "supporting",
+    "finding": "83 women: symptom onset at mean 20.4 years, diagnosis at mean 46.5 years (mean delay 26.1 years); lymphoscintigraphic alterations in 47%.",
+    "old_quote": "Los síntomas ˜ de lipedema comenzaron a la edad media de 20,4 anos (DE: 12,65), ˜ aunque el diagnóstico clínico se realizó a la edad media de 46,5 anos ˜ (DE: 15,30), con un retraso de 26,1 anos desde el inicio de la clínica."
+   },
+   {
+    "claim": "SCR-LIP-000762",
+    "i": 1,
+    "statement": "Lipedema is typically diagnosed many years after symptom onset.",
+    "stance": "supporting",
+    "finding": "In 83 women with lipedema, symptoms began at mean age 20.4 and diagnosis came at mean age 46.5, a mean delay of 26.1 years.",
+    "old_quote": "Los síntomas ˜ de lipedema comenzaron a la edad media de 20,4 anos (DE: 12,65), ˜ aunque el diagnóstico clínico se realizó a la edad media de 46,5 anos ˜ (DE: 15,30), con un retraso de 26,1 anos desde el inicio de la clínica."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2022.0010",
+  "title": "Lower Limb Lipedema–Superficial Lymph Flow, Skin Water Concentration, Skin and Subcutaneous Tissue Elasticity",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Zaleska_2023_lower_limb_lipedema_lymph_flow_skin_water.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1089_lrb_2022_0010.pdf",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000607",
+    "i": 3,
+    "statement": "Ultrasound, body-composition and lymphatic imaging measures are reported to discriminate lipedema from controls or related conditions.",
+    "stance": "supporting",
+    "finding": "50 lipedema vs 50 controls: slower superficial lymph flow on ICG lymphography (upper calf reached in 8% vs 56%, p<0.0001), higher foot skin water and greater subcutaneous stiffness.",
+    "old_quote": "The studies demonstraram diferenças no fluxo linfático superficial e na concentração de água entre membros com lipedema e membros normais. Os dados comprovam a utilidade da linfografia ICG, da medição da concentração de água cutânea e das medições de elasticidade da pele e tecido subcutâneo no diagn"
+   },
+   {
+    "claim": "SCR-LIP-000715",
+    "i": 0,
+    "statement": "Superficial lymphatic vessels in lipedema are frequently reported as dilated or tortuous, with slower superficial lymph flow than in controls.",
+    "stance": "supporting",
+    "finding": "50 lipedema vs 50 controls: slower superficial ICG lymph flow (upper calf reached in 8% vs 56%, p<0.0001), more dilated tortuous vessels, higher foot skin water and stiffer subcutaneous tissue.",
+    "old_quote": "The studies demonstraram diferenças no fluxo linfático superficial e na concentração de água entre membros com lipedema e membros normais. Os dados comprovam a utilidade da linfografia ICG, da medição da concentração de água cutânea e das medições de elasticidade da pele e tecido subcutâneo no diagn"
+   },
+   {
+    "claim": "SCR-LIP-000737",
+    "i": 3,
+    "statement": "Lymphatic and fluid changes, such as subcutaneous edema-like signal and dilated lymphatic vessels, may occur in lipedema and are not exclusive to lymphedema.",
+    "stance": "supporting",
+    "finding": "In 50 lipedema vs 50 controls, ICG reached the upper calf in 8% vs 56% (p<0.0001), with more dilated tortuous vessels, higher foot skin water and stiffer subcutaneous tissue.",
+    "old_quote": "The studies demonstraram diferenças no fluxo linfático superficial e na concentração de água entre membros com lipedema e membros normais. Os dados comprovam a utilidade da linfografia ICG, da medição da concentração de água cutânea e das medições de elasticidade da pele e tecido subcutâneo no diagn"
+   },
+   {
+    "claim": "SCR-LIP-000742",
+    "i": 2,
+    "statement": "Indocyanine green or near-infrared lymphography can distinguish lipedema, showing linear vessels without dermal backflow, from lymphedema with extensive dermal backflow.",
+    "stance": "refines",
+    "finding": "In 50 lipedema patients vs 50 controls, ICG and lymphoscintigraphy showed slower superficial lymph flow (upper calf reached in 8% vs 56%, p<0.0001), dilated tortuous vessels and higher skin water.",
+    "old_quote": "The studies demonstraram diferenças no fluxo linfático superficial e na concentração de água entre membros com lipedema e membros normais. Os dados comprovam a utilidade da linfografia ICG, da medição da concentração de água cutânea e das medições de elasticidade da pele e tecido subcutâneo no diagn"
+   }
+  ]
+ }
+]

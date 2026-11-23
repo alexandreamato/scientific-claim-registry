@@ -57,21 +57,23 @@ QIDS=( $(python3 -c "import json;print(' '.join(sorted(q['id'] for q in json.loa
 N=${#QIDS[@]}
 PTR=$(cat .contra_rotation 2>/dev/null || echo 0)
 SWEPT=""
-# PAUSED 2026-11-22. loop.py still writes the pre-R-CLM-19 format (one long single-paper claim per study,
-# with numbers in the statement), so the 22/11 run added 8 claims that had to be converted by hand into
-# findings. Until the sweep goes through attach_findings.py it only runs when explicitly opted in.
-if [ "${SCR_LEGACY_SWEEP:-0}" != "1" ]; then
-  echo "  ⚠ contradiction sweep PAUSED (loop.py writes pre-R-CLM-19 claims); rotation kept at $PTR (${QIDS[$PTR]}). New papers: attach_findings.py." >> "$LOG"
+# Since 2026-11-23 the sweep is sweep.py, not loop.py (paused 22/11: loop.py wrote pre-R-CLM-19 single-paper
+# claims and grounded quotes against the ficha). sweep.py stages each paper's findings against the existing
+# propositions with one model, checks every quote verbatim in the ARTICLE in code, has a second model verify,
+# attaches only verified rows (attach_findings.py) and recompiles the touched questions with checks.
+# SCR_SWEEP=0 pauses it again without editing this file.
+if [ "${SCR_SWEEP:-1}" != "1" ]; then
+  echo "  ⚠ contradiction sweep PAUSED (SCR_SWEEP=0); rotation kept at $PTR (${QIDS[$PTR]})." >> "$LOG"
 elif ! python3 -c "import sys, ingest; sys.exit(0 if ingest.provider() else 1)" 2>/dev/null; then
   echo "  ⚠ NO LLM KEY on $(scutil --get ComputerName 2>/dev/null || hostname): sweep SKIPPED, rotation kept at $PTR (${QIDS[$PTR]}). Restore ~/.config/scr_openrouter_token." >> "$LOG"
 else
   DONE=0
   for i in 0 1; do
     idx=$(( (PTR + i) % N )); qid="${QIDS[$idx]}"
-    if python3 loop.py "$qid" --source all --accept 4 --commit >> "$LOG" 2>&1; then
+    if python3 sweep.py "$qid" --accept 4 --commit >> "$LOG" 2>&1; then
       SWEPT="$SWEPT $qid"; DONE=$(( DONE + 1 ))
     else
-      echo "  ⚠ loop.py FAILED on $qid — rotation stops here, it is retried next week." >> "$LOG"
+      echo "  ⚠ sweep.py FAILED on $qid — rotation stops here, it is retried next week." >> "$LOG"
       break
     fi
   done
@@ -134,6 +136,11 @@ fi
 # R-AI-13: no evidence quote may be the curator's ficha text instead of the article (128 were, until 2026-11-22).
 QA=$(python3 audit_quotes.py 2>/dev/null | tail -1)
 case "$QA" in *": 0 quote"*) echo "  quote audit: clean." >> "$LOG" ;; *) echo "  ⚠ $QA — see audit_quotes.py." >> "$LOG" ;; esac
+# R-AI-13, the stronger check (2026-11-23): every active quote must be verbatim in the ARTICLE (markdown, PDF or
+# Europe PMC abstract). audit_quotes.py only sees quotes still present in the CURRENT ficha; 60 quotes from older
+# fichas or corrupted extractions slipped past it.
+QV=$(python3 check_quotes_all.py 2>/dev/null | grep '^failing:')
+case "$QV" in "failing: 0 "*) echo "  quote recheck (article text): clean." >> "$LOG" ;; *) echo "  ⚠ quote recheck: ${QV:-did not run} — see consolidation/quote_recheck_*.json." >> "$LOG" ;; esac
 # R-CLM-20/21: design caps (GRADE start) and the one-study state cap. Report only; fixing needs a recompile.
 DESIGN=$(python3 fix_grades.py 2>/dev/null | tail -2 | head -1)
 case "$DESIGN" in
