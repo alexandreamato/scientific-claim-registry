@@ -1,0 +1,339 @@
+[
+ {
+  "ref": "DOI:10.3238/arztebl.2020.0396",
+  "claim": "SCR-LIP-000592",
+  "i": 16,
+  "quote": "The initial manifestations of lipedema often arise in phases of hormonal change (puberty, pregnancy, menopause).",
+  "quote_location": "Introduction",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.3238/arztebl.2020.0396",
+  "claim": "SCR-LIP-000600",
+  "i": 3,
+  "quote": "No specific biomarker has yet been found, and the diagnosis is currently made on clinical grounds alone. Ancillary tests are used only to rule out competing diagnoses.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.3238/arztebl.2020.0396",
+  "claim": "SCR-LIP-000608",
+  "i": 2,
+  "quote": "No specific biomarker has yet been found, and the diagnosis is currently made on clinical grounds alone.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.3238/arztebl.2020.0396",
+  "claim": "SCR-LIP-000643",
+  "i": 3,
+  "quote": "As lipedema usually first manifests itself in periods of hormonal change, it is generally thought to be estrogen-mediated (13). Despite the autosomal dominant inheritance pattern suggested by pedigree analyses, it has been proposed that the disorder results from a polygenically mediated change in the pattern of distribution of alpha- and beta-estrogen receptors (ER) in the white fatty tissue of affected areas",
+  "quote_location": "Pathogenesis",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.3238/arztebl.2020.0396",
+  "claim": "SCR-LIP-000708",
+  "i": 7,
+  "quote": "Diagnostic procedures that require special equipment are used only to rule out competing elements of the differential diagnosis; they play no established role in the routine evaluation of lipedema (3, 12, 27, e34, e35).",
+  "quote_location": "Diagnosis",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.3238/arztebl.2020.0396",
+  "claim": "SCR-LIP-000732",
+  "i": 1,
+  "quote": "The state of the evidence on treatment is poor. Treatment generally consists of complex decongestive therapy. In observational studies, liposuction for the permanent reduction of adipose tissue has been found to relieve symptoms to a significant extent, with only rare complications.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.3238/arztebl.2020.0396",
+  "claim": "SCR-LIP-000765",
+  "i": 2,
+  "quote": "The diagnosis of lipedema remains a challenge because of the hetero geneous presentation of the condition and the current lack of objective measuring instruments to characterize it.",
+  "quote_location": "Abstract, Conclusion",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28281",
+  "claim": "SCR-LIP-000582",
+  "i": 1,
+  "quote": "Patterns of SAT vascular hyperintensities were also significantly distinct among study cohorts with lipedema (36% linear, 36% dilated), LWL (42% linear, 33% dilated), lymphedema (12% linear, 88% dilated), and controls (7% linear, 36% dilated) (Fig. 5b).",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "finding": "Prospective cross-sectional 3T non-tracer MR lymphangiography study of 48 age-matched women (lipedema n=14, lipedema with lymphedema n=12, cancer treatment-related lymphedema n=8, controls n=14): subcutaneous hyperintensity patterns differed significantly across groups, diffuse hyperintensities were seen only in the disease groups, lipedema and lipedema with lymphedema showed similar features, and dilated vascular signal was commonest in lymphedema (88% vs 36% in lipedema; OR 12.27, 95% CI 0.42-361.83). Small groups and very wide confidence intervals.",
+  "reason": "OR 12.27 for dilated vessels had 95% CI 0.42-361.83 (not significant); lipedema and lipedema with lymphedema were similar, not separated"
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28281",
+  "claim": "SCR-LIP-000713",
+  "i": 0,
+  "quote": "The frequency of SAT hyperintensities in participants with lipedema (36% focal, 36% diffuse), LWL (42% focal, 33% diffuse), lymphedema (62% focal, 38% diffuse), and controls (43% focal, 0% diffuse) was significantly distinct.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "finding": "Prospective cross-sectional 3T non-tracer MR lymphangiography study of 48 age-matched women (lipedema n=14, lipedema with lymphedema n=12, cancer treatment-related lymphedema n=8, controls n=14): subcutaneous hyperintensity patterns differed significantly across groups, diffuse hyperintensities were seen only in the disease groups, lipedema and lipedema with lymphedema showed similar features, and dilated vascular signal was commonest in lymphedema (88% vs 36% in lipedema; OR 12.27, 95% CI 0.42-361.83). Small groups and very wide confidence intervals.",
+  "reason": "OR 12.27 non-significant (CI 0.42-361.83); lipedema and lipedema with lymphedema had similar features"
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28281",
+  "claim": "SCR-LIP-000737",
+  "i": 0,
+  "quote": "MR lymphangiography features revealed that SAT edema can be present in lipedema, despite the absence of clinical signs of overt lymphedema.",
+  "quote_location": "Discussion",
+  "finding_ok": false,
+  "finding": "Prospective cross-sectional 3T non-tracer MR lymphangiography study of 48 age-matched women (lipedema n=14, lipedema with lymphedema n=12, cancer treatment-related lymphedema n=8, controls n=14): lipedema showed subcutaneous hyperintensities (36% focal, 36% diffuse; no diffuse in controls) and dilated vascular signal in 36%, which the authors interpret as SAT edema present despite no clinical overt lymphedema; dilated signal was commoner in lymphedema (88%) but the OR (12.27, 95% CI 0.42-361.83) was not significant. Small groups.",
+  "reason": "OR 12.27 non-significant (CI 0.42-361.83); recorded finding implied separation of lipedema from lipedema with lymphedema | verifier fix: original finding did not state the lipedema edema-like signal that the proposition is about | verifier fix: original finding did not state the lipedema edema-like signal that the proposition is about"
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28281",
+  "claim": "SCR-LIP-000743",
+  "i": 1,
+  "quote": "SAT vascular hyperintensities were similarly observed in LWL (linear: OR = 1.29, CI = 0.19–8.89; dilated: OR = 1.05, CI = 0.15–7.61) and more likely observed in lymphedema (linear: OR = 2.45, CI = 0.06–101.89; dilated: OR = 12.27, CI = 0.42–361.83) compared to participants with lipedema.",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "finding": "Prospective cross-sectional 3T non-tracer MR lymphangiography study of 48 age-matched women (lipedema n=14, lipedema with lymphedema n=12, cancer treatment-related lymphedema n=8, controls n=14): subcutaneous hyperintensity patterns differed significantly across groups, diffuse hyperintensities were seen only in the disease groups, lipedema and lipedema with lymphedema showed similar features, and dilated vascular signal was commonest in lymphedema (88% vs 36% in lipedema; OR 12.27, 95% CI 0.42-361.83). Small groups and very wide confidence intervals.",
+  "reason": "Article reports lipedema and lipedema with lymphedema as similar on MR lymphangiography, so it does not support distinguishing pure lipedema from lipo-lymphedema; stance should be reviewed (left unchanged) | verifier fix: finding is faithful but article found lipedema and lipedema with lymphedema similar and lymphedema ORs non-significant, so it does not support clear distinction; refines | verifier fix: finding is faithful but article found lipedema and lipedema with lymphedema similar and lymphedema ORs non-significant, so it does not support clear distinction; refines",
+  "stance": "refines",
+  "stance_reason": "finding is faithful but article found lipedema and lipedema with lymphedema similar and lymphedema ORs non-significant, so it does not support clear distinction; refines"
+ },
+ {
+  "ref": "DOI:10.3390/life14030295",
+  "claim": "SCR-LIP-000617",
+  "i": 0,
+  "quote": "In the control group, 29.2% reported no pain, whereas 7.2% experienced very severe pain. On the other hand, none of the individuals with lipedema reported being free from pain; 13.5% reported very severe pain (Figure 5).",
+  "quote_location": "Results 3.5",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.3390/life14030295",
+  "claim": "SCR-LIP-000692",
+  "i": 1,
+  "quote": "In total, 43.6% within the lipedema group and 18.5% within the control group reported experiencing depression within the last 12 months (p=0.001), which is corroborated by the Patient Health Questionnaire PHQ-8 questionnaire results.",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "finding": "Questionnaire study of 39 women with lipedema vs 195 population controls group-matched 1:5 for age, sex and BMI (GEDA 2019/2020): self-reported depression in the last 12 months 43.6% vs 18.5% (p=0.001); on PHQ-8 only 10.3% of lipedema patients vs 60.7% of controls had no depressive symptoms; pain severity correlated with depressive symptoms (rho=0.612).",
+  "reason": "89.7% vs 39.3% are not in the article (derived from 10.3% and 60.7% with no depressive symptoms)"
+ },
+ {
+  "ref": "DOI:10.3390/life14030295",
+  "claim": "SCR-LIP-000779",
+  "i": 0,
+  "quote": "In total, 43.6% within the lipedema group and 18.5% within the control group reported experiencing depression within the last 12 months (p=0.001), which is corroborated by the Patient Health Questionnaire PHQ-8 questionnaire results.",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "finding": "Questionnaire study of 39 women with lipedema vs 195 population controls group-matched 1:5 for age, sex and BMI (GEDA 2019/2020): self-reported depression in the last 12 months 43.6% vs 18.5% (p=0.001); on PHQ-8 only 10.3% of lipedema patients vs 60.7% of controls had no depressive symptoms; pain severity correlated with depressive symptoms (rho=0.612).",
+  "reason": "89.7% vs 39.3% are not in the article (derived)"
+ },
+ {
+  "ref": "DOI:10.3390/life14030295",
+  "claim": "SCR-LIP-000788",
+  "i": 0,
+  "quote": "We observed a higher prevalence and severity of depressive symptoms in the lipedema group (Figure 3), where only a small fraction (10.3%) reported no depressive symptoms compared with most matched controls (60.7%) who reported no depressive symptoms (PHQ-8 score 0–4).",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "finding": "Questionnaire study of 39 women with lipedema vs 195 population controls group-matched 1:5 for age, sex and BMI (GEDA 2019/2020): self-reported depression in the last 12 months 43.6% vs 18.5% (p=0.001); on PHQ-8 only 10.3% of lipedema patients vs 60.7% of controls had no depressive symptoms; pain severity correlated with depressive symptoms (rho=0.612).",
+  "reason": "89.7% vs 39.3% are not in the article (derived); controls matched for age, sex and BMI"
+ },
+ {
+  "ref": "DOI:10.4236/jbise.2025.184008",
+  "claim": "SCR-LIP-000598",
+  "i": 0,
+  "quote": "Subsequent analysis of patients with lipedema revealed four distinct ultrasonographic patterns in the dermis and hypodermis. These observed patterns were organized into the Lipedema Dermal and Hypodermal Classification (LDHC), subdivided into LDHC 1 - 4. Hypodermal findings included the evaluation of septa and hyperechoic nodules, whereas dermal assessment primarily focused on the dermis-hypodermis junction and dermis thickening.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.4236/jbise.2025.184008",
+  "claim": "SCR-LIP-000707",
+  "i": 2,
+  "quote": "However, these approaches do not sufficiently account for other relevant factors such as disease severity, degree of inflammation, and extent of fibrosis, thus limiting their effectiveness in guiding clinical management.",
+  "quote_location": "Introduction",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.4236/jbise.2025.184008",
+  "claim": "SCR-LIP-000718",
+  "i": 5,
+  "quote": "Nevertheless, the LDHC is preliminary, and multicenter studies are necessary to validate its clinical applicability, reproducibility, and correlation with histopathology and clinical outcomes.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.1111/ddg.13036",
+  "claim": "SCR-LIP-000666",
+  "i": 1,
+  "quote": "Treatment consists of four therapeutic mainstays that should be combined as necessary and address current clinical symptoms: complex physical therapy (manual lymphatic drainage, compression therapy, exercise therapy, and skin care), liposuction and plastic surgery, diet, and physical activity, as well as psychotherapy if necessary.",
+  "quote_location": "Summary",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.1111/ddg.13036",
+  "claim": "SCR-LIP-000704",
+  "i": 0,
+  "quote": "- Onset during puberty, pregnancy, or menopause\n- Disproportional proliferation of adipose tissue ( extremities, trunk)\n- Cuffing around the joints\n- Hands and feet are not affected\n- Feeling of heaviness and tightness in the extremities affected\n- Tenderness to palpation or spontaneous pain increasing over the course of the day\n- Edema increasing over the course of the day\n- Easy bruising\n- Stemmer's sign negative",
+  "quote_location": "Table 3, Summary of diagnostic criteria",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.1111/ddg.13036",
+  "claim": "SCR-LIP-000748",
+  "i": 1,
+  "quote": "Surgical procedures are indicated if – despite thorough conservative treatment – symptoms persist, or if there is progression of clinical findings and/or symptoms.",
+  "quote_location": "Summary",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.1097/psn.0000000000000245",
+  "claim": "SCR-LIP-000579",
+  "i": 1,
+  "quote": "Although general obesity responds to diet and exercise, there is little response with lipedema fat because it is resistant to diet and exercise.",
+  "quote_location": "Body",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.1097/psn.0000000000000245",
+  "claim": "SCR-LIP-000688",
+  "i": 3,
+  "quote": "Lipedema is a fat disorder that was first identified in 1940 by Drs. Edgar Allen and Edgar Hines at the Mayo Clinic.",
+  "quote_location": "Introduction",
+  "finding_ok": false,
+  "finding": "Narrative nursing review states that lipedema was first identified in 1940 by Allen and Hines at the Mayo Clinic and that it is not taught in medical school curricula, so it remains poorly understood.",
+  "reason": "article mentions medical school curricula only, not nursing curricula"
+ },
+ {
+  "ref": "DOI:10.1177/02683555251332998",
+  "claim": "SCR-LIP-000604",
+  "i": 0,
+  "quote": "51% were familiar with the term \"lipedema\", but only 29.9% had seen or referred patients with lipedema.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.1177/02683555251332998",
+  "claim": "SCR-LIP-000764",
+  "i": 0,
+  "quote": "This study identifies significant gaps in medical professionals' knowledge and awareness of lipedema in Turkey. The findings emphasize the necessity to incorporate lipedema-specific content in medical education and continuing professional development programs.",
+  "quote_location": "Abstract, Conclusion",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.3389/fimmu.2023.1223264",
+  "claim": "SCR-LIP-000629",
+  "i": 0,
+  "quote": "Total cholesterol and triglyceride levels were found to be normal in lipedema patients, but elevated high-density lipoprotein (HDL) cholesterol and reduced plasma glycerol were detected. In addition, the low-density lipoprotein (LDL)/HDL cholesterol and the triglyceride/HDL ratios, representing potential predictors for the risk of metabolic diseases, were lower in lipedema patients.",
+  "quote_location": "Results 3.5",
+  "finding_ok": true,
+  "reason": "controls matched for age and BMI (Table 3)"
+ },
+ {
+  "ref": "DOI:10.3389/fimmu.2023.1223264",
+  "claim": "SCR-LIP-000634",
+  "i": 4,
+  "quote": "In lipedemaaffected thigh SAT, anti-inflammatory M2-like macrophages appear to be the predominant type in stage I while in more severe stages this effect is no longer evident, suggesting a process that favors pro-inflammatory macrophages.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.3390/ijerph181910223",
+  "claim": "SCR-LIP-000691",
+  "i": 2,
+  "quote": "The mean value of the EQ-5 D-3 L index was lower (66.1/100) in patients with lipoedema compared to the general Dutch population (85/100).",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.3390/ijerph181910223",
+  "claim": "SCR-LIP-000785",
+  "i": 6,
+  "quote": "The most frequently indicated diseases were obesity (28%), hypothyroidism (27.5%), and depression (22.7%).",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.7759/cureus.114807",
+  "claim": "SCR-LIP-000598",
+  "i": 3,
+  "quote": "This case series showed that painful hyperechoic nodules in lipedema have a distinct US-pathology correlation and should not be interpreted simply as angiolipomas. In the present cases, the combination of sonographic background alterations and histopathologic findings supports the interpretation that these nodules represent focal chronic hemorrhagic-inflammatory changes occurring within an abnormal hypodermal environment rather than a true adipocytic neoplasm",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.3390/nu13020358",
+  "claim": "SCR-LIP-000617",
+  "i": 3,
+  "quote": "No clinically significant modification were observed regarding the VAS (baseline: 64.7 ± 18.3; 4 weeks: 69.9 ± 18.3; p = 0.47), the fibromyalgia severity scale index (p = 0.21) and the Fibromyalgia Assessment Status scale (p = 0.75).",
+  "quote_location": "Results 3.3",
+  "finding_ok": false,
+  "finding": "In women with lipoedema on a four-week modified Mediterranean diet, the Fibromyalgia Assessment Status scale (p=0.75) and the fibromyalgia severity scale index (p=0.21) did not change, nor did the EQ-5D visual analogue scale of self-rated health (64.7 to 69.9, p=0.47); follow-up only four weeks.",
+  "reason": "the VAS is the EQ-5D self-rated health scale (0-100), not a pain VAS"
+ },
+ {
+  "ref": "DOI:10.3389/fcell.2026.1816014",
+  "claim": "SCR-LIP-000634",
+  "i": 3,
+  "quote": "It has been specifically observed that lipedema is associated with a significant increase in M2 macrophage infiltration in lipedema tissue",
+  "quote_location": "Section 2.3",
+  "finding_ok": false,
+  "finding": "Narrative review reports, across several studies, a significant increase of M2 macrophage infiltration in lipedema tissue and crown-like structures at all stages, noting that one transcriptomic study of 14 patients found suppressed inflammation and immune activation.",
+  "reason": "CD163 is not mentioned in the review"
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2024.29161.editorial",
+  "claim": "SCR-LIP-000647",
+  "i": 1,
+  "quote": "Thus, although lipedema is not caused by a single exomic factor, this study provides important candidates for future analysis and underscores the likely multigenic nature of the heritable components of this prevalent disease.",
+  "quote_location": "Editorial",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.12968/bjcn.2017.22.sup10.s44",
+  "claim": "SCR-LIP-000665",
+  "i": 4,
+  "quote": "The main components of lipoedema management are psychosocial support, healthy eating and weight management, physical activity and improving mobility, skin care and protection, compression therapy, and management of symptoms such as pain.",
+  "quote_location": "Section 3",
+  "finding_ok": true,
+  "reason": "quote verbatim from article"
+ },
+ {
+  "ref": "DOI:10.1186/s12905-025-03834-9",
+  "claim": "SCR-LIP-000691",
+  "i": 5,
+  "quote": "Total SF-36 among all of the participants was 57.4/100. The quality of life in specific dimensions was 80, 75, 66.6, 45, 60, 50, 47.5, 35 for Physical Functioning, Role limitations due to physical health, Role limitations due to emotional health, Energy/fatigue, Emotional well-being, Social functioning, Pain and General health respectively.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "reference: Polish healthy population SF-36 61.6 (Discussion)"
+ },
+ {
+  "ref": "DOI:10.34119/bjhrv7n9-201",
+  "claim": "SCR-LIP-000720",
+  "i": 2,
+  "quote": "However, there was a limited effect on lipedema nodular fat, demonstrating the resistance of lipedema to weight loss promoted by MBS in the cases presented here. In addition, symptoms of pain, sensitivity to touch, bruising easily, edema, and a feeling of heaviness in the legs and arms were maintained after MBS.",
+  "quote_location": "Discussion",
+  "finding_ok": false,
+  "finding": "Case series of seven women with lipedema after metabolic bariatric surgery (%EWL 27.4-104.2%): authors report weight loss reduced limb volume but had limited effect on lipedema nodular fat, and that pain, sensitivity to touch, easy bruising, edema and heaviness were maintained after surgery (pain/tenderness present in 71% and heaviness in 57% of the seven); in one case weight regain increased thigh and arm volume. No comparator.",
+  "reason": "article does not state that every symptom persisted in all seven (pain/tenderness present in 71%) | verifier fix: not every symptom in every patient; regain increase was one case | verifier fix: not every symptom in every patient; regain increase was one case"
+ }
+]

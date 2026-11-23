@@ -1,0 +1,344 @@
+[
+ {
+  "ref": "DOI:10.1111/j.1758-8111.2012.00045.x",
+  "claim": "SCR-LIP-000580",
+  "i": 3,
+  "quote": "Lymphedema patients commonly present a positive Stemmer sign, whereas in pure lipedema, Stemmer sign is negative, the feet are spared and the fat deposits begin abruptly above the ankles (cuffing sign; Fig. 2).",
+  "quote_location": "Results, Diagnosis",
+  "finding_ok": true,
+  "reason": "foot sparing/negative Stemmer listed as differentials; CT 95%/100% also in text"
+ },
+ {
+  "ref": "DOI:10.1111/j.1758-8111.2012.00045.x",
+  "claim": "SCR-LIP-000593",
+  "i": 6,
+  "quote": "Self-reported positive family history of lipedema varies between 16% and 64% (21). In our series, 25 of 73 patients presented familiar lipedema history.",
+  "quote_location": "Results, Diagnosis",
+  "finding_ok": true,
+  "reason": "numbers match; Pit-1 family also reported in Pathology section"
+ },
+ {
+  "ref": "DOI:10.1111/j.1758-8111.2012.00045.x",
+  "claim": "SCR-LIP-000602",
+  "i": 13,
+  "quote": "In a survey of 251 consultants, members of the Vascular Society of Great Britain and Ireland, lipedema was only recognized by 46.2% of them (3). Despite the increasing research in this disease, lipedema has not yet been included in the International Classification of Diseases (ICD) by the World Health Organization (4).",
+  "quote_location": "Introduction",
+  "finding_ok": false,
+  "finding": "Systematic review (1995-2011) cites a survey in which only 46.2% of 251 consultants of the Vascular Society of Great Britain and Ireland recognised lipedema, and notes it is often misdiagnosed as simply obesity; it also reports non-contrast CT sensitivity 95% and specificity 100%.",
+  "reason": "survey was of Great Britain and Ireland, not UK only"
+ },
+ {
+  "ref": "DOI:10.1111/j.1758-8111.2012.00045.x",
+  "claim": "SCR-LIP-000604",
+  "i": 1,
+  "quote": "In a survey of 251 consultants, members of the Vascular Society of Great Britain and Ireland, lipedema was only recognized by 46.2% of them (3). Despite the increasing research in this disease, lipedema has not yet been included in the International Classification of Diseases (ICD) by the World Health Organization (4).",
+  "quote_location": "Introduction",
+  "finding_ok": true,
+  "reason": "46.2% of 251; ICD absence; MeSH/EMBASE absence in Searching strategy"
+ },
+ {
+  "ref": "DOI:10.1111/j.1758-8111.2012.00045.x",
+  "claim": "SCR-LIP-000666",
+  "i": 2,
+  "quote": "Standard conservative therapy for lipedema has been based solely on clinical experience and relies on decongestive lymphatic therapy (DLT).",
+  "quote_location": "Results, Therapy",
+  "finding_ok": false,
+  "finding": "Systematic review (1995-2011): standard conservative therapy relies on decongestive lymphatic therapy (manual lymph drainage, exercise, compression, skin care), based solely on clinical experience, with up to ~10% leg girth reduction; dietary counselling is advised against further weight gain; tumescent liposuction is also described and recommended by the German Phlebological Society.",
+  "reason": "'no formal guideline existed then' is wrong: the review cites the German Phlebological Society guideline (2009)"
+ },
+ {
+  "ref": "DOI:10.1111/j.1758-8111.2012.00045.x",
+  "claim": "SCR-LIP-000672",
+  "i": 9,
+  "quote": "The combination of lymphatic insufficiency and lipedema is called lipolymphedema or lympho-lipedema depending on the terminology (Fig. 2).",
+  "quote_location": "Results, Clinical manifestations",
+  "finding_ok": true,
+  "reason": "also Schingale type V lipo-lymphedema"
+ },
+ {
+  "ref": "DOI:10.1111/j.1758-8111.2012.00045.x",
+  "claim": "SCR-LIP-000683",
+  "i": 0,
+  "quote": "Földi and Földi have proposed that microangiopathy in the area of the affected adipose tissue results in higher permeability to proteins and increased capillary fragility leading to spontaneous and minor traumatic injury-induced formation of bruising (1). Siems et al. detected nearly fourfold higher levels of plasma vascular endothelial growth factor (VEGF) levels at baseline than normal values of plasma VEGF (46).",
+  "quote_location": "Results, Pathology and pathophysiology",
+  "finding_ok": true,
+  "reason": "petechiae 13.95 vs 8.775 in Therapy section"
+ },
+ {
+  "ref": "DOI:10.1111/j.1758-8111.2012.00045.x",
+  "claim": "SCR-LIP-000705",
+  "i": 0,
+  "quote": "Based on inspection and palpation, lipedema can be classified in three clinical stages according to severity (25) (Fig. 4):",
+  "quote_location": "Results, Diagnosis",
+  "finding_ok": true,
+  "reason": "Schingale's five types listed just above"
+ },
+ {
+  "ref": "DOI:10.1111/j.1758-8111.2012.00045.x",
+  "claim": "SCR-LIP-000749",
+  "i": 3,
+  "quote": "One uncontrolled trial of complex decongestive physiotherapy in lipedema showed that the maximally achievable reduction was around 10% of the original leg girth (45).",
+  "quote_location": "Results, Therapy",
+  "finding_ok": true,
+  "reason": "petechiae reduction P<0.001 in same paragraph"
+ },
+ {
+  "ref": "DOI:10.1111/j.1758-8111.2012.00045.x",
+  "claim": "SCR-LIP-000764",
+  "i": 1,
+  "quote": "In a survey of 251 consultants, members of the Vascular Society of Great Britain and Ireland, lipedema was only recognized by 46.2% of them (3). Despite the increasing research in this disease, lipedema has not yet been included in the International Classification of Diseases (ICD) by the World Health Organization (4).",
+  "quote_location": "Introduction",
+  "finding_ok": true,
+  "reason": "matches"
+ },
+ {
+  "ref": "DOI:10.7759/cureus.55906",
+  "claim": "SCR-LIP-000596",
+  "i": 4,
+  "quote": "That study reported optimal cutoff values of dermal thickness to diagnose lipedema with ultrasound as the following: 8.4 mm for the lateral leg region, 11.7 mm for the pre-tibial region, and 17.9 mm for the thigh region",
+  "quote_location": "Review, Ultrasound: applications and outcomes",
+  "finding_ok": true,
+  "reason": "cutoffs and subcutaneous hypoechogenicity both in this paragraph"
+ },
+ {
+  "ref": "DOI:10.7759/cureus.55906",
+  "claim": "SCR-LIP-000712",
+  "i": 2,
+  "quote": "Non-contrast MRL can also be used to identify increased subcutaneous fat tissue in lipedema, in addition to revealing epifascial (superficial to the fascial layers but deep to the dermis) fluid collections prominent in lipolymphedema",
+  "quote_location": "Review, MRI: applications and outcomes",
+  "finding_ok": true,
+  "reason": "matches"
+ },
+ {
+  "ref": "DOI:10.7759/cureus.55906",
+  "claim": "SCR-LIP-000736",
+  "i": 3,
+  "quote": "Non-contrast MRL can also be used to identify increased subcutaneous fat tissue in lipedema, in addition to revealing epifascial (superficial to the fascial layers but deep to the dermis) fluid collections prominent in lipolymphedema",
+  "quote_location": "Review, MRI: applications and outcomes",
+  "finding_ok": false,
+  "finding": "Scoping review of six modalities: non-contrast MR lymphography shows increased subcutaneous fat in lipedema and epifascial fluid collections prominent in lipolymphedema; on CT, honeycombing (100% specific for lymphedema) was not found in lipedema.",
+  "reason": "the 100% sensitivity of MRI calf water area was for detecting lymphedema, not for separating lymphedema from lipedema"
+ },
+ {
+  "ref": "DOI:10.7759/cureus.55906",
+  "claim": "SCR-LIP-000741",
+  "i": 2,
+  "quote": "While LSG is mainly used to diagnose lymphedema, it is unable to distinguish between lymphedema and lipedema. Lymph alterations were seen in lipedema as well, preventing the exclusion of lipedema as a diagnosis.",
+  "quote_location": "Review, Lymphoscintigraphy",
+  "finding_ok": true,
+  "reason": "matches"
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000001043",
+  "claim": "SCR-LIP-000587",
+  "i": 4,
+  "quote": "In fact, studies by Földi and Földi suggest that up to 15% to 17% of women being treated for lymphedema have lipedema as well.",
+  "quote_location": "Main text",
+  "finding_ok": true,
+  "reason": "1 in 9 estimate in abstract and introduction"
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000001043",
+  "claim": "SCR-LIP-000602",
+  "i": 3,
+  "quote": "Despite this relatively common disease, there are few physicians who are aware of it. As a result, patients are often misdiagnosed with lifestyle-induced obesity, and/or lymphedema, and subjected to unnecessary medical interventions and fat-shaming.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "matches"
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000001043",
+  "claim": "SCR-LIP-000605",
+  "i": 6,
+  "quote": "If estimates are correct, lipedema may affect millions of women in the United States alone, with an estimated incidence of 1 in 9 adult women.",
+  "quote_location": "Introduction",
+  "finding_ok": true,
+  "reason": "next sentence: few physicians recognize the constellation of signs and symptoms"
+ },
+ {
+  "ref": "DOI:10.1038/s41431-022-01231-6",
+  "claim": "SCR-LIP-000646",
+  "i": 0,
+  "quote": "Using an inferred lipedema phenotype based on high leg fat % and small waist in the UK Biobank, we performed the first GWAS of a lipedema phenotype and identified 18 loci across the genome.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "SNP heritability 5.13% in Results; leptin significant and age at menopause nominal genetic correlations"
+ },
+ {
+  "ref": "DOI:10.1038/s41431-022-01231-6",
+  "claim": "SCR-LIP-000726",
+  "i": 0,
+  "quote": "Loci in/near RSPO3, GRB14-COBLL1, ZNF664-FAM101A (near CCDC92), VEGFA, ADAMTS9, LYPLAL1, ANKRD55-MAP3K1 have previously been found to be associated with WHR, and importantly, to exhibit stronger effects in women than in men",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "ORs/p-values match Table 2"
+ },
+ {
+  "ref": "DOI:10.1038/s41431-022-01231-6",
+  "claim": "SCR-LIP-000760",
+  "i": 4,
+  "quote": "We also find nominally significant positive genetic correlations with hip circumference, primary biliary cirrhosis and BMI. We find nominally significant negative genetic correlations with WHR, age at first birth, forced vital capacity, birth weight, and age at menopause",
+  "quote_location": "Results, Genetic correlations",
+  "finding_ok": false,
+  "finding": "UK Biobank GWAS of an inferred lipedema phenotype: 18 genome-wide significant loci (SNP heritability 5.13%); significant genetic correlations with body fat and leptin, and only a nominally significant negative correlation with age at menopause; no steroid-hormone pathway locus is reported.",
+  "reason": "age at menopause correlation is only nominal; the paper reports no steroid hormone metabolism loci, so support for this proposition is weak (reviewer may prefer stance context) | verifier fix: GWAS reports no steroid-hormone-pathway locus; only nominal age-at-menopause correlation, so it does not support the proposition; context. | verifier fix: GWAS reports no steroid-hormone-pathway locus; only nominal age-at-menopause correlation, so it does not support the proposition; context.",
+  "stance": "context",
+  "stance_reason": "GWAS reports no steroid-hormone-pathway locus; only nominal age-at-menopause correlation, so it does not support the proposition; context."
+ },
+ {
+  "ref": "DOI:10.1186/s12905-021-01174-y",
+  "claim": "SCR-LIP-000695",
+  "i": 1,
+  "quote": "In our study, quality of life was predicted by the severity of symptoms related to pain, heaviness, and swelling. Further analyses showed that depression severity mediated the relationship between symptom severity and quality of life.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "matches"
+ },
+ {
+  "ref": "DOI:10.1186/s12905-021-01174-y",
+  "claim": "SCR-LIP-000780",
+  "i": 1,
+  "quote": "Importantly, factor 1 was a signifcant predictor of quality of life (t(94)=2.921, *p*=0.004; β=−0.345), and factors 2 and 3 were not signifcant",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "matches; source text has OCR 'signifcant'"
+ },
+ {
+  "ref": "DOI:10.1186/s12905-021-01174-y",
+  "claim": "SCR-LIP-000785",
+  "i": 2,
+  "quote": "According to the score categories for the PHQ-9 (5–9=mild, 10–14=moderate, 15–19=moderately severe, and 20 or higher=severe), more than half of the participants (n=56, 59.2%) reported a level of severity indicating that they may be sufering from depression, and 11% reported a level indicating severe depression (Table 3).",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "mean PHQ-9 12.2 in preceding sentence"
+ },
+ {
+  "ref": "DOI:10.1016/j.jpra.2026.01.004",
+  "claim": "SCR-LIP-000593",
+  "i": 2,
+  "quote": "Genetic predisposition has been implicated in the pathogenesis of lipedema, with familial clustering reported in up to 60% of cases.",
+  "quote_location": "Introduction/Epidemiology",
+  "finding_ok": true,
+  "reason": "11-15% prevalence in preceding paragraph; autosomal dominant pattern in Introduction"
+ },
+ {
+  "ref": "DOI:10.1016/j.jpra.2026.01.004",
+  "claim": "SCR-LIP-000719",
+  "i": 7,
+  "quote": "Bariatric surgery is generally ineffective in reducing the pathological fat deposits associated with lipedema. This has also been stated in the German S2K guideline for the treatment of lipedema.",
+  "quote_location": "Role of bariatric surgery in lipedema",
+  "finding_ok": true,
+  "reason": "matches"
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000005436",
+  "claim": "SCR-LIP-000620",
+  "i": 2,
+  "quote": "Common comorbidities in 189 women were hypermobile joints (50.5%), spider/varicose veins (48.6/24.5%), arthritis (29.1%), and hypothyroidism (25.9%).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "knee arthritis 15.8%, depression 22.8%, migraine 8.4% in Table 1"
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000005436",
+  "claim": "SCR-LIP-000679",
+  "i": 2,
+  "quote": "Common comorbidities in 189 women were hypermobile joints (50.5%), spider/varicose veins (48.6/24.5%), arthritis (29.1%), and hypothyroidism (25.9%).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "finding": "Retrospective chart review of 189 women undergoing lipedema reduction surgery: spider veins in 48.6% and varicose veins in 24.5%.",
+  "reason": "percentages were swapped: Table 1 gives spider veins 48.6% and varicose veins 24.5%"
+ },
+ {
+  "ref": "DOI:10.1007/3-540-28043-x_3",
+  "claim": "SCR-LIP-000672",
+  "i": 4,
+  "quote": "",
+  "quote_location": "",
+  "finding_ok": true,
+  "reason": "No source available: Springer book chapter (2006) with no library markdown or PDF (the x_86 PDF is a different paper) and no Europe PMC record; needs manual check against the chapter"
+ },
+ {
+  "ref": "DOI:10.1007/3-540-28043-x_3",
+  "claim": "SCR-LIP-000770",
+  "i": 4,
+  "quote": "",
+  "quote_location": "",
+  "finding_ok": true,
+  "reason": "No source available: Springer book chapter (2006) with no library markdown or PDF and no Europe PMC record; needs manual check against the chapter"
+ },
+ {
+  "ref": "DOI:10.1177/1358863x231202769",
+  "claim": "SCR-LIP-000592",
+  "i": 0,
+  "quote": "Lipedema symptom onset occurred frequently at puberty (48.0%) or pregnancy (41.2%).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "mean age 48.6, BMI 40.9 in same abstract"
+ },
+ {
+  "ref": "DOI:10.20944/preprints202605.1114.v1",
+  "claim": "SCR-LIP-000612",
+  "i": 1,
+  "quote": "Attention-deficit/hyperactivity disorder has a relative risk of 1.42 in lipedema patients",
+  "quote_location": "Section 3.9 ADHD",
+  "finding_ok": true,
+  "reason": "hypothesis paper citing RR 1.42; stance context appropriate"
+ },
+ {
+  "ref": "DOI:10.4236/jbise.2026.193011",
+  "claim": "SCR-LIP-000633",
+  "i": 3,
+  "quote": "Inflammatory axis: adipocyte hypertrophy was reported in 7 of 10 studies. Diffuse or perivascular inflammatory infiltrates were observed in 5 of 10 studies. Macrophage enrichment was also noted in 5 of 10.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "10 biopsy-based studies; TNF-alpha/IL-6 in Discussion"
+ },
+ {
+  "ref": "DOI:10.1089/whr.2020.0086",
+  "claim": "SCR-LIP-000640",
+  "i": 0,
+  "quote": "The tissue of women with lipedema has higher sodium concentrations.29 High sodium disturbs the glycocalyx barrier function of endothelial cells and predisposes the endothelium to inflammation.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "46% vs 42%, p=0.003 in Results; abstract gives p=0.0003 for dermal space"
+ },
+ {
+  "ref": "DOI:10.1007/s13679-025-00642-y",
+  "claim": "SCR-LIP-000659",
+  "i": 3,
+  "quote": "A systematic review reported that women following KD protocols for approximately 15.85 weeks exhibited a mean BMI reduction of 4.23 kg/m2, an average weight loss of 7.94 kg, and decreased waist and hip circumferences, alongside improvements in body composition",
+  "quote_location": "Ketogenic diet and lipedema",
+  "finding_ok": false,
+  "finding": "Narrative review reports that ketogenic/low-carbohydrate diets lower insulin and HOMA-IR and are associated with weight loss; it cites a systematic review in which women on ketogenic protocols for about 15.85 weeks lost 7.94 kg on average with a mean BMI reduction of 4.23 kg/m2; it notes limited long-term data.",
+  "reason": "cited source is a systematic review, not a meta-analysis"
+ },
+ {
+  "ref": "DOI:10.3389/fcell.2026.1819443",
+  "claim": "SCR-LIP-000679",
+  "i": 1,
+  "quote": "In a retrospective study of 381 females with lipedema in a hospital in Switzerland, 86.2% were diagnosed with CVI, making it more prevalent than obesity as a comorbidity",
+  "quote_location": "Biomedical imaging, venous",
+  "finding_ok": true,
+  "reason": "50% in US vascular clinic in next sentence"
+ },
+ {
+  "ref": "DOI:10.1111/cob.12239",
+  "claim": "SCR-LIP-000719",
+  "i": 1,
+  "quote": "After her initial surgery, she lost 64 kg, resulting in a BMI of 34.2 kg/m2 . The circumference of her upper legs were 82 and 82 cm, and both her calves were 54 and 54 cm.",
+  "quote_location": "Case 1",
+  "finding_ok": true,
+  "reason": "pre-op 78/83 and 54/55 cm; case 2 lost 73.9 kg and limb circumferences increased"
+ },
+ {
+  "ref": "DOI:10.1590/1806-9282.20240801",
+  "claim": "SCR-LIP-000755",
+  "i": 1,
+  "quote": "Conventional weight-loss treatments are often ineffective for patients with lipedema due to the inflammation and fibrosis of the affected adipose tissue.",
+  "quote_location": "Main text",
+  "finding_ok": false,
+  "finding": "Narrative commentary: conventional weight-loss treatments are often ineffective in lipedema owing to inflammation and fibrosis of the affected tissue; it criticises unsupervised low-carb and ketogenic diets disseminated online and calls for multidisciplinary care including nutrition.",
+  "reason": "article does not explicitly recommend 'supervised dietary management'; it criticises unsupervised diets and calls for multidisciplinary care"
+ }
+]

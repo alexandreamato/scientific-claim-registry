@@ -82,7 +82,7 @@ def main():
             present[r["qid"]].add(cid)  # already a finding there (e.g. from the consolidation): still a home
             print(f"skip {cid}: {P['ref']} already there"); continue
         art = {"doi": doi, "year": P.get("year"), "title": P.get("title")}
-        g = loop.design_cap(loop.cap_grade(P.get("grade", "low"), art), P.get("study_design"))
+        g = loop.design_cap(loop.cap_grade(P.get("grade", "low"), art), P.get("study_design"), P.get("grade_upgrade"))
         ev = {"ref": P["ref"], "stance": r["stance"], "study_design": P.get("study_design"), "n": P.get("n"),
               "risk_of_bias": P.get("risk_of_bias"), "year": P.get("year"), "title": P.get("title"),
               "authors": P.get("authors"), "grade": g, "_prov": {"grade_source": "bib_curated"},
@@ -91,6 +91,8 @@ def main():
         for k in ("quote_location", "note"):
             if r.get(k):
                 ev[k] = r[k]
+        if P.get("grade_upgrade"):  # R-CLM-20: the written reason that lets the grade exceed the design cap
+            ev["grade_upgrade"] = P["grade_upgrade"]
         if P.get("translation_ref"):
             ev["translation_ref"] = P["translation_ref"]
         if P.get("amato_authored") or "amato" in norm(P.get("authors")).split(",")[0]:

@@ -1,0 +1,340 @@
+[
+ {
+  "ref": "DOI:10.1371/journal.pone.0319099",
+  "claim": "SCR-LIP-000593",
+  "i": 1,
+  "quote": "Family history was reported in 49.9%, with symptoms often starting during adolescence (62.2%).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "family history 49.9% in the abstract"
+ },
+ {
+  "ref": "DOI:10.1371/journal.pone.0319099",
+  "claim": "SCR-LIP-000617",
+  "i": 1,
+  "quote": "The most common symptoms were limb pain (87.9%), disproportionate limb enlargement (82.2%), easy bruising (77.7%), and limb heaviness (76%).",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "pain 87.9%; high pain/fatigue in Table 1"
+ },
+ {
+  "ref": "DOI:10.1371/journal.pone.0319099",
+  "claim": "SCR-LIP-000679",
+  "i": 0,
+  "quote": "Chronic venous disease was the most common, affecting 86.2% of the sample, followed by obesity at 51.7%.",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "finding": "Retrospective cohort of 381 women at a Swiss referral centre: chronic venous disease was the most common comorbidity (86.2%), followed by obesity (51.7%); comorbidities increased with stage in univariate analysis but only age and BMI remained associated with advanced stage in multivariate analysis.",
+  "reason": "article says chronic venous disease (not 'chronic vascular disease') affected 86.2%"
+ },
+ {
+  "ref": "DOI:10.1371/journal.pone.0319099",
+  "claim": "SCR-LIP-000696",
+  "i": 1,
+  "quote": "Overall, 14.2% of participants reported high pain levels, 56.1% experienced significant fatigue, 64.4% reported anxiety, and 23.4% showed signs of depression. QoL assessments revealed low physical scores (PCS) in 71.5% and low mental scores (MCS) in 67.4%. There were no significant differences in lipedema onset, family history, or QoL measures across disease stages.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "all stage p-values for HADS and SF-36 in Table 1 are >0.5"
+ },
+ {
+  "ref": "DOI:10.1371/journal.pone.0319099",
+  "claim": "SCR-LIP-000706",
+  "i": 0,
+  "quote": "Overall, 14.2% of participants reported high pain levels, 56.1% experienced significant fatigue, 64.4% reported anxiety, and 23.4% showed signs of depression. QoL assessments revealed low physical scores (PCS) in 71.5% and low mental scores (MCS) in 67.4%. There were no significant differences in lipedema onset, family history, or QoL measures across disease stages.",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "finding": "Retrospective cohort of 381 Swiss referral patients: advanced stage was independently associated with age and BMI; among 239 with questionnaires, fatigue, anxiety, depression and SF-36 PCS/MCS did not differ across stages (p 0.51-0.82), although high pain (BPI>=7) was more frequent in stages 2 and 3-4 than stage 1 (17.8% and 19.4% vs 3.0%, p=0.009).",
+  "reason": "Table 1: BPI high pain did differ across stages (p=0.009); only FSS, HADS and SF-36 did not"
+ },
+ {
+  "ref": "DOI:10.1371/journal.pone.0319099",
+  "claim": "SCR-LIP-000781",
+  "i": 2,
+  "quote": "Overall, 14.2% of participants reported high pain levels, 56.1% experienced significant fatigue, 64.4% reported anxiety, and 23.4% showed signs of depression. QoL assessments revealed low physical scores (PCS) in 71.5% and low mental scores (MCS) in 67.4%. There were no significant differences in lipedema onset, family history, or QoL measures across disease stages.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "Table 1 p-values: anxiety 0.687, depression 0.701, PCS 0.821, MCS 0.513"
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2024.0117",
+  "claim": "SCR-LIP-000677",
+  "i": 2,
+  "quote": "PHQ-9 (mean:11.4 vs. 10.4) and overall QoL scores (mean: 5.06 vs. 5.47) were similar between groups, while LEFS (mean: 44 vs. 62) and LSI scores (mean: 11.5 vs. 14.3) were worse in patients with lymphedema than in a lipedema group.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "LEFS 0.4455 vs 0.6250 (p=0.001) in Table 2; BMI-LEFS correlation in Results"
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2024.0117",
+  "claim": "SCR-LIP-000692",
+  "i": 4,
+  "quote": "In our study, the mean overall score for the PHQ-9 was 10.4, indicating a moderate severity level.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "PHQ-9 10.4 in lipedema; duration-PHQ-9 correlation in Results"
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2024.0117",
+  "claim": "SCR-LIP-000775",
+  "i": 0,
+  "quote": "The findings also indicated a significant relationship between BMI and LEFS in the group with lipedema and a correlation between disease duration and PHQ-9 scores in the same group",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2024.0117",
+  "claim": "SCR-LIP-000784",
+  "i": 1,
+  "quote": "PHQ-9 (mean:11.4 vs. 10.4) and overall QoL scores (mean: 5.06 vs. 5.47) were similar between groups, while LEFS (mean: 44 vs. 62) and LSI scores (mean: 11.5 vs. 14.3) were worse in patients with lymphedema than in a lipedema group.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "LYMQOL symptom domain was actually worse in lymphedema (2.72 vs 2.31, p=0.042)"
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2024.0117",
+  "claim": "SCR-LIP-000785",
+  "i": 4,
+  "quote": "In our study, the mean overall score for the PHQ-9 was 10.4, indicating a moderate severity level.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1007/s40519-019-00703-x",
+  "claim": "SCR-LIP-000694",
+  "i": 2,
+  "quote": "HRQOL was inversely correlated with lipedema symptoms severity, depression severity and level of appearance related distress respectively (− 0.651; − 0.750; − 0.654).",
+  "quote_location": "Results (Dudek et al., n=329)",
+  "finding_ok": true,
+  "reason": "42.0% comes from a different included study (Romeijn); correlations from Dudek"
+ },
+ {
+  "ref": "DOI:10.1007/s40519-019-00703-x",
+  "claim": "SCR-LIP-000758",
+  "i": 1,
+  "quote": "HRQOL was inversely correlated with lipedema symptoms severity, depression severity and level of appearance related distress respectively (− 0.651; − 0.750; − 0.654).",
+  "quote_location": "Results (Dudek et al., n=329)",
+  "finding_ok": false,
+  "finding": "Narrative review of four moderate-quality cross-sectional studies: one included study reported anxiety/depression in 42.0%, and another (n=329) found HRQoL inversely correlated with symptom severity (r=-0.651), depression (r=-0.750) and appearance-related distress (r=-0.654).",
+  "reason": "'causal inference not possible' is not stated in the article"
+ },
+ {
+  "ref": "DOI:10.1007/s40519-019-00703-x",
+  "claim": "SCR-LIP-000779",
+  "i": 3,
+  "quote": "Anxiety or depression was mentioned in 42.0%, with 1.2% reporting to be extremely anxious or depressed",
+  "quote_location": "Results (EQ-5D study)",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1007/s40519-019-00703-x",
+  "claim": "SCR-LIP-000790",
+  "i": 1,
+  "quote": "HRQOL was inversely correlated with lipedema symptoms severity, depression severity and level of appearance related distress respectively (− 0.651; − 0.750; − 0.654).",
+  "quote_location": "Results (Dudek et al., n=329)",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.23736/s0392-9590.25.05207-1",
+  "claim": "SCR-LIP-000606",
+  "i": 1,
+  "quote": "After the CART analysis, only three variables were retained in the final model algorithm: bruising, disproportion and spare feet (Figure 4). The accuracy of the model was 100% with a probability error of 0.0% (SE: 0.00).",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.23736/s0392-9590.25.05207-1",
+  "claim": "SCR-LIP-000762",
+  "i": 0,
+  "quote": "Time elapsed until diagnosis (mean; 95% CI) | 25.5 (23.0-27.9) | 12.1 (9.3-15.0)  | <0.0001",
+  "quote_location": "Results, Table I",
+  "finding_ok": false,
+  "finding": "Prospective cohort of 138 lipedema and 111 lymphedema patients: mean time elapsed until diagnosis was 25.5 years (95% CI 23.0-27.9) in lipedema vs 12.1 years (9.3-15.0) in lymphedema (p<0.0001); a three-variable tree (bruising, disproportion, spared feet) classified them with 100% accuracy.",
+  "reason": "the article reports means, not medians"
+ },
+ {
+  "ref": "DOI:10.23736/s0392-9590.25.05207-1",
+  "claim": "SCR-LIP-000769",
+  "i": 0,
+  "quote": "After the CART analysis, only three variables were retained in the final model algorithm: bruising, disproportion and spare feet (Figure 4). The accuracy of the model was 100% with a probability error of 0.0% (SE: 0.00).",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "accuracy derived on the same sample, no external validation"
+ },
+ {
+  "ref": "DOI:10.23736/s0392-9590.21.04604-6",
+  "claim": "SCR-LIP-000676",
+  "i": 4,
+  "quote": "The functional alterations of the lymphatic vasculature have been demonstrated in lipedema patients by abnormal lymphoscintigraphic patterns.27, 28 Impaired lymphatic transport have been shown in lipedema patients in early stages. Recent studies suggest that a tortuous lymphatic pathway may be considered a typical pattern of lipedema.29 More advanced lymphatic transport abnormalities are associated with severe lipedema.",
+  "quote_location": "Evidence synthesis, Pathophysiology",
+  "finding_ok": true,
+  "reason": "review also states more advanced transport abnormalities are associated with severe lipedema"
+ },
+ {
+  "ref": "DOI:10.23736/s0392-9590.21.04604-6",
+  "claim": "SCR-LIP-000771",
+  "i": 2,
+  "quote": "The functional alterations of the lymphatic vasculature have been demonstrated in lipedema patients by abnormal lymphoscintigraphic patterns.27, 28 Impaired lymphatic transport have been shown in lipedema patients in early stages. Recent studies suggest that a tortuous lymphatic pathway may be considered a typical pattern of lipedema.29 More advanced lymphatic transport abnormalities are associated with severe lipedema.",
+  "quote_location": "Evidence synthesis, Pathophysiology",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.23736/s0392-9590.21.04604-6",
+  "claim": "SCR-LIP-000773",
+  "i": 2,
+  "quote": "The care of lipedema patients also aims to prevent obesity and disease progression and to reduce the impact on musculoskeletal system and its normal function.",
+  "quote_location": "Management",
+  "finding_ok": false,
+  "finding": "Non-systematic review listing improved mobility among management aims and stating that care aims to reduce the impact on the musculoskeletal system and its function; it reports no measured strength, function or mobility outcomes.",
+  "reason": "the review does not describe 'impaired functional parameters'; it only frames mobility/function as management goals"
+ },
+ {
+  "ref": "DOI:10.1024/0301-1526.37.1.39",
+  "claim": "SCR-LIP-000582",
+  "i": 3,
+  "quote": "Absence of visualization of inguinal lymph nodes was observed in 14/15 cases of lymphoedema and in 1/15 cases of lipoedema (p < 0.001).",
+  "quote_location": "Lipoedema, Diagnosis (French study cited)",
+  "finding_ok": false,
+  "finding": "Review describing a French lymphoscintigraphy study of 15 women with lipedema and 15 with primary lymphedema: inguinal nodes were not visualized in 14/15 lymphedema vs 1/15 lipedema cases (p<0.001); in lipedema colloid half-life was higher than in contralateral limbs of lymphedema, with no difference in colloid speed.",
+  "reason": "230 vs 121 min compares pathologic vs contralateral limbs in unilateral lymphedema, not lymphedema vs lipedema; weight-loss point not part of this result"
+ },
+ {
+  "ref": "DOI:10.1024/0301-1526.37.1.39",
+  "claim": "SCR-LIP-000675",
+  "i": 2,
+  "quote": "In lipoedema colloid half-life was significantly higher than in contralateral limbs of lymphoedema with no difference in the lymphatic speed of the colloid.",
+  "quote_location": "Lipoedema, Diagnosis (French study cited)",
+  "finding_ok": false,
+  "finding": "Review describing a French lymphoscintigraphy study (15 lipedema, 15 primary lymphedema): inguinal nodes were absent in 14/15 lymphedema vs 1/15 lipedema (p<0.001); in lipedema colloid half-life was higher than in the contralateral limbs of lymphedema patients, with no difference in lymphatic colloid speed.",
+  "reason": "230 vs 121 min was pathologic vs contralateral limb within unilateral lymphedema, misattributed as lymphedema vs lipedema"
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.200049",
+  "claim": "SCR-LIP-000606",
+  "i": 3,
+  "quote": "Volunteers had a 96.4% rate of comprehension of the digital online version and a mean completion time of 4 minutes. In 154 patients, limb volume was positively correlated with intensity of symptoms, as assessed by the translated questionnaire, and 3 out of 15 questions were weakly correlated with educational level.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "finding": "Translation and validation study: 56 online volunteers showed 96.4% comprehension of the Brazilian Portuguese QuASiL, and in 154 vascular-clinic patients (regardless of diagnosis) symptom intensity correlated weakly with limb volume by segmental bioimpedance (r=0.186 and 0.183); diagnostic accuracy was not assessed.",
+  "reason": "96.4% comprehension was in 56 volunteers, not in the 154 patients"
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.200049",
+  "claim": "SCR-LIP-000767",
+  "i": 0,
+  "quote": "Volunteers had a 96.4% rate of comprehension of the digital online version and a mean completion time of 4 minutes. In 154 patients, limb volume was positively correlated with intensity of symptoms, as assessed by the translated questionnaire, and 3 out of 15 questions were weakly correlated with educational level.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "reason": "correlations were weak (r about 0.18) | verifier fix: comprehension supports, but correlations were weak (r about 0.18) and the 96.4% was in the 56 volunteers; stance refines | verifier fix: comprehension supports, but correlations were weak (r about 0.18) and the 96.4% was in the 56 volunteers; stance refines",
+  "finding": "Translation and validation of the Brazilian Portuguese QuASiL: 96.4% comprehension of the digital online version in 56 volunteers; in 154 vascular-clinic patients, symptom intensity correlated only weakly with limb volume by segmental bioimpedance (r = 0.186 and 0.183), so convergent validity was weak; reliability was not reported.",
+  "stance": "refines",
+  "stance_reason": "comprehension supports, but correlations were weak (r about 0.18) and the 96.4% was in the 56 volunteers; stance refines"
+ },
+ {
+  "ref": "DOI:10.4081/vl.2026.15495",
+  "claim": "SCR-LIP-000648",
+  "i": 1,
+  "quote": "The first genetic cause of the disease was discovered through the identification of the *AKR1C1 p.Leu213Gln* mutation which segregates with lipedema across three generations.",
+  "quote_location": "Introduction",
+  "finding_ok": false,
+  "finding": "Review re-reporting the AKR1C1 p.Leu213Gln variant segregating with lipedema across three generations, plus AKR1C2 gain-of-function variants/overexpression (24% of cases) and common AKR1C regulatory polymorphisms, framed as a steroid-metabolism pathway; no new primary data.",
+  "reason": "'gluteofemoral fat' is not in the article"
+ },
+ {
+  "ref": "DOI:10.4081/vl.2026.15495",
+  "claim": "SCR-LIP-000760",
+  "i": 1,
+  "quote": "The discovery of pathogenic variants in *AKR1C1* and *AKR1C2* in ultra-rare familial lipedema highlights steroid hormone metabolism as a core mechanism affecting about 11% of women during reproductive age.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "finding": "Review proposing the AKR1C enzymes as a central pathway linking rare familial AKR1C1/AKR1C2 mutations and common regulatory polymorphisms to lipedema through altered steroid hormone (progesterone and DHT) metabolism in adipose tissue.",
+  "reason": "'gluteofemoral' is not in the article; it refers to (subcutaneous) adipose tissue"
+ },
+ {
+  "ref": "DOI:10.1007/s11136-015-1080-x",
+  "claim": "SCR-LIP-000694",
+  "i": 4,
+  "quote": "With respect to our QOL measure—the WHOQOL-BREF—the initial model was significant and explained 13.9 % of variance (F(1,110) = 17.69; p\\0.001). Adding the AAQ-II and SCS-R variables resulted in statistically significant model (F(3;108) = 28.74; p\\0.001), showing a positive relationship between PF, social connectedness and the WHO-QOL-BREF measure. The final model accounted for 44.4 % of the variance.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "betas 0.26 and 0.37 in Table 4b"
+ },
+ {
+  "ref": "DOI:10.1007/s11136-015-1080-x",
+  "claim": "SCR-LIP-000791",
+  "i": 0,
+  "quote": "Results Multiple hierarchical regression analyses showed that a higher level of QOL was predicted by higher levels of psychological flexibility and social connectedness, while controlling for symptom severity.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "13.9%/44.4% and betas in Results and Table 4b"
+ },
+ {
+  "ref": "DOI:10.4236/jbise.2026.195015",
+  "claim": "SCR-LIP-000599",
+  "i": 1,
+  "quote": "UMA® showed an increased number of detectable vessels in the subcutaneous tissue of lipedema patients versus controls, suggesting promise for microvascular flow detection and inflammatory hyperemia. However, it is the single study evidence in the literature, dependent on the technology available in only one device, without validation or reproducibility.",
+  "quote_location": "Results/Discussion",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.7759/cureus.41594",
+  "claim": "SCR-LIP-000622",
+  "i": 0,
+  "quote": "The presence of either HLA-DQ2 or HLA-DQ8 (any HLA) was seen in 61.05% of our study patients. Notably, the prevalence of both HLA-DQ2 and HLA-DQ8 was 7.37%. A chi-squared test indicated that these differences were statistically significant (χ²(3, N = {95}) = 26.128, p < 0.0001). The contingency coefficient was very close to 0, suggesting that the effect size of this association was small.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1016/j.metabol.2025.156191",
+  "claim": "SCR-LIP-000635",
+  "i": 0,
+  "quote": "datasets of early- and late-stage lipedema samples revealed a local downregulation of factors involved in inflammation. Concomitantly, factors involved in cellular respiration, oxidative phosphorylation, as well as in mitochondrial organization were upregulated.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1177/0268355520949775",
+  "claim": "SCR-LIP-000654",
+  "i": 0,
+  "quote": "Conclusion: The results show, that the positive effects of liposuction last 12 years postoperatively without relevant\nworsening.",
+  "quote_location": "Abstract, Conclusion",
+  "finding_ok": false,
+  "finding": "Single-centre mail-questionnaire follow-up of 60 women (stage I-II) about 12 years after liposuction: improvements versus preoperative in pain, pressure sensitivity, edema, bruising, movement restriction, cosmetic impairment and QoL persisted (effect sizes 1.04-2.18), with no significant change from 8 to 12 years; 27% of those previously on decongestive therapy no longer needed it. Self-reported outcomes; 60 of 112 original patients.",
+  "reason": "not described as prospective; the 27% refers to the subgroup with preoperative decongestive therapy (10/37)"
+ },
+ {
+  "ref": "DOI:10.1007/3-540-28043-x_86",
+  "claim": "SCR-LIP-000667",
+  "i": 2,
+  "quote": "",
+  "quote_location": "",
+  "finding_ok": true,
+  "reason": "no source available: book chapter with no markdown, no PDF and no Europe PMC abstract; finding cannot be checked"
+ },
+ {
+  "ref": "DOI:10.1002/oby.22597",
+  "claim": "SCR-LIP-000705",
+  "i": 1,
+  "quote": "In terms of severity, four stages have been described (Figure 1B). In stage 1, skin may be smooth and soft, but the underlying hypodermis is enlarged; in stage 2, skin may be indented over palpable pearl-sized nodules (\"peau d'orange\"); and stage 3 is characterized by folds and divots over deforming, larger fat masses, frequently associated with functional limitations. The development of concomitant lymphedema defines the stage 4 (18).",
+  "quote_location": "Clinical presentation",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1007/s00266-026-06238-8",
+  "claim": "SCR-LIP-000731",
+  "i": 2,
+  "quote": "In the overall cohort, circumference reduction was \nalready evident at 1 month postoperatively, increased further \nat 3 months, and reached near-maximal values by 6 months, \nremaining stable at 12 months.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "abduction 132.4 to 154.7 degrees in Abstract; mid-arm reductions by stage in Results"
+ }
+]

@@ -101,6 +101,12 @@ def main():
                 cnt = collections.Counter(sup_states)
                 top = max(cnt.values())
                 nc["knowledge_state"] = min((s for s in cnt if cnt[s] == top), key=STATES.index)
+            # R-CLM-21: the inherited state belonged to the old claim's whole evidence base; a proposition left with
+            # one independent study is never above emerging (SCR-LIP-000730 inherited "probable" from an
+            # eight-paper efficacy claim while resting on a single cohort).
+            indep = {norm(e.get("ref")) for e in nc["evidence"] if not e.get("secondary_of")}
+            if len(indep) < 2 and STATES.index(nc.get("knowledge_state", "emerging")) > STATES.index("emerging"):
+                nc["knowledge_state"] = "emerging"
             # GRADE: when a proposition is reused, keep the higher-certainty one (R-CLM-11 computed per question).
             g = p.get("grade")
             if g and GRADES.index(g) > GRADES.index(nc.get("evidence_confidence") or "very_low"):

@@ -1,0 +1,434 @@
+[
+ {
+  "ref": "DOI:10.1097/00006534-199411000-00014",
+  "title": "Lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/Rudkin_1994_lipedema_clinical_entity.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Fisiopatologia/fichas/Rudkin_1994_lipedema_clinical_entity.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000580",
+    "i": 2,
+    "statement": "Foot sparing, a negative Stemmer sign, bilateral symmetry, easy bruising and painful fat help distinguish lipedema from lymphedema clinically.",
+    "stance": "supporting",
+    "finding": "Among 250 lower extremity lymphedema referrals, 9 lipedema patients showed bilateral symmetric swelling sparing the feet, absent Stemmer sign and fat pads anterior to the lateral malleoli.",
+    "old_quote": "These findings are representative of a clinical entity known as lipedema, which is distinct from lymphedema and for which treatment may be different."
+   },
+   {
+    "claim": "SCR-LIP-000589",
+    "i": 2,
+    "statement": "Lipedema is frequently identified among patients attending vein, lymphology or limb-swelling clinics.",
+    "stance": "supporting",
+    "finding": "Among 250 lower-extremity lymphedema cases, 9 patients had lipedema with symmetric foot-sparing swelling and negative Stemmer sign, considered a distinct entity.",
+    "old_quote": "These findings are representative of a clinical entity known as lipedema, which is distinct from lymphedema and for which treatment may be different."
+   },
+   {
+    "claim": "SCR-LIP-000673",
+    "i": 0,
+    "statement": "Lipedema is regarded by some authors as a condition distinct from lymphedema rather than a precursor of it.",
+    "stance": "supporting",
+    "finding": "In 250 lymphedema referrals, 9 lipedema patients had foot-sparing symmetric swelling and negative Stemmer sign, described as a clinical entity distinct from lymphedema needing different treatment.",
+    "old_quote": "These findings are representative of a clinical entity known as lipedema, which is distinct from lymphedema and for which treatment may be different."
+   },
+   {
+    "claim": "SCR-LIP-000688",
+    "i": 2,
+    "statement": "Lipedema was first delineated in the mid-twentieth century as a distinct syndrome of symmetric, foot-sparing leg fat with orthostatic edema, separate from lymphedema.",
+    "stance": "supporting",
+    "finding": "Among 250 lower extremity lymphedema cases, 9 lipedema patients showed bilateral symmetric foot-sparing swelling, absent Stemmer sign and fat pads anterior to the lateral malleoli, distinguishing lipedema from lymphedema.",
+    "old_quote": "These findings are representative of a clinical entity known as lipedema, which is distinct from lymphedema and for which treatment may be different."
+   },
+   {
+    "claim": "SCR-LIP-000744",
+    "i": 1,
+    "statement": "Lipedema is a clinical entity distinct from lymphedema, distinguishable clinically by foot sparing and a negative Stemmer sign.",
+    "stance": "supporting",
+    "finding": "Among 250 lower-extremity lymphedema cases, 9 lipedema patients showed symmetric foot-sparing swelling, absent Stemmer sign and malleolar fat pads, a distinct entity.",
+    "old_quote": "These findings are representative of a clinical entity known as lipedema, which is distinct from lymphedema and for which treatment may be different."
+   },
+   {
+    "claim": "SCR-LIP-000770",
+    "i": 10,
+    "statement": "Lipo-lymphedema is frequently described as an advanced stage or complication of lipedema attributed to chronic lymphatic overload, though cohort evidence of conversion is lacking.",
+    "stance": "context",
+    "finding": "Among 250 lymphedema referrals, 9 lipedema patients showed symmetric foot-sparing swelling and negative Stemmer sign, framed as an entity distinct from lymphedema.",
+    "old_quote": "These findings are representative of a clinical entity known as lipedema, which is distinct from lymphedema and for which treatment may be different."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28400",
+  "title": "Editorial for “Subcutaneous Adipose Tissue Edema in Lipedema Revealed by Noninvasive 3T Magnetic Resonance Lymphangiography”",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Wang_2023_Editorial.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1002_jmri_28400.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Wang_2023_Editorial.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000608",
+    "i": 3,
+    "statement": "No objective diagnostic tool or biomarker for lipedema is yet standardised or validated for routine clinical use.",
+    "stance": "supporting",
+    "finding": "Editorial stresses the lack of reliable lipedema biomarkers and highlights 3T MR lymphangiography as a promising but small-sample imaging biomarker versus obesity.",
+    "old_quote": "O editorial enfatiza a carência de biomarcadores confiáveis e eficazes do lipedema e o papel potencial das medidas de RM do conteúdo de gordura tecidual no diagnóstico diferencial entre lipedema e obesidade."
+   },
+   {
+    "claim": "SCR-LIP-000708",
+    "i": 6,
+    "statement": "Imaging and body-composition measures are proposed as diagnostic adjuncts, but their diagnostic performance and reliability remain insufficiently established.",
+    "stance": "supporting",
+    "finding": "Editorial stresses the lack of reliable lipedema biomarkers and highlights noncontrast 3T MR lymphangiography as promising versus obesity, limited by small samples.",
+    "old_quote": "O editorial enfatiza a carência de biomarcadores confiáveis e eficazes do lipedema e o papel potencial das medidas de RM do conteúdo de gordura tecidual no diagnóstico diferencial entre lipedema e obesidade."
+   },
+   {
+    "claim": "SCR-LIP-000713",
+    "i": 1,
+    "statement": "MRI patterns and volumes of subcutaneous tissue may help distinguish lipedema from lymphedema.",
+    "stance": "refines",
+    "finding": "Editorial notes small subgroup sizes (e.g., cancer-related lymphedema n=8) may compromise the reliability and specificity of MR lymphangiography findings.",
+    "old_quote": "Limitação central apontada: tamanhos amostrais pequenos em cada subgrupo (ex.: linfedema relacionado a tratamento de câncer, n = 8), o que pode comprometer a confiabilidade estatística e a suficiência de evidência para delinear a especificidade da linfangiografia por RM."
+   },
+   {
+    "claim": "SCR-LIP-000737",
+    "i": 1,
+    "statement": "Lymphatic and fluid changes, such as subcutaneous edema-like signal and dilated lymphatic vessels, may occur in lipedema and are not exclusive to lymphedema.",
+    "stance": "refines",
+    "finding": "Editorial on the 3T MR lymphangiography study: small subgroup sizes (e.g. cancer-related lymphedema n=8) may compromise statistical reliability and evidence on specificity.",
+    "old_quote": "Limitação central apontada: tamanhos amostrais pequenos em cada subgrupo (ex.: linfedema relacionado a tratamento de câncer, n = 8), o que pode comprometer a confiabilidade estatística e a suficiência de evidência para delinear a especificidade da linfangiografia por RM."
+   },
+   {
+    "claim": "SCR-LIP-000765",
+    "i": 3,
+    "statement": "Reliance on body mass index and the absence of validated objective criteria or biomarkers are reported to hinder recognition of lipedema.",
+    "stance": "supporting",
+    "finding": "Editorial emphasising the lack of reliable lipedema biomarkers and the potential of MR fat and edema measures to aid differential diagnosis from obesity, with small samples limiting evidence.",
+    "old_quote": "O editorial enfatiza a carência de biomarcadores confiáveis e eficazes do lipedema e o papel potencial das medidas de RM do conteúdo de gordura tecidual no diagnóstico diferencial entre lipedema e obesidade."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1016/j.mehy.2014.08.011",
+  "title": "Pathophysiological dilemmas of lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/E._2014_Pathophysiological dilemmas of lipedema.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Fisiopatologia/fichas/E._2014_Pathophysiological dilemmas of lipedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000639",
+    "i": 3,
+    "statement": "Neuropathic pain features and peripheral nerve involvement, including neurogenic inflammation, are frequently reported in lipedema.",
+    "stance": "supporting",
+    "finding": "Hypothesis review proposing estrogen-mediated peripheral nerve inflammation and sympathetic innervation abnormalities cause neuropathy and pain, with elevated malondialdehyde and protein carbonyls.",
+    "old_quote": "Marcadores de estresse oxidativo (malondialdeído, carbonilas proteicas) elevados no lipedema (Siems)"
+   },
+   {
+    "claim": "SCR-LIP-000643",
+    "i": 6,
+    "statement": "Altered estrogen signalling in affected adipose tissue, including an imbalanced estrogen receptor pattern and local aromatase activity, is proposed as a lipedema mechanism.",
+    "stance": "supporting",
+    "finding": "Critical review proposes an estrogen-regulated polygenic disease with decreased ERα and increased ERβ in the gluteal region, manifesting in parallel with feminine hormonal changes.",
+    "old_quote": "Até 60% dos casos sugerem herança autossômica dominante com penetrância incompleta (Child et al., 330 familiares)"
+   },
+   {
+    "claim": "SCR-LIP-000645",
+    "i": 2,
+    "statement": "Lipedema frequently runs in families, in a pattern suggested to be sex-limited autosomal dominant inheritance with incomplete penetrance.",
+    "stance": "context",
+    "finding": "Critical review citing the pedigree data (330 relatives): up to 60% of cases suggest autosomal dominant inheritance with incomplete penetrance; proposes an estrogen-regulated polygenic disease.",
+    "old_quote": "Até 60% dos casos sugerem herança autossômica dominante com penetrância incompleta (Child et al., 330 familiares)"
+   },
+   {
+    "claim": "SCR-LIP-000761",
+    "i": 3,
+    "statement": "Pedigree-based reports suggest familial lipedema may follow autosomal dominant inheritance with sex limitation, though X-linked and polygenic models are also proposed.",
+    "stance": "context",
+    "finding": "Review cites Child et al. (330 relatives): up to 60% of cases suggest autosomal dominant inheritance with incomplete penetrance.",
+    "old_quote": "Até 60% dos casos sugerem herança autossômica dominante com penetrância incompleta (Child et al., 330 familiares)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1177/0268355516639421",
+  "title": "First Dutch guidelines on lipedema using the international classification of functioning, disability and health",
+  "markdown": "/Users/alexandreamato/lipedema/Revisões e Guidelines/markdown/Halk_2017_First_Dutch_guidelines_on_lipedema.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Revisões e Guidelines/fichas/Halk_2017_First_Dutch_guidelines_on_lipedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000602",
+    "i": 1,
+    "statement": "Lipedema is frequently reported to be underdiagnosed or misdiagnosed, most often as obesity or lymphedema.",
+    "stance": "supporting",
+    "finding": "Dutch guideline: lipedema is frequently misdiagnosed as lymphedema or obesity or classified as aesthetic; recommends repeated clinical measurements (waist and limb circumferences, BMI, psychosocial distress) for early detection.",
+    "old_quote": "O lipedema é uma doença desafiadora frequentemente mal diagnosticada como linfedema ou obesidade. Apesar da ausência de critérios objetivos de diagnóstico e da compreensão limitada dos mecanismos fisiopatológicos"
+   },
+   {
+    "claim": "SCR-LIP-000704",
+    "i": 1,
+    "statement": "Clinical criteria for lipedema commonly include disproportionate symmetric limb fat sparing hands and feet, tenderness, easy bruising and a negative Stemmer sign.",
+    "stance": "supporting",
+    "finding": "Dutch guideline requires all five Wold anamnestic criteria plus at least one regional examination criterion pair, with extra criteria compensating for up to two absent ones; notes absence of objective criteria.",
+    "old_quote": "Apesar da ausência de critérios objetivos de diagnóstico e da compreensão limitada dos mecanismos fisiopatológicos"
+   },
+   {
+    "claim": "SCR-LIP-000710",
+    "i": 4,
+    "statement": "Lipedema is frequently misdiagnosed as obesity or lymphedema.",
+    "stance": "supporting",
+    "finding": "National guideline based on systematic literature review: lipedema is frequently misdiagnosed as lymphedema or obesity or classed as aesthetic; recommends repeated clinical measurements for early detection.",
+    "old_quote": "O lipedema é uma doença desafiadora frequentemente mal diagnosticada como linfedema ou obesidade. Apesar da ausência de critérios objetivos de diagnóstico e da compreensão limitada dos mecanismos fisiopatológicos"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1007/s13679-024-00579-8",
+  "title": "The Role of Physical Exercise as a Therapeutic Tool to Improve Lipedema: A Consensus Statement from the Italian Society of Motor and Sports Sciences (Società Italiana di Scienze Motorie e Sportive, SISMeS) and the Italian Society of Phlebology (Società Italiana di Flebologia, SIF)",
+  "markdown": "/Users/alexandreamato/lipedema/Revisões e Guidelines/markdown/Giuseppe_2024_The Role of Physical Exercise as a Therapeutic Tool to Improve Lipedema A Consen.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Revisões e Guidelines/fichas/Giuseppe_2024_The Role of Physical Exercise as a Therapeutic Tool to Improve Lipedema A Consen.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000668",
+    "i": 1,
+    "statement": "Decongestive therapy combined with exercise may reduce limb volume and pain more than pneumatic compression with exercise or exercise alone.",
+    "stance": "context",
+    "finding": "Italian consensus recommends exercise plus CDT, citing the RCT showing greater limb volume reduction with CDT plus exercise.",
+    "old_quote": "CDT + exercício físico produz redução significativa do volume de membros vs IPCT + exercício ou exercício isolado (Atan & Bahar-Özdemir RCT 2021)"
+   },
+   {
+    "claim": "SCR-LIP-000749",
+    "i": 1,
+    "statement": "Multimodal decongestive therapy combined with exercise is associated with reductions in limb volume or circumference in lipedema.",
+    "stance": "context",
+    "finding": "Italian SISMeS/SIF consensus recommends exercise plus complete decongestive therapy, citing the RCT showing superior limb volume reduction with CDT plus exercise.",
+    "old_quote": "CDT + exercício físico produz redução significativa do volume de membros vs IPCT + exercício ou exercício isolado (Atan & Bahar-Özdemir RCT 2021)"
+   },
+   {
+    "claim": "SCR-LIP-000757",
+    "i": 1,
+    "statement": "Structured exercise combined with decongestive therapy reduces limb volume and pain in lipedema.",
+    "stance": "context",
+    "finding": "Italian consensus recommends aquatic, aerobic and strength exercise with decongestive therapy and diet, citing superiority of decongestive therapy plus exercise.",
+    "old_quote": "CDT + exercício físico produz redução significativa do volume de membros vs IPCT + exercício ou exercício isolado (Atan & Bahar-Özdemir RCT 2021)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1016/j.jss.2020.03.055",
+  "title": "Adipose Tissue Hypertrophy, An Aberrant Biochemical Profile and Distinct Gene Expression in Lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/Gunther_2020_Adipose Tissue Hypertrophy, An Aberrant Biochemical Profile and Distin.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1016_j_jss_2020_03_055.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Fisiopatologia/fichas/Gunther_2020_Adipose Tissue Hypertrophy, An Aberrant Biochemical Profile and Distin.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000581",
+    "i": 0,
+    "statement": "Lipedema adipose tissue is reported to show histological and molecular features that differ from control tissue of similar body mass and from lymphedema.",
+    "stance": "supporting",
+    "finding": "Versus BMI-matched controls, lipedema tissue showed adipocyte hypertrophy, intercellular fibrosis, epidermal thickening, aberrant lipid metabolism and a distinct adipogenesis gene expression profile (small sample).",
+    "old_quote": "O lipedema apresenta-se como uma doença distinguível com arquitetura tecidual típica (hipertrofia de adipócitos, fibrose intercelular, espessamento epidérmico) e metabolismo lipídico aberrante, diferente da obesidade e do linfedema."
+   },
+   {
+    "claim": "SCR-LIP-000729",
+    "i": 1,
+    "statement": "Lipedema adipose tissue and stem cells show altered gene expression and DNA methylation compared with controls.",
+    "stance": "supporting",
+    "finding": "Adipogenesis PCR array of 84 genes: CCND1 upregulated (2.16x) and CEBPD, CFD, NCOR2, KLF4 downregulated in lipedema tissue vs matched controls.",
+    "old_quote": "PCR array de adipogênese (84 genes): apenas 5 genes diferencialmente expressos. Upregulado: CCND1 (2,16×, P=0,016). Downregulados: CEBPD (-2,7×, P<0,001), CFD (-1,88×, P=0,01), NCOR2 (-1,81×, P=0,037), KLF4 (-3,57×, P=0,01)."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.200114",
+  "title": "Criação de questionário e modelo de rastreamento de lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Pessoal/markdown/amato_2020_questionnaire-screening.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Pessoal/fichas/amato_2020_questionnaire-screening.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000606",
+    "i": 0,
+    "statement": "Screening questionnaires and simple clinical-criteria algorithms are reported to discriminate lipedema from non-lipedema or lymphedema with good accuracy.",
+    "stance": "supporting",
+    "finding": "Self-applied 9-item questionnaire in 109 women: AUC 0.912 for a 7-question model and 0.8615 for total score against expert diagnosis; 'feeling something wrong in the legs' most discriminative (OR 4.328).",
+    "old_quote": "aumentando o nível de suspeição clínica em uma doença historicamente subdiagnosticada"
+   },
+   {
+    "claim": "SCR-LIP-000766",
+    "i": 0,
+    "statement": "A self-administered lipedema screening questionnaire may discriminate lipedema from non-lipedema, though sensitivity at a population cut-off is low and external validation lacking.",
+    "stance": "supporting",
+    "finding": "A 9-item self-applied questionnaire achieved AUC 0.912 (7-question model) and 0.8615 (total score) against expert diagnosis in 109 women; 'feeling something wrong in the legs' was most discriminative (OR 4.328).",
+    "old_quote": "aumentando o nível de suspeição clínica em uma doença historicamente subdiagnosticada"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1055/a-2183-7414",
+  "title": "Auf der Suche nach der Evidenz: Eine systematische Übersichtsarbeit zur Pathologie des Lipödems",
+  "markdown": "/Users/alexandreamato/lipedema/Literatura Complementar/markdown/Funke_2023_Searching.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Literatura Complementar/fichas/Funke_2023_Searching.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000644",
+    "i": 0,
+    "statement": "Circulating testosterone and estradiol are reported not to differ between women with lipedema and controls, though evidence is limited.",
+    "stance": "supporting",
+    "finding": "PRISMA systematic review of lipedema pathology: testosterone and estradiol showed no significant difference versus controls in plasma; etiology remains largely uncertain despite near-exclusive female occurrence.",
+    "old_quote": "testosterona e estradiol sem diferença"
+   },
+   {
+    "claim": "SCR-LIP-000729",
+    "i": 0,
+    "statement": "Lipedema adipose tissue and stem cells show altered gene expression and DNA methylation compared with controls.",
+    "stance": "supporting",
+    "finding": "Systematic review notes 3429 differentially expressed genes in lipedema adipose-derived stem cells, including cell-cycle genes; aetiology uncertain and no inherited variants identified.",
+    "old_quote": "3429 genes diferencialmente expressos (Ishaq) — genes de ciclo celular (Bub1, CDC20, BIRC5) proeminentemente afetados"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1016/j.jpsychores.2025.112306",
+  "title": "Lipedema and depression - A systematic review",
+  "markdown": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/markdown/Zimmermann_2025_lipedema_depression_systematic_review.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1016_j_jpsychores_2025_112306.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/fichas/Zimmermann_2025_lipedema_depression_systematic_review.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000692",
+    "i": 0,
+    "statement": "Depressive symptoms are frequently reported in lipedema, more often than in population controls.",
+    "stance": "supporting",
+    "finding": "Systematic review of 16 studies (4537 patients): depression prevalence 23%-59.2% (40% in the largest, n=1362), mean PHQ-9 10.8-12.2, with a suggested dose-response with stage.",
+    "old_quote": "Prevalências de depressão reportadas entre 23% e 59,2% Maior estudo (n=1362) reportou prevalência de 40% para depressão Vários estudos encontraram associação positiva entre depressão e estadiamento do lipedema — sugestivo de relação dose-resposta"
+   },
+   {
+    "claim": "SCR-LIP-000785",
+    "i": 0,
+    "statement": "Depressive symptoms are frequently reported in women with lipedema, often reaching moderate or greater severity on screening instruments.",
+    "stance": "supporting",
+    "finding": "Systematic review of 16 studies (4537 patients): depression prevalence 23% to 59.2% (40% in the largest study, n=1362), mean PHQ-9 10.8-12.2, with a suggested association with stage.",
+    "old_quote": "Prevalências de depressão reportadas entre 23% e 59,2% Maior estudo (n=1362) reportou prevalência de 40% para depressão Vários estudos encontraram associação positiva entre depressão e estadiamento do lipedema — sugestivo de relação dose-resposta"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2023.29151.editorial",
+  "title": "Three-Dimensional Ultrasonography for Lipedema Diagnosis",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Rockson_2023_ThreeDimensional.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1089_lrb_2023_29151_editorial.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Rockson_2023_ThreeDimensional.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000598",
+    "i": 5,
+    "statement": "Qualitative ultrasound patterns of dermis and hypodermis, including septal changes and hyperechoic nodules, may classify structural tissue alterations in lipedema.",
+    "stance": "context",
+    "finding": "Editorial states the descriptive 3D ultrasound study offers a first view of its utility for characterizing adipose tissue and fascial planes in lipedema.",
+    "old_quote": "O estudo descritivo oferece primeira visão da utilidade da US 3D na caracterização tecidual do tecido adiposo e dos planos fasciais nas regiões afetadas."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1111/ddg.15064",
+  "title": "Breaking the circle‐effectiveness of liposuction in lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/markdown/Seefeldt_2023_Breaking.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1111_ddg_15064.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/fichas/Seefeldt_2023_Breaking.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000620",
+    "i": 0,
+    "statement": "Other chronic pain conditions, such as joint pain, arthritis and migraine, are frequently reported as comorbidities of lipedema.",
+    "stance": "supporting",
+    "finding": "In 860 lipedema patients, 99% had at least one comorbidity: joint pain 58%, insomnia 36%, migraine 35%, depression 31%; fibromyalgia not listed.",
+    "old_quote": "Comorbidades: 99% com ao menos uma; menstruação anormal 43%; insônia 36%; enxaqueca 35%; alergias 33%; depressão 31%; linfedema 30%; dor articular 58%; hipotireoidismo 13%"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines13030561",
+  "title": "Lipedema: A Disease Triggered by M2 Polarized Macrophages?",
+  "markdown": "/Users/alexandreamato/lipedema/Literatura Complementar/markdown/Grewal_2025_Disease.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_3390_biomedicines13030561.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Literatura Complementar/fichas/Grewal_2025_Disease.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000634",
+    "i": 5,
+    "statement": "Macrophages in lipedema tissue are reported to show a predominantly alternatively activated, anti-inflammatory phenotype rather than a classical pro-inflammatory one.",
+    "stance": "refines",
+    "finding": "Review frames lipedema as M2-macrophage-driven; CRP normal but TNFSF14, S100-A12 and MDA elevated in stage 3.",
+    "old_quote": "marcadores inflamatórios e oxidativos (CRP normal, mas TNFSF14, S100-A12, MDA elevados em estágio 3)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.4172/2161-1173.1000133",
+  "title": "Liposuction: A Surgical Tool to Improve the Quality of Life after Morbid Medical Conditions: Review of Literature",
+  "markdown": null,
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_4172_2161_1173_1000133.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Literatura Complementar/fichas/Elkhatib_2014_Liposuction.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000651",
+    "i": 20,
+    "statement": "Liposuction for lipedema is associated with reduced pain and other symptoms compared with preoperative status, mainly in uncontrolled studies.",
+    "stance": "context",
+    "finding": "Narrative review lists lipedema among non-cosmetic indications for which liposuction is reported effective, without a measured pain outcome.",
+    "old_quote": "Indicações não-cosméticas confirmadas como eficazes: linfedema crônico, lipedema, lipomatose, hiperídrose, reconstrução mamária"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.12968/bjcn.2016.21.sup10.s6",
+  "title": "Diagnosis and management of lipoedema in the community",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Diagnosis_management_lipoedema_community.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_12968_bjcn_2016_21_sup10_s6.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Diagnosis_management_lipoedema_community.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000666",
+    "i": 4,
+    "statement": "Guidelines and consensus statements recommend conservative management, including diet, weight control, exercise and compression, as first-line care for lipedema.",
+    "stance": "supporting",
+    "finding": "Community review describes five conservative pillars: healthy anti-inflammatory diet, low-impact exercise, skin care, manual lymphatic drainage and flat-knit compression, with early diagnosis.",
+    "old_quote": "O manejo conservador inclui cinco pilares: alimentação saudável (dieta mediterrânea, anti-inflamatória RAD), exercícios de baixo impacto (natação, pilates, yoga, caminhada), cuidados com a pele, drenagem linfática manual e meias de compressão plana"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2020.0019",
+  "title": "The Effects of Complete Decongestive Therapy or Intermittent Pneumatic Compression Therapy or Exercise Only in the Treatment of Severe Lipedema: A Randomized Controlled Trial",
+  "markdown": "/Users/alexandreamato/lipedema/Tratamento Conservador/markdown/Atan_2020_The_Effects_of_Complete_Decongestive.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Tratamento Conservador/fichas/Atan_2020_The_Effects_of_Complete_Decongestive.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000699",
+    "i": 0,
+    "statement": "Complete decongestive therapy, especially combined with exercise or pneumatic compression, is associated with reduced limb volume and circumference in lipedema.",
+    "stance": "supporting",
+    "finding": "RCT of 33 women with severe lipedema: CDT plus exercise beat pneumatic compression plus exercise and exercise alone, reducing volume about 1,150-1,200 mL per leg, pain VAS 7.73 to 3.09, and improving SF-36 function.",
+    "old_quote": "entretanto, CDT associada a exercícios foi superior aos outros braços para reduzir volume dos membros, dor e melhorar o funcionamento físico do SF-36"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.3390/jpm12020268",
+  "title": "A Multi-Gene Panel to Identify Lipedema-Predisposing Genetic Variants by a Next-Generation Sequencing Strategy",
+  "markdown": "/Users/alexandreamato/lipedema/Genética/markdown/Sandro_2022_A Multi-Gene Panel to Identify Lipedema-Predisposing Genetic Variants .md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_3390_jpm12020268.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Genética/fichas/Sandro_2022_A Multi-Gene Panel to Identify Lipedema-Predisposing Genetic Variants .json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000727",
+    "i": 0,
+    "statement": "Deleterious variants in genes of lipid metabolism, adipogenesis and insulin signalling are found in a minority of people with lipedema.",
+    "stance": "supporting",
+    "finding": "305-gene NGS panel in 162 patients: 21 heterozygous deleterious variants in 17 (10.5%) across 12 genes (PLIN1, LIPE, PPARG, POMC and others), including PLIN1 c.722T>C linked to partial lipodystrophy.",
+    "old_quote": "21 variantes deletérias heterozigóticas identificadas em 17 de 162 pacientes (10,5% da coorte) Variantes distribuídas em 12 genes: PLIN1, LIPE, PPARG, POMC, NR0B2, GCKR, NPC1"
+   }
+  ]
+ }
+]

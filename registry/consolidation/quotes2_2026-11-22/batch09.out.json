@@ -1,0 +1,349 @@
+[
+ {
+  "ref": "DOI:10.1097/00006534-199411000-00014",
+  "claim": "SCR-LIP-000580",
+  "i": 2,
+  "quote": "Notably, the lower extremity swelling was always bilateral and symmetrical in nature and never involved the feet. Skin changes characteristic of lymphedema were not found, and consistent fat pads were present anterior to the lateral malleoli in each patient.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "reason": "Stemmer sign is never mentioned in the article; the paper reports absent lymphedema skin changes instead.",
+  "finding": "Case series: among 250 patients referred with lower-extremity lymphedema, 9 women had lipedema, with bilateral symmetric swelling that never involved the feet, no skin changes characteristic of lymphedema and fat pads anterior to the lateral malleoli; described as an entity distinct from lymphedema. Small uncontrolled series."
+ },
+ {
+  "ref": "DOI:10.1097/00006534-199411000-00014",
+  "claim": "SCR-LIP-000589",
+  "i": 2,
+  "quote": "In a review of 250 cases of lymphedema of the lower extremity, 9 patients were noted to share unique similarities in their history and physical findings.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "reason": "Stemmer sign is never mentioned in the article; the paper reports absent lymphedema skin changes instead.",
+  "finding": "Case series: in a review of 250 patients referred with lower-extremity lymphedema, 9 women were found to have lipedema (symmetric swelling sparing the feet, no lymphedema skin changes, malleolar fat pads), all previously told they had lymphedema. Small single-centre series."
+ },
+ {
+  "ref": "DOI:10.1097/00006534-199411000-00014",
+  "claim": "SCR-LIP-000673",
+  "i": 0,
+  "quote": "These findings are representative of a clinical entity known as lipedema, which is distinct from lymphedema and for which treatment may be different.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "reason": "Stemmer sign is never mentioned in the article; the paper reports absent lymphedema skin changes instead.",
+  "finding": "Case series: among 250 patients referred with lower-extremity lymphedema, 9 women had lipedema, with bilateral symmetric swelling that never involved the feet, no skin changes characteristic of lymphedema and fat pads anterior to the lateral malleoli; described as an entity distinct from lymphedema. Small uncontrolled series."
+ },
+ {
+  "ref": "DOI:10.1097/00006534-199411000-00014",
+  "claim": "SCR-LIP-000688",
+  "i": 2,
+  "quote": "Notably, the lower extremity swelling was always bilateral and symmetrical in nature and never involved the feet. Skin changes characteristic of lymphedema were not found, and consistent fat pads were present anterior to the lateral malleoli in each patient.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "reason": "Stemmer sign is never mentioned in the article; the paper reports absent lymphedema skin changes instead.",
+  "finding": "Case series: among 250 patients referred with lower-extremity lymphedema, 9 women had lipedema, with bilateral symmetric swelling that never involved the feet, no skin changes characteristic of lymphedema and fat pads anterior to the lateral malleoli; described as an entity distinct from lymphedema. Small uncontrolled series."
+ },
+ {
+  "ref": "DOI:10.1097/00006534-199411000-00014",
+  "claim": "SCR-LIP-000744",
+  "i": 1,
+  "quote": "Notably, the lower extremity swelling was always bilateral and symmetrical in nature and never involved the feet. Skin changes characteristic of lymphedema were not found, and consistent fat pads were present anterior to the lateral malleoli in each patient.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "reason": "Stemmer sign is never mentioned in the article; the paper reports absent lymphedema skin changes instead.",
+  "finding": "Case series: among 250 patients referred with lower-extremity lymphedema, 9 women had lipedema, with bilateral symmetric swelling that never involved the feet, no skin changes characteristic of lymphedema and fat pads anterior to the lateral malleoli; described as an entity distinct from lymphedema. Small uncontrolled series."
+ },
+ {
+  "ref": "DOI:10.1097/00006534-199411000-00014",
+  "claim": "SCR-LIP-000770",
+  "i": 10,
+  "quote": "These findings are representative of a clinical entity known as lipedema, which is distinct from lymphedema and for which treatment may be different.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "reason": "Stemmer sign is never mentioned in the article; the paper reports absent lymphedema skin changes instead.",
+  "finding": "Case series: among 250 patients referred with lower-extremity lymphedema, 9 women had lipedema, with bilateral symmetric swelling that never involved the feet, no skin changes characteristic of lymphedema and fat pads anterior to the lateral malleoli; described as an entity distinct from lymphedema. Small uncontrolled series."
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28400",
+  "claim": "SCR-LIP-000608",
+  "i": 3,
+  "quote": "An essential obstacle to lipedema regulation is a shortage of reliable and effective biomarkers of the condition.",
+  "quote_location": "Editorial, body",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28400",
+  "claim": "SCR-LIP-000708",
+  "i": 6,
+  "quote": "One limitation of the current work is the relatively small sample sizes in each enrolled subject subgroup being imaged and analyzed, say, the subgroup number of cancer treatment-related lymphedema (lymphedema, n = 8).",
+  "quote_location": "Editorial, body",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28400",
+  "claim": "SCR-LIP-000713",
+  "i": 1,
+  "quote": "One limitation of the current work is the relatively small sample sizes in each enrolled subject subgroup being imaged and analyzed, say, the subgroup number of cancer treatment-related lymphedema (lymphedema, n = 8). The insufficiency in involved sample sizes may more or less impact on both the statistical reliability and sufficiency of evidence in better and effectively delineating the specificity of MR lymphangiography to interstitial fluid clearance and the lymphatic network.",
+  "quote_location": "Editorial, body",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28400",
+  "claim": "SCR-LIP-000737",
+  "i": 1,
+  "quote": "One limitation of the current work is the relatively small sample sizes in each enrolled subject subgroup being imaged and analyzed, say, the subgroup number of cancer treatment-related lymphedema (lymphedema, n = 8). The insufficiency in involved sample sizes may more or less impact on both the statistical reliability and sufficiency of evidence in better and effectively delineating the specificity of MR lymphangiography to interstitial fluid clearance and the lymphatic network.",
+  "quote_location": "Editorial, body",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28400",
+  "claim": "SCR-LIP-000765",
+  "i": 3,
+  "quote": "An essential obstacle to lipedema regulation is a shortage of reliable and effective biomarkers of the condition. Discriminating lipedema from primary or secondary lymphedema and obesity is out of question a key step for clinical diagnosis in professional medical institutions. MRI measurements of tissue fat content have potential to aid in differential diagnosis of lipedema from obesity.",
+  "quote_location": "Editorial, body",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1016/j.mehy.2014.08.011",
+  "claim": "SCR-LIP-000639",
+  "i": 3,
+  "quote": "Inflammation of the peripheral nerves and sympathetic innervation abnormalities of the subcutaneous adipose tissue also involving estrogen may be responsible for neuropathy.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "reason": "The malondialdehyde/protein carbonyl data come from a cited study, not from this review. | verifier fix: Finding grounded, but a hypothesis review with no data does not show neuropathic features are 'frequently reported'; context | verifier fix: Finding grounded, but a hypothesis review with no data does not show neuropathic features are 'frequently reported'; context",
+  "finding": "Hypothesis review proposing that estrogen-involved inflammation of peripheral nerves and sympathetic innervation abnormalities of subcutaneous adipose tissue may cause neuropathy in lipedema; it cites a shock wave therapy study reporting raised serum malondialdehyde and plasma protein carbonyls. No original data.",
+  "stance": "context",
+  "stance_reason": "Finding grounded, but a hypothesis review with no data does not show neuropathic features are 'frequently reported'; context"
+ },
+ {
+  "ref": "DOI:10.1016/j.mehy.2014.08.011",
+  "claim": "SCR-LIP-000643",
+  "i": 6,
+  "quote": "According to our hypothesis, lipedema is an estrogen-regulated polygenetic disease, which manifests in parallel with feminine hormonal changes and leads to vasculo- and lymphangiopathy.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "reason": "The ERα/ERβ gluteal finding is from a cited study of overweight/obese women (Gavin et al.), not lipedema.",
+  "finding": "Hypothesis review proposing lipedema as an estrogen-regulated polygenic disease manifesting with feminine hormonal changes; to explain region-specific fat it cites a study of overweight-to-obese premenopausal women (not lipedema) with decreased ERα and increased ERβ in gluteal versus abdominal fat. No original data."
+ },
+ {
+  "ref": "DOI:10.1016/j.mehy.2014.08.011",
+  "claim": "SCR-LIP-000645",
+  "i": 2,
+  "quote": "Based on a clinical report, studying 330 family members, a possible autosomal dominant inheritance with incomplete penetrance was suspected, however, exact genes involved in lipedema were not identified here",
+  "quote_location": "Background (Genetics)",
+  "finding_ok": false,
+  "reason": "The record conflated two cited figures: 60% inherited (one reference) and autosomal dominant inheritance from 330 relatives (another).",
+  "finding": "Hypothesis review citing earlier reports that lipedema was suggested to be inherited in up to 60% of patients and that a pedigree study of 330 family members suggested autosomal dominant inheritance with incomplete penetrance; it proposes an estrogen-regulated polygenic disease. No original data."
+ },
+ {
+  "ref": "DOI:10.1016/j.mehy.2014.08.011",
+  "claim": "SCR-LIP-000761",
+  "i": 3,
+  "quote": "Based on a clinical report, studying 330 family members, a possible autosomal dominant inheritance with incomplete penetrance was suspected, however, exact genes involved in lipedema were not identified here",
+  "quote_location": "Background (Genetics)",
+  "finding_ok": false,
+  "reason": "The record conflated two cited figures: 60% inherited (one reference) and autosomal dominant inheritance from 330 relatives (another).",
+  "finding": "Hypothesis review citing earlier reports that lipedema was suggested to be inherited in up to 60% of patients and that a pedigree study of 330 family members suggested autosomal dominant inheritance with incomplete penetrance; it proposes an estrogen-regulated polygenic disease. No original data."
+ },
+ {
+  "ref": "DOI:10.1177/0268355516639421",
+  "claim": "SCR-LIP-000602",
+  "i": 1,
+  "quote": "Lipedema is a very challenging disease that is often misdiagnosed as lymphedema or obesity.",
+  "quote_location": "Conclusion",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1177/0268355516639421",
+  "claim": "SCR-LIP-000704",
+  "i": 1,
+  "quote": "Diagnosis is certain when present: A1+2+3+4+5 PLUS ((B6+B7) or (C8+C9) or (D10+D11) or E12).",
+  "quote_location": "Table 1 (diagnostic criteria)",
+  "finding_ok": false,
+  "reason": "E12 is a single criterion, not a pair; the compensation rule applies to criteria groups A to E.",
+  "finding": "Dutch guideline (systematic review plus expert task force): diagnosis is certain with all five Wold anamnestic criteria (A1-5) plus one examination criterion set (B6+B7, C8+C9, D10+D11 or E12); if at most two of the criteria groups A to E are absent, extra criteria F13 or F14 also assure the diagnosis. The guideline notes the lack of objective diagnostic criteria."
+ },
+ {
+  "ref": "DOI:10.1177/0268355516639421",
+  "claim": "SCR-LIP-000710",
+  "i": 4,
+  "quote": "It is likely that lipedema is frequently misdiagnosed or wrongly diagnosed as only an aesthetic problem and therefore under- or mis-treated.",
+  "quote_location": "Abstract, Conclusions",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1007/s13679-024-00579-8",
+  "claim": "SCR-LIP-000668",
+  "i": 1,
+  "quote": "The main findings were that limb volume measurements decreased significantly in the CDT group compared to the other two groups and that IPCT applied in addition to PE was not superior to the PE-only group in patients with severe lipedema",
+  "quote_location": "Physical exercise section",
+  "finding_ok": false,
+  "reason": "The consensus describes the RCT but does not issue an explicit recommendation to combine exercise with CDT.",
+  "finding": "SISMeS/SIF consensus statement on exercise in lipedema describes the RCT of Atan and Bahar-Özdemir, in which limb volume decreased significantly more with CDT plus exercise than with pneumatic compression plus exercise or exercise alone; it advocates tailored exercise (especially water-based) within a multidisciplinary approach, noting experimental studies are limited."
+ },
+ {
+  "ref": "DOI:10.1007/s13679-024-00579-8",
+  "claim": "SCR-LIP-000749",
+  "i": 1,
+  "quote": "The main findings were that limb volume measurements decreased significantly in the CDT group compared to the other two groups and that IPCT applied in addition to PE was not superior to the PE-only group in patients with severe lipedema",
+  "quote_location": "Physical exercise section",
+  "finding_ok": false,
+  "reason": "The consensus describes the RCT but does not issue an explicit recommendation to combine exercise with CDT.",
+  "finding": "SISMeS/SIF consensus statement on exercise in lipedema describes the RCT of Atan and Bahar-Özdemir, in which limb volume decreased significantly more with CDT plus exercise than with pneumatic compression plus exercise or exercise alone; it advocates tailored exercise (especially water-based) within a multidisciplinary approach, noting experimental studies are limited."
+ },
+ {
+  "ref": "DOI:10.1007/s13679-024-00579-8",
+  "claim": "SCR-LIP-000757",
+  "i": 1,
+  "quote": "The main findings were that limb volume measurements decreased significantly in the CDT group compared to the other two groups and that IPCT applied in addition to PE was not superior to the PE-only group in patients with severe lipedema",
+  "quote_location": "Physical exercise section",
+  "finding_ok": false,
+  "reason": "The consensus describes the RCT but does not issue an explicit recommendation to combine exercise with CDT.",
+  "finding": "SISMeS/SIF consensus statement on exercise in lipedema describes the RCT of Atan and Bahar-Özdemir, in which limb volume decreased significantly more with CDT plus exercise than with pneumatic compression plus exercise or exercise alone; it advocates tailored exercise (especially water-based) within a multidisciplinary approach, noting experimental studies are limited."
+ },
+ {
+  "ref": "DOI:10.1016/j.jss.2020.03.055",
+  "claim": "SCR-LIP-000581",
+  "i": 0,
+  "quote": "Histologic evaluation of the adipose tissue showed increased intercellular fibrosis and adipocyte hypertrophy. Serum analysis showed an aberrant lipid metabolism without changes in the circulating adipokines. In an adipogenesis gene array, a distinct gene expression profile associated with macrophages was observed.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "Library markdown is a Portuguese translation; quote taken from the English abstract (Europe PMC). Finding checked against English PDF."
+ },
+ {
+  "ref": "DOI:10.1016/j.jss.2020.03.055",
+  "claim": "SCR-LIP-000729",
+  "i": 1,
+  "quote": "In an adipogenesis gene array, a distinct gene expression profile associated with macrophages was observed.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "Library markdown is a Portuguese translation; the CCND1/CEBPD/CFD/NCOR2/KLF4 fold changes were confirmed in the English PDF (Results), but the checker cannot see the PDF, so the abstract is quoted."
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.200114",
+  "claim": "SCR-LIP-000606",
+  "i": 0,
+  "quote": "Without these items, the receiver operating characteristic curve (ROC Curve) has an area of 0.912, which enabled construction of the mathematical predictive model (Figure 1B).",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.200114",
+  "claim": "SCR-LIP-000766",
+  "i": 0,
+  "quote": "A predictive model using individual question scores achieved an excellent probability of correct diagnosis, at 91.2%, and a predictive model based on total score also achieved a good probability of correct diagnosis, at 86.15%.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1055/a-2183-7414",
+  "claim": "SCR-LIP-000644",
+  "i": 0,
+  "quote": "Testosteron, 17β-Estradiol, Progesteron und das C-Peptid schienen unauffällig",
+  "quote_location": "Results (biomarkers)",
+  "finding_ok": false,
+  "reason": "Article is in German; the hormone result is from a single cited study and is described as unremarkable, not as a tested difference.",
+  "finding": "PRISMA systematic review of 53 studies on lipedema pathology: citing Nankam et al., it reports that plasma testosterone, 17β-estradiol, progesterone and C-peptide appeared unremarkable in lipedema; the aetiology remains largely unclear."
+ },
+ {
+  "ref": "DOI:10.1055/a-2183-7414",
+  "claim": "SCR-LIP-000729",
+  "i": 0,
+  "quote": "Zusätzlich identifizierte Ishaq et al. bei der Transkriptom-Analyse von Lipödem-ASCs bei 3429 Genen signifikante Unterschiede zu KontrollACSs.",
+  "quote_location": "Results (gene expression)",
+  "finding_ok": false,
+  "reason": "Review does report deleterious variants (Michelini 2022), so 'no inherited variants identified' was inaccurate; German article quoted verbatim.",
+  "finding": "PRISMA systematic review of 53 studies: cites a transcriptome analysis (Ishaq et al.) finding 3429 genes significantly different in lipedema adipose-derived stem cells versus controls, notably cell-cycle genes; aetiology remains largely unclear and no single penetrant lipedema gene has been demonstrated."
+ },
+ {
+  "ref": "DOI:10.1016/j.jpsychores.2025.112306",
+  "claim": "SCR-LIP-000692",
+  "i": 0,
+  "quote": "The available data suggest that the prevalence of depressive syndromes in lipedema patients is higher than in the general population and appears to be comparable to the prevalence in patients with obesity.",
+  "quote_location": "Abstract, Discussion",
+  "finding_ok": false,
+  "reason": "Article reports a positive association with stage, not a dose-response.",
+  "finding": "Systematic review (conference abstract) of 16 studies (4537 patients): depression prevalence 23% to 59.2% (40% in the largest study, n = 1362), mean PHQ-9 10.8-12.2; several studies found a positive association with stage, and prevalence appears higher than in the general population and comparable to obesity."
+ },
+ {
+  "ref": "DOI:10.1016/j.jpsychores.2025.112306",
+  "claim": "SCR-LIP-000785",
+  "i": 0,
+  "quote": "Reported prevalences of depression (according to established cutoffs of the used questionnaires or according to self-report) were reported between 23 % and 59.2 %. The largest study (n = 1362) reported a prevalence of 40 % for depression.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2023.29151.editorial",
+  "claim": "SCR-LIP-000598",
+  "i": 5,
+  "quote": "This descriptive study provides a first insight into the utility of the diagnostic modality in the tissue characterization of both adipose tissue and the fascial planes within the affected regions, highlighting the distinctive features that aggregate and distinguish lipohypertrophy and lipedema.",
+  "quote_location": "Editorial",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1111/ddg.15064",
+  "claim": "SCR-LIP-000620",
+  "i": 0,
+  "quote": "Joint pain existed in 500 (58%) cases of the underlying study population. Highest prevalence showed menstruation complains (43%), insomnia (36%), migraine (35%), allergies (33%), depression (31%) and lymphedema.",
+  "quote_location": "Discussion, Comorbidity",
+  "finding_ok": true,
+  "reason": "Cross-sectional online survey; only 12 (1%) reported no comorbidity."
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines13030561",
+  "claim": "SCR-LIP-000634",
+  "i": 5,
+  "quote": "Macrophages in the adipose tissue of patients have an anti-inflammatory M2 phenotype and express high levels of the scavenger receptor CD163.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.4172/2161-1173.1000133",
+  "claim": "SCR-LIP-000651",
+  "i": 20,
+  "quote": "Liposuction is the most frequent aesthetic procedure worldwide for adipose tissue reduction and treatment of lipedema.",
+  "quote_location": "Conclusion",
+  "finding_ok": false,
+  "reason": "Lipedema is only named in the conclusion; no effectiveness data for lipedema.",
+  "finding": "Narrative review of liposuction indications mentions lipedema only in passing, calling liposuction the most frequent procedure for adipose tissue reduction and treatment of lipedema; it presents no lipedema data and no pain outcome."
+ },
+ {
+  "ref": "DOI:10.12968/bjcn.2016.21.sup10.s6",
+  "claim": "SCR-LIP-000666",
+  "i": 4,
+  "quote": "Management of lipoedema consists of accurate diagnosis, psychological care, management of orthostatic oedema, and prevention of progression through skin care and weight management.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "reason": "Self-care table has six elements (incl. psychological support); the diet is 'healthy balanced', not anti-inflammatory.",
+  "finding": "Community nursing review: management of lipoedema consists of accurate diagnosis, psychological care, management of orthostatic oedema and prevention of progression through skin care and weight management; self-care covers healthy eating, low-impact exercise, skin care, manual lymphatic drainage (not indicated in early oedema-free stages), flat-knit compression and psychological support. No original data."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2020.0019",
+  "claim": "SCR-LIP-000699",
+  "i": 0,
+  "quote": "However, when the difference between treatments was investigated, CDT administered in addition to the exercises has been shown to provide significant improvements in reducing limb volumes, pain, and physical function.",
+  "quote_location": "Abstract, Conclusions",
+  "finding_ok": false,
+  "reason": "The per-leg reduction of about 1,150-1,200 mL was derived, not stated; replaced by the table values.",
+  "finding": "RCT of 33 women with severe lipedema (31 completed): CDT plus exercise reduced limb volume (right 11911.1 to 10758.1 mL, left 12039.8 to 10841.9 mL), pain VAS (7.73 to 3.09) and improved SF-36 physical functioning significantly more than pneumatic compression plus exercise or exercise alone; small sample, 6 weeks."
+ },
+ {
+  "ref": "DOI:10.3390/jpm12020268",
+  "claim": "SCR-LIP-000727",
+  "i": 0,
+  "quote": "Twenty-one deleterious variants, according to 3 out of 5 predictors, were detected in PLIN1, LIPE, ALDH18A1, PPARG, GHR, INSR, RYR1, NPC1, POMC, NR0B2, GCKR, PPARA in 17 patients.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "reason": "'Heterozygous' for all variants and the 10.5% figure are not stated in the article.",
+  "finding": "305-gene NGS panel in 162 Italian and American lipedema patients: 21 deleterious variants (3 of 5 predictors) in 17 patients across 12 genes (PLIN1, LIPE, PPARG, POMC and others), including PLIN1 c.722T>C in a gene that causes familial partial lipodystrophy type 4. No control group."
+ }
+]

@@ -1,0 +1,451 @@
+[
+ {
+  "ref": "DOI:10.3390/biomedicines10123081",
+  "title": "Lipedema: Insights into Morphology, Pathophysiology, and Challenges",
+  "markdown": "/Users/alexandreamato/lipedema/Literatura Complementar/markdown/Poojari_2022_insights.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_3390_biomedicines10123081.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Literatura Complementar/fichas/Poojari_2022_insights.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000581",
+    "i": 5,
+    "statement": "Lipedema adipose tissue is reported to show histological and molecular features that differ from control tissue of similar body mass and from lymphedema.",
+    "stance": "supporting",
+    "finding": "Review: exosome, cytokine, lipidomic and metabolomic profiling suggest lipedema is distinct from obesity and lymphedema, with fat cell hyperproliferation, fibrosis and inflammation.",
+    "old_quote": "Biomarcadores em investigação: exossomas, lipidômica, metabolômica, perfil de citocinas — sugerem condição distinta de obesidade e linfedema"
+   },
+   {
+    "claim": "SCR-LIP-000592",
+    "i": 6,
+    "statement": "Lipedema onset or worsening is frequently reported at female hormonal transitions, especially puberty, and also pregnancy and menopause.",
+    "stance": "supporting",
+    "finding": "Narrative review: onset associated with hormonal fluctuation periods, suggesting estrogen dependence (aromatase CYP19A1, estrogen-induced ZNF423 hyperproliferation).",
+    "old_quote": "Genética como causa substancial mas com estudos subdimensionados; herança autossômica dominante feminino-preferencial Início associado a períodos de flutuação hormonal (puberdade, gestação, menopausa) — sugerindo dependência estrogênica"
+   },
+   {
+    "claim": "SCR-LIP-000640",
+    "i": 2,
+    "statement": "Microvascular dysfunction and tissue sodium accumulation are proposed contributors to inflammation and pain in lipedema tissue.",
+    "stance": "supporting",
+    "finding": "Review reports elevated tissue sodium impairing the endothelial glycocalyx, M2 macrophages, crown-like structures, aromatase-driven local estrogen and reduced VE-cadherin, ZO-1, TIE-2 with increased permeability.",
+    "old_quote": "Tecido lipedematoso tem ↑ concentração de sódio impairando glicocálice endotelial → propensão à inflamação"
+   },
+   {
+    "claim": "SCR-LIP-000672",
+    "i": 3,
+    "statement": "Advanced lipedema is described as sometimes complicated by secondary lymphedema, termed lipolymphedema.",
+    "stance": "supporting",
+    "finding": "Review describes stages culminating in lipolymphedema, noting it remains unclear whether lymphatic dysfunction is cause or consequence.",
+    "old_quote": "Quatro estágios progressivos (E1 nódulos perolados; E2 depressões + fascia perilobular contraída; E3 lobos deformantes + perda de elasticidade; E4 lipolinfedema)"
+   },
+   {
+    "claim": "SCR-LIP-000719",
+    "i": 5,
+    "statement": "Lipedema limb fat and disproportion are often reported to persist after bariatric surgery despite substantial overall weight loss.",
+    "stance": "supporting",
+    "finding": "Review describes lipedema fat as persistent, with therapeutic resistance to hypocaloric diet, exercise and bariatric surgery.",
+    "old_quote": "Resistência terapêutica a dieta hipocalórica, exercício e cirurgia bariátrica — gordura 'persistente'"
+   },
+   {
+    "claim": "SCR-LIP-000725",
+    "i": 4,
+    "statement": "Pedigree data in lipedema are most consistent with autosomal dominant inheritance with sex limitation and reduced penetrance in males.",
+    "stance": "supporting",
+    "finding": "Narrative review describes female-preferential autosomal dominant inheritance and notes genetic studies remain underpowered.",
+    "old_quote": "Genética como causa substancial mas com estudos subdimensionados; herança autossômica dominante feminino-preferencial"
+   },
+   {
+    "claim": "SCR-LIP-000761",
+    "i": 5,
+    "statement": "Pedigree-based reports suggest familial lipedema may follow autosomal dominant inheritance with sex limitation, though X-linked and polygenic models are also proposed.",
+    "stance": "context",
+    "finding": "Review: genetics a substantial but understudied cause, with female-preferential autosomal dominant inheritance.",
+    "old_quote": "Genética como causa substancial mas com estudos subdimensionados; herança autossômica dominante feminino-preferencial Início associado a períodos de flutuação hormonal (puberdade, gestação, menopausa) — sugerindo dependência estrogênica"
+   },
+   {
+    "claim": "SCR-LIP-000770",
+    "i": 7,
+    "statement": "Lipo-lymphedema is frequently described as an advanced stage or complication of lipedema attributed to chronic lymphatic overload, though cohort evidence of conversion is lacking.",
+    "stance": "supporting",
+    "finding": "Review describes four progressive stages culminating in stage 4 lipolymphedema, noting it is unclear whether lymphatic dysfunction is cause or consequence.",
+    "old_quote": "Quatro estágios progressivos (E1 nódulos perolados; E2 depressões + fascia perilobular contraída; E3 lobos deformantes + perda de elasticidade; E4 lipolinfedema)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1515/hmbci-2017-0076",
+  "title": "Lipedema: friend and foe",
+  "markdown": "/Users/alexandreamato/lipedema/Acervo Geral/markdown/Herbst_2018_Lipedema.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Acervo Geral/fichas/Herbst_2018_Lipedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000585",
+    "i": 0,
+    "statement": "Limited evidence suggests lipedema may be accompanied by lower rates of metabolic comorbidity than in women of similar age in the general population.",
+    "stance": "supporting",
+    "finding": "In 46 women with lipedema (mean BMI 35.3), diabetes 2% vs about 10% in age-matched NHANES women, dyslipidemia 11.7% vs 33.5%, hypertension 13% vs 32.4%; fat not reduced by lifestyle change.",
+    "old_quote": "Perfil cardiometabólico PROTETOR apesar de IMC obeso médio 35,3±1,7 kg/m²: diabetes apenas 2% (vs. ~10% mulheres NHANES idade-pareada); dislipidemia 11,7% (vs. 33,5%); hipertensão 13% (vs. 32,4% mulheres 40-59 anos)"
+   },
+   {
+    "claim": "SCR-LIP-000620",
+    "i": 4,
+    "statement": "Other chronic pain conditions, such as joint pain, arthritis and migraine, are frequently reported as comorbidities of lipedema.",
+    "stance": "supporting",
+    "finding": "Chart review and literature describe severe pain, fatigue (~75%), gait abnormalities and hypermobility in >50% of lipedema patients.",
+    "old_quote": "dor severa, peso refratário a dieta/exercício, gait abnormalities (genu valgum, overpronação), fatiga (~75%), hipermobilidade em >50%"
+   },
+   {
+    "claim": "SCR-LIP-000628",
+    "i": 1,
+    "statement": "Diabetes is reported less frequently in lipedema and lipedema-like peripheral fat distribution than in comparison groups, although adiposity matching is limited.",
+    "stance": "supporting",
+    "finding": "Chart review of 46 women with lipedema (mean BMI 35.3): diabetes 2% (vs ~10% in age-matched NHANES women), dyslipidemia 11.7% (vs 33.5%), hypertension 13% (vs 32.4%).",
+    "old_quote": "Perfil cardiometabólico PROTETOR apesar de IMC obeso médio 35,3±1,7 kg/m²: diabetes apenas 2% (vs. ~10% mulheres NHANES idade-pareada); dislipidemia 11,7% (vs. 33,5%); hipertensão 13% (vs. 32,4% mulheres 40-59 anos)"
+   },
+   {
+    "claim": "SCR-LIP-000721",
+    "i": 3,
+    "statement": "Diet-induced weight loss may reduce leg adipose tissue in lipedema roughly in proportion to fat loss elsewhere in the body.",
+    "stance": "contradicting",
+    "finding": "Review and chart analysis of 46 women: lifestyle change and weight loss did not reduce lipedema fat, which remained refractory to diet and exercise.",
+    "old_quote": "'persistent fat' refratário a dieta extrema"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.17219/acem/181146",
+  "title": "Disability and emotional symptoms in women with lipedema: A comparison with overweight/obese women",
+  "markdown": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/markdown/Chachaj_2024_Disability.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_17219_acem_181146.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/fichas/Chachaj_2024_Disability.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000697",
+    "i": 0,
+    "statement": "Compared with overweight or obese women, women with lipedema may not have more depression or anxiety, despite greater disability.",
+    "stance": "supporting",
+    "finding": "Versus overweight/obese women, lipedema showed worse WHO-DAS II mobility, household and social participation after BMI adjustment, but no difference in BDI-II, HADS-D or HADS-A.",
+    "old_quote": "NENHUMA diferenca significativa entre grupos em sintomas emocionais: BDI-II mediana 11,00 (lipedema) vs 8,00 (obesidade) p=0,130; HADS-A 9,16 +/- 3,59 vs 8,10 +/- 3,35 p=0,162; HADS-D 5,00 vs 6,00 p=0,474 -- nem antes nem depois do ajuste por BMI."
+   },
+   {
+    "claim": "SCR-LIP-000774",
+    "i": 0,
+    "statement": "Women with lipedema may have greater disability than overweight or obese women, including after adjustment for body mass index.",
+    "stance": "supporting",
+    "finding": "Versus overweight/obese women, lipedema showed worse WHO-DAS II mobility, household activity and social participation after BMI adjustment (social participation Z=3.15, p=0.002; days with difficulties Z=4.13, p<0.001); depression and anxiety did not differ.",
+    "old_quote": "NENHUMA diferenca significativa entre grupos em sintomas emocionais: BDI-II mediana 11,00 (lipedema) vs 8,00 (obesidade) p=0,130; HADS-A 9,16 +/- 3,59 vs 8,10 +/- 3,35 p=0,162; HADS-D 5,00 vs 6,00 p=0,474 -- nem antes nem depois do ajuste por BMI."
+   },
+   {
+    "claim": "SCR-LIP-000779",
+    "i": 4,
+    "statement": "Depressive and anxiety symptoms are frequently reported in people with lipedema, though evidence on whether they exceed those in women with comparable obesity is inconsistent.",
+    "stance": "refines",
+    "finding": "Vs overweight/obese women, no significant differences in depression or anxiety (BDI-II 11 vs 8, p=0.130; HADS-A p=0.162) before or after BMI adjustment, while WHO-DAS II disability was greater (social participation p=0.002).",
+    "old_quote": "NENHUMA diferenca significativa entre grupos em sintomas emocionais: BDI-II mediana 11,00 (lipedema) vs 8,00 (obesidade) p=0,130; HADS-A 9,16 +/- 3,59 vs 8,10 +/- 3,35 p=0,162; HADS-D 5,00 vs 6,00 p=0,474 -- nem antes nem depois do ajuste por BMI."
+   },
+   {
+    "claim": "SCR-LIP-000788",
+    "i": 2,
+    "statement": "Excess depressive and anxiety symptoms in lipedema may not be fully explained by body mass, although findings against comparable-weight groups are inconsistent.",
+    "stance": "contradicting",
+    "finding": "Versus overweight/obese women, lipedema showed greater disability but no significant difference in depression (BDI-II 11 vs 8, p=0.130; HADS-D p=0.474) or anxiety (HADS-A 9.16 vs 8.10, p=0.162), before or after BMI adjustment.",
+    "old_quote": "NENHUMA diferenca significativa entre grupos em sintomas emocionais: BDI-II mediana 11,00 (lipedema) vs 8,00 (obesidade) p=0,130; HADS-A 9,16 +/- 3,59 vs 8,10 +/- 3,35 p=0,162; HADS-D 5,00 vs 6,00 p=0,474 -- nem antes nem depois do ajuste por BMI."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.26355/eurrev_201907_18292",
+  "title": "Genetics of lipedema: new perspectives on genetic research and molecular diagnoses",
+  "markdown": "/Users/alexandreamato/lipedema/Genética/markdown/S_2019_Genetics of lipedema new perspectives on genetic research and molecula.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_26355_eurrev_201907_18292.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Genética/fichas/S_2019_Genetics of lipedema new perspectives on genetic research and molecula.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000645",
+    "i": 4,
+    "statement": "Lipedema frequently runs in families, in a pattern suggested to be sex-limited autosomal dominant inheritance with incomplete penetrance.",
+    "stance": "context",
+    "finding": "Review: sex-limited autosomal dominant inheritance with incomplete penetrance most likely; self-reported family history up to 64%; no confirmed gene for primary non-syndromic lipedema.",
+    "old_quote": "herança autossômica dominante com penetrância incompleta e limitação sexual (principalmente mulheres afetadas) = modo mais provável de herança. História familiar positiva autorrelatada em até 64% das mulheres"
+   },
+   {
+    "claim": "SCR-LIP-000725",
+    "i": 1,
+    "statement": "Pedigree data in lipedema are most consistent with autosomal dominant inheritance with sex limitation and reduced penetrance in males.",
+    "stance": "supporting",
+    "finding": "Systematic review: autosomal dominant inheritance with incomplete penetrance and sex limitation most likely; family history in up to 64%; no confirmed gene for non-syndromic lipedema; syndromic associations catalogued (POU1F1, NSD1, Williams-Beuren).",
+    "old_quote": "herança autossômica dominante com penetrância incompleta e limitação sexual (principalmente mulheres afetadas) = modo mais provável de herança. História familiar positiva autorrelatada em até 64% das mulheres"
+   },
+   {
+    "claim": "SCR-LIP-000761",
+    "i": 2,
+    "statement": "Pedigree-based reports suggest familial lipedema may follow autosomal dominant inheritance with sex limitation, though X-linked and polygenic models are also proposed.",
+    "stance": "context",
+    "finding": "Systematic review: sex-limited autosomal dominant inheritance with incomplete penetrance most likely; family history up to 64%; no confirmed gene for non-syndromic lipedema.",
+    "old_quote": "herança autossômica dominante com penetrância incompleta e limitação sexual (principalmente mulheres afetadas) = modo mais provável de herança. História familiar positiva autorrelatada em até 64% das mulheres"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.21203/rs.3.rs-2705753/v1",
+  "title": "Understanding the Vicious Circle of Pain, Physical Activity, and Mental Health in Lipedema Patients – a Response Surface Analysis",
+  "markdown": "/Users/alexandreamato/lipedema/Exercício Físico/markdown/Marie-Luise_2023_Understanding the Vicious Circle of Pain, Physical Activity, and Mental Health i.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Exercício Físico/fichas/Marie-Luise_2023_Understanding the Vicious Circle of Pain, Physical Activity, and Mental Health i.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000695",
+    "i": 0,
+    "statement": "Pain and core physical symptoms are associated with poorer mental health and quality of life in lipedema.",
+    "stance": "supporting",
+    "finding": "In 511 patients, pain was the dominant driver negatively affecting physical, mental, environmental and overall health; physical activity positively affected mental health, interacting with pain.",
+    "old_quote": "a dor emergiu como entidade condutora dominante, afetando negativamente saúde física, mental, ambiental e geral; a atividade física afetou positivamente saúde mental e geral; os dois preditores interagem sinergicamente (efeitos de incongruência)"
+   },
+   {
+    "claim": "SCR-LIP-000780",
+    "i": 0,
+    "statement": "Pain and core physical symptom severity are associated with lower quality of life in lipedema.",
+    "stance": "supporting",
+    "finding": "In a lipedema cohort, pain was the dominant driver negatively affecting physical, mental, environmental and general health, while physical activity positively affected mental and general health.",
+    "old_quote": "a dor emergiu como entidade condutora dominante, afetando negativamente saúde física, mental, ambiental e geral; a atividade física afetou positivamente saúde mental e geral; os dois preditores interagem sinergicamente (efeitos de incongruência)"
+   },
+   {
+    "claim": "SCR-LIP-000789",
+    "i": 0,
+    "statement": "Greater pain burden in lipedema, including comorbid fibromyalgia, is associated with more depressive and anxiety symptoms.",
+    "stance": "supporting",
+    "finding": "In 511 lipedema patients, response surface analysis showed pain as the dominant driver negatively affecting physical, mental and general health, while physical activity positively affected mental health.",
+    "old_quote": "a dor emergiu como entidade condutora dominante, afetando negativamente saúde física, mental, ambiental e geral; a atividade física afetou positivamente saúde mental e geral; os dois preditores interagem sinergicamente (efeitos de incongruência)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.17116/plast.hirurgia202403186",
+  "title": "Modern aspects of etiopathogenesis, diagnosis and treatment of lipedema [Современные аспекты этиопатогенеза, диагностики и лечения липедемы]",
+  "markdown": "/Users/alexandreamato/lipedema/Revisões e Guidelines/markdown/Ivashkov_2024_Modern_aspects_etiopathogenesis_diagnosis_treatment_lipedema.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Revisões e Guidelines/fichas/Ivashkov_2024_Modern_aspects_etiopathogenesis_diagnosis_treatment_lipedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000592",
+    "i": 8,
+    "statement": "Lipedema onset or worsening is frequently reported at female hormonal transitions, especially puberty, and also pregnancy and menopause.",
+    "stance": "supporting",
+    "finding": "Review: onset or exacerbation at puberty, pregnancy, menopause and hysterectomy/oophorectomy, with estrogen receptor imbalance; family history 16-64% cited from the pedigree literature.",
+    "old_quote": "Herança autossômica dominante com penetrância incompleta ou X-ligada dominante; histórico familiar presente em 16-64% dos casos (Child et al.)"
+   },
+   {
+    "claim": "SCR-LIP-000761",
+    "i": 6,
+    "statement": "Pedigree-based reports suggest familial lipedema may follow autosomal dominant inheritance with sex limitation, though X-linked and polygenic models are also proposed.",
+    "stance": "context",
+    "finding": "Review citing Child et al.: autosomal dominant with incomplete penetrance or X-linked dominant inheritance; family history in 16-64% of cases.",
+    "old_quote": "Herança autossômica dominante com penetrância incompleta ou X-ligada dominante; histórico familiar presente em 16-64% dos casos (Child et al.)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.3390/ijms231810313",
+  "title": "Indications of Peripheral Pain, Dermal Hypersensitivity, and Neurogenic Inflammation in Patients with Lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Literatura Complementar/markdown/Chakraborty_2022_Indications.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_3390_ijms231810313.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Literatura Complementar/fichas/Chakraborty_2022_Indications.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000619",
+    "i": 3,
+    "statement": "Neuropathic pain features are frequently reported in lipedema and may be more common in advanced stages.",
+    "stance": "refines",
+    "finding": "painDETECT scores were higher in stage 3 (17.6) than stages 1-2 (11.0, 10.5; p=0.0271), with neuropathic responders only in stage 3; cutaneous hypersensitivity and CGRP/NGF increased with stage.",
+    "old_quote": "painDETECT cumulativo: 11,0±5,2 (S1) vs 10,5±4,9 (S2) vs 17,6±7,2 (S3); p=0,0271; apenas Stage 3 apresentou respondedores >19 (dor neuropática)"
+   },
+   {
+    "claim": "SCR-LIP-000639",
+    "i": 1,
+    "statement": "Neuropathic pain features and peripheral nerve involvement, including neurogenic inflammation, are frequently reported in lipedema.",
+    "stance": "supporting",
+    "finding": "Pain and von Frey hypersensitivity increased with stage (painDETECT >19 only in stage 3), with reduced dermal Tuj-1+ neuronal density and elevated CGRP/NGF in stage 3, independent of BMI.",
+    "old_quote": "painDETECT cumulativo: 11,0±5,2 (S1) vs 10,5±4,9 (S2) vs 17,6±7,2 (S3); p=0,0271; apenas Stage 3 apresentou respondedores >19 (dor neuropática)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.26890/dgym6676",
+  "title": "Clinical Management of a Patient with Lipo-Lymphedema Using Adjustable Compression Wraps: A Case Report",
+  "markdown": "/Users/alexandreamato/lipedema/Casos Clínicos/markdown/Alexander_2026_Lipo_Lymphedema_case_report.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Casos Clínicos/fichas/Alexander_2026_Lipo_Lymphedema_case_report.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000669",
+    "i": 5,
+    "statement": "Limited evidence suggests conservative measures such as diet and decongestive therapy may improve symptoms in lipedema, with uncertain effect on limb volume.",
+    "stance": "refines",
+    "finding": "Case report in lipo-lymphedema: therapeutic success depended on combining all decongestive therapy components, not adjustable compression wraps alone.",
+    "old_quote": "O sucesso terapêutico depende da combinação de todos os componentes da CDT, não apenas das ACWs."
+   },
+   {
+    "claim": "SCR-LIP-000749",
+    "i": 6,
+    "statement": "Multimodal decongestive therapy combined with exercise is associated with reductions in limb volume or circumference in lipedema.",
+    "stance": "supporting",
+    "finding": "Case of lipo-lymphedema managed with adjustable compression wraps; success depended on combining all CDT components, not the wraps alone.",
+    "old_quote": "O sucesso terapêutico depende da combinação de todos os componentes da CDT, não apenas das ACWs."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.14740/jmc3806",
+  "title": "Lipedema in Male Progressing to Subclinical and Clinical Systemic Lymphedema",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Livia_2022_Lipedema in Male Progressing to Subclinical and Clinical Systemic Lymp.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_14740_jmc3806.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Livia_2022_Lipedema in Male Progressing to Subclinical and Clinical Systemic Lymp.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000591",
+    "i": 1,
+    "statement": "Lipedema with the classical phenotype can occur in men, although male cases are rare.",
+    "stance": "supporting",
+    "finding": "Case report of a 53-year-old man notes lipedema is less frequent in men than women and weight gain aggravates it in both sexes.",
+    "old_quote": "O lipedema e menos frequente em homens do que em mulheres, mas o ganho de peso e fator agravante em ambos os sexos."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1055/s-0037-1621766",
+  "title": "Prävalenz des Lipödems bei berufstätigen Frauen in Deutschland",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/M_2011_Prävalenz des Lipödems bei berufstätigen Frauen in Deutschland.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/M_2011_Prävalenz des Lipödems bei berufstätigen Frauen in Deutschland.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000596",
+    "i": 7,
+    "statement": "Increased subcutaneous thickness on ultrasound is associated with lipedema and may discriminate affected limbs from non-lipedema limbs using site-specific cutoffs.",
+    "stance": "supporting",
+    "finding": "Subcutis plus cutis thickness above the medial malleolus (~16 vs 11 mm) and at the medial knee (25.5 vs 14.7 mm) distinguished lipedema from non-lipedema, with a proposed thickness-based severity grading.",
+    "old_quote": "A avaliação sonográfica e a medição de subcutis e cutis são bem adequadas para confirmação diagnóstica e avaliação de severidade do lipedema"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.2147/jpr.s315736",
+  "title": "Common and Contrasting Characteristics of the Chronic Soft-Tissue Pain Conditions Fibromyalgia and Lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Felix_2021_Common and contrasting characteristics of the chronic soft-tissue pain.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_2147_jpr_s315736.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Felix_2021_Common and contrasting characteristics of the chronic soft-tissue pain.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000616",
+    "i": 2,
+    "statement": "Fibromyalgia is frequently reported to co-occur with lipedema in cross-sectional studies, although reported frequencies vary widely between samples.",
+    "stance": "supporting",
+    "finding": "34% of women with lipedema met ACR 2016 criteria for comorbid fibromyalgia; comparison of fibromyalgia and lipedema cohorts showed phenotypic overlap.",
+    "old_quote": "34% das mulheres com lipedema preenchem critérios ACR 2016 para fibromialgia comórbida"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.3389/fimmu.2022.1004609",
+  "title": "A distinct M2 macrophage infiltrate and transcriptomic profile decisively influence adipocyte differentiation in lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Stefan_2022_A distinct M2 macrophage infiltrate and transcriptomic profile decisiv.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_3389_fimmu_2022_1004609.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Stefan_2022_A distinct M2 macrophage infiltrate and transcriptomic profile decisiv.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000634",
+    "i": 0,
+    "statement": "Macrophages in lipedema tissue are reported to show a predominantly alternatively activated, anti-inflammatory phenotype rather than a classical pro-inflammatory one.",
+    "stance": "supporting",
+    "finding": "Gluteofemoral tissue showed dominant M2 signature with CD163+ enrichment (2.58-fold; 1171 DEGs), while M1 genes (IL1b, IL6, TNFAIP8, TLR4) were downregulated.",
+    "old_quote": "Genes M1 downregulados em lipedema: IL1b, IL6, IL23a, IL1R1 (via IL-1 como pathway mais downregulado), TNFAIP8, TLR4, IRF-1"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.7759/cureus.99189",
+  "title": "Association Between Hormonal Contraceptive Use and Lipedema: A Cross-Sectional Study With 637 Brazilian Women",
+  "markdown": "/Users/alexandreamato/lipedema/Pessoal/markdown/Amato_2025_Hormonal Contraceptive Use and Lipedema.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_7759_cureus_99189.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Pessoal/fichas/Amato_2025_Hormonal Contraceptive Use and Lipedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000642",
+    "i": 0,
+    "statement": "Starting hormonal contraception is reported by some women to coincide with lipedema symptom onset or worsening.",
+    "stance": "supporting",
+    "finding": "In 637 women with lipedema, perceived onset triggers: puberty 39.7%, contraceptive start 15.1%, pregnancy 11.6%, menopause 5.5%; 58.8% of contraceptive users reported worsening; recall bias noted.",
+    "old_quote": "Gatilhos temporais do início dos sintomas (n=637): puberdade 39,7% (n=253), timing indeterminado 28,1% (n=179), início do contraceptivo 15,1% (n=96), gravidez 11,6% (n=74), menopausa 5,5% (n=35)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1016/j.mehy.2020.110435",
+  "title": "Ketogenic diet as a potential intervention for lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Dieta e Nutrição/markdown/L._2020_Ketogenic Diet as a Potential Intervention for Lipedema.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Dieta e Nutrição/fichas/L._2020_Ketogenic Diet as a Potential Intervention for Lipedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000661",
+    "i": 4,
+    "statement": "Ketogenic or low-carbohydrate diets reduce pain in women with lipedema, although the pooled effect is small.",
+    "stance": "refines",
+    "finding": "Review cites pain reduced after 7 weeks of ketogenic diet that returned after 6 weeks of standard diet despite maintained weight loss, suggesting a weight-independent analgesic effect.",
+    "old_quote": "dor significativamente reduzida após 7 semanas de KD; retornou após 6 semanas de dieta norueguesa padrão apesar da manutenção do peso perdido — evidência de que o efeito analgésico é independente do peso"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1177/02683555261480910",
+  "title": "Lipedema and venous insufficiency: A pilot intraoperative study of saphenous compartment pressure",
+  "markdown": "/Users/alexandreamato/lipedema/Comorbidades/markdown/ReyesValdivia_2026_VenousInsufficiency.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Comorbidades/fichas/ReyesValdivia_2026_VenousInsufficiency.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000682",
+    "i": 0,
+    "statement": "Saphenous compartment pressure may not differ between limbs with lipedema plus varicose veins and limbs with varicose veins alone.",
+    "stance": "supporting",
+    "finding": "In a pilot intraoperative study measuring saphenous compartment pressure at three levels, there was no significant difference between limbs with lipedema plus varicose veins and limbs with isolated varicose veins.",
+    "old_quote": "NENHUMA diferença significativa de pressão do compartimento safeno entre lipedema+DVV e DVV isolada"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1007/s12262-020-02163-5",
+  "title": "Lower Leg Lifts in Patients After Massive Weight Loss in Obesity-Associated Lipoedema",
+  "markdown": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/markdown/Ziegler_2020_lower_leg_lifts_massive_weight_loss_lipoedema.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1007_s12262_020_02163_5.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/fichas/Ziegler_2020_lower_leg_lifts_massive_weight_loss_lipoedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000719",
+    "i": 3,
+    "statement": "Lipedema limb fat and disproportion are often reported to persist after bariatric surgery despite substantial overall weight loss.",
+    "stance": "supporting",
+    "finding": "Patient who lost 87 kg after bariatric surgery retained lower-limb lipedematous fat entirely; symptoms improved only after subsequent lower leg lift surgery.",
+    "old_quote": "Gordura do lipedema persiste integralmente após perda de peso massiva (87 kg perdidos): a perda ponderal reduz o tecido adiposo visceral e subcutâneo de distribuição regular, mas não a deposição patológica lipedematosa nos membros inferiores"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1007/s00266-026-05957-2",
+  "title": "Central Sensitization, Pain, and Psychosocial Factors in Individuals with Lipedema: A Cross-Sectional Study",
+  "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/SirinAhisha_2026_Central.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Fisiopatologia/fichas/SirinAhisha_2026_Central.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000787",
+    "i": 0,
+    "statement": "Compared with healthy controls or population norms, women with lipedema report more depressive and anxiety symptoms and poorer emotional well-being.",
+    "stance": "supporting",
+    "finding": "In 30 women with lipedema vs 30 age-matched controls, HADS depression 6.50 vs 3.07 (p=0.001) and anxiety 7.37 vs 3.73 (p=0.017); depression independently predicted central sensitization.",
+    "old_quote": "HADS-Depressão 6,50±4,52 vs 3,07±4,24 (p=0,001); HADS-Ansiedade 7,37±5,64 vs 3,73±4,27 (p=0,017)"
+   }
+  ]
+ }
+]

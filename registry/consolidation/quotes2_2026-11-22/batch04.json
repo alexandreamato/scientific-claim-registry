@@ -1,0 +1,451 @@
+[
+ {
+  "ref": "DOI:10.1111/obr.13953",
+  "title": "Lipedema: Progress, Challenges, and the Road Ahead",
+  "markdown": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/markdown/Cifarelli_2025_Lipedema.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1111_obr_13953.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/fichas/Cifarelli_2025_Lipedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000588",
+    "i": 1,
+    "statement": "Lipedema prevalence estimates vary widely and remain uncertain, partly because of underdiagnosis and the lack of validated diagnostic criteria.",
+    "stance": "supporting",
+    "finding": "Review gives estimated prevalence of 6-11% in women (worldwide about 10%), considered underestimated due to absent ICD-10 code in the US and no validated diagnostic biomarker.",
+    "old_quote": "Prevalência estimada de 6–11% em mulheres na população geral; prevalência mundial ~10% — subestimada por ausência de código ICD-10 nos EUA e falta de biomarcador diagnóstico validado"
+   },
+   {
+    "claim": "SCR-LIP-000605",
+    "i": 2,
+    "statement": "Prevalence estimates suggest lipedema is common among women, far exceeding recorded diagnoses, although estimates vary widely.",
+    "stance": "supporting",
+    "finding": "Review: estimated prevalence 6-11% in women, underestimated by lack of a US ICD-10 code and of a validated diagnostic biomarker.",
+    "old_quote": "Prevalência estimada de 6–11% em mulheres na população geral; prevalência mundial ~10% — subestimada por ausência de código ICD-10 nos EUA e falta de biomarcador diagnóstico validado"
+   },
+   {
+    "claim": "SCR-LIP-000618",
+    "i": 2,
+    "statement": "Lipedema is associated with lower pressure pain thresholds than in healthy or obese comparison groups.",
+    "stance": "refines",
+    "finding": "Cited quantitative sensory testing in non-obese women: pressure pain threshold reduced 2-fold and vibration detection threshold raised 2.5-fold selectively in the affected thigh, not the hand, suggesting a peripheral mechanism.",
+    "old_quote": "z-score para limiar de dor por pressão (PPT) reduzido 2x no quadríceps femoral; z-score para limiar de detecção de vibração (VDT) aumentado 2,5x na patela — ambos seletivamente na coxa afetada, não na mão; ausência de alterações centrais sugere mecanismo periférico via rigidez de ECM e amplificação "
+   },
+   {
+    "claim": "SCR-LIP-000629",
+    "i": 2,
+    "statement": "Lipedema may be associated with a more favorable plasma lipid profile than obesity, though adiposity-matched comparisons are inconsistent.",
+    "stance": "contradicting",
+    "finding": "Review of the matched clamp study reports ~48% higher insulin sensitivity in obese lipedema but no significant differences in plasma lipids, fasting glucose, insulin, HbA1c or OGTT versus obese controls.",
+    "old_quote": "whole-body insulin sensitivity ~48% maior (p<0,05) em Obese-LIP vs. Obese por clamp hiperinsulinêmico-euglicêmico; sem diferenças significativas em glicemia de jejum, insulina, HbA1c, lipídios plasmáticos, OGTT ou sensibilidade hepática à insulina entre grupos"
+   },
+   {
+    "claim": "SCR-LIP-000648",
+    "i": 2,
+    "statement": "Rare variants in hormone-metabolism genes such as AKR1C1 have been reported in isolated lipedema families, but replication is lacking.",
+    "stance": "context",
+    "finding": "Review re-reporting the familial AKR1C1 mutation (progesterone reduction), adding a PIT1 mutation (GH, prolactin, TSH-beta) in one sporadic case; 18 GWAS loci; 305 candidate genes sequenced.",
+    "old_quote": "mutação em AKR1C1 (aldo-ceto redutase que catalisa redução de progesterona em 20α-hidroxiprogesterona) em caso familiar; mutação em PIT1 (fator de transcrição para GH, prolactina, TSH-β) em caso esporádico — ambos corroboram influência hormonal na etiologia"
+   },
+   {
+    "claim": "SCR-LIP-000666",
+    "i": 11,
+    "statement": "Guidelines and consensus statements recommend conservative management, including diet, weight control, exercise and compression, as first-line care for lipedema.",
+    "stance": "context",
+    "finding": "Narrative review summarises intervention trials of ketogenic diet, exercise, compression and liposuction without a single recommended protocol.",
+    "old_quote": "ensaios clínicos de intervenção (cetogênica, exercício, compressão, lipoaspiração)"
+   },
+   {
+    "claim": "SCR-LIP-000727",
+    "i": 1,
+    "statement": "Deleterious variants in genes of lipid metabolism, adipogenesis and insulin signalling are found in a minority of people with lipedema.",
+    "stance": "context",
+    "finding": "Review cites 21 deleterious variants in 12 genes identified in 17 of 162 lipedema patients.",
+    "old_quote": "21 variantes deletérias em 12 genes (PLIN1, LIPE, ALDH18A1, PPARG, GHR, INSR, RYR1, NPC1, POMC, NR0B2, GCKR, PPARA) identificadas em 17 desses 162 pacientes"
+   },
+   {
+    "claim": "SCR-LIP-000748",
+    "i": 9,
+    "statement": "Guidelines and expert consensus recommend conservative therapy as first-line lipedema management, reserving liposuction for symptoms that persist despite it.",
+    "stance": "context",
+    "finding": "Narrative review lists ketogenic diet, exercise, compression and liposuction as treatment modalities without establishing a recommended management protocol.",
+    "old_quote": "ensaios clínicos de intervenção (cetogênica, exercício, compressão, lipoaspiração)"
+   },
+   {
+    "claim": "SCR-LIP-000760",
+    "i": 3,
+    "statement": "Genetic findings in lipedema include variants and loci in hormone-related pathways, notably steroid hormone metabolism.",
+    "stance": "supporting",
+    "finding": "Review cites AKR1C1 (progesterone) mutation in a familial case and PIT1 (GH, prolactin, TSH-β) mutation in a sporadic case as supporting hormonal influence.",
+    "old_quote": "mutação em AKR1C1 (aldo-ceto redutase que catalisa redução de progesterona em 20α-hidroxiprogesterona) em caso familiar; mutação em PIT1 (fator de transcrição para GH, prolactina, TSH-β) em caso esporádico — ambos corroboram influência hormonal na etiologia"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1038/s44324-025-00093-y",
+  "title": "Unraveling lipedema: comprehensive insights and the path to future discoveries",
+  "markdown": "/Users/alexandreamato/lipedema/Revisões e Guidelines/markdown/Faria_2025_Unraveling.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Revisões e Guidelines/fichas/Faria_2025_Unraveling.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000592",
+    "i": 12,
+    "statement": "Lipedema onset or worsening is frequently reported at female hormonal transitions, especially puberty, and also pregnancy and menopause.",
+    "stance": "supporting",
+    "finding": "Review reports onset or worsening at puberty (15.7-67.3%), pregnancy/lactation (9.5-63.1%) and menopause (1.9-21%).",
+    "old_quote": "Genética poligênica: história familiar em 30-89% dos casos; GWAS de 2022 com 130 portadoras identificou 6 regiões (CPE, ZNF25, ZNF33A — biologia do estrogênio)"
+   },
+   {
+    "claim": "SCR-LIP-000593",
+    "i": 7,
+    "statement": "A positive family history is frequently reported among people with lipedema, though reported frequencies vary widely.",
+    "stance": "supporting",
+    "finding": "Review: familial history reported in 30-89% of cases across studies, within a polygenic model.",
+    "old_quote": "Genética poligênica: história familiar em 30-89% dos casos; GWAS de 2022 com 130 portadoras identificou 6 regiões (CPE, ZNF25, ZNF33A — biologia do estrogênio)"
+   },
+   {
+    "claim": "SCR-LIP-000600",
+    "i": 1,
+    "statement": "Lipedema diagnosis is primarily clinical, based on history and physical examination, because no specific biomarker or confirmatory imaging test exists.",
+    "stance": "supporting",
+    "finding": "Narrative review: ultrasound, DXA and MRI give diagnostic insight but are not definitive; ultrasound detects only free fluid, not GAG-bound fluid typical of lipedema.",
+    "old_quote": "ultrassom só detecta fluido livre, não o ligado a GAGs (típico do lipedema isolado), o que explicaria a textura gelatinosa"
+   },
+   {
+    "claim": "SCR-LIP-000646",
+    "i": 3,
+    "statement": "Genome-wide studies suggest common genetic variants may contribute modestly to lipedema susceptibility.",
+    "stance": "context",
+    "finding": "Review re-reporting the dedicated lipedema GWAS (CPE, ZNF25, ZNF33A, linked to estrogen biology) and VEGFA, GRB14-COBLL1 loci; family history in 30-89% of cases.",
+    "old_quote": "Genética poligênica: história familiar em 30-89% dos casos; GWAS de 2022 com 130 portadoras identificou 6 regiões (CPE, ZNF25, ZNF33A — biologia do estrogênio)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1159/000342073",
+  "title": "Is Lymphostasis an Aggravant of Lipedema?",
+  "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/Is_lymphostasis_aggravant_lipedema.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Fisiopatologia/fichas/Is_lymphostasis_aggravant_lipedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000583",
+    "i": 1,
+    "statement": "Lipedema may coexist with obesity and with lymphedema in the same patient.",
+    "stance": "supporting",
+    "finding": "Woman with lipedema and grade I lymphedema: lymph drainage and compression reduced leg volume by 10.6% and 6.8% in three days while lipedema fat accumulation persisted.",
+    "old_quote": "A intervenção terapêutica apenas reduz o tamanho dos membros, mas as características do lipedema (acúmulo de tecido adiposo) permanecem."
+   },
+   {
+    "claim": "SCR-LIP-000678",
+    "i": 0,
+    "statement": "Coexisting lymphostasis may add a reducible fluid component to limb volume in lipedema, while the adipose accumulation persists.",
+    "stance": "supporting",
+    "finding": "In a woman with lipedema and grade I lymphedema, lymph drainage and compression reduced leg volume by 10.6% and 6.78% in three days while adipose accumulation remained.",
+    "old_quote": "A intervenção terapêutica apenas reduz o tamanho dos membros, mas as características do lipedema (acúmulo de tecido adiposo) permanecem."
+   },
+   {
+    "claim": "SCR-LIP-000702",
+    "i": 0,
+    "statement": "Decongestive therapy without surgery may also reduce limb volume in lipedema, while the adipose accumulation itself is reported to persist.",
+    "stance": "supporting",
+    "finding": "Woman with lipedema and grade I lymphedema: manual and mechanical drainage with compression reduced leg volume 10.6% and 6.8% in three days, while lipedema adipose accumulation remained unchanged.",
+    "old_quote": "A intervenção terapêutica apenas reduz o tamanho dos membros, mas as características do lipedema (acúmulo de tecido adiposo) permanecem."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.3390/jcm14207195",
+  "title": "Lipedema and Hypermobility Spectrum Disorders Sharing Pathophysiology: A Cross-Sectional Observational Study",
+  "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/Elettra_2025_Lipedema and Hypermobility Spectrum Disorders Sharing Pathophysiology .md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_3390_jcm14207195.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Fisiopatologia/fichas/Elettra_2025_Lipedema and Hypermobility Spectrum Disorders Sharing Pathophysiology .json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000614",
+    "i": 2,
+    "statement": "Thyroid disease or hypothyroidism is reported more often in lipedema than in general-population or clinical comparison groups in unadjusted cross-sectional comparisons.",
+    "stance": "supporting",
+    "finding": "Thyroid disorders (nodules, hypothyroidism, thyroiditis or thyroidectomy) were reported in 24.4% of lipedema patients vs 14.89% of lymphedema patients (n=716).",
+    "old_quote": "Distúrbios tireoidianos (nódulos, hipotireoidismo, tireoidite ou tireoidectomia) em 24,4% do grupo lipedema vs. 14,89% do grupo linfedema"
+   },
+   {
+    "claim": "SCR-LIP-000620",
+    "i": 1,
+    "statement": "Other chronic pain conditions, such as joint pain, arthritis and migraine, are frequently reported as comorbidities of lipedema.",
+    "stance": "supporting",
+    "finding": "Online survey: lipedema patients reported chronic joint pain (ankles 70%, cervical spine 66%, knees 56%) more often than lymphedema patients; differences not statistically tested.",
+    "old_quote": "dor articular em tornozelos 70%, coluna cervical 66%, joelhos 56%, pés 55%, sacro 46%"
+   },
+   {
+    "claim": "SCR-LIP-000776",
+    "i": 1,
+    "statement": "Joint pain and gait or joint abnormalities are frequently reported in lipedema, and hypermobility has been described.",
+    "stance": "supporting",
+    "finding": "Online survey: chronic joint pain in ankles 70%, cervical spine 66%, knees 56%, more often than in lymphedema patients; differences not statistically tested, non-validated questionnaire.",
+    "old_quote": "dor articular em tornozelos 70%, coluna cervical 66%, joelhos 56%, pés 55%, sacro 46%"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.3390/jcm11102836",
+  "title": "Characteristics and Patient Reported Outcome Measures in Lipedema Patients—Establishing a Baseline for Treatment Evaluation in a High-Volume Center",
+  "markdown": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/markdown/Matthias_2022_Characteristics and Patient Reported Outcome Measures in Lipedema Pati.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_3390_jcm11102836.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/fichas/Matthias_2022_Characteristics and Patient Reported Outcome Measures in Lipedema Pati.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000694",
+    "i": 1,
+    "statement": "Lower quality of life in lipedema is associated with psychological factors such as depression, appearance-related distress, stigma and low psychological flexibility.",
+    "stance": "supporting",
+    "finding": "In 511 patients, PHQ-9 mean 10.84 (54% moderate-to-severe risk); QoL impairment correlated with stage (r=0.55) and with depression (r=-0.775).",
+    "old_quote": "PHQ-9: média 10,84±6,39; 54,01% em risco de depressão moderada a severa; correlação estágio-PHQ-9: r=0,2, p=0,002; correlação incapacidade profissional-PHQ-9: r=0,413, p<0,001"
+   },
+   {
+    "claim": "SCR-LIP-000781",
+    "i": 1,
+    "statement": "Findings are inconsistent on whether quality-of-life and psychological burden worsen with more advanced lipedema stage.",
+    "stance": "supporting",
+    "finding": "In 511 patients, QoL impairment correlated with stage (r=0.55, p<0.001) and PHQ-9 with stage (r=0.2, p=0.002); PHQ-9 mean 10.84, 54% at risk of moderate-to-severe depression.",
+    "old_quote": "PHQ-9: média 10,84±6,39; 54,01% em risco de depressão moderada a severa; correlação estágio-PHQ-9: r=0,2, p=0,002; correlação incapacidade profissional-PHQ-9: r=0,413, p<0,001"
+   },
+   {
+    "claim": "SCR-LIP-000785",
+    "i": 1,
+    "statement": "Depressive symptoms are frequently reported in women with lipedema, often reaching moderate or greater severity on screening instruments.",
+    "stance": "supporting",
+    "finding": "In 511 lipedema patients, mean PHQ-9 10.84±6.39 with 54% at risk of moderate-to-severe depression; PHQ-9 correlated weakly with stage (r=0.2) and with occupational disability (r=0.413).",
+    "old_quote": "PHQ-9: média 10,84±6,39; 54,01% em risco de depressão moderada a severa; correlação estágio-PHQ-9: r=0,2, p=0,002; correlação incapacidade profissional-PHQ-9: r=0,413, p<0,001"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.7759/cureus.87332",
+  "title": "Lipedema in Men: A Retrospective Case Series of Five Patients From a Brazilian Referral Center",
+  "markdown": "/Users/alexandreamato/lipedema/Pessoal/markdown/amato_2025_lipedema-men-cases.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_7759_cureus_87332.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Pessoal/fichas/amato_2025_lipedema-men-cases.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000591",
+    "i": 0,
+    "statement": "Lipedema with the classical phenotype can occur in men, although male cases are rare.",
+    "stance": "supporting",
+    "finding": "Five men aged 31-58 with classical phenotype; male lipedema prevalence cited as about 0.2% worldwide; no histopathology.",
+    "old_quote": "Prevalência estimada de lipedema masculino ~0,2% mundial"
+   },
+   {
+    "claim": "SCR-LIP-000622",
+    "i": 2,
+    "statement": "Celiac-associated HLA-DQ risk haplotypes are reported more frequently in women with lipedema than in the general population, with a small effect size.",
+    "stance": "supporting",
+    "finding": "In a case series of five men with lipedema, the only patient who underwent HLA typing was positive for both HLA-DQ2 and HLA-DQ8; a gluten-free diet was applied based on this positivity.",
+    "old_quote": "HLA-DQ2+ e HLA-DQ8+ — único da série com tipagem HLA"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1177/02683555261490379",
+  "title": "Screening for lipedema in women with lower extremity pain and its associations with functional status, pain, mood, and quality of life: A questionnaire-based case–control study",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/DemirKarakilic_2026_Screening.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/DemirKarakilic_2026_Screening.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000619",
+    "i": 2,
+    "statement": "Neuropathic pain features are frequently reported in lipedema and may be more common in advanced stages.",
+    "stance": "supporting",
+    "finding": "Among women with lower extremity pain, probable lipedema was more frequent than in controls (36.8% vs 12.3%, p=0.001); PainDETECT independently associated with LSQ score (beta=0.382, p=0.004).",
+    "old_quote": "Mulheres com dor em membros inferiores tiveram escores de LSQ maiores e mais lipedema provável que controles (36,8% contra 12,3%; p = 0,001)"
+   },
+   {
+    "claim": "SCR-LIP-000768",
+    "i": 0,
+    "statement": "Screening questionnaires can flag probable lipedema among undiagnosed women, but they do not by themselves establish the diagnosis.",
+    "stance": "supporting",
+    "finding": "Using the Lipedema Screening Questionnaire, probable lipedema was found in 36.8% of women with leg pain vs 12.3% of controls (p=0.001); authors caution the LSQ is not diagnostic.",
+    "old_quote": "Mulheres com dor em membros inferiores tiveram escores de LSQ maiores e mais lipedema provável que controles (36,8% contra 12,3%; p = 0,001)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.12659/AJCR.934406",
+  "title": "Lipedema Can Be Treated Non-Surgically: A Report of 5 Cases",
+  "markdown": "/Users/alexandreamato/lipedema/Pessoal/markdown/amato_2021_nonsurgical-5cases.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Pessoal/fichas/amato_2021_nonsurgical-5cases.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000669",
+    "i": 0,
+    "statement": "Limited evidence suggests conservative measures such as diet and decongestive therapy may improve symptoms in lipedema, with uncertain effect on limb volume.",
+    "stance": "supporting",
+    "finding": "Five cases: after 11 months of ketogenic diet plus conservative care, QuASiL improved 48.6% and limb volume fell by about 10.7 L, avoiding initially indicated liposuction.",
+    "old_quote": "após 11 meses de dieta cetogênica + tratamento conservador, QuASiL 59 pontos (melhora 48,6%), volume final 21.832,31 mL — perda volumétrica de 10.739,90 mL (10,7 litros), evitando lipoaspiração cirúrgica inicialmente indicada"
+   },
+   {
+    "claim": "SCR-LIP-000749",
+    "i": 5,
+    "statement": "Multimodal decongestive therapy combined with exercise is associated with reductions in limb volume or circumference in lipedema.",
+    "stance": "supporting",
+    "finding": "5 selected patients across stages: anti-inflammatory diet, MLD, aquatic exercise and antioxidant phytotherapeutics improved QuASiL scores and reduced limb volume; uncontrolled with multiple co-interventions.",
+    "old_quote": "Demonstrar a viabilidade do tratamento não cirúrgico do lipedema em casos selecionados, contestando o viés da literatura que apresenta a lipoaspiração como tratamento definitivo único"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.3390/ijms24087591",
+  "title": "A Comparative Analysis to Dissect the Histological and Molecular Differences among Lipedema, Lipohypertrophy and Secondary Lymphedema",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Julia_2023_A Comparative Analysis to Dissect the Histological and Molecular Diffe.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_3390_ijms24087591.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Julia_2023_A Comparative Analysis to Dissect the Histological and Molecular Diffe.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000581",
+    "i": 1,
+    "statement": "Lipedema adipose tissue is reported to show histological and molecular features that differ from control tissue of similar body mass and from lymphedema.",
+    "stance": "supporting",
+    "finding": "Comparing lipedema, lipohypertrophy and secondary lymphedema, VEGF-R3 was increased only in lymphedema (3.2-fold vs 1.0 in lipedema), indicating distinct histological and molecular profiles.",
+    "old_quote": "VEGF-R3 aumentado exclusivamente em linfedema (3,227±1,067 fold) vs todas as condições (lipedema 1,006, lipohipertrofia 1,406) — marcador molecular específico de linfedema"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.12659/ajcr.930840",
+  "title": "A Young Woman with Excessive Fat in Lower Extremities Develops Disordered Eating and Is Subsequently Diagnosed with Anorexia Nervosa, Lipedema, and Hypermobile Ehlers-Danlos Syndrome",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Wright_2021_Young.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_12659_ajcr_930840.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Wright_2021_Young.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000595",
+    "i": 1,
+    "statement": "Lipedema is reported in women of normal or low body weight, not only in women with obesity.",
+    "stance": "supporting",
+    "finding": "Case report of lipedema persisting in a woman with BMI 15 kg/m2; cites prevalence about 11% of women and 93% of cases unrecognized by physicians.",
+    "old_quote": "prevalência de lipedema estimada em ~11% da população feminina"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.202101982",
+  "title": "Lipedema prevalence and risk factors in Brazil",
+  "markdown": "/Users/alexandreamato/lipedema/Pessoal/markdown/amato_2022_prevalence-brazil.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Pessoal/fichas/amato_2022_prevalence-brazil.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000615",
+    "i": 0,
+    "statement": "After multivariable adjustment for other factors, hypothyroidism may not be independently associated with lipedema.",
+    "stance": "supporting",
+    "finding": "In a Brazilian screening study, crude hypothyroidism prevalence among women with lipedema was 19.4% (vs 31.6% in Poland and 11.7% in Netherlands cohorts). It was reported as not independently associated with lipedema on multivariate analysis (p=0.141).",
+    "old_quote": "hipotiroidismo 19,4% no Brasil vs 31,6% na Polônia e 11,7% na Holanda"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.5772/intechopen.88632",
+  "title": "Lipedema: A Painful Adipose Tissue Disorder",
+  "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/AlGhadban_2019_painful_adipose_tissue_disorder.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Fisiopatologia/fichas/AlGhadban_2019_painful_adipose_tissue_disorder.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000633",
+    "i": 4,
+    "statement": "Lipedema subcutaneous tissue shows increased immune cell infiltration, predominantly macrophages, compared with matched controls.",
+    "stance": "supporting",
+    "finding": "Review describes CD68+ macrophages in perinecrotic crown-like structures and around vessels, with mast cells and T lymphocytes in hypervascular areas contributing to interstitial fluid and elastic fibre fragmentation.",
+    "old_quote": "adipócitos hipertróficos + infiltração de macrófagos CD68+ em coroas perinecróticas e ao redor de vasos; mastócitos e linfócitos T detectados em áreas hipervasculares — mastócitos contribuem para aumento de fluido intersticial, deterioração de adipócitos e fragmentação de fibras elásticas (elastase,"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1055/a-2181-8469",
+  "title": "Lipedema associated with Skin Hypoperfusion and Ulceration: Soft Tissue Debulking Improving Skin Perfusion",
+  "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/Feras_2024_Lipedema associated with Skin Hypoperfusion and Ulceration Soft Tissue Debulking.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Fisiopatologia/fichas/Feras_2024_Lipedema associated with Skin Hypoperfusion and Ulceration Soft Tissue Debulking.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000640",
+    "i": 3,
+    "statement": "Microvascular dysfunction and tissue sodium accumulation are proposed contributors to inflammation and pain in lipedema tissue.",
+    "stance": "context",
+    "finding": "Case report authors propose inflammation and microangiopathy explain pain, with GAG and sodium accumulation causing microvascular fragility, bruising and ischemia.",
+    "old_quote": "Inflamacao e microangiopatia explicariam a dor associada; o acumulo de proteinas de matriz (GAGs) e sodio levaria a fragilidade microvascular, petequias, hematomas e isquemia tecidual."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1155/2023/5826630",
+  "title": "The Benefits of Low-Carbohydrate, High-Fat (LCHF) Diet on Body Composition, Leg Volume, and Pain in Women with Lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Dieta e Nutrição/markdown/Jeziorek_2023_The_Benefits_of_LowCarbohydrate_HighFat.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Dieta e Nutrição/fichas/Jeziorek_2023_The_Benefits_of_LowCarbohydrate_HighFat.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000660",
+    "i": 1,
+    "statement": "Ketogenic or low-carbohydrate diets are associated with reductions in lipedema-affected limb fat, leg volume and limb circumferences.",
+    "stance": "supporting",
+    "finding": "A 7-month LCHF diet reduced weight (about 10.8 kg), fat mass, leg volume (about 1395-1524 mL), ankle circumference and VAS pain (4.6 to 3.0), comparable to overweight/obese controls.",
+    "old_quote": "Dor (VAS) no lipedema reduziu de 4,6 ± 2,6 para 3,0 ± 2,3 (p<0,001) após 7 meses de LCHF"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.24875/rma.23000040",
+  "title": "Lipedema: a revision and new lines of investigation in the comprehensive vascular field",
+  "markdown": "/Users/alexandreamato/lipedema/Literatura Complementar/markdown/SantillánAguayo_2025_revision.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_24875_rma_23000040.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Literatura Complementar/fichas/SantillánAguayo_2025_revision.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000679",
+    "i": 5,
+    "statement": "Varicose veins, telangiectasias and chronic venous disease are reported in a variable and sometimes large proportion of people with lipedema.",
+    "stance": "context",
+    "finding": "Narrative review lists venous disease and lymphedema among the vascular manifestations of lipedema, without quantifying the association.",
+    "old_quote": "Alterações vasculares: doença venosa, linfedema, predisposição a dermatopatias e equimoses espontâneas"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1016/j.soard.2016.04.013",
+  "title": "Lipedema in patients after bariatric surgery",
+  "markdown": "/Users/alexandreamato/lipedema/Literatura Complementar/markdown/Bast_2016_patients.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1016_j_soard_2016_04_013.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Literatura Complementar/fichas/Bast_2016_patients.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000719",
+    "i": 2,
+    "statement": "Lipedema limb fat and disproportion are often reported to persist after bariatric surgery despite substantial overall weight loss.",
+    "stance": "supporting",
+    "finding": "Two patients after gastric bypass (62% excess weight loss) and sleeve gastrectomy (49%) retained lower-limb lipedematous fat despite substantial weight loss.",
+    "old_quote": "Ambos os casos demonstram resistência da gordura lipedematosa à perda de peso por cirurgia bariátrica, confirmando a não-responsividade ao déficit calórico como critério diagnóstico central"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1080/07399332.2026.2720245",
+  "title": "Assessment of lipedema awareness and symptom levels in women: A cross-sectional study",
+  "markdown": "/Users/alexandreamato/lipedema/Prevalência e Epidemiologia/markdown/Simsekli_2026_Assessment.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Prevalência e Epidemiologia/fichas/Simsekli_2026_Assessment.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000767",
+    "i": 1,
+    "statement": "The QuASiL questionnaire has shown acceptable comprehension, convergent validity and internal consistency in some populations, although reliability has varied between studies.",
+    "stance": "refines",
+    "finding": "QuASiL applied to undiagnosed Turkish women had Cronbach's alpha 0.84, versus 0.587 in the Turkish validation study; 15.4% classified as high probability of lipedema.",
+    "old_quote": "Consistência interna do QuASiL nesta amostra: alfa de Cronbach 0,84 — bem acima do 0,587 relatado no estudo de validação turca."
+   }
+  ]
+ }
+]

@@ -1,0 +1,348 @@
+[
+ {
+  "ref": "DOI:10.1177/1534734614554284",
+  "claim": "SCR-LIP-000579",
+  "i": 0,
+  "quote": "Patients with lipedema have no response to restricted diet intake especially in the waist and lower extremities.",
+  "quote_location": "Diagnosis (lipedema vs obesity)",
+  "finding_ok": false,
+  "finding": "Narrative review stated that patients with lipedema have no response to restricted diet intake, especially in the waist and lower extremities, as a clue distinguishing lipedema from obesity; no original data.",
+  "reason": "Article does not call diet resistance 'the main' distinction; wording aligned to the text."
+ },
+ {
+  "ref": "DOI:10.1177/1534734614554284",
+  "claim": "SCR-LIP-000593",
+  "i": 8,
+  "quote": "it appears to be a distinct entity with possible inheritance of X-linked dominant or autosomal dominant pattern with sex limitation.",
+  "quote_location": "Introduction",
+  "finding_ok": false,
+  "finding": "Narrative review states that, although lipedema is not currently recognized as a hereditary disease, studies suggest a positive family history in 16-64% of patients, and describes it as a distinct entity with possible X-linked dominant or sex-limited autosomal dominant inheritance.",
+  "reason": "The 16-64% family-history range is not in this article (it appears in the Ivashkov 2024 review, ref 10.17116/plast.hirurgia202403186); only the proposed inheritance pattern is here. | verifier fix: The 16-64% family-history range IS in the article's front matter (the proposed correction wrongly said it was absent); inheritance wording grounded in the Introduction."
+ },
+ {
+  "ref": "DOI:10.1177/1534734614554284",
+  "claim": "SCR-LIP-000645",
+  "i": 6,
+  "quote": "it appears to be a distinct entity with possible inheritance of X-linked dominant or autosomal dominant pattern with sex limitation.",
+  "quote_location": "Introduction",
+  "finding_ok": false,
+  "finding": "Narrative review states that, although lipedema is not currently recognized as a hereditary disease, studies suggest a positive family history in 16-64% of patients, and describes it as a distinct entity with possible X-linked dominant or sex-limited autosomal dominant inheritance, with onset usually between the teenage years and the third decade.",
+  "reason": "The 16-64% family-history range and 'post-pubertal onset' wording are not in this article; inheritance pattern and onset age are. | verifier fix: The 16-64% range is in the article; original 'post-pubertal onset' replaced by the stated teenage-to-third-decade onset."
+ },
+ {
+  "ref": "DOI:10.1016/j.remn.2018.06.008",
+  "claim": "SCR-LIP-000582",
+  "i": 4,
+  "quote": "Results: Lymphoscintigraphy showed alterations in 47% of the patients, most were low (35.9%) or low-moderate grade (48.7%). None of the patients were severely affected (no migration of the radiopharmaceutical).",
+  "quote_location": "Abstract (English), Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1016/j.remn.2018.06.008",
+  "claim": "SCR-LIP-000716",
+  "i": 0,
+  "quote": "The degree of lymphoscintigraphic involvement bore no relation to age (P = .674), Stemmer's sign (P = .506), or BMI (P = .832). We found lymphoscintigraphy findings in all the clinical stages of lipedema, with no significant differences between the grade of lymphoscintigraphic involvement and the clinical stage of lipedema (P = .142).",
+  "quote_location": "Abstract (English), Results",
+  "finding_ok": true,
+  "reason": "Type (p=0.505) is in Results (Spanish text); other factors quoted from the English abstract."
+ },
+ {
+  "ref": "DOI:10.1016/j.remn.2018.06.008",
+  "claim": "SCR-LIP-000741",
+  "i": 0,
+  "quote": "Results: Lymphoscintigraphy showed alterations in 47% of the patients, most were low (35.9%) or low-moderate grade (48.7%). None of the patients were severely affected (no migration of the radiopharmaceutical).",
+  "quote_location": "Abstract (English), Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1002/oby.22597",
+  "claim": "SCR-LIP-000588",
+  "i": 0,
+  "quote": "Child et al. (5) suggested a minimum value of 1:72.000 within the general population, though this may represent an underestimation of the real distribution of the disease.",
+  "quote_location": "Epidemiology",
+  "finding_ok": true,
+  "reason": "The 39%/9.7% German figures are in the same paragraph."
+ },
+ {
+  "ref": "DOI:10.1002/oby.22597",
+  "claim": "SCR-LIP-000605",
+  "i": 1,
+  "quote": "Of note, a German cross-sectional study investigated lipedema prevalence in 62 professional women (10). The researchers detected the disease in 39% of women (including all stages), and prevalence remained consistent (up to 9.7%) even for moderate to severe clinical presentation.",
+  "quote_location": "Epidemiology",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1002/oby.22597",
+  "claim": "SCR-LIP-000672",
+  "i": 2,
+  "quote": "the result of a long-term evolution of the disease from subclinical to clinically manifested lymphedema, thus representing a more advanced stage in most cases. Besides edema of the feet, with a pathognomonic positive Stemmer sign, stage 4 may be accompanied by other common features of advanced lymphedema, such as cellulitis or papillomatosis.",
+  "quote_location": "Clinical presentation (staging)",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1002/oby.22597",
+  "claim": "SCR-LIP-000677",
+  "i": 6,
+  "quote": "In terms of severity, four stages have been described (Figure 1B). In stage 1, skin may be smooth and soft, but the underlying hypodermis is enlarged; in stage 2, skin may be indented over palpable pearl-sized nodules (\"peau d'orange\"); and stage 3 is characterized by folds and divots over deforming, larger fat masses, frequently associated with functional limitations. The development of concomitant lymphedema defines the stage 4 (18).",
+  "quote_location": "Clinical presentation (staging)",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1002/oby.22597",
+  "claim": "SCR-LIP-000770",
+  "i": 6,
+  "quote": "the result of a long-term evolution of the disease from subclinical to clinically manifested lymphedema, thus representing a more advanced stage in most cases.",
+  "quote_location": "Clinical presentation (staging)",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2017.0090",
+  "claim": "SCR-LIP-000597",
+  "i": 1,
+  "quote": "Lymphedema appears to be associated with increased skin thickness and dermal hypoechogenicity, particularly in the distal lower extremity, compared to lipedema or controls. Conversely, lipedema may be associated with increased thickness and hypoechogenicity of the subcutaneous fat.",
+  "quote_location": "Abstract, Conclusions",
+  "finding_ok": true,
+  "reason": "Calf subcutaneous echogenicity 60.056 vs 79.216 (lymphedema) in Table 2; p=0.005 in Results."
+ },
+ {
+  "ref": "DOI:10.26355/eurrev_202003_20690",
+  "claim": "SCR-LIP-000607",
+  "i": 4,
+  "quote": "subjects with diagnosis of lipedema present statistically significant increased values with regard to weight, BMI, waist, abdomen and hip circumferences, arms, legs and whole FM (% and kg), gynoid FM (kg), legs LM (kg) and ASM-MI. Moreover, the value of the waist hip ratio was found to be decreased.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "Comparator was random population controls; obesity framing is from the Conclusions."
+ },
+ {
+  "ref": "DOI:10.26355/eurrev_202003_20690",
+  "claim": "SCR-LIP-000728",
+  "i": 0,
+  "quote": "According to Odds Ratio analysis the risk for LIPPY *vs.* controls is 5.92 (OR=5.92; *p*<0.001; 95% confidence interval =1.983-17.711).",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.64898/2025.12.01.25341350",
+  "claim": "SCR-LIP-000623",
+  "i": 0,
+  "quote": "Among these clearly non- malnourished women, those with celiac disease (n = 7) had significantly lower weighted mean gynoid percent fat compared to those without celiac disease (40.6 ± 3.6% vs. 44.5 ± 4.6%, p = 0.005), representing an 8.7% relative reduction.",
+  "quote_location": "Results (sensitivity analysis, BMI > 25)",
+  "finding_ok": true,
+  "reason": "Overall 39.5% vs 42.6% (p=0.0007) and -20.3% leg fat are in Abstract and Table 2."
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines13040867",
+  "claim": "SCR-LIP-000629",
+  "i": 1,
+  "quote": "Women with lipedema exhibited a more favorable metabolic profile than those with overweight/obesity. Dyslipidemia was observed in ~50% of the lipedema group, compared to nearly 70% in the overweight/obesity group.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2021.0039",
+  "claim": "SCR-LIP-000640",
+  "i": 4,
+  "quote": "Objective MRI measurement of reduced tissue sodium in the skin and SAT regions indicates reduced inflammation in the treated limbs.",
+  "quote_location": "Abstract, Conclusions",
+  "finding_ok": true,
+  "reason": "SAT sodium -8%, p=0.12 in Results."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2021.0039",
+  "claim": "SCR-LIP-000700",
+  "i": 0,
+  "quote": "Leg pain (VAS 0–10 scale) improved following treatment (pretreatment mean =  $4.6\\pm1.8$  vs. post-treatment mean =  $0.0\\pm0.0$ , p=0.005).",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.26355/eurrev_202312_34698",
+  "claim": "SCR-LIP-000648",
+  "i": 3,
+  "quote": "In the studied patients, three missense genetic variants were found, leading to Leu54Val, Leu54Phe and Asn280Lys.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1111/dth.12820",
+  "claim": "SCR-LIP-000651",
+  "i": 5,
+  "quote": "The median pain level before treatment was 7.8 and 2.2 at the end of the treatment. An improvement of mobility could be achieved in all patients. Bruising was also reduced.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "finding": "Uncontrolled case series of 111 women (334 low-volume micro-cannular liposuctions in tumescent anesthesia): median pain VAS was 7.8 before and 2.2 at the end of treatment, thigh circumference fell by a median 6 cm and mobility improved in all patients; serious adverse events occurred in 1.2% of procedures. No control group.",
+  "reason": "'72%' is a derived figure not stated in the article and 'no deaths' is not reported."
+ },
+ {
+  "ref": "DOI:10.1111/dth.12820",
+  "claim": "SCR-LIP-000731",
+  "i": 1,
+  "quote": "The median reduction of limb circumference on thighs was 6 ± 1.6 cm.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2024.07.038",
+  "claim": "SCR-LIP-000656",
+  "i": 0,
+  "quote": "The most common complication was hematoma formation, which occurred in 46 (8.4%) cases ([Table 3](#page-6-0)). Infection was the second most common complication, occurring in 22 cases (4%). Seroma (3 cases, 0.5%), deep vein thrombosis/ pulmonary embolism (3 cases, 0.5%), and seizure (1 case, 0.2%) were sparingly mentioned as complications of liposuction in patients with lipedema.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "2.3% per procedure / 6.4% per patient = 'Total excluding Schmeller 2012' row of Table 4."
+ },
+ {
+  "ref": "DOI:10.3390/jcm14010279",
+  "claim": "SCR-LIP-000657",
+  "i": 2,
+  "quote": "The satisfaction scores among conservatively treated patients for abdominal appearance, arms, back, body, buttocks, and inner thighs showed a statistically significant decline with increasing stages of lipedema.",
+  "quote_location": "Abstract, Results (Europe PMC)",
+  "finding_ok": false,
+  "finding": "Cross-sectional online survey of 860 lipedema patients (modified BODY-Q): among conservatively treated patients, satisfaction with several body areas declined with increasing stage; patients with at least one liposuction session reported better hips/thighs and inner-thigh appearance scores and better body image, physical function, physical symptoms and psychological function. Self-selected social-media sample; stage-specific effect of liposuction not reported in the abstract.",
+  "reason": "Abstract (only source available) does not report BMI<=35 or greater benefit in stages I-II; publisher page checked, no such statement found. Weak link to the proposition: needs manual review."
+ },
+ {
+  "ref": "DOI:10.3390/nu16193276",
+  "claim": "SCR-LIP-000661",
+  "i": 0,
+  "quote": "Lastly, changes in pain sensitivity were statistically significant post-intervention [MD 1.12 (95% CI, 0.44, 1.79) *p* = 0.001].",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "finding": "Systematic review and meta-analysis of 7 fair-quality pre-post studies (329 women with lipedema, mean duration 15.85 weeks of a low-carbohydrate high-fat diet): pooled VAS pain from 4 studies improved significantly (MD 1.12; 95% CI 0.44-1.79; p=0.001; I2=53%), with reductions in body weight, BMI and waist/hip circumferences.",
+  "reason": "Meta-analysis included 7 studies; only the pain outcome pooled 4."
+ },
+ {
+  "ref": "DOI:10.1177/0268355516639421",
+  "claim": "SCR-LIP-000665",
+  "i": 1,
+  "quote": "The promotion of a healthy lifestyle with individually adjusted weight control measures, graded activity training programs, vascular/lymphatic pump optimization, edema reduction, and other supportive measures, such as psychosocial therapy and orthopedic counseling, are important pillars of conservative therapy.",
+  "quote_location": "Conservative treatment",
+  "finding_ok": false,
+  "finding": "Dutch ICF-based guideline lists as pillars of conservative therapy a healthy lifestyle with individually adjusted weight control, graded activity training, edema reduction and supportive measures such as psychosocial therapy, with psychological support for patients burdened psychosocially; flat-knit compression only when edema is present, manual lymphatic drainage not recommended, tumescent liposuction for suitable patients or inadequate response.",
+  "reason": "Guideline does not number the pillars as 'four'; psychosocial support is listed among supportive measures."
+ },
+ {
+  "ref": "DOI:10.1177/0268355516639421",
+  "claim": "SCR-LIP-000666",
+  "i": 6,
+  "quote": "Promotion of a healthy lifestyle with individually adjusted weight control measures, graded activity training programs, edema reduction, and other supportive measures are pillars of conservative therapy.",
+  "quote_location": "Abstract, Recommendations",
+  "finding_ok": false,
+  "finding": "Dutch guideline: pillars of conservative therapy are a healthy lifestyle with individually adjusted weight control (an adapted diet plan based on individual caloric balance goals), graded activity training, edema reduction (flat-knit compression only when edema is present) and supportive measures such as psychosocial therapy.",
+  "reason": "Guideline does not speak of 'four pillars'."
+ },
+ {
+  "ref": "DOI:10.1177/0268355516639421",
+  "claim": "SCR-LIP-000748",
+  "i": 3,
+  "quote": "However, tumescent liposuction is only the treatment of choice for patients with a suitable health profile and/or inadequate response to conservative and supportive measures.",
+  "quote_location": "Surgical treatment",
+  "finding_ok": false,
+  "finding": "Dutch guideline: conservative pillars (healthy lifestyle with weight control, graded activity, edema reduction with flat-knit compression only when edema is present, supportive measures including psychosocial therapy); manual lymphatic drainage not recommended; tumescent liposuction is the treatment of choice only for patients with a suitable health profile and/or inadequate response to conservative measures.",
+  "reason": "Guideline does not speak of 'four pillars'."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2020.0019",
+  "claim": "SCR-LIP-000668",
+  "i": 0,
+  "quote": "However, when the difference between treatments was investigated, CDT administered in addition to the exercises has been shown to provide significant improvements in reducing limb volumes, pain, and physical function.",
+  "quote_location": "Abstract, Conclusions",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2020.0019",
+  "claim": "SCR-LIP-000749",
+  "i": 0,
+  "quote": "All programs improved outcome measurements after the intervention. However, when the difference between treatments was investigated, CDT administered in addition to the exercises has been shown to provide significant improvements in reducing limb volumes, pain, and physical function.",
+  "quote_location": "Abstract, Conclusions",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2020.0019",
+  "claim": "SCR-LIP-000757",
+  "i": 0,
+  "quote": "All programs improved outcome measurements after the intervention. However, when the difference between treatments was investigated, CDT administered in addition to the exercises has been shown to provide significant improvements in reducing limb volumes, pain, and physical function.",
+  "quote_location": "Abstract, Conclusions",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1177/02683555211002340",
+  "claim": "SCR-LIP-000680",
+  "i": 0,
+  "quote": "Our population of patients with lipedema had varicose veins in 45.1% of cases.",
+  "quote_location": "Discussion (PDF)",
+  "finding_ok": false,
+  "finding": "Cross-sectional venous ultrasound study of 89 women (63 with lipedema, 26 controls): 45.1% of the lipedema group had varicose veins (C1-C2). The control group had a higher proportion of varicose veins by design (recruited from venous mapping), and the 49% figure the authors mention is a cited general-population prevalence, not a study comparison.",
+  "reason": "Curator: quote and figures found in the full-text PDF; finding and stance corrected.",
+  "stance": "context",
+  "stance_reason": "the study design does not allow a valid comparison of varicose vein frequency"
+ },
+ {
+  "ref": "DOI:10.17116/plast.hirurgia202403186",
+  "claim": "SCR-LIP-000690",
+  "i": 3,
+  "quote": "Хирургический метод лечения липедемы является основным на сегодняшний день. Использование липосакции как основного метода хирургического лечения липедемы зарекомендовало себя в качестве эффективного инструмента для работы с избытками жировой ткани.",
+  "quote_location": "Conclusion (Russian original)",
+  "finding_ok": true,
+  "reason": "9846 mL, >50% improvement and 1.4%/0.3% complications are in the liposuction section (citing Schmeller)."
+ },
+ {
+  "ref": "DOI:10.1177/15578585261454789",
+  "claim": "SCR-LIP-000693",
+  "i": 1,
+  "quote": "47% are suffering from anxiety; 28% have an uncertain\nsymptomatology; 24% do not suffer from anxiety.",
+  "quote_location": "Results (HADS)",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1177/15578585261454789",
+  "claim": "SCR-LIP-000786",
+  "i": 1,
+  "quote": "47% are suffering from anxiety; 28% have an uncertain\nsymptomatology; 24% do not suffer from anxiety.",
+  "quote_location": "Results (HADS)",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1111/ddg.15513",
+  "claim": "SCR-LIP-000706",
+  "i": 1,
+  "quote": "The staging of the<br>morphology commonly used<br>in literature shall not be used<br>as measure for disease<br>severity. Currently, no staging<br>for the symptoms is available.",
+  "quote_location": "Recommendations 2.3-2.5 (table)",
+  "finding_ok": true,
+  "reason": "Diagnosis prerequisite, nodular criterion and 'cannot prove the diagnosis' are in nearby sections."
+ },
+ {
+  "ref": "DOI:10.1177/1358863x231202769",
+  "claim": "SCR-LIP-000720",
+  "i": 3,
+  "quote": "More than 90% of participants had tried dieting or exercise, although 52% of these reported this therapy was not helpful in reducing symptoms.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1148/radiology.184.1.1609085",
+  "claim": "SCR-LIP-000736",
+  "i": 2,
+  "quote": "patients with lipedema showed homogeneously enlarged subcutaneous layers, with no increase in signal in**tensity at T2-weighted imaging or **after Gd-DOTA administration.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "finding": "In 14 patients (5 lipedema, 5 lymphedema, 4 phlebedema), MRI showed homogeneously enlarged subcutis in lipedema without T2 signal increase or Gd-DOTA enhancement; lymphedema showed a honeycomb pattern above the fascia with increased T2 signal, and phlebedema fluid within muscle and subcutaneous fat. Very small series with clinical diagnosis only.",
+  "reason": "p<0.002 in the article belongs to phlebedema (Gd, subcutis), not to the lymphedema honeycomb/T2 finding."
+ }
+]

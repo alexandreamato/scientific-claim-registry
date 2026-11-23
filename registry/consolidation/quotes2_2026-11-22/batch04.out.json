@@ -1,0 +1,349 @@
+[
+ {
+  "ref": "DOI:10.1111/obr.13953",
+  "claim": "SCR-LIP-000588",
+  "i": 1,
+  "quote": "Epidemiological data, derived from the misdiagnosis of lipedema as lymphedema, indicate that the condition could affect 6%–11% of women in the general population",
+  "quote_location": "Introduction",
+  "finding_ok": true,
+  "reason": "6-11% in Introduction; ~10% worldwide in Abstract; ICD-10 and biomarker barriers listed in Introduction"
+ },
+ {
+  "ref": "DOI:10.1111/obr.13953",
+  "claim": "SCR-LIP-000605",
+  "i": 2,
+  "quote": "Epidemiological data, derived from the misdiagnosis of lipedema as lymphedema, indicate that the condition could affect 6%–11% of women in the general population",
+  "quote_location": "Introduction",
+  "finding_ok": true,
+  "reason": "verbatim prevalence sentence"
+ },
+ {
+  "ref": "DOI:10.1111/obr.13953",
+  "claim": "SCR-LIP-000618",
+  "i": 2,
+  "quote": "Specifically, the z-score for pressure pain threshold (PPT), measured at the quadriceps femoris and thenar eminence, was reduced by twofold, aligning with the reported tenderness and discomfort in the affected extremities.",
+  "quote_location": "Clinical Presentation (citing Dinnendahl et al.)",
+  "finding_ok": true,
+  "reason": "PPT twofold, VDT 2.5-fold, thigh not hand all in same paragraph"
+ },
+ {
+  "ref": "DOI:10.1111/obr.13953",
+  "claim": "SCR-LIP-000629",
+  "i": 2,
+  "quote": "The study found no significant differences between the Obese and Obese-LIP groups in fasting plasma lipid profiles, glucose, insulin, and C-peptide concentrations, as well as in 2-h post-OGTT plasma glucose levels, HbA1c, or hepatic insulin sensitivity.",
+  "quote_location": "Clinical Presentation (metabolic study)",
+  "finding_ok": true,
+  "reason": "48% higher insulin sensitivity in the next sentence"
+ },
+ {
+  "ref": "DOI:10.1111/obr.13953",
+  "claim": "SCR-LIP-000648",
+  "i": 2,
+  "quote": "A familial case of lipedema has been linked to a mutation in the AKR1C1 gene, encoding for an aldo-keto reductase that catalyzes the reduction of progesterone to its inactive form, 20-alpha-hydroxyprogesterone",
+  "quote_location": "Introduction, Lipedema Etiology",
+  "finding_ok": false,
+  "finding": "Narrative review re-reporting an AKR1C1 mutation (progesterone reduction) in a familial lipedema case and, from a different study, a PIT1 mutation (transcription factor for GH, prolactin and TSH-beta); it also cites a UK Biobank GWAS of an inferred phenotype with 18 risk loci and a genomic sequencing study of 162 patients that identified 305 potentially associated genes.",
+  "reason": "article does not say the PIT1 mutation was in a sporadic case; '305 candidate genes sequenced' imprecise | verifier fix: Imprecise: the Michelini study sequenced 162 patients and identified 305 potentially associated genes, not 305 genes sequenced in 162 patients. | verifier fix: Imprecise: the Michelini study sequenced 162 patients and identified 305 potentially associated genes, not 305 genes sequenced in 162 patients."
+ },
+ {
+  "ref": "DOI:10.1111/obr.13953",
+  "claim": "SCR-LIP-000666",
+  "i": 11,
+  "quote": "Multidisciplinary, research-informed care is essential for managing lipedema, combining conservative therapies, tailored exercise, and liposuction for advanced cases.",
+  "quote_location": "Abstract, Conclusions",
+  "finding_ok": true,
+  "reason": "abstract also calls for standardized, evidence-based care"
+ },
+ {
+  "ref": "DOI:10.1111/obr.13953",
+  "claim": "SCR-LIP-000727",
+  "i": 1,
+  "quote": "The analysis identified 21 deleterious variants across 12 genes (PLIN1, LIPE, ALDH18A1, PPARG, GHR, INSR, RYR1, NPC1, POMC, NR0B2, GCKR, and PPARA) in 17 patients",
+  "quote_location": "Introduction, Lipedema Etiology",
+  "finding_ok": true,
+  "reason": "162 patients in preceding sentence"
+ },
+ {
+  "ref": "DOI:10.1111/obr.13953",
+  "claim": "SCR-LIP-000748",
+  "i": 9,
+  "quote": "Multidisciplinary, research-informed care is essential for managing lipedema, combining conservative therapies, tailored exercise, and liposuction for advanced cases.",
+  "quote_location": "Abstract, Conclusions",
+  "finding_ok": true,
+  "reason": "treatment modalities reviewed in section 5"
+ },
+ {
+  "ref": "DOI:10.1111/obr.13953",
+  "claim": "SCR-LIP-000760",
+  "i": 3,
+  "quote": "A familial case of lipedema has been linked to a mutation in the AKR1C1 gene, encoding for an aldo-keto reductase that catalyzes the reduction of progesterone to its inactive form, 20-alpha-hydroxyprogesterone",
+  "quote_location": "Introduction, Lipedema Etiology",
+  "finding_ok": false,
+  "finding": "Narrative review cites an AKR1C1 mutation (progesterone reduction to 20-alpha-hydroxyprogesterone) in a familial lipedema case and, from a different study, a PIT1 mutation (transcription factor for GH, prolactin and TSH-beta) as genetic links to endocrine pathways.",
+  "reason": "article does not state the PIT1 mutation was in a sporadic case"
+ },
+ {
+  "ref": "DOI:10.1038/s44324-025-00093-y",
+  "claim": "SCR-LIP-000592",
+  "i": 12,
+  "quote": "Symptoms frequently begin or worsen during periods of significant hormonal changes, predominantly at puberty (15.7–67.3%), but also during pregnancy/lactation (9.5–63.1%), menopause (1.9–21%), or with the use of exogenous hormones like oral contraceptives (1.2–3.8%",
+  "quote_location": "Hormonal factors",
+  "finding_ok": true,
+  "reason": "verbatim"
+ },
+ {
+  "ref": "DOI:10.1038/s44324-025-00093-y",
+  "claim": "SCR-LIP-000593",
+  "i": 7,
+  "quote": "Recent studies suggest a family history of lipedema is quite common, with estimates ranging from 30% to 89",
+  "quote_location": "Genetics",
+  "finding_ok": true,
+  "reason": "polygenic model stated in Abstract"
+ },
+ {
+  "ref": "DOI:10.1038/s44324-025-00093-y",
+  "claim": "SCR-LIP-000600",
+  "i": 1,
+  "quote": "Diagnostic imaging techniques like dual-energy X-ray absorptiometry (DXA), ultrasound (US), and magnetic resonance imaging (MRI) provide valuable insights but are not definitive.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "free vs GAG-bound fluid statement in body text"
+ },
+ {
+  "ref": "DOI:10.1038/s44324-025-00093-y",
+  "claim": "SCR-LIP-000646",
+  "i": 3,
+  "quote": "More recently, in 2022, a genome-wide association study (GWAS) with 130 lipedema carriers identified six gene regions associated with body shape, lipoma formation, adiposity, and sex hormone biology, including the genesCPE,ZNF25, andZNF33A, which are related to estrogen biology",
+  "quote_location": "Genetics",
+  "finding_ok": true,
+  "reason": "VEGFA/GRB14-COBLL1 from UK Biobank in next sentence; family history 30-89% elsewhere"
+ },
+ {
+  "ref": "DOI:10.1159/000342073",
+  "claim": "SCR-LIP-000583",
+  "i": 1,
+  "quote": "Lipedema and lymphedema (lipo-lymphedema) were diagnosed in the physical examination, lymphedema was grade I.",
+  "quote_location": "Case Report",
+  "finding_ok": true,
+  "reason": "volumes 10.60%/6.78% in Table 1 (below-knee)"
+ },
+ {
+  "ref": "DOI:10.1159/000342073",
+  "claim": "SCR-LIP-000678",
+  "i": 0,
+  "quote": "These patients may benefit from reduced leg size, but will continue with the characteristics of lipedema as the accumulation of adipose tissue is a characteristic of this disease.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "Table 1: below-knee volume -10.60% right, -6.78% left after 3 days"
+ },
+ {
+  "ref": "DOI:10.1159/000342073",
+  "claim": "SCR-LIP-000702",
+  "i": 0,
+  "quote": "These patients may benefit from reduced leg size, but will continue with the characteristics of lipedema as the accumulation of adipose tissue is a characteristic of this disease.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "Table 1 volumes"
+ },
+ {
+  "ref": "DOI:10.3390/jcm14207195",
+  "claim": "SCR-LIP-000614",
+  "i": 2,
+  "quote": "In adulthood, 24.4% of patients with lipedema reported thyroid problems (including nodules, hypothyroidism, thyroiditis, or thyroidectomy) compared with 14.89% of patients with lymphedema.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "n=670+46=716"
+ },
+ {
+  "ref": "DOI:10.3390/jcm14207195",
+  "claim": "SCR-LIP-000620",
+  "i": 1,
+  "quote": "In adulthood, the presence of joint pain in various regions (70% ankles, 56% knees, 66% cervical spine, 46% sacrum, 55% feet) highlights the need to shift the understanding of the condition from a localized disorder to a systemic one.",
+  "quote_location": "Discussion",
+  "finding_ok": false,
+  "finding": "Online survey of 670 women with self-reported lipedema and 46 with lymphedema: adult joint pain was reported in the ankles by 70%, cervical spine 66%, knees 56%, feet 55% and sacrum 46% of lipedema respondents; analysis purely descriptive, no statistical tests, non-validated questionnaire.",
+  "reason": "article gives no lymphedema joint-pain figures in text, so 'more often than lymphedema' is not grounded"
+ },
+ {
+  "ref": "DOI:10.3390/jcm14207195",
+  "claim": "SCR-LIP-000776",
+  "i": 1,
+  "quote": "In adulthood, the presence of joint pain in various regions (70% ankles, 56% knees, 66% cervical spine, 46% sacrum, 55% feet) highlights the need to shift the understanding of the condition from a localized disorder to a systemic one.",
+  "quote_location": "Discussion",
+  "finding_ok": false,
+  "finding": "Online survey of 670 women with self-reported lipedema and 46 with lymphedema: adult joint pain was reported in the ankles by 70%, cervical spine 66%, knees 56%, feet 55% and sacrum 46% of lipedema respondents; analysis purely descriptive, no statistical tests, non-validated questionnaire.",
+  "reason": "comparison with lymphedema for joint pain not reported in text"
+ },
+ {
+  "ref": "DOI:10.3390/jcm11102836",
+  "claim": "SCR-LIP-000694",
+  "i": 1,
+  "quote": "There was a significant negative correlation between the PHQ-9 and the WHOQOL-BREF scores (Spearman r = −0.775, ANOVA p < 0.0001).",
+  "quote_location": "Results, 3.6 Mental State",
+  "finding_ok": false,
+  "finding": "Baseline PROM study of 511 lipedema patients before liposuction: PHQ-9 (n=337) mean 10.84, with 54% at risk of moderate-to-severe depressed mood; PHQ-9 correlated strongly and negatively with WHOQOL-BREF (n=333) scores (r=-0.775), and quality-of-life reduction rated on a numeric scale correlated with stage (r=0.55).",
+  "reason": "PHQ-9 completed by 337, not 511; r=-0.775 is PHQ-9 vs WHOQOL-BREF"
+ },
+ {
+  "ref": "DOI:10.3390/jcm11102836",
+  "claim": "SCR-LIP-000781",
+  "i": 1,
+  "quote": "There was a statistically significant, positive correlation between the stage of lipedema and the level of the numerical rating scale score (Spearman r = 0.55, ANOVA p < 0.001)",
+  "quote_location": "Results, Quality of life",
+  "finding_ok": false,
+  "finding": "In 511 lipedema patients, quality-of-life reduction on a numeric rating scale correlated with stage (r=0.55, p<0.001) and PHQ-9 (n=337) with stage (r=0.2, p=0.002); PHQ-9 mean 10.84, 54% at risk of moderate-to-severe depressed mood.",
+  "reason": "PHQ-9 sample is 337, not 511"
+ },
+ {
+  "ref": "DOI:10.3390/jcm11102836",
+  "claim": "SCR-LIP-000785",
+  "i": 1,
+  "quote": "The PHQ-9 was fully completed by 337 patients. In total, the mean value was 10.84 (±6.39). In sum, the test suggested that 54.01% of lipedema patients were at risk of",
+  "quote_location": "Results, 3.6 Mental State",
+  "finding_ok": false,
+  "finding": "Of 511 lipedema patients, 337 completed the PHQ-9: mean 10.84±6.39 with 54.01% at risk of moderate-to-severe depressed mood; PHQ-9 correlated weakly with stage (r=0.2) and with occupational disability (r=0.413).",
+  "reason": "PHQ-9 sample is 337, not 511"
+ },
+ {
+  "ref": "DOI:10.7759/cureus.87332",
+  "claim": "SCR-LIP-000591",
+  "i": 0,
+  "quote": "These findings demonstrate that lipedema occurs in men with classical phenotypic features",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "ages 31-58, ~0.2% in Abstract; absence of histopathology in limitations"
+ },
+ {
+  "ref": "DOI:10.7759/cureus.87332",
+  "claim": "SCR-LIP-000622",
+  "i": 2,
+  "quote": "Laboratory evaluation included HLA typing, which revealed DQ2+ and DQ8+ markers.",
+  "quote_location": "Case 2",
+  "finding_ok": false,
+  "finding": "Retrospective case series of five men with lipedema: one patient (case 2) tested positive for HLA-DQ2 and HLA-DQ8 and was managed with dietary optimization including gluten-free approaches; no frequency comparison with the general population.",
+  "reason": "NOT RELEVANT: one HLA-positive man does not bear on HLA-DQ frequency in women with lipedema vs the general population (the 47.4%/22.2% figures are cited from another study); article does not state he was the only one typed"
+ },
+ {
+  "ref": "DOI:10.1177/02683555261490379",
+  "claim": "SCR-LIP-000619",
+  "i": 2,
+  "quote": "In multivariable linear regression, PainDETECT score was independently associated with LSQ score (β = 0.382, p = .004).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "36.8% vs 12.3% in same abstract"
+ },
+ {
+  "ref": "DOI:10.1177/02683555261490379",
+  "claim": "SCR-LIP-000768",
+  "i": 0,
+  "quote": "Women with LEP had significantly higher LSQ scores and a greater proportion of probable lipedema (36.8% vs 12.3%, p = .001) and high-probability lipedema (19.1% vs 3.1%, p = .003) than controls.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "conclusion states LSQ classification does not establish a clinical diagnosis"
+ },
+ {
+  "ref": "DOI:10.12659/AJCR.934406",
+  "claim": "SCR-LIP-000669",
+  "i": 0,
+  "quote": "After 11 months, she achieved 59 points in QuASiL (48.6% improvement) with final volume of 21 832.31 mL (volumetric loss 10 739.90 mL)",
+  "quote_location": "Case 4 (stage 3)",
+  "finding_ok": false,
+  "finding": "Report of 5 women with lipedema managed non-surgically; in one stage 3 case for whom liposuction was indicated, 11 months of anti-inflammatory then ketogenic diet with aquatic exercise, manual lymphatic drainage and antioxidant herbal medicines improved QuASiL by 48.6% and reduced bioimpedance lower-limb volume by 10,739.90 mL; uncontrolled case reports.",
+  "reason": "the 48.6%/10.7 L result is one case, not all five"
+ },
+ {
+  "ref": "DOI:10.12659/AJCR.934406",
+  "claim": "SCR-LIP-000749",
+  "i": 5,
+  "quote": "After 8 months of clinical treatment, she achieved 58 points on the QuASiL (improvement of 34.83%) and total volume loss of 1230.54 mL.",
+  "quote_location": "Case 1",
+  "finding_ok": false,
+  "finding": "Report of five women with lipedema (stages 1-4) managed non-surgically with anti-inflammatory diet (low-carbohydrate or ketogenic in some), aquatic exercise, manual lymphatic drainage and antioxidant herbal medicines (case 5 also received measures for erysipelas and lymphedema): QuASiL scores improved in cases 1-4, and lower-limb volume fell where measured (1,230.54 mL at 8 months, 1,920.2 mL at 5 months and 10,739.90 mL at 11 months, in three cases); uncontrolled, with multiple co-interventions.",
+  "reason": "volume was not reported for every case | verifier fix: Case 5 had no QuASiL follow-up reported (only erysipelas/stasis dermatitis resolution), so 'improved QuASiL scores' did not hold for all five; volumes come from cases 1, 3 and 4. | verifier fix: Case 5 had no QuASiL follow-up reported (only erysipelas/stasis dermatitis resolution), so 'improved QuASiL scores' did not hold for all five; volumes come from cases 1, 3 and 4."
+ },
+ {
+  "ref": "DOI:10.3390/ijms24087591",
+  "claim": "SCR-LIP-000581",
+  "i": 1,
+  "quote": "VEGF-R3 expression was significantly increased only in secondary lymphedema when compared to all groups (VEGF-R3: L = 1.006 ± 0.299 fold, LE = 3.227 ± 1.067 fold, H = 1.406 ± 1.134 fold).",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "verbatim"
+ },
+ {
+  "ref": "DOI:10.12659/ajcr.930840",
+  "claim": "SCR-LIP-000595",
+  "i": 1,
+  "quote": "Her disproportionate subcutaneous tissue persisted despite losing weight to reach a nadir BMI of 15 kg/m2 .",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "11% and 93% cited in Discussion"
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.202101982",
+  "claim": "SCR-LIP-000615",
+  "i": 0,
+  "quote": "| Hypothyroidism | 19.40% (6) | 10.36% (23) | 11.50% (29) | Independent (z score, p = 0.141)",
+  "quote_location": "Results, Table 5",
+  "finding_ok": false,
+  "finding": "Brazilian online screening study (n=253): hypothyroidism was self-reported by 19.4% of women meeting the lipedema criterion vs 10.36% of those not meeting it, classified as independent of the diagnosis (chi-square z score, p=0.141); the authors compare with 31.6% in a Polish and 11.7% in a Dutch cohort.",
+  "reason": "the test was a bivariate chi-square z score, not a multivariate analysis; the proposition's 'multivariable adjustment' is not met by this study, reviewer may want to reconsider fit | verifier fix: Test was a bivariate chi-square (z score), not multivariable adjustment, so the proposition is not tested; context. | verifier fix: Test was a bivariate chi-square (z score), not multivariable adjustment, so the proposition is not tested; context.",
+  "stance": "context",
+  "stance_reason": "Test was a bivariate chi-square (z score), not multivariable adjustment, so the proposition is not tested; context."
+ },
+ {
+  "ref": "DOI:10.5772/intechopen.88632",
+  "claim": "SCR-LIP-000633",
+  "i": 4,
+  "quote": "We and others have shown a high number of infiltrating macrophages in lipedema adipose tissue detected by the CD68 marker and observed as around blood vessels or as crown-like structures surrounding necrotic adipocytes.",
+  "quote_location": "Histology section",
+  "finding_ok": true,
+  "reason": "mast cells/T cells next sentence; elastic fibre fragmentation attributed to Taylor et al."
+ },
+ {
+  "ref": "DOI:10.1055/a-2181-8469",
+  "claim": "SCR-LIP-000640",
+  "i": 3,
+  "quote": "Inflammation and microangiopathies explain the associated pain with hypoperfusion and ulceration being quite atypical and in part might be related to the large buildups of matrix proteins and sodium contents leading to fragility in microvessels with frequent petechiae and hematoma and subsequent tissue ischemia.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "verbatim"
+ },
+ {
+  "ref": "DOI:10.1155/2023/5826630",
+  "claim": "SCR-LIP-000660",
+  "i": 1,
+  "quote": "Notably, the women with lipedema and overweight/obesity experienced signifcant reductions in body weight, body fat mass, and leg volume.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "Table 4: leg volume -1395.5 and -1524.0 mL; abstract: -10.8 kg, VAS 4.6 to 3.0, ankle circumferences"
+ },
+ {
+  "ref": "DOI:10.24875/rma.23000040",
+  "claim": "SCR-LIP-000679",
+  "i": 5,
+  "quote": "Vascular alterations include venous disease and lymphedema, skin predisposition to dermatopathies as well as the appearance of spontaneous bruising or mild traumas, and nerve changes such as secondary neuropathies.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "no quantification in the article"
+ },
+ {
+  "ref": "DOI:10.1016/j.soard.2016.04.013",
+  "claim": "SCR-LIP-000719",
+  "i": 2,
+  "quote": "Note the extensive persistent trunk and lower extremity adiposity of lipedema despite weight loss elsewhere.",
+  "quote_location": "Case descriptions (Fig. 2)",
+  "finding_ok": true,
+  "reason": "EWL 62% and 49% in case text"
+ },
+ {
+  "ref": "DOI:10.1080/07399332.2026.2720245",
+  "claim": "SCR-LIP-000767",
+  "i": 1,
+  "quote": "In the validity and reliability study of the scale, the test-retest reliability (Pearson correlation coefficient r) was found to be 0.996, and the internal reliability coefficient was 0.587 (Ergin, 2023). In this study, the Cronbach alpha value was found to be 0.84.",
+  "quote_location": "Methods, Data collection tools",
+  "finding_ok": false,
+  "finding": "Cross-sectional study of 395 Turkish women using the Questionnaire and Screening Model for Lipedema (Amato et al. 2020, the QuASiL; Turkish validity and reliability study by Ergin 2023): Cronbach's alpha was 0.84 in this sample versus an internal reliability coefficient of 0.587 in the Turkish validation; 15.4% had a high probability of lipedema.",
+  "reason": "NOT RELEVANT: the instrument is the Lipedema Screening Questionnaire (screening model), not QuASiL; the row was attached to a QuASiL proposition | verifier fix: Relevant: the 'Questionnaire and Screening Model for Lipedema' (Amato et al. 2020) is the QuASiL; the out-row rejection as a different instrument was mistaken. Finding reworded to the source's instrument name. | verifier fix: Relevant: the 'Questionnaire and Screening Model for Lipedema' (Amato et al. 2020) is the QuASiL; the out-row rejection as a different instrument was mistaken. Finding reworded to the source's instrument name."
+ }
+]

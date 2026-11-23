@@ -1,0 +1,282 @@
+[
+ {
+  "ref": "DOI:10.1007/s00105-018-4304-5",
+  "claim": "SCR-LIP-000579",
+  "i": 2,
+  "quote": "Tatsache ist, dass das Lipödem keine Adipositas darstellt. Training und Diäten lassen die betroffenen Extremitäten nicht schlanker werden.",
+  "quote_location": "Fehlkonzepte und falsche Behandlungsempfehlungen",
+  "finding_ok": true,
+  "reason": "German original; the bariatric-surgery sentence is further down the same section"
+ },
+ {
+  "ref": "DOI:10.1007/s00105-018-4304-5",
+  "claim": "SCR-LIP-000704",
+  "i": 2,
+  "quote": "Mit Aussparung der Füße und Hände: Kragen- oder Muffbildung im Bereich der Gelenkregionen",
+  "quote_location": "Tab. 1, Diagnosekriterien des Lipödems nach Buck und Herbst",
+  "finding_ok": true,
+  "reason": "table row; other criteria (negative Stemmer, tenderness, bruising) are separate rows of Tab. 1; four grades in Tab. 2"
+ },
+ {
+  "ref": "DOI:10.1007/s00105-018-4304-5",
+  "claim": "SCR-LIP-000744",
+  "i": 0,
+  "quote": "Characteristic for lymphedema is the disproportion between lymphatic fluid and the capacity of lymphatic vessels. The most distal body parts are always more severely affected than proximal parts.",
+  "quote_location": "Abstract (English)",
+  "finding_ok": true,
+  "reason": "negative Stemmer for lipedema is in Tab. 1; positive Stemmer and pitting for lymphedema in the main text"
+ },
+ {
+  "ref": "DOI:10.14740/jocmr4666",
+  "claim": "SCR-LIP-000584",
+  "i": 1,
+  "quote": "A study shows that as a patient becomes obese, there is a significant increase in subclinical and clinical systemic lymphedema of the lower limbs, which can progress to the trunk, followed by the upper limbs",
+  "quote_location": "Letter to the Editor, main text",
+  "finding_ok": false,
+  "finding": "Letter to the editor (no new data) stating, from the authors' prior work, that lipedema patients with BMI <30 kg/m2 may develop systemic lymphedema and that it increases significantly as patients become obese, progressing to the trunk and then the upper limbs; patients with BMI <30 have a lower frequency.",
+  "reason": "article is a letter to the editor, not a review"
+ },
+ {
+  "ref": "DOI:10.1515/hmbci-2017-0076",
+  "claim": "SCR-LIP-000592",
+  "i": 2,
+  "quote": "Lipedema generally manifests during puberty, although it can appear at other times of hormonal change such as childbirth or menopause.",
+  "quote_location": "Introduction",
+  "finding_ok": false,
+  "finding": "Review plus chart review of 46 women with lipedema: lipedema generally manifests at puberty or at other hormonal changes such as childbirth or menopause, and is described as autosomal dominant; prevalence is unknown, with 6.5-18.8% reported in lymphedema/vascular clinics.",
+  "reason": "the 11-15% adult-women prevalence is not in the article"
+ },
+ {
+  "ref": "DOI:10.1515/hmbci-2017-0076",
+  "claim": "SCR-LIP-000609",
+  "i": 1,
+  "quote": "Hypermobility appears to be prevalent in the lipedema population. In one study over half of 160 patients with lipedema, average age 50 year and BMI 39 kg/m<sup>2</sup> had hypermobile joints",
+  "quote_location": "Results, Foe: Hypermobility",
+  "finding_ok": true,
+  "reason": "verbatim span located"
+ },
+ {
+  "ref": "DOI:10.4236/jbise.2025.1810029",
+  "claim": "SCR-LIP-000598",
+  "i": 2,
+  "quote": "Despite efforts to correlate the higher number of nodules or their subtype with clinical factors such as BMI, age, or duration since the diagnosis of lipedema, the factor that demonstrated the most significant association with the distribution of more nodules was the site identified as the most painful point reported by the patient.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "verbatim span located"
+ },
+ {
+  "ref": "DOI:10.1007/s44162-025-00113-x",
+  "claim": "SCR-LIP-000609",
+  "i": 3,
+  "quote": "Additionally, the distribution of lipedema type and stage within the study cohort was consistent with previously reported epidemiological data among people with lipedema and Dercum disease.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "verbatim incl. OCR ligature losses of the source"
+ },
+ {
+  "ref": "DOI:10.7759/cureus.104222",
+  "claim": "SCR-LIP-000624",
+  "i": 0,
+  "quote": "Among 11 women with celiac disease, only one (9.1%) met the criteria for lipedema phenotype compared to 282 (7.4%) without celiac disease (p=0.570).",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "rho=-0.002 is in the Table 3 footnote"
+ },
+ {
+  "ref": "DOI:10.1155/2019/8747461",
+  "claim": "SCR-LIP-000633",
+  "i": 1,
+  "quote": "Macrophage numbers were significantly increased in Non-Obese (p < 0.005) and Obese (p < 0.05) Lipedema skin and fat compared to Control groups. No differences in T lymphocytes or mast cells were observed when comparing Lipedema to Control in both groups.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "crown-like structures (12.5%/14%, none in controls) in Results 3.3"
+ },
+ {
+  "ref": "DOI:10.21203/rs.3.rs-7041394/v1",
+  "claim": "SCR-LIP-000641",
+  "i": 0,
+  "quote": "Both age (p<0.01) and BMI (p<0.001) values were moderately correlated with all subcutaneous adipose tissue measurements, while no correlation was observed in SWE measurements. Only the level of the thigh in the SWE-Elasticity (SWE-E) values was related to VAS (p=0.03).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "rho values in Table 4; preprint"
+ },
+ {
+  "ref": "DOI:10.3390/jpm13010098",
+  "claim": "SCR-LIP-000648",
+  "i": 4,
+  "quote": "Discovery of a missense variant in the AKR1C1 gene<br>encoding an aldo-keto reductase involved in<br>progesterone metabolism",
+  "quote_location": "Table 2 (results column, ref. 58)",
+  "finding_ok": true,
+  "reason": "only mention is a table cell (with line breaks as in source); 'first mutated gene' is the title of the cited ref. 58"
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2025.06.031",
+  "claim": "SCR-LIP-000651",
+  "i": 8,
+  "quote": "Of the total sample, 123 reported preoperatory pain, which improved significantly in 89% of cases from 6.4 to 2.7 according to the Visual Analogue Scale (VAS) (symptom reduction of 58%; P < 0.001). All the patients (126) referred to extremities' heaviness, 92% of them noted improvements from 7.9 points to 2.9 (63% symptom reduction; P < 0.001).",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "verbatim span located"
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000003553",
+  "claim": "SCR-LIP-000656",
+  "i": 5,
+  "quote": "Anemia, wrinkles, sagging skin, and asymmetry were the most common complications. More than 50% of women did not experience complications.",
+  "quote_location": "Results, Fig. 7 legend",
+  "finding_ok": false,
+  "finding": "Online survey of 148 US women after lipedema reduction surgery (self-report, no control group): more than 50% reported no complications; the most common were anemia, wrinkles, sagging skin and asymmetry, with blood clots and lymphedema also reported; 27.7% reported new fibrosis and 75% loose skin.",
+  "reason": "'lipo-lymphedema' as a complication is not stated (article reports lymphedema); added the no-complication share"
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000003553",
+  "claim": "SCR-LIP-000723",
+  "i": 0,
+  "quote": "Quality of life improved in 84% and pain improved in 86% of patients. Ambulation improved most in lipedema Stage 3 (96%).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "verbatim span located"
+ },
+ {
+  "ref": "DOI:10.1093/eurpub/ckab165.304",
+  "claim": "SCR-LIP-000658",
+  "i": 0,
+  "quote": "Six prospective uncontrolled trials (467 patients) were included for assessment of clinical effectiveness.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "finding": "Systematic review (conference abstract) of six prospective uncontrolled trials (467 patients): pain, limb size and QoL improved, but studies had moderate/high risk of bias and safety evidence was very low (17 adverse events, 5 serious, in 492 patients); evidence was insufficient to show liposuction as safe as and more effective than conservative therapy.",
+  "reason": "removed 'predates the RCT', which is not in the article"
+ },
+ {
+  "ref": "DOI:10.1002/osp4.580",
+  "claim": "SCR-LIP-000661",
+  "i": 2,
+  "quote": "The LCHF diet induced a significant WL -4.6 ± 0.7 kg (-4.5 ± 2.4%), p < 0.001 for both, and reduction in pain (-2.3 ± 0.4 cm, p = 0.020).",
+  "quote_location": "Abstract, Results (Europe PMC)",
+  "finding_ok": false,
+  "finding": "LIPODIET single-arm pilot, 9 women with lipedema: a 7-week eucaloric LCHF diet reduced pain by 2.3 ± 0.4 cm VAS (p=0.020), unrelated to weight loss, but pain returned to baseline at week 13 after a standard diet; no control group.",
+  "reason": "baseline 4.6, p=0.018 and '50%' are not in the abstract. Quote is verbatim from the Europe PMC abstract; the library markdown for this DOI is a PARAPHRASED abstract (not verbatim), so fix_quotes check flags this row - replace the markdown with the real abstract or let the checker use Europe PMC"
+ },
+ {
+  "ref": "DOI:10.26779/2786-832x.2025.2.69",
+  "claim": "SCR-LIP-000666",
+  "i": 8,
+  "quote": "",
+  "quote_location": "",
+  "finding_ok": false,
+  "finding": "Brief communication (case report) of one man with stage II lipedema treated with circular tumescent liposuction (2800 ml from thighs, 1100 ml from legs); at 12 months hip circumference fell 18.8% and self-rated pain, edema, heaviness and quality of life improved. Single case without comparator; it does not assess guidelines or conservative-first management.",
+  "reason": "article (read from the journal PDF, hirurgiya.com.ua, 2 pages; no Europe PMC record, so the checker has no source) is a single-patient case report, not a systematic review/evidence synthesis; nothing in it grounds this guideline proposition - recommend removing this evidence by hand"
+ },
+ {
+  "ref": "DOI:10.26779/2786-832x.2025.2.69",
+  "claim": "SCR-LIP-000667",
+  "i": 0,
+  "quote": "",
+  "quote_location": "",
+  "finding_ok": false,
+  "finding": "Brief communication (case report) of one man with stage II lipedema treated with circular tumescent liposuction (2800 ml from thighs, 1100 ml from legs); at 12 months hip circumference fell 18.8% and self-rated pain, edema, heaviness and quality of life improved. Single case without comparator; it does not assess guidelines or conservative-first management.",
+  "reason": "article (read from the journal PDF, hirurgiya.com.ua, 2 pages; no Europe PMC record, so the checker has no source) is a single-patient case report, not a systematic review/evidence synthesis; nothing in it grounds this guideline proposition - recommend removing this evidence by hand"
+ },
+ {
+  "ref": "DOI:10.26779/2786-832x.2025.2.69",
+  "claim": "SCR-LIP-000748",
+  "i": 2,
+  "quote": "",
+  "quote_location": "",
+  "finding_ok": false,
+  "finding": "Brief communication (case report) of one man with stage II lipedema treated with circular tumescent liposuction (2800 ml from thighs, 1100 ml from legs); at 12 months hip circumference fell 18.8% and self-rated pain, edema, heaviness and quality of life improved. Single case without comparator; it does not assess guidelines or conservative-first management.",
+  "reason": "article (read from the journal PDF, hirurgiya.com.ua, 2 pages; no Europe PMC record, so the checker has no source) is a single-patient case report, not a systematic review/evidence synthesis; nothing in it grounds this guideline proposition - recommend removing this evidence by hand"
+ },
+ {
+  "ref": "DOI:10.1016/j.jvsv.2019.11.014",
+  "claim": "SCR-LIP-000672",
+  "i": 5,
+  "quote": "A distinct predominance of our lipedema patients (88.5%) manifested permanent foot swelling consistent with stage II or stage III secondary lymphedema",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "38.5% cellulitis in the preceding paragraph"
+ },
+ {
+  "ref": "DOI:10.1046/j.1365-2133.1996.d01-741.x",
+  "claim": "SCR-LIP-000681",
+  "i": 0,
+  "quote": "Although two patients demonstrated venous insufficiency, this was of mild degree only and unlikely to be a primary pathological process.",
+  "quote_location": "Discussion",
+  "finding_ok": false,
+  "finding": "In 10 women with lipoedema, photoplethysmography showed only minor abnormalities of venous function in two patients, judged mild and unlikely to be a primary pathological process; small case series.",
+  "reason": "the 20% superficial varicosities figure is not in the text (Table 1 is an image) | verifier fix: 'Marginal' impairment in the article refers to lymphatic function (7 patients), not venous function; venous abnormalities were 'minor'."
+ },
+ {
+  "ref": "DOI:10.1515/hmbci-2021-0027",
+  "claim": "SCR-LIP-000692",
+  "i": 3,
+  "quote": "The mean total score of the HAM depression was 25.39, with 35 (87.5%) patients with lipedema had a severe and higher depression risk.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "verbatim span located"
+ },
+ {
+  "ref": "DOI:10.1515/hmbci-2021-0027",
+  "claim": "SCR-LIP-000786",
+  "i": 0,
+  "quote": "The average total score of the HAM anxiety was 23.45, and 37 (92.5%) patients with lipedema had a severe and higher anxiety risk.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "verbatim span located"
+ },
+ {
+  "ref": "DOI:10.12740/app/201427",
+  "claim": "SCR-LIP-000693",
+  "i": 2,
+  "quote": "Patients with lipedema showed significantly greater difficulty in emotion regulation and higher levels of anxiety compared to those without lipedema.",
+  "quote_location": "Main text, anxiety disorders",
+  "finding_ok": true,
+  "reason": "verbatim span located"
+ },
+ {
+  "ref": "DOI:10.12740/app/201427",
+  "claim": "SCR-LIP-000779",
+  "i": 2,
+  "quote": "Studies have clearly shown that people with lipedema are significantly more likely to develop a range of psychiatric disorders, including depression, anxiety and eating disorders.",
+  "quote_location": "Main text, emotional disturbance",
+  "finding_ok": true,
+  "reason": "verbatim span located"
+ },
+ {
+  "ref": "DOI:10.12740/app/201427",
+  "claim": "SCR-LIP-000786",
+  "i": 2,
+  "quote": "The cross-sectional study compared differences in ER and anxiety between 26 women with lipedema and 26 healthy women of the same age, using the Difficulty in Emotion Regulation Scale (DERS) and the Hamilton Anxiety Scale (HAM-A). Patients with lipedema showed significantly greater difficulty in emotion regulation and higher levels of anxiety compared to those without lipedema.",
+  "quote_location": "Main text, anxiety disorders",
+  "finding_ok": true,
+  "reason": "verbatim span located"
+ },
+ {
+  "ref": "DOI:10.4081/vl.2025.14438",
+  "claim": "SCR-LIP-000717",
+  "i": 0,
+  "quote": "Lymphoscintigraphy is not essential for routine diagnosis of lipedema, which remains clinical. However, it is valuable in identifying cases with coexisting lymphostatic components and guiding surgical decisions.",
+  "quote_location": "Abstract, Conclusions",
+  "finding_ok": true,
+  "reason": "60%/40% of 30 in Results; abstract gives 31/58%/39% (internal inconsistency of the article)"
+ },
+ {
+  "ref": "DOI:10.1093/bjs/znaf270.045",
+  "claim": "SCR-LIP-000720",
+  "i": 4,
+  "quote": "Bariatric and metabolic surgery achieves meaningful weight reduction in lipoedema patients with obesity but does not consistently improve core lipoedema symptoms. Its role remains adjunctive rather than primary.",
+  "quote_location": "Abstract, Conclusions",
+  "finding_ok": true,
+  "reason": "verbatim span located"
+ },
+ {
+  "ref": "DOI:10.1117/12.2611240",
+  "claim": "SCR-LIP-000738",
+  "i": 0,
+  "quote": "Decade-level comparison of imaging metrics revealed significantly higher mean per-slice SAT volume and SAT-to-muscle volume ratio in participants with lipedema than matched controls in all decades throughout the leg (p≤ 0.001), though muscle volume was not significantly different between the two groups",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "finding": "Pilot whole-leg CSE MRI study, 15 women with lipedema vs 13 age- and BMI-matched controls (mean BMI 30.3 vs 28.8): SAT volume and SAT-to-muscle volume ratio were significantly higher throughout the leg (p≤0.001), muscle volume did not differ; largest effect at the superior thigh. Small sample.",
+  "reason": "controls were BMI-matched women, not 'obesity controls'; added numbers"
+ }
+]

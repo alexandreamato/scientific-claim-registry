@@ -259,6 +259,21 @@
   para o novo. O `knowledge_state` do claim novo é o mais frequente entre os claims antigos de apoio (empate →
   o menor), herdado e nunca inventado (R-CLM-5). O loop passa a anexar artigo novo à proposição geral, com o
   resultado do estudo em `finding`.
+- **R-CLM-20 [Adopted]** **O desenho do estudo dá o ponto de partida do GRADE; o grau Oxford do `bib` é só teto.**
+  Coorte, transversal, caso-controle, validação e consenso começam (e param) em `low`; série de casos e ciência
+  básica em `low`; relato de caso, revisão narrativa e opinião em `very_low`. Revisão sistemática e meta-análise
+  valem o que reúnem: no lipedema, quase sempre estudos observacionais ou séries de casos, logo `low`. Passar
+  desses tetos exige `grade_upgrade` escrito na própria evidência (ex.: "reúne só ECRs", "efeito grande,
+  dose-resposta"). ECR com risco de viés sério (piloto sem cegamento, análise secundária exploratória) desce um
+  nível. Fonte única dos tetos: `loop._DESIGN_MAX` (usada por `loop.py`, `attach_findings.py` e `fix_grades.py`).
+  **Origem:** o SCR-LIP-000730 estava `moderate` com uma coorte unicêntrica de um só cirurgião, porque N3 virava
+  teto `moderate` e o teto era lido como nota; havia 50 evidências observacionais em `moderate` e meta-análises de
+  braço único de séries de casos em `high`. **Prevenção/detecção:** `fix_grades.py` (relatório na rotina semanal;
+  `--fix` só rebaixa e anota no `history`, depois `recompile_agent.py prep --since regrade`).
+- **R-CLM-21 [Adopted]** **Proposição com um só estudo independente não passa de `emerging`.** O estado herdado
+  na consolidação (R-CLM-19) pertencia ao conjunto de evidências do claim antigo; se a proposição nova ficou com
+  um artigo (republicações `secondary_of` não contam), o estado é `emerging`. Aplicado em `apply_consolidation.py`
+  e verificado por `fix_grades.py`. Origem: o SCR-LIP-000730 herdou `probable` de um claim de eficácia com 8 artigos.
 
 ## 5. Perguntas e respostas
 
@@ -431,6 +446,14 @@
   `ingest.is_grounded()` exige que o `quote` (normalizado) seja **substring exata** do texto-fonte classificado
   (quote <20 chars normalizados é fraco demais → não-grounded). Isso torna cada claim **falsificável por
   inspeção** e pega um quote alucinado **de graça, sem modelo**. Renderizado na página do claim (`evquote`).
+  **Emenda 2026-11-22: o trecho vem do ARTIGO, nunca da ficha.** A ficha do `bib` é paráfrase do curador (em
+  português); "verbatim da ficha" não prova nada sobre o artigo. O loop antigo conferia o quote contra o texto do
+  candidato da biblioteca, que é a ficha, e assim cerca de 565 quotes do registro eram frases da ficha. Fonte aceita:
+  texto integral (markdown ou PDF da biblioteca) ou resumo do Europe PMC, no idioma do artigo. Detecção semanal:
+  `audit_quotes.py` (quote presente na ficha e ausente do artigo). Reparo: `consolidation/quotes*_2026-11-22/`
+  (subagente acha o trecho, `fix_quotes.py check` confere verbatim, verificador Sonnet de contexto limpo revisa
+  todo achado reescrito). O quote antigo fica em `quote_from_ficha`; linha que não sustenta a proposição sai para
+  `removed_evidence`, com o motivo (erro de ingestão, R-CLM-10).
 - **R-AI-14 [Adopted]** **Verificação adversarial por dois modelos (independente).** Antes de uma evidência entrar
   como fato, um **segundo modelo, DISTINTO** do classificador primário (`ingest.verify_model_name()`, default
   por-provedor distinto do primário; `SCR_VERIFY_MODEL` força) **re-deriva a stance sozinho** e julga se o
@@ -653,6 +676,27 @@
 ---
 
 ## Changelog
+
+- **2026-11-22 (noite)** — **R-CLM-20 e R-CLM-21: recalibração do GRADE pelo desenho do estudo.** O autor
+  perguntou como um artigo de Bruno & D'Antimi tinha feito o SCR-LIP-000730 `probable`. Dois defeitos: o estado foi
+  herdado de um claim de eficácia com 8 artigos (agora R-CLM-21), e o grau `moderate` vinha do teto N3 lido como
+  nota (agora R-CLM-20). `fix_grades.py --fix` rebaixou 210 graus de evidência e corrigiu 23 rótulos de desenho
+  (um relato de caso do Radiopaedia, um capítulo de livro e uma revisão narrativa marcados como "review"); o
+  000730 passou a `emerging`/`low`. A rotina semanal passa a relatar qualquer violação dos tetos.
+  Na mesma revisão apareceu um defeito maior: **trechos "verbatim" copiados da ficha em português, não do artigo**
+  (emenda ao R-AI-13): 565 linhas. Todas foram trocadas por trechos do artigo (3 ficaram sem trecho por não haver
+  texto acessível ou só haver tradução, com `needs_review`), e cerca de um terço dos achados estava errado em
+  relação ao artigo (número de outro estudo, população trocada, desenho errado) e foi corrigido; cada achado
+  reescrito passou por verificador Sonnet de contexto limpo, que ainda corrigiu 29 e rejeitou 12. As 12 linhas sem
+  relação com a proposição saíram para `removed_evidence` (ex.: um relato de caso de um homem contado como revisão
+  sistemática sob propostas de diretriz). No SCR-LIP-000760 o preprint medRxiv do GWAS britânico foi trocado pela
+  versão publicada (PLOS One 2022), que não traz os "loci de biossíntese de hormônios" do preprint: `stance`
+  supporting→context. As 42 respostas foram recompiladas sobre os achados corrigidos. `audit_quotes.py` entra na
+  rotina semanal.
+  Por fim, o `audit_quality.py` (R-CLM-13) achou 46 evidências N6 (revisão narrativa, diretriz de consenso, hipótese)
+  acima do teto `very_low`: a rotina semanal derrubava o `bib serve` antes da auditoria, que sem a biblioteca só faz
+  a checagem heurística e saía "clean" toda semana. Corrigidas, e o `cron_retractions.sh` agora mantém o `bib` de pé
+  até o fim das auditorias e avisa quando ele está fora.
 
 - **2026-11-22** — **Varredura semanal pausada e artigos novos da biblioteca.** A rotina de domingo (`loop.py`)
   gravou 8 claims no formato anterior ao R-CLM-19 (SCR-LIP-000794 a 801: um artigo, 30-67 palavras, com números)

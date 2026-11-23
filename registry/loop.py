@@ -107,11 +107,21 @@ def cap_grade(grade, art):
         return ceil
     return grade
 
+# R-CLM-20: GRADE starts observational evidence at LOW, and a review or meta-analysis is only as certain as the
+# studies it pools (in lipedema, almost always observational or case series). The library's Oxford level (N3 for a
+# cohort, N1 for any systematic review) is a ceiling, not a grade: on 2026-11-22 it let a single-surgeon cohort and
+# single-arm meta-analyses of case series read as moderate/high. Going above these caps needs an explicit,
+# per-evidence `grade_upgrade` justification (e.g. "pools RCTs only", "large effect, dose-response").
 _DESIGN_MAX = {"case_report": "very_low", "case_series": "low", "basic_science": "low",
-               "review": "moderate", "narrative_review": "very_low", "expert_opinion": "very_low", "cohort": "moderate"}
+               "review": "low", "narrative_review": "very_low", "expert_opinion": "very_low",
+               "cohort": "low", "cross_sectional": "low", "case_control": "low",
+               "meta_analysis": "low", "systematic_review": "low", "consensus": "low",
+               "validation": "low", "clinical_description": "low", "surgical_technique": "low", "unknown": "low"}
 
-def design_cap(grade, design):
-    """A weak study design caps the grade (audit 2026-06; extends R-CLM-13 to design)."""
+def design_cap(grade, design, upgrade=None):
+    """A study design caps the grade (R-CLM-20). `upgrade` = a written GRADE upgrade reason, which lifts the cap."""
+    if upgrade:
+        return grade
     ceil = _DESIGN_MAX.get((design or "").lower())
     if ceil and _GRADE_RANK.get(grade, 9) > _GRADE_RANK[ceil]:
         return ceil

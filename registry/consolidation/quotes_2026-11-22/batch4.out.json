@@ -1,0 +1,315 @@
+[
+ {
+  "ref": "DOI:10.1002/oby.23458",
+  "claim": "SCR-LIP-000582",
+  "i": 2,
+  "quote": "These studies showed that, although lower extremity lymphatic vessels were dilated and showed intravascular pooling, the propulsion rates significantly exceeded those of control individuals. Upper extremity lymphatics of individuals with lipedema were unremarkable. In contrast to individuals with lymphedema, individuals with Stage I and II lipedema did not exhibit dermal backflow.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "reason": "cohort included one stage III patient, not only stage I-II",
+  "finding": "Observational NIRF lymphatic imaging of 20 women with lipedema (8 stage I, 11 stage II, 1 stage III) versus published controls: leg lymphatics were dilated, propulsion rates were higher (1.4 events/min in stage I and II vs 0.9 in controls) and no leg showed dermal backflow, in contrast to lymphedema. Small sample, historical controls."
+ },
+ {
+  "ref": "DOI:10.1002/oby.23458",
+  "claim": "SCR-LIP-000714",
+  "i": 1,
+  "quote": "Although diagnosis of lipedema is unlikely using nearinfrared fluorescence lymphatic imaging, the lack of dermal backflow in early lipedema may enable the exclusion of lymphedema.",
+  "quote_location": "Study Importance box",
+  "finding_ok": false,
+  "reason": "backflow absent in legs, not completely absent (wrists of one post-liposuction patient)",
+  "finding": "NIRF imaging in 20 women with lipedema without lipolymphedema: dilated leg lymphatics and higher propulsion rates than controls, and no dermal backflow in any leg (only small wrist areas in one patient after arm liposuction); in a patient previously misdiagnosed with lymphedema, absent backflow argued against lymphatic failure. Small sample."
+ },
+ {
+  "ref": "DOI:10.1002/oby.23458",
+  "claim": "SCR-LIP-000742",
+  "i": 1,
+  "quote": "Unlike lymphedema, individuals with lipedema but without lipolymphedema do not exhibit dermal backflow and, in contrast, have significantly higher pumping rates and dilated vessels compared with control individuals of similar age and BMI.",
+  "quote_location": "Study Importance box",
+  "finding_ok": false,
+  "reason": "backflow absent in legs, not completely; misdiagnosed patient detail is interpretive",
+  "finding": "NIRF imaging in 20 women with lipedema without lipolymphedema: dilated leg lymphatics, higher propulsion rates than controls of similar age and BMI, and no dermal backflow in the legs, unlike lymphedema; the authors note this may allow lymphedema to be excluded but not lipedema to be diagnosed. Small sample."
+ },
+ {
+  "ref": "DOI:10.1111/j.1758-8111.2012.00045.x",
+  "claim": "SCR-LIP-000587",
+  "i": 3,
+  "quote": "Although there is no epidemiological data on the prevalence of lipedema, Földi described a prevalence of 11% in women, being extremely rare in men (1). Herpertz reports that lipedema accounted for 15% of patients in a lymphedema clinic (15).",
+  "quote_location": "Epidemiology",
+  "finding_ok": false,
+  "reason": "18.8% of 843 is the authors' own clinic experience, not a compiled literature figure",
+  "finding": "Systematic review notes there are no epidemiological prevalence data and cites Földi (11% of women), Herpertz (15% of lymphedema clinic patients) and a study of children referred as lymphedema (6.5%); in the authors' own unit, lipedema was 18.8% of 843 patients with lower-limb enlargement."
+ },
+ {
+  "ref": "DOI:10.12687/phleb2431-4-2018",
+  "claim": "SCR-LIP-000596",
+  "i": 11,
+  "quote": "Erwartungsgemäß fiel die Dicke des Kutis-Subkutis-Komplexes bei der gesunden Vergleichsgruppe geringer und bei der Adipositasgruppe höher aus als bei den Probandinnen mit Lipödem und Lipohypertrophie, welche sich ihrerseits nicht relevant von einander unterschieden",
+  "quote_location": "Results, Gewebedicke und Komprimierbarkeit",
+  "finding_ok": false,
+  "reason": "thickness did differ from healthy and obese groups; it failed to separate lipedema from lipohypertrophy",
+  "finding": "Multicentre registry study (5 centres, 294 legs) with 10-13 MHz ultrasound in lipedema, lymphedema, lipohypertrophy, obesity and healthy controls: cutis-subcutis thickness was lower in healthy controls and higher in obesity than in lipedema and lipohypertrophy, which did not differ from each other; compressibility was unspecific and blinded sonomorphological classification gave no usable result."
+ },
+ {
+  "ref": "DOI:10.3390/ijerph20176647",
+  "claim": "SCR-LIP-000602",
+  "i": 14,
+  "quote": "The total number of patients who responded to the survey was 1069, 32.9% of which were not diagnosed with lipedema.",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "reason": "51.2% refers to the 969 included participants, not only the diagnosed | verifier fix: Article gives 51.2% as 'In total' of participants without naming the 969 denominator; 'non-validated' and 'online' not stated.",
+  "finding": "Spanish survey of 1069 respondents: 32.9% (352) had no formal lipedema diagnosis; overall, 51.2% of participants required visits to three or more specialists to obtain a diagnosis; a threshold of 6 of 13 symptom criteria (based on Wolf and Herbst) was proposed. Self-reported survey."
+ },
+ {
+  "ref": "DOI:10.3390/ijerph20176647",
+  "claim": "SCR-LIP-000603",
+  "i": 1,
+  "quote": "In total, 51.2% required three or more visits to different specialists. In comparison, 33.7% did this more than five times to obtain a diagnosis, and of the group of undiagnosed participants, 50.8% expressed that they continued to actively seek a medical professional to diagnose them.",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "reason": "51.2% refers to the 969 included participants, not only the diagnosed | verifier fix: Article does not state that 51.2% is restricted to the 969 included participants.",
+  "finding": "Spanish survey of 1069 respondents: 32.9% lacked a formal diagnosis; among the undiagnosed participants 50.8% said they were still actively seeking a professional to diagnose them; overall 51.2% of participants required three or more specialist visits and 33.7% more than five. Self-reported survey."
+ },
+ {
+  "ref": "DOI:10.3390/ijerph20176647",
+  "claim": "SCR-LIP-000606",
+  "i": 6,
+  "quote": "The statistical analysis of the data obtained in this study allowed us to conclude that individuals with six or more symptoms, based on those proposed by Wolf and Herbst, with a high probability, were patients with lipedema.",
+  "quote_location": "Conclusions",
+  "finding_ok": false,
+  "reason": "51.2% attribution; added lack of accuracy data",
+  "finding": "Spanish survey (969 included of 1069 respondents): undiagnosed respondents with at least 6 of 13 symptom criteria based on Wolf and Herbst were included as probable lipedema; the distribution of symptom counts was similar in diagnosed and undiagnosed groups (p = 0.666), and the authors proposed the 6-symptom threshold. No reference standard or accuracy estimate."
+ },
+ {
+  "ref": "DOI:10.3390/ijerph20176647",
+  "claim": "SCR-LIP-000763",
+  "i": 1,
+  "quote": "In total, 51.2% required three or more visits to different specialists. In comparison, 33.7% did this more than five times to obtain a diagnosis, and of the group of undiagnosed participants, 50.8% expressed that they continued to actively seek a medical professional to diagnose them.",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "reason": "51.2% refers to the 969 included participants, not only the diagnosed | verifier fix: Article does not state that 51.2% is restricted to the 969 included participants.",
+  "finding": "Spanish survey of 1069 respondents: 32.9% had no formal diagnosis; among the undiagnosed participants 50.8% were still actively seeking a diagnosing professional; overall 51.2% of participants required three or more specialist visits (33.7% more than five). Self-reported survey."
+ },
+ {
+  "ref": "DOI:10.47582/jompac.1301253",
+  "claim": "SCR-LIP-000616",
+  "i": 3,
+  "quote": "In lipedema group, 21 (39.6%) patients have fulfilled the ACR 2016 FMS criteria.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines13030561",
+  "claim": "SCR-LIP-000628",
+  "i": 2,
+  "quote": "In support of this observation, patients with lipedema had a lower incidence of hyperglycemia, metabolic syndrome, and type 2 diabetes compared to normal female controls",
+  "quote_location": "Introduction",
+  "finding_ok": false,
+  "reason": "the BMI matching applies to HbA1c, not to diabetes incidence",
+  "finding": "Narrative review reports lower incidence of hyperglycemia, metabolic syndrome and type 2 diabetes in lipedema than in normal female controls, lower HbA1c than age- and BMI-matched controls, preserved insulin sensitivity and normal IL-6 and CRP. Secondary source."
+ },
+ {
+  "ref": "DOI:10.1097/PR9.0000000000001155",
+  "claim": "SCR-LIP-000638",
+  "i": 1,
+  "quote": "All QST measurements were normal, but the z-score of pressure pain thresholds (PPT) was twofold reduced and the z-score of vibration detection thresholds (VDT) was two and a half times increased. Both thresholds were selectively altered at the affected thigh but not the unaffected hand.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.3390/ijms21176264",
+  "claim": "SCR-LIP-000648",
+  "i": 0,
+  "quote": "In this study, we report on a family with three patients affected by sex-limited autosomal dominant nonsyndromic lipedema. They had been screened by whole exome sequencing (WES) which led to the discovery of a missense variant p.(Leu213Gln) in AKR1C1",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.3390/ijms21176264",
+  "claim": "SCR-LIP-000760",
+  "i": 0,
+  "quote": "Comparative molecular dynamics simulations of the wild-type vs. variant enzyme, corroborated by a thorough structural and functional bioinformatic analysis, suggest a partial loss-of-function of the variant. This would result in a slower and less efficient reduction of progesterone to hydroxyprogesterone and an increased subcutaneous fat deposition in variant carriers.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1016/j.jpra.2026.01.004",
+  "claim": "SCR-LIP-000651",
+  "i": 3,
+  "quote": "Results showed a 6.9% reduction in leg volume, significant pain relief (VAS score dropped from 7.2 to 2.1), and improved quality of life.",
+  "quote_location": "Surgical management",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1097/prs.0000000000008880",
+  "claim": "SCR-LIP-000651",
+  "i": 16,
+  "quote": "For all analyzed parameters, an absolute reduction in the visual analogue scale score after surgical intervention was observed (p < 0.0001)",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1097/prs.0000000000008880",
+  "claim": "SCR-LIP-000655",
+  "i": 1,
+  "quote": "The preoperative median absolute complex decongestive therapy score of 20.0 (interquartile range, 12.0 to 23.0) was reduced postoperatively to 10 (interquartile range, 0 to 18.0). Thirty-seven patients (34.9 percent) did not need to wear compression garments postoperatively at all",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1111/dth.14534",
+  "claim": "SCR-LIP-000657",
+  "i": 1,
+  "quote": "The present data demonstrate that the number and extent of comorbidities increase with advancing stage.",
+  "quote_location": "Discussion",
+  "finding_ok": false,
+  "reason": "recorded finding (durable reduction of conservative therapy, early surgery) matches the companion PRS paper, not this one; stance not changed but support is indirect",
+  "finding": "Retrospective questionnaire study of 106 patients after 298 lymph-sparing liposuctions (2009-2019): liposuction significantly reduced pain (p<0.0001); the number and extent of comorbidities increased with advancing stage, and the authors argue that the earliest possible diagnosis is crucial for optimal long-term therapy. Outcomes were not compared by stage in this paper."
+ },
+ {
+  "ref": "DOI:10.3390/nu15163654",
+  "claim": "SCR-LIP-000659",
+  "i": 1,
+  "quote": "It was observed that the ketogenic diet effectively induced weight and fat mass loss, including in the limbs, areas considered unresponsive to diet therapy in lipedema patients.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1016/j.maturitas.2025.108716",
+  "claim": "SCR-LIP-000664",
+  "i": 0,
+  "quote": "The effects of dietary approaches on lipedema remain unclear. Future studies should adopt robust methodological designs, include larger and stratified samples based on disease stage",
+  "quote_location": "Abstract, Conclusion",
+  "finding_ok": false,
+  "reason": "high risk was in randomization/allocation domains in 7/9, overall risk moderate to high",
+  "finding": "Systematic review of 9 studies (269 women): ketogenic and low-carbohydrate diets consistently reduced weight and fat mass, with some studies reporting less pain and better QoL; random sequence generation and allocation concealment were at high risk of bias in 7 of 9 studies, no meta-analysis was possible, and evidence was judged limited and inconclusive, with a call for stage-stratified samples."
+ },
+ {
+  "ref": "DOI:10.1016/j.maturitas.2025.108716",
+  "claim": "SCR-LIP-000754",
+  "i": 0,
+  "quote": "Across studies, weight loss and reduction in fat mass were consistently reported. Some studies also observed improvements in pain, inflammation, and quality of life, though these outcomes were not uniformly assessed.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "reason": "the article does not report a null hsCRP result in a low-risk RCT",
+  "finding": "Systematic review of 9 studies (269 women): weight and fat mass reductions were consistent, but improvements in pain, inflammation and QoL were reported only by some studies and not uniformly assessed; randomization and allocation were at high risk of bias in 7 of 9 studies, and evidence was judged limited and inconclusive."
+ },
+ {
+  "ref": "DOI:10.2147/ijwh.s106227",
+  "claim": "SCR-LIP-000667",
+  "i": 5,
+  "quote": "Liposuction using supertumescent local anesthesia and vibrating cannulas is now considered an effective treatment for lipedema.",
+  "quote_location": "Treatment, Surgical",
+  "finding_ok": false,
+  "reason": "'lymph-sparing' and 'definitive option for non-responders' are not the article's wording",
+  "finding": "Narrative review: conservative care first; liposuction with tumescent or supertumescent local anesthesia and vibrating cannulas is considered an effective though noncurative treatment, and recent reports show conservative treatment can be terminated or reduced in over 65% of treated patients. Secondary source."
+ },
+ {
+  "ref": "DOI:10.1016/j.mvr.2021.104298",
+  "claim": "SCR-LIP-000676",
+  "i": 3,
+  "quote": "Moreover, Spearman's analysis showed a negative correlation between symptoms duration and T25′ dye migration (r = − 0.469; p = 0.037).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1016/j.mvr.2021.104298",
+  "claim": "SCR-LIP-000706",
+  "i": 3,
+  "quote": "Present study shows positive correlation between lipedema symptoms duration and superficial lymphatic functioning independently of the degree of fat accumulation or disease staging.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1016/j.mvr.2021.104298",
+  "claim": "SCR-LIP-000715",
+  "i": 1,
+  "quote": "Overall, no major anatomical lymphatic changes were found.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1016/j.mvr.2021.104298",
+  "claim": "SCR-LIP-000742",
+  "i": 3,
+  "quote": "A linear ICG lymphography pattern was found in all patients. One patient (one leg) presented with \"dermal rerouting\" at her left knee, probably secondary to previous traumatism.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.21037/atm-24-165",
+  "claim": "SCR-LIP-000690",
+  "i": 2,
+  "quote": "In this narrative review, four surgical techniques have been used in patients with lipedema. TLAL, WAL, VASER liposuction, and modified suctionassisted lipectomy with microair. The majority of TLAL used vibration-assisted devices",
+  "quote_location": "Discussion, Technique",
+  "finding_ok": false,
+  "reason": "Fischer n=691 and Siems n=111 do not appear in the article",
+  "finding": "Case series of 24 women (Peru) plus a narrative review of liposuction series published 1996-2024, mostly from Germany (largest Gensior et al., n=504; Schmeller et al., n=112; Wollina and Heinig, n=111); most tumescent liposuction series used vibration-assisted devices."
+ },
+ {
+  "ref": "DOI:10.3390/ijerph192013679",
+  "claim": "SCR-LIP-000693",
+  "i": 0,
+  "quote": "Specifically, our findings showed that the DERS scores and HAM-A are worse in the lipedema group, indicating that lipedema patients presented more difficulties in emotional regulation and more significant anxiety than people without lipedema.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.3390/ijerph192013679",
+  "claim": "SCR-LIP-000788",
+  "i": 1,
+  "quote": "The ANOVA results show significantly higher levels of anxiety and difficulty in emotional regulation in the lipedema group compared to the control. When adjusted for BMI, ANCOVA results showed that group effects remained significant",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000006173",
+  "claim": "SCR-LIP-000705",
+  "i": 3,
+  "quote": "Clinical diagnosis with lipedema occurred in 71%, with grade 2 (31%) as the most common severity and type 3 (47%) as the prevalent disease type.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1097/psn.0000000000000316",
+  "claim": "SCR-LIP-000719",
+  "i": 6,
+  "quote": "Although it is thought that bariatric surgery may help lipedema, Fife et al. (2010) suggest that patients with lipedema do not respond well to this procedure.",
+  "quote_location": "Treatment",
+  "finding_ok": false,
+  "reason": "article says 'do not respond well', not 'no results'",
+  "finding": "Narrative nursing review states that weight comes off unaffected areas but not lipedema fat and, citing Fife et al. (2010), that patients with lipedema do not respond well to bariatric surgery. Secondary source, no data."
+ },
+ {
+  "ref": "DOI:10.1016/j.jbiotec.2019.05.040",
+  "claim": "SCR-LIP-000725",
+  "i": 2,
+  "quote": "It can be inherited in an autosomal dominant manner apparently showing complete penetrance in females and reduced penetrance in males. However, no genes are known to be linked to the disease.",
+  "quote_location": "Abstract (conference)",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1016/j.jbiotec.2019.05.040",
+  "claim": "SCR-LIP-000761",
+  "i": 1,
+  "quote": "It can be inherited in an autosomal dominant manner apparently showing complete penetrance in females and reduced penetrance in males. However, no genes are known to be linked to the disease.",
+  "quote_location": "Abstract (conference)",
+  "finding_ok": true,
+  "reason": ""
+ }
+]

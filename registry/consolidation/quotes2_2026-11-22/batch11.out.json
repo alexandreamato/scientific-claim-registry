@@ -1,0 +1,340 @@
+[
+ {
+  "ref": "DOI:10.3390/ijms23126621",
+  "claim": "SCR-LIP-000581",
+  "i": 4,
+  "quote": "However, this infiltrate does not appear to contain the same T cell involvement identified as a key feature seen in lymphedema",
+  "quote_location": "Section 3.2, Lipedema pathophysiology",
+  "finding_ok": true,
+  "reason": "review statement on lipedema infiltrate lacking lymphedema T-cell signature; fibrotic ECM and VEGF-C points are in the same section"
+ },
+ {
+  "ref": "DOI:10.3390/ijms23126621",
+  "claim": "SCR-LIP-000590",
+  "i": 3,
+  "quote": "Finally, lipedema almost exclusively occurs in females, has a strong familial history, and symptoms onset around periods of hormonal change (i.e., puberty, pregnancy, menopause), suggestive of estrogen-driven disease mechanisms and heritable traits",
+  "quote_location": "Section 2.2, Lipedema",
+  "finding_ok": true,
+  "reason": "verbatim review statement"
+ },
+ {
+  "ref": "DOI:10.3390/ijms23126621",
+  "claim": "SCR-LIP-000592",
+  "i": 13,
+  "quote": "Finally, lipedema almost exclusively occurs in females, has a strong familial history, and symptoms onset around periods of hormonal change (i.e., puberty, pregnancy, menopause), suggestive of estrogen-driven disease mechanisms and heritable traits",
+  "quote_location": "Section 2.2, Lipedema",
+  "finding_ok": true,
+  "reason": "verbatim review statement"
+ },
+ {
+  "ref": "DOI:10.3390/ijms23126621",
+  "claim": "SCR-LIP-000675",
+  "i": 3,
+  "quote": "compromised in lipedema [100][-104], lending clinically significant evidence of lymphatic disease",
+  "quote_location": "Section 3.2, Lipedema pathophysiology",
+  "finding_ok": true,
+  "reason": "continuation of 'Indeed, lymphatic bulk transport is' across a page break; time course in Section 2.3 / Figure 1"
+ },
+ {
+  "ref": "DOI:10.3390/ijms23126621",
+  "claim": "SCR-LIP-000771",
+  "i": 3,
+  "quote": "VEGF-C levels are increased in lipedema, but corresponding changes to the lymphatic architecture are largely absent",
+  "quote_location": "Section 3.2, Lipedema pathophysiology",
+  "finding_ok": true,
+  "reason": "supports the absence of lymphedema-type lymphatic architectural change"
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2023.05.056",
+  "claim": "SCR-LIP-000596",
+  "i": 1,
+  "quote": "tissue thickness of 11.7 mm for the pre-tibial region, 17.9 mm for the anterior thigh, and 8.4 mm for the lateral side of the leg",
+  "quote_location": "Imaging, Ultrasound",
+  "finding_ok": true,
+  "reason": "cut-offs cited from Campos et al."
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2023.05.056",
+  "claim": "SCR-LIP-000605",
+  "i": 3,
+  "quote": "general population has been estimated to be as high as 39% in the German lipedema-3 trial.",
+  "quote_location": "Introduction",
+  "finding_ok": false,
+  "reason": "article says 'often underdiagnosed', not 'significantly underdiagnosed'",
+  "finding": "Narrative review cites a general-population prevalence estimated as high as 39% in the German lipedema-3 trial and 10-20% in specialized edema clinics, and states lipedema is often underdiagnosed and misdiagnosed."
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2023.05.056",
+  "claim": "SCR-LIP-000708",
+  "i": 2,
+  "quote": "The heterogeneous presentation and anatomy of the condition and the lack of a diagnostic imaging exam that is easy to perform and interpret complicate its diagnosis.",
+  "quote_location": "Introduction",
+  "finding_ok": true,
+  "reason": "gap statement; cut-offs listed in Imaging and DXA sections"
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2023.05.056",
+  "claim": "SCR-LIP-000711",
+  "i": 5,
+  "quote": "therefore optimized diagnostic efficacy by dividing the amount of leg fat mass by total fat mass and presented this index with a cut-off value of 0.383.",
+  "quote_location": "Imaging, DXA",
+  "finding_ok": true,
+  "reason": "cites Buso et al.; Dietzel 0.46 in preceding sentence"
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2023.05.056",
+  "claim": "SCR-LIP-000718",
+  "i": 2,
+  "quote": "Its diagnosis remains a challenge due to its heterogeneous presentation, co-existing diseases, and the lack of objective diagnostic imaging.",
+  "quote_location": "Conclusion",
+  "finding_ok": true,
+  "reason": "conclusion on absence of objective imaging test"
+ },
+ {
+  "ref": "DOI:10.1159/000527138",
+  "claim": "SCR-LIP-000596",
+  "i": 6,
+  "quote": "Another study on 89 women showed excellent performance of ultrasound in measuring the thickness of pretibial subcutaneous fat, with an AUC of 0.91 and a maximal sensitivity and specificity of 0.79 and 0.96, respectively, for a cut-off of 11.6 mm",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "ultrasound result cited from another study, used as comparison"
+ },
+ {
+  "ref": "DOI:10.1159/000527138",
+  "claim": "SCR-LIP-000607",
+  "i": 1,
+  "quote": "The ROC curve analysis of leg FM/total FM, as a potential indicator of lipedema, resulted in an AUC of 0.90 (95% confidence interval 0.86–0.94).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "own result"
+ },
+ {
+  "ref": "DOI:10.1159/000527138",
+  "claim": "SCR-LIP-000708",
+  "i": 3,
+  "quote": "The leg FM/total FM index displayed the best sensitivity (0.95) for a cut-off of 0.383 with a specificity of 0.73 using the Youden's index.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "own result"
+ },
+ {
+  "ref": "DOI:10.1159/000527138",
+  "claim": "SCR-LIP-000711",
+  "i": 0,
+  "quote": "When separately considering participants across BMI ranges, only the leg FM/total FM index consistently significantly differenti ated cases and controls",
+  "quote_location": "Results, DXA-derived indices",
+  "finding_ok": false,
+  "reason": "some lean-mass indices did differ overall; only not within BMI ranges",
+  "finding": "Case-control DXA study (74 women with lipedema, 148 age- and BMI-matched controls): leg FM/total FM distinguished lipedema with AUC 0.90, sensitivity 0.95 and specificity 0.73 at cut-off 0.383, and was the only index that consistently differentiated cases and controls across BMI ranges; lean-mass differences did not persist within BMI ranges and total body BMD did not differ."
+ },
+ {
+  "ref": "DOI:10.1371/journal.pone.0274867",
+  "claim": "SCR-LIP-000592",
+  "i": 11,
+  "quote": "The age of onset was mainly reported as pubertal.",
+  "quote_location": "Discussion",
+  "finding_ok": false,
+  "reason": "cohort was 200 (130 in GWAS); pregnancy not reported as an onset trigger",
+  "finding": "In the 'UK Lipoedema' cohort of 200 tightly phenotyped patients, mean age of onset was 16.8 years and onset was mainly reported as pubertal; the authors note patients often present at times of hormonal change including menopause, although post-menopausal presenters were excluded."
+ },
+ {
+  "ref": "DOI:10.1371/journal.pone.0274867",
+  "claim": "SCR-LIP-000646",
+  "i": 1,
+  "quote": "The analysis revealed genetic loci suggestively associated with the lipoedema phenotype, with further support provided by an independent cohort taken from the 100,000 Genomes Project.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "reason": "hormonal-onset point belongs to the 200-patient cohort, not n=130; 'replicated' overstated (supported, suggestive)",
+  "finding": "First GWAS of a UK lipoedema cohort (130 cases, 5,401 controls after QC): no SNP reached genome-wide significance; the top SNP rs1409440 upstream of LHFPL6 (meta OR 2.01, P about 4x10^-6) was suggestive, with support from an independent 100,000 Genomes replication cohort (27 cases). Small sample is the main limitation."
+ },
+ {
+  "ref": "DOI:10.1371/journal.pone.0274867",
+  "claim": "SCR-LIP-000726",
+  "i": 1,
+  "quote": "Based on genetic analysis, we identified suggestive SNPs linked with the disease, notably at chr13q13.3 near the LHFPL6 gene.",
+  "quote_location": "Conclusion",
+  "finding_ok": true,
+  "reason": "own result"
+ },
+ {
+  "ref": "DOI:10.21037/atm-24-165",
+  "claim": "SCR-LIP-000651",
+  "i": 6,
+  "quote": "| Spontaneous pain | 2.00 | 0.75 | 1.25 | 7.10 | 2.00 | 5.1 |",
+  "quote_location": "Results, Table 4",
+  "finding_ok": false,
+  "reason": "'12.5%, none major' not stated in the article (three single complications of 4.2%)",
+  "finding": "Case series of 24 women (tumescent, VASER or waterjet-assisted liposuction), median follow-up 19 months: spontaneous pain VAS fell from 7.10 to 2.00 and edema from 8.50 to 2.10; complications were one seroma, one infection and one epidermolysis (4.2% each). Small uncontrolled series."
+ },
+ {
+  "ref": "DOI:10.21037/atm-24-165",
+  "claim": "SCR-LIP-000656",
+  "i": 7,
+  "quote": "Lastly, a low rate of complications was evidenced. One patient (4.2%) presented seroma treated with aspiration, 1 patient (4.2%) had infection treated with antibiotics, and 1 patient (4.2%) presented epidermolysis.",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "reason": "'12.5%', 'none major' and 'no mortality' are not stated in the article",
+  "finding": "Case series of 24 women (tumescent, VASER or waterjet-assisted liposuction): a low complication rate, with one seroma treated by aspiration, one infection treated with antibiotics and one epidermolysis (4.2% each); pain VAS fell from 7.10 to 2.00 over a median 19 months. Small uncontrolled series."
+ },
+ {
+  "ref": "DOI:10.21037/atm-24-165",
+  "claim": "SCR-LIP-000734",
+  "i": 0,
+  "quote": "Patients with earlier stages of lipedema tend to have better responses to suction-assisted lipectomy than those with more advanced stages.",
+  "quote_location": "Discussion (review section)",
+  "finding_ok": false,
+  "reason": "stage data are from a cited study; 'not cure' framing not found in the article",
+  "finding": "Case series (n=24) with narrative review: the review section states earlier stages respond better, citing Kruppa et al. 2022 (greater reduction in CDT requirement in stage I-II than stage III, 50% vs 16.7%, P=0.0019) and Baumgartner et al. (improvements maintained 12 years after liposuction). The stage comparison comes from cited studies, not the authors' own series."
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2024.02.048",
+  "claim": "SCR-LIP-000698",
+  "i": 0,
+  "quote": "| Total score | 30 | 4.47 | 2.94 | 30 | 2.10 | 2.83 | 4.01 | 0.00040* |",
+  "quote_location": "Results, Table (PHQ-4, T1 vs T0)",
+  "finding_ok": true,
+  "reason": "anxiety 2.47 to 0.93 and depression 2.00 to 1.17 in adjacent rows; FLZM health sum 45.77 to 88.00"
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2024.02.048",
+  "claim": "SCR-LIP-000783",
+  "i": 0,
+  "quote": "After liposuction, no significant differences to the norm population could be determined in our patients. The total score of our patients post-operatively was 2.1 (p = 0.50).",
+  "quote_location": "Results, PHQ-4",
+  "finding_ok": true,
+  "reason": "own result"
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2024.02.048",
+  "claim": "SCR-LIP-000792",
+  "i": 0,
+  "quote": "With PHQ-4, we were also able to determine that our patients were less anxious (p < 0.01) and less depressed (p = 0.03) after the procedure.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "own result"
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2019.0011",
+  "claim": "SCR-LIP-000607",
+  "i": 2,
+  "quote": "Leg/arm R0 has a significant relationship with disease status ( p < 0.001), accounting for significant covariates of age ( p = 0.003) and BMI ( p < 0.001; Fig. 4).",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "lipedema vs Dercum; stage 1 vs controls p=0.01 in following paragraph"
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2019.0011",
+  "claim": "SCR-LIP-000708",
+  "i": 4,
+  "quote": "BIS findings indicate higher tissue water levels (i) in the legs of patients with higher compared with lower stages of lipedema, (ii) in lipedema than in DD patients, and (iii) in stage 1 lipedema patients than in matched control participants.",
+  "quote_location": "Conclusion",
+  "finding_ok": true,
+  "reason": "own result"
+ },
+ {
+  "ref": "DOI:10.7759/cureus.55260",
+  "claim": "SCR-LIP-000651",
+  "i": 0,
+  "quote": "The synthesis of these studies highlighted a substantial drop in mean pain scores from pre- to post-surgery (mean D\\difference (MD): 3.41; 95% CI: 1.92 to 4.90; p<0.00001).",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "reason": "the article reports no heterogeneity result in the text; 'heterogeneity was high' removed",
+  "finding": "Meta-analysis of 7 studies (451 women): pooled reduction in spontaneous pain MD 3.41 (95% CI 1.92 to 4.90), with improvements in edema, bruising, mobility and quality of life; about 51% still needed conservative therapy. Evidence relies largely on self-reported data with high dropout."
+ },
+ {
+  "ref": "DOI:10.7759/cureus.55260",
+  "claim": "SCR-LIP-000655",
+  "i": 2,
+  "quote": "Our pooled analysis of the data from these studies indicates that approximately 51% of patients with lipedema who undergo liposuction continue to require conservative treatments post-surgery",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "MLD/compression figures from Witte 2020 cited in Discussion"
+ },
+ {
+  "ref": "DOI:10.1007/s11136-022-03216-w",
+  "claim": "SCR-LIP-000696",
+  "i": 0,
+  "quote": "The stage 3–4 group were signifcantly more likely to report depression and eating disorders compared to both other groups",
+  "quote_location": "Results, Psychological experiences",
+  "finding_ok": true,
+  "reason": "Table 4: depression 48.3% vs 34.8%; inferiority complex p=.242"
+ },
+ {
+  "ref": "DOI:10.1007/s11136-022-03216-w",
+  "claim": "SCR-LIP-000781",
+  "i": 0,
+  "quote": "Just over a quarter of participants reported they were not satisfed with life, and this was signifcantly higher in Stage 3–4 compared to both other groups",
+  "quote_location": "Results, Psychological experiences",
+  "finding_ok": true,
+  "reason": "Table 4: not satisfied 35.7% vs 22.0%; stay at home 64.3% vs 44.4%"
+ },
+ {
+  "ref": "DOI:10.5603/aa.2018.0020",
+  "claim": "SCR-LIP-000606",
+  "i": 2,
+  "quote": "In most cases, the thorough physical examination and extensive anamnesis are enough to establish the right diagnosis.",
+  "quote_location": "Differential diagnosis",
+  "finding_ok": false,
+  "reason": "prevalence is 10-18% not 'up to 17%'; 'reserved for doubtful cases' not stated. Weakly relevant: narrative, no accuracy data | verifier fix: Finding grounded but reports no accuracy data, so it cannot support 'good accuracy'; context | verifier fix: Finding grounded but reports no accuracy data, so it cannot support 'good accuracy'; context",
+  "finding": "Narrative review: diagnosis is usually based on physical examination and history, and in most cases these suffice to distinguish lipedema from lymphedema and obesity (absent Stemmer sign, minimal pitting, symmetric fat); imaging (ultrasound, lymphoscintigraphy, CT, MRI) may aid differential diagnosis. Specialty clinics estimate 10-18% of referrals; no accuracy data are reported.",
+  "stance": "context",
+  "stance_reason": "Finding grounded but reports no accuracy data, so it cannot support 'good accuracy'; context"
+ },
+ {
+  "ref": "DOI:10.5772/intechopen.95837",
+  "claim": "SCR-LIP-000626",
+  "i": 0,
+  "quote": "The assessment of HLA-DQ2/DQ8 is relevant from a diagnostic aspect to detect celiac disease; in fact, about 95% of patients with CD present the HLA-DQ2 genotype [19].",
+  "quote_location": "Section 4",
+  "finding_ok": false,
+  "reason": "'main genetic risk determinant' is not the article's wording",
+  "finding": "Book-chapter review: about 95% of patients with celiac disease carry HLA-DQ2, celiac disease without DQ2/DQ8 risk alleles is extremely rare, and presentation of deamidated gluten peptides by DQ2 to CD4+ T cells underlies its pathogenesis; the alleles are also present in 25-50% of the general population. Lipedema is not discussed."
+ },
+ {
+  "ref": "DOI:10.1177/15578585261454779",
+  "claim": "SCR-LIP-000636",
+  "i": 0,
+  "quote": "Platelet counts, CRP, NLR, and PLR levels were significantly higher in Group 1 than in Group 2 (p < 0.05). There was no difference between groups in MPV and PDW values (p > 0.05).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "reason": "'not explained by BMI' was an inference; groups had comparable BMI, no adjustment reported",
+  "finding": "Retrospective case-control study (60 lipedema, 40 healthy controls of comparable BMI): platelet count, CRP, NLR and PLR were higher in lipedema (p<0.05), while MPV and PDW did not differ; BMI correlated with leukocyte count and CRP."
+ },
+ {
+  "ref": "DOI:10.1097/dss.0000000000002019",
+  "claim": "SCR-LIP-000654",
+  "i": 1,
+  "quote": "The improvement is spontaneous pain, pressure sensitivity, bruising, edema, and mobility that occurred at 4 years postoperative was sustained at 8 years.",
+  "quote_location": "Results/review of long-term studies",
+  "finding_ok": false,
+  "reason": "lymphoscintigraphy finding is not from the Baumgartner cohort",
+  "finding": "Consensus conference report citing Baumgartner et al. (n=85): improvements in pain, pressure sensitivity, bruising, edema and mobility at 4 years were sustained at 8 years, with reduced need for conservative therapy; separately it cites lymphoscintigraphy and immunohistochemistry showing no significant lymphatic damage from tumescent liposuction. Expert consensus, not primary data."
+ },
+ {
+  "ref": "DOI:10.1016/j.jdrv.2026.04.003",
+  "claim": "SCR-LIP-000670",
+  "i": 2,
+  "quote": "No studies on pharmacological treatment of lipedema were identified.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "gestrinone not mentioned anywhere in the article"
+ },
+ {
+  "ref": "DOI:10.3390/life15091397",
+  "claim": "SCR-LIP-000707",
+  "i": 1,
+  "quote": "This study introduces intermediate Stages 1.5 and 2.5 to the established lipedema classification (Stages 1, 2 and 3), and other affected areas, based on physical examination, a questionnaire, and photographic documentation.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "BMI r2=0.5628, pain 70% at stage 1, L-Dex higher at stage 3 in Results/Discussion"
+ },
+ {
+  "ref": "DOI:10.25259/jcis_121_2026",
+  "claim": "SCR-LIP-000740",
+  "i": 2,
+  "quote": "In this patient with lipedema, LSG showed early tracer drainage in both lower extremities, without delayed transport and dermal backflow [Figure 4]. No evidence of lymphatic obstruction was seen on either side.",
+  "quote_location": "Case 4, Lipedema",
+  "finding_ok": true,
+  "reason": "single case report"
+ }
+]

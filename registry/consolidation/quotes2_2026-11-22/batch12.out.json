@@ -1,0 +1,335 @@
+[
+ {
+  "ref": "DOI:10.1097/prs.0000000000006280",
+  "claim": "SCR-LIP-000592",
+  "i": 9,
+  "quote": "Most of the participants (average age, 38.5 years) had noticed a first manifestation of the disease at the age of 16.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "Onset age in English abstract; 32.5% at 14-18 and 30.5% sex-hormone imbalance are in the Results (library copy is a Portuguese translation)."
+ },
+ {
+  "ref": "DOI:10.1097/prs.0000000000006280",
+  "claim": "SCR-LIP-000593",
+  "i": 4,
+  "quote": "A maioria dos pacientes tinha parentes acometidos por lipedema. Na maioria dos casos, avós [74 (35,4%)] e mães [62 (29,7%)",
+  "quote_location": "Results, Inheritance of Lipedema (Portuguese translation)",
+  "finding_ok": true,
+  "reason": "Library markdown is a Portuguese translation of the article; no English full text available (paywalled); quoted verbatim from the translation, needs review."
+ },
+ {
+  "ref": "DOI:10.1097/prs.0000000000006280",
+  "claim": "SCR-LIP-000594",
+  "i": 2,
+  "quote": "Most of the participants (average age, 38.5 years) had noticed a first manifestation of the disease at the age of 16. It took a mean of 15 years to accomplish diagnosis.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "Verified against the English abstract."
+ },
+ {
+  "ref": "DOI:10.1097/prs.0000000000006280",
+  "claim": "SCR-LIP-000614",
+  "i": 3,
+  "quote": "Hypothyroidism [n = 75 (35.9 percent) and depression [n = 48 (23.0 percent)] occurred at a frequency far beyond the average prevalence in the German population.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "finding": "Online survey of 209 German women with lipedema who had undergone tumescent liposuction: self-reported hypothyroidism in 35.9%, described as far beyond the average prevalence in the German population; no numeric general-population comparator or control group was reported.",
+  "reason": "The 'roughly 10%' general-population figure is not in the article."
+ },
+ {
+  "ref": "DOI:10.1097/prs.0000000000006280",
+  "claim": "SCR-LIP-000645",
+  "i": 1,
+  "quote": "A maioria dos pacientes tinha parentes acometidos por lipedema. Na maioria dos casos, avós [74 (35,4%)] e mães [62 (29,7%)",
+  "quote_location": "Results, Inheritance of Lipedema (Portuguese translation)",
+  "finding_ok": true,
+  "reason": "Library markdown is a Portuguese translation of the article; no English full text available (paywalled); quoted verbatim from the translation, needs review."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2024.0102",
+  "claim": "SCR-LIP-000596",
+  "i": 5,
+  "quote": "However, neither study provided exact details on machine settings such as frequency or gain, nor the time for image acquisition.",
+  "quote_location": "Results, Imaging tools",
+  "finding_ok": true,
+  "reason": "Pretibial 11.8 mm cutoff appears only in Table 1 (Amato 2021)."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2024.0102",
+  "claim": "SCR-LIP-000608",
+  "i": 0,
+  "quote": "A lack of consistency exists in tool protocols, measurement locations, and outcome analysis. Limited reporting of clinimetrics with data derived from small cohorts and heterogenous populations impacted the ability to recommend tools for clinical practice and research.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "Verified."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2024.0102",
+  "claim": "SCR-LIP-000708",
+  "i": 1,
+  "quote": "Specific reliability data for the use of the tools with participants with lipedema was documented in two studies.",
+  "quote_location": "Results, Clinimetric properties",
+  "finding_ok": true,
+  "reason": "Verified (13 tools, 20 studies, reliability in two)."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2024.0102",
+  "claim": "SCR-LIP-000718",
+  "i": 1,
+  "quote": "A lack of consistency exists in tool protocols, measurement locations, and outcome analysis. Limited reporting of clinimetrics with data derived from small cohorts and heterogenous populations impacted the ability to recommend tools for clinical practice and research.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "Verified."
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2024.0102",
+  "claim": "SCR-LIP-000745",
+  "i": 1,
+  "quote": "Limited reporting of clinimetrics with data derived from small cohorts and heterogenous populations impacted the ability to recommend tools for clinical practice and research.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "Verified."
+ },
+ {
+  "ref": "DOI:10.36557/2674-8169.2026v8n2p869-884",
+  "claim": "SCR-LIP-000602",
+  "i": 12,
+  "quote": "O lipedema é frequentemente descrito como condição subdiagnosticada e confundida com obesidade, especialmente quando a apresentação é dominada por aumento de volume em membros inferiores, dor e impacto funcional/psicossocial",
+  "quote_location": "Discussion, Lipedema: confounder and specific phenotype (article in Portuguese)",
+  "finding_ok": true,
+  "reason": "Article is written in Portuguese; quoted from the PDF."
+ },
+ {
+  "ref": "DOI:10.36557/2674-8169.2026v8n2p869-884",
+  "claim": "SCR-LIP-000746",
+  "i": 0,
+  "quote": "estudos que classificam “ginoide” apenas por antropometria podem inadvertidamente misturar glúteo-femoral fisiológico com lipedema, inflando dor no grupo “ginoide” e obscurecendo qualquer gradiente inflamatório sistêmico esperado",
+  "quote_location": "Discussion, android vs gynoid phenotype (article in Portuguese)",
+  "finding_ok": true,
+  "reason": "Article is written in Portuguese; quoted from the PDF."
+ },
+ {
+  "ref": "DOI:10.36557/2674-8169.2026v8n2p869-884",
+  "claim": "SCR-LIP-000765",
+  "i": 5,
+  "quote": "o fenótipo periférico em mulheres pode esconder lipedema, condição em que dor e qualidade de vida são centrais e respondem a intervenções (dietas específicas; cirurgia), mas com critérios diagnósticos e padronização de imagem ainda limitados; isso produz viés de classificação se lipedema for alocado como “obesidade ginoide”",
+  "quote_location": "Discussion, synthesis axis 3 (article in Portuguese)",
+  "finding_ok": true,
+  "reason": "Article is written in Portuguese; quoted from the PDF."
+ },
+ {
+  "ref": "DOI:10.36557/2674-8169.2026v8n2p869-884",
+  "claim": "SCR-LIP-000768",
+  "i": 1,
+  "quote": "Interpreting pain–inflammation relationships in women with obesity requires objective fat-distribution phenotyping and systematic lipedema screening to disentangle metabolic–inflammatory visceral mechanisms from subcutaneous painful-adipose mechanisms.",
+  "quote_location": "Abstract (English), Conclusions",
+  "finding_ok": true,
+  "reason": "Context only: the review calls for systematic screening but does not discuss screening questionnaires."
+ },
+ {
+  "ref": "DOI:10.3390/ijms25031599",
+  "claim": "SCR-LIP-000593",
+  "i": 0,
+  "quote": "A family history of lipedema was investigated in first-, second-, and third-degree relatives: a positive family history was found in 81.2% (289/356) of cases. Of these cases, in 40.2%, the familiarity was maternal, in 32.6% paternal, and in 4.8% both maternal and paternal",
+  "quote_location": "Results, 2.3 Family History",
+  "finding_ok": true,
+  "reason": "Verified; no difference by stage also stated."
+ },
+ {
+  "ref": "DOI:10.3390/ijms25031599",
+  "claim": "SCR-LIP-000630",
+  "i": 1,
+  "quote": "When comparing clinical stages, a significant difference was found in CRP levels, which increased with the clinical stage (1.38 ± 1.29 mg/L, 1.94 ± 1.69 mg/L, 4.93 ± 4.35 mg/L, respectively, p < 0.001).",
+  "quote_location": "Results, Inflammation",
+  "finding_ok": true,
+  "reason": "Verified; persistence after age/BMI correction stated in the abstract."
+ },
+ {
+  "ref": "DOI:10.3390/ijms25031599",
+  "claim": "SCR-LIP-000706",
+  "i": 4,
+  "quote": "The mean of all three pain scores increased with the severity of the clinical stage (p < 0.001)",
+  "quote_location": "Results, Pain",
+  "finding_ok": true,
+  "reason": "Verified; pinch pain 99.4% and nodules 98.9% also in Results."
+ },
+ {
+  "ref": "DOI:10.1097/prs.0000000000012217",
+  "claim": "SCR-LIP-000651",
+  "i": 7,
+  "quote": "Pain levels and sensitivity to touch, bruising, and other discomforts significantly decreased after liposuction (all P < 0.0001).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "Verified; VAS 6.04 to 3.17 in Table 4; satisfaction 52.23% + 37.58%."
+ },
+ {
+  "ref": "DOI:10.1097/prs.0000000000012217",
+  "claim": "SCR-LIP-000656",
+  "i": 10,
+  "quote": "Of the 191 patients enrolled in the study, 143 (74.86%) experienced an uneventful postoperative course without complications. Eight patients (4.18%) required blood transfusions within the initial postoperative week because of severe anemia.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "Verified; seroma 5.75%, necrosis 2.09% in Table 6."
+ },
+ {
+  "ref": "DOI:10.1097/prs.0000000000012217",
+  "claim": "SCR-LIP-000731",
+  "i": 0,
+  "quote": "The authors' protocol resulted in significant reductions in circumferences across all assessed regions (P < 0.001), with an average decrease of -6.396 cm (range, -9.268 to -3.523 cm).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "Verified."
+ },
+ {
+  "ref": "DOI:10.1016/j.mvr.2009.01.005",
+  "claim": "SCR-LIP-000712",
+  "i": 1,
+  "quote": "The lymphedema demonstrated an epifascial distribution in all 16 lower extremities (100%). In the 10 examined lower extremities with clinical lipedema no high signal intensity areas indicating lymphedema could be detected on the 3D-TSE sequence (Table 1).",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "finding": "MR lymphangiography of 26 lower extremities in 13 women (10 pure lipedema, 16 lipo-lymphedema limbs): epifascial high-signal edema on T2 3D-TSE in 16/16 lipo-lymphedema limbs vs 0/10 pure lipedema limbs; enlarged lymphatic vessels (up to 2 mm) were still seen in 4 lower legs (40%) and 2 upper legs (20%) of pure lipedema extremities, read as subclinical lymphedema. Very small sample.",
+  "reason": "'60% of pure lipedema limbs' is wrong (4 lower legs and 2 upper legs among 10 extremities); 'delayed contrast peak' is not stated by the authors, only Table 2 timing distributions."
+ },
+ {
+  "ref": "DOI:10.1016/j.mvr.2009.01.005",
+  "claim": "SCR-LIP-000736",
+  "i": 0,
+  "quote": "In the 10 examined lower extremities with clinical lipedema no high signal intensity areas indicating lymphedema could be detected on the 3D-TSE sequence (Table 1).",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "finding": "MR lymphangiography of 26 lower extremities in 13 women (10 pure lipedema, 16 lipo-lymphedema limbs): epifascial high-signal edema on T2 3D-TSE in 16/16 lipo-lymphedema limbs vs 0/10 pure lipedema limbs; enlarged lymphatic vessels (up to 2 mm) were still seen in 4 lower legs (40%) and 2 upper legs (20%) of pure lipedema extremities, read as subclinical lymphedema. Very small sample.",
+  "reason": "'60% of pure lipedema limbs' and '45-55 vs 35 min' peak are not as reported."
+ },
+ {
+  "ref": "DOI:10.1016/j.mvr.2009.01.005",
+  "claim": "SCR-LIP-000743",
+  "i": 0,
+  "quote": "In all 16 lower extremities (100%) with lipo-lymphedema, high signal intensity areas in the epifascial region could be detected on the 3D-TSE sequence.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "finding": "MR lymphangiography of 26 lower extremities in 13 women: epifascial high-signal edema in 16/16 lipo-lymphedema limbs vs 0/10 pure lipedema limbs; lymphatic contrast peaked most often at 35 min in lipedema lower legs and at 45 min in lipo-lymphedema lower legs (Table 2). Very small sample.",
+  "reason": "'45-55 vs 35 min' oversimplifies Table 2."
+ },
+ {
+  "ref": "DOI:10.1007/s10238-026-02157-9",
+  "claim": "SCR-LIP-000610",
+  "i": 1,
+  "quote": "In the Italian cohort described by Patton et al. (n = 360) [16], joint hypermobility (Beighton ≥5) was present in 31.59% (73/232), with dislocations or sprains reported in 20.9% and fractures in 29%. Aday et al. (2024) [17] found significantly higher odds of joint hypermobility in women with lipedema compared with controls (OR 12.88; p < 0.0001).",
+  "quote_location": "Main text, connective tissue",
+  "finding_ok": true,
+  "reason": "Verified; secondary report of cited cohorts."
+ },
+ {
+  "ref": "DOI:10.1007/s10238-026-02157-9",
+  "claim": "SCR-LIP-000613",
+  "i": 3,
+  "quote": "In the cohort described by Patton et al. [16], hypothyroidism was present in 22.5% of patients, increasing to approximately 30% when including prior diagnoses, while autoimmune thyroiditis was reported in 35.5% and vitamin D deficiency in 84.6%. Bauer et al. [5] reported hypothyroidism in 35.9%, and Kruppa et al. [24] in 31%.",
+  "quote_location": "Main text, endocrine alterations",
+  "finding_ok": false,
+  "finding": "Narrative review compiling cohort data: hypothyroidism 22.5% (Patton), 35.9% (Bauer) and 31% (Kruppa), autoimmune thyroiditis 35.5%, and thyroid disease in 59.5% with nodules in 88.7% of those scanned (Simarro Blasco); secondary report of primary studies.",
+  "reason": "Numbers correct; garbled last clause rewritten."
+ },
+ {
+  "ref": "DOI:10.1111/j.1610-0387.2010.07504.x",
+  "claim": "SCR-LIP-000651",
+  "i": 2,
+  "quote": "Pain, as the predominant symptom in lipedema, was significantly reduced from 7.2 ± 2.2 to 2.1 ± 2.1 (p < 0.001).",
+  "quote_location": "Summary (English), Results",
+  "finding_ok": true,
+  "reason": "Verified."
+ },
+ {
+  "ref": "DOI:10.1111/j.1610-0387.2010.07504.x",
+  "claim": "SCR-LIP-000734",
+  "i": 1,
+  "quote": "Die Ergebnisse sind in Frühstadien bei jungen Patientinnen besser als bei ausgeprägten Befunden in höherem Alter.",
+  "quote_location": "Conclusion (German original)",
+  "finding_ok": true,
+  "reason": "Article in German; stage statement is the authors' conclusion, not a stage-stratified analysis. 6.9% volume, no volume-symptom correlation, MLD 60% to 8% and compression 76% to 16% in Results."
+ },
+ {
+  "ref": "DOI:10.1080/09593985.2018.1479474",
+  "claim": "SCR-LIP-000699",
+  "i": 5,
+  "quote": "The changes in the MLD group varied between 0.2 and 0.6 cm, those in the combined treatment group varied between 0.6 and 2.6 cm.",
+  "quote_location": "Results, Size of lipedema",
+  "finding_ok": false,
+  "finding": "RCT in 30 women with stage 2-3 lipedema: six sessions of manual lymphatic drainage alone reduced circumferences by only 0.2-0.6 cm (mean d about 0.1) and quality of life improved about 8%, whereas adding low-frequency vibrotherapy gave large circumference reductions (1.1 < d < 3.2) and about 23% QoL improvement.",
+  "reason": "QoL change in the MLD arm was about 8%, not negligible."
+ },
+ {
+  "ref": "DOI:10.1080/09593985.2018.1479474",
+  "claim": "SCR-LIP-000751",
+  "i": 0,
+  "quote": "Overall, the classical form of treatment (MLD) yielded negligible improvement rates. The average effect size for the reduction of lipedema was d = 0.1.",
+  "quote_location": "Discussion",
+  "finding_ok": false,
+  "finding": "RCT in 30 women with stage 2-3 lipedema: six MLD sessions alone reduced circumferences by only 0.2-0.6 cm (average d = 0.1) with about 8% QoL improvement; adding low-frequency vibrotherapy gave large reductions (1.1 < d < 3.2) and better QoL (d = 1.0). Small pragmatic trial, short follow-up.",
+  "reason": "QoL change in the MLD arm was about 8%, not negligible."
+ },
+ {
+  "ref": "DOI:10.7759/cureus.95299",
+  "claim": "SCR-LIP-000609",
+  "i": 0,
+  "quote": "Generalized joint hypermobility (GJH) is strikingly common in women with lipedema (reported in around or above one-half of patients) and is clinically captured with Beighton-based criteria",
+  "quote_location": "Main text, Hypermobility: the force multiplier",
+  "finding_ok": false,
+  "finding": "Narrative review states generalized joint hypermobility is reported in around or above one-half of women with lipedema and proposes that it amplifies knee joint loading and pain.",
+  "reason": "Article says 'around or above one-half', not 'at least 50%'."
+ },
+ {
+  "ref": "DOI:10.3389/fendo.2022.1000094",
+  "claim": "SCR-LIP-000630",
+  "i": 0,
+  "quote": "Interestingly, 21 inflammatory proteins were significantly upregulated in the plasma of lipedema patients compared to the control group (adjusted p <0.05), and none were higher in the control compared to the lipedema group",
+  "quote_location": "Results, Proteomics",
+  "finding_ok": true,
+  "reason": "Verified (78 analysed proteins; 13 vs 13 women)."
+ },
+ {
+  "ref": "DOI:10.3390/ijms262211130",
+  "claim": "SCR-LIP-000636",
+  "i": 2,
+  "quote": "A multiplex immunoassay analyzing 37 cytokines in lipedema serum samples identified 22 cytokines present in the condition, with significantly elevated levels of IL-11, IL-28A, and IL-29.",
+  "quote_location": "Main text, inflammation",
+  "finding_ok": true,
+  "reason": "Verified; secondary report of a cited study."
+ },
+ {
+  "ref": "DOI:10.1111/ddg.14974",
+  "claim": "SCR-LIP-000655",
+  "i": 3,
+  "quote": "For LiDo, the application of surgical procedures avoids lifelong CDT and achieves painlessness.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "Verified."
+ },
+ {
+  "ref": "DOI:10.3390/ph17091248",
+  "claim": "SCR-LIP-000671",
+  "i": 0,
+  "quote": "further fueling the pathophysiology of the disease [24]. Gestrinone could be critical in controlling this pathology by inhibiting aromatase and blocking estrogen receptors.",
+  "quote_location": "Main text, Lipedema section",
+  "finding_ok": false,
+  "finding": "Narrative review proposes gestrinone for lipedema on the rationale that aromatase is overexpressed in lipedema adipose tissue, hypothesising aromatase inhibition and estrogen-receptor blockade; supporting data are in vitro cell-viability assays (MTT, MDA-MB-231 and Huh7) plus the authors' unquantified clinical experience with implants, with no clinical trial in lipedema.",
+  "reason": "Article also cites the authors' anecdotal clinical experience, not only in vitro data."
+ },
+ {
+  "ref": "DOI:10.12775/qs.2025.38.57746",
+  "claim": "SCR-LIP-000709",
+  "i": 2,
+  "quote": "In the diagnosis of lipidemia,the differentiation in diagnosis between lymphoedema and obesity is important. It is made difficult by the fact that there are few hard diagnostic criterias.",
+  "quote_location": "Diagnosis",
+  "finding_ok": true,
+  "reason": "Verified; WHR >0.85, <12 mm and 9% correct first diagnosis in text."
+ },
+ {
+  "ref": "DOI:10.1177/02683555261503720",
+  "claim": "SCR-LIP-000749",
+  "i": 4,
+  "quote": "Comparison of changes in lower extremity circumference measurements between the two periods demonstrated significantly greater reductions during the combined treatment period at five of the six evaluated measurement sites.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "Verified; -2.2 vs -1.0 cm are medians (right above knee, Table 3); NRS median 4 to 2."
+ }
+]

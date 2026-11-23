@@ -1,0 +1,342 @@
+[
+ {
+  "ref": "DOI:10.3390/jpm13010098",
+  "claim": "SCR-LIP-000588",
+  "i": 2,
+  "quote": "The worldwide prevalence of lipedema among women and post-pubertal girls is estimated at 11% [\\[10\\]](#page-11-3). However, due to a lack of accurate diagnostics markers and potential misdiagnosis, all statistical information must be viewed critically.",
+  "quote_location": "Introduction",
+  "finding_ok": false,
+  "finding": "Narrative review cites an estimated 11% worldwide prevalence of lipedema among women and post-pubertal girls (textbook source) and cautions that, owing to a lack of accurate diagnostic markers and potential misdiagnosis, all statistical information must be viewed critically.",
+  "reason": "article does not state that true prevalence and incidence remain poorly defined; it says statistics must be viewed critically"
+ },
+ {
+  "ref": "DOI:10.3390/jpm13010098",
+  "claim": "SCR-LIP-000605",
+  "i": 5,
+  "quote": "The worldwide prevalence of lipedema among women and post-pubertal girls is estimated at 11% [\\[10\\]](#page-11-3). However, due to a lack of accurate diagnostics markers and potential misdiagnosis, all statistical information must be viewed critically.",
+  "quote_location": "Introduction",
+  "finding_ok": false,
+  "finding": "Narrative review cites an estimated 11% worldwide prevalence among women and post-pubertal girls and notes that lack of accurate diagnostic markers and potential misdiagnosis (risk of under- or over-diagnosis) mean the figure must be viewed critically.",
+  "reason": "article speaks of misdiagnosis and risk of under- or over-diagnosis, not of underdiagnosis inflating the figure"
+ },
+ {
+  "ref": "DOI:10.3390/jpm13010098",
+  "claim": "SCR-LIP-000636",
+  "i": 1,
+  "quote": "Serum samples from lipedema patients exhibited increased levels of IL-28A and -29 and the adipocyte-derived IL-11",
+  "quote_location": "Section 2, inflammation",
+  "finding_ok": true,
+  "reason": "IL-8 in ASC supernatants, MDA/protein carbonyls (Table 1) and VE-cadherin reduction are all reported in the review"
+ },
+ {
+  "ref": "DOI:10.3390/jpm13010098",
+  "claim": "SCR-LIP-000645",
+  "i": 3,
+  "quote": "A familial incidence of 15%, affecting first-degree female relatives, has been documented although self-reports usually tend to greatly exceed this percentage [\\[9\\]](#page-11-2). The mode of inheritance is considered to be either X-linked dominant or autosomal dominant with incomplete penetrance and sex limitation, but could also be oligogenic",
+  "quote_location": "Introduction",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.3390/jpm13010098",
+  "claim": "SCR-LIP-000674",
+  "i": 0,
+  "quote": "This further supports the notion that lymphedema may be induced by being overweight/obese which accompanies lipedema at advanced stages",
+  "quote_location": "Section 1, lymphatic involvement",
+  "finding_ok": false,
+  "finding": "Narrative (non-systematic) review argues that early-stage lipedema shows no lymphatic disturbance and that lymphedema may be induced by the overweight/obesity accompanying advanced stages, while noting this needs clarification in systematic studies; it proposes adding co-morbidities to staging.",
+  "reason": "paper is a short literature review, not a systematic review; it also leaves the question open"
+ },
+ {
+  "ref": "DOI:10.3390/jpm13010098",
+  "claim": "SCR-LIP-000707",
+  "i": 0,
+  "quote": "Thus, it would be advisable to extend the current staging by indicating additional information such as the occurrence of co-morbidities (obesity, lymphedema, and others), the patient's original weight (in case of multiple operations), and the family history.",
+  "quote_location": "Section 2.3, staging",
+  "finding_ok": false,
+  "finding": "Narrative review questions whether current lipedema staging is still sufficient for the heterogeneous clinical picture and proposes extending it with co-morbidities (obesity, lymphedema), the patient's original weight (in case of multiple operations) and family history.",
+  "reason": "article does not say staging is 'based on Wold'; Wold 1951 is cited for diagnostic criteria; 'pre-surgical weight' is 'original weight (in case of multiple operations)'"
+ },
+ {
+  "ref": "DOI:10.3390/jpm13010098",
+  "claim": "SCR-LIP-000760",
+  "i": 2,
+  "quote": "Discovery of a missense variant in the AKR1C1 gene<br>encoding an aldo-keto reductase involved in<br>progesterone metabolism",
+  "quote_location": "Table 1",
+  "finding_ok": true,
+  "reason": "'first mutated gene in a family with nonsyndromic primary lipedema' is the title of the cited reference 58 in the review"
+ },
+ {
+  "ref": "DOI:10.3390/jpm13010098",
+  "claim": "SCR-LIP-000761",
+  "i": 4,
+  "quote": "A familial incidence of 15%, affecting first-degree female relatives, has been documented although self-reports usually tend to greatly exceed this percentage [\\[9\\]](#page-11-2). The mode of inheritance is considered to be either X-linked dominant or autosomal dominant with incomplete penetrance and sex limitation, but could also be oligogenic",
+  "quote_location": "Introduction",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.202101981",
+  "claim": "SCR-LIP-000587",
+  "i": 0,
+  "quote": "Nesta pesquisa, observamos que a prevalência do lipedema na população de mulheres brasileiras é de 12,3%. Estimamos, de forma conservadora, que 8,8 milhões de mulheres adultas brasileiras entre 18 e 69 anos podem ser portadoras dos sintomas sugestivos do diagnóstico de lipedema.",
+  "quote_location": "Conclusão (Portuguese full text)",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.202101981",
+  "claim": "SCR-LIP-000605",
+  "i": 0,
+  "quote": "Nesta pesquisa, observamos que a prevalência do lipedema na população de mulheres brasileiras é de 12,3%. Estimamos, de forma conservadora, que 8,8 milhões de mulheres adultas brasileiras entre 18 e 69 anos podem ser portadoras dos sintomas sugestivos do diagnóstico de lipedema.",
+  "quote_location": "Conclusão (Portuguese full text)",
+  "finding_ok": true,
+  "reason": "AUC 0.8615, cutoff 12, sensitivity 0.46, specificity 0.88 in Methods/Table 2"
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.202101981",
+  "claim": "SCR-LIP-000620",
+  "i": 5,
+  "quote": "Dores nos joelhos foram autorrelatadas em 58,1% das brasileiras com lipedema.",
+  "quote_location": "Discussão; Tabela 4",
+  "finding_ok": true,
+  "reason": "leg pain 90.3% vs 42.7% in Tabela 4"
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.202101981",
+  "claim": "SCR-LIP-000766",
+  "i": 1,
+  "quote": "| Sensibilidade | 0,460 | 0,318 | 0,607 | | Especificidade | 0,881 | 0,771 | 0,951 | | Valor preditivo positivo | 0,767 | 0,598 | 0,856 |",
+  "quote_location": "Resultados, Tabela 3",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1007/s00404-026-08318-1",
+  "claim": "SCR-LIP-000578",
+  "i": 2,
+  "quote": "The fndings support the reclassifcation of lipedema as a hormonally infuenced disorder distinct from obesity",
+  "quote_location": "Abstract, Conclusion",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1007/s00404-026-08318-1",
+  "claim": "SCR-LIP-000643",
+  "i": 0,
+  "quote": "Overall, four diferent pathophysiological hypotheses were postulated: (1) general hormonal imbalance, (2) changes in growth hormone balance, (3) metabolic imbalance such as changes in adipose stem cells in relation to adipokines or leptin in association with the transcription factor PPARγ, and (4) changes in estrogen metabolism as well as alterations in the function of estrogen receptors.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1007/s00404-026-08318-1",
+  "claim": "SCR-LIP-000648",
+  "i": 5,
+  "quote": "This loss-of-function mutation was linked to impaired progesterone clearance, increased subcutaneous fat deposition, and enhanced lipogenic activity via ADD1/SREBP1c upregulation.",
+  "quote_location": "Results, estrogen and progesterone",
+  "finding_ok": true,
+  "reason": "Pit1 family with GH and testosterone deficiency also in Results"
+ },
+ {
+  "ref": "DOI:10.1177/02683555211002340",
+  "claim": "SCR-LIP-000596",
+  "i": 0,
+  "quote": "Based on our results (Table 4), we suggest a cutoff of 11.7mm for pre-tibial region thickness measurements, with better accuracy, followed by a cut off of 17.9mm for thigh and a cutoff of 8.4mm for lateral leg thickness for the diagnosis of lipedema.",
+  "quote_location": "Discussion; Table 4",
+  "finding_ok": true,
+  "reason": "AUC 0.9079/0.9092 and cutoffs 11.6/11.8 mm in Table 4"
+ },
+ {
+  "ref": "DOI:10.1177/02683555211002340",
+  "claim": "SCR-LIP-000607",
+  "i": 0,
+  "quote": "Based on our results (Table 4), we suggest a cutoff of 11.7mm for pre-tibial region thickness measurements, with better accuracy, followed by a cut off of 17.9mm for thigh and a cutoff of 8.4mm for lateral leg thickness for the diagnosis of lipedema.",
+  "quote_location": "Discussion; Table 4",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1177/02683555211002340",
+  "claim": "SCR-LIP-000765",
+  "i": 0,
+  "quote": "We found that 81% of the group with lipedema could be considered overweight or obese when evaluated using BMI only, regardless of body disproportion.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1007/s13679-023-00536-x",
+  "claim": "SCR-LIP-000661",
+  "i": 3,
+  "quote": "Moreover, the LCHF diet induced a significant reduction in pain from baseline to week 7 (4.6 ± 0.69 vs. 2.3 ± 0.69 cm, *p* = 0.018). Perceived pain returned to baseline levels at week 13 (4.2 ± 0.69 cm, *p* = 0.69).",
+  "quote_location": "Ketogenic diet in lipedema (LIPODIET description)",
+  "finding_ok": false,
+  "finding": "Review re-reports the LIPODIET pilot (9 women): VAS pain fell from 4.6 to 2.3 cm at week 7 of a low-carbohydrate high-fat diet (p=0.018) and returned to baseline (4.2 cm) at week 13 after 6 weeks on a standard Nordic diet.",
+  "reason": "'50%' is not stated in the article (arithmetic only); diet was replaced, not simply stopped"
+ },
+ {
+  "ref": "DOI:10.1007/s13679-023-00536-x",
+  "claim": "SCR-LIP-000669",
+  "i": 2,
+  "quote": "Moreover, the LCHF diet induced a significant reduction in pain from baseline to week 7 (4.6 ± 0.69 vs. 2.3 ± 0.69 cm, *p* = 0.018). Perceived pain returned to baseline levels at week 13 (4.2 ± 0.69 cm, *p* = 0.69).",
+  "quote_location": "Ketogenic diet in lipedema (LIPODIET description)",
+  "finding_ok": false,
+  "finding": "Review of ketogenic diet in lipedema: a 9-woman pilot found VAS pain fell from 4.6 to 2.3 cm at week 7 (p=0.018), returning to baseline at week 13 after switching diet, with reduced waist, hip and calf circumference; a single case report described reductions in limb circumferences.",
+  "reason": "only one case report (Cannataro) is described, not several; '50%' not stated"
+ },
+ {
+  "ref": "DOI:10.1007/s13679-023-00536-x",
+  "claim": "SCR-LIP-000753",
+  "i": 0,
+  "quote": "Moreover, the LCHF diet induced a significant reduction in pain from baseline to week 7 (4.6 ± 0.69 vs. 2.3 ± 0.69 cm, *p* = 0.018). Perceived pain returned to baseline levels at week 13 (4.2 ± 0.69 cm, *p* = 0.69).",
+  "quote_location": "Ketogenic diet in lipedema (LIPODIET description)",
+  "finding_ok": true,
+  "reason": "41 kg loss reported for the Cannataro case in the same section"
+ },
+ {
+  "ref": "DOI:10.19080/oajs.2024.15.555923",
+  "claim": "SCR-LIP-000578",
+  "i": 8,
+  "quote": "Lipedema and lymphedema are two different diseases that are often confused in clinical practice and treated interchangeably, despite having distinct symptoms and treatments [1].",
+  "quote_location": "Introduction",
+  "finding_ok": false,
+  "finding": "Narrative case report (clinical images of one man with lymphedema and one woman with lipedema) reviewing epidemiology, pathogenesis, histopathology, clinical findings, imaging and treatment; concludes lipedema is often confused with lymphedema although the two differ in diagnosis, treatment and complications.",
+  "reason": "the two cases are only shown as images; the comparison is a literature review, not an analysis of the cases"
+ },
+ {
+  "ref": "DOI:10.19080/oajs.2024.15.555923",
+  "claim": "SCR-LIP-000672",
+  "i": 6,
+  "quote": "Advanced-stage lipedema can lead to venous diseases (venolipedema), lymphatic abnormalities (lympholipedema), osteoarthritis, limb ulcerations, and recurrent infections [25].",
+  "quote_location": "Conclusion",
+  "finding_ok": false,
+  "finding": "Case report with literature review lists venous disease (venolipedema), lymphatic abnormalities (lympholipedema), osteoarthritis, limb ulcerations and recurrent infections as complications of advanced-stage lipedema, citing prior literature.",
+  "reason": "article says 'lymphatic abnormalities (lympholipedema)', not 'secondary lymphedema'"
+ },
+ {
+  "ref": "DOI:10.1177/02683555261451571",
+  "claim": "SCR-LIP-000600",
+  "i": 5,
+  "quote": "Accurate diagnosis of lipedema relies primarily on clinical evaluation, including pain assessment, tissue palpation, characteristic fat distribution, and exclusion of lymphedema and simple obesity.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "finding": "Narrative clinical review (phlebology framework) states that diagnosis relies primarily on clinical evaluation (pain assessment, tissue palpation, characteristic fat distribution, exclusion of lymphedema and simple obesity) and that no single laboratory marker or imaging modality is sufficient; expert framework, not empirically tested.",
+  "reason": "'criteria proposed, not validated' is not in the article; replaced with what it states"
+ },
+ {
+  "ref": "DOI:10.1177/02683555261451571",
+  "claim": "SCR-LIP-000665",
+  "i": 3,
+  "quote": "A multilayer therapeutic approach targeting inflammation, lymphatic function, adipose tissue pathology, extracellular matrix remodeling, and post-treatment rehabilitation is proposed.",
+  "quote_location": "Abstract, Methods",
+  "finding_ok": true,
+  "reason": "NOT RELEVANT: the framework is a narrative review (not a guideline or consensus) and its multimodal care does not include psychosocial support or psychological assessment"
+ },
+ {
+  "ref": "DOI:10.1016/j.cdnut.2025.104571",
+  "claim": "SCR-LIP-000621",
+  "i": 0,
+  "quote": "These analyses revealed similar results as the ITT analysis. No associations between changes in hsCRP, cytokines, and fibrosis-associated markers and changes in pain and ketosis at week 9 were found (data not shown).",
+  "quote_location": "Results, per-protocol analysis",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1016/j.cdnut.2025.104571",
+  "claim": "SCR-LIP-000637",
+  "i": 0,
+  "quote": "These analyses revealed similar results as the ITT analysis. No associations between changes in hsCRP, cytokines, and fibrosis-associated markers and changes in pain and ketosis at week 9 were found (data not shown).",
+  "quote_location": "Results, per-protocol analysis",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.3390/ijerph20031989",
+  "claim": "SCR-LIP-000677",
+  "i": 3,
+  "quote": "The domain of activities and participation is reflected in 9 of the 53 studies (17%)",
+  "quote_location": "Results, activities and participation",
+  "finding_ok": false,
+  "finding": "ICF scoping review of 53 studies: the activities and participation domain was addressed in only 9 of 53 (17%), mostly walking or moving around rated by VAS, and all but three quantitative studies appraised with EPHPP had a global weak rating.",
+  "reason": "fatigue in ~75% of patients is not in the article; 'weak' applies to all but three EPHPP-appraised studies, not 50/53 | verifier fix: finding is faithful (9/53, 17%; EPHPP weak) but does not test worsening with stage; context not refines | verifier fix: finding is faithful (9/53, 17%; EPHPP weak) but does not test worsening with stage; context not refines",
+  "stance": "context",
+  "stance_reason": "finding is faithful (9/53, 17%; EPHPP weak) but does not test worsening with stage; context not refines"
+ },
+ {
+  "ref": "DOI:10.3390/ijerph20031989",
+  "claim": "SCR-LIP-000777",
+  "i": 0,
+  "quote": "The domain of activities and participation is reflected in 9 of the 53 studies (17%)",
+  "quote_location": "Results, activities and participation",
+  "finding_ok": false,
+  "finding": "ICF scoping review of 53 studies: activities and participation domain addressed in only 9 of 53 (17%); all but three of the quantitative studies appraised with the EPHPP instrument had a global weak rating.",
+  "reason": "fatigue ~75% not in article; weak rating is 'all but three studies evaluated with the EPHPP'"
+ },
+ {
+  "ref": "DOI:10.1111/j.1365-2133.2010.09810.x",
+  "claim": "SCR-LIP-000597",
+  "i": 0,
+  "quote": "The expert correctly diagnosed all lower limbs with lymphoedema. No cases of lipoedema were diagnosed as lymphoedema.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "finding": "Blinded 20 MHz cutaneous ultrasound study (16 lymphedema patients, 8 lipedema, 8 controls): the expert correctly diagnosed all lymphedema limbs and no lipedema limb was read as lymphedema; dermal thickness was greater in lymphedema than in lipedema at all sites, whereas lipedema did not differ from controls at thigh or ankle (borderline at lower leg, P=0.0497); dermal hypoechogenicity at one or more sites in 100% of lymphedema, 12.5% of lipedema and 6.25% of controls. Small sample.",
+  "reason": "article does not say experts could not distinguish lipedema from normal skin; dermal thickness differed borderline at the lower leg (P=0.0497) | verifier fix: source: lipedema vs control dermal thickness borderline at lower leg (P=0.0497), so 'normal thickness' overstated | verifier fix: source: lipedema vs control dermal thickness borderline at lower leg (P=0.0497), so 'normal thickness' overstated"
+ },
+ {
+  "ref": "DOI:10.1038/ijo.2016.205",
+  "claim": "SCR-LIP-000616",
+  "i": 4,
+  "quote": "| Fibromyalgia | 10 ± 0.3 | 28 ± 0.4 | P=0.0003 |",
+  "quote_location": "Results, Table 4",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000006288",
+  "claim": "SCR-LIP-000634",
+  "i": 1,
+  "quote": "*CD163* and *CD209* are both markers of anti-inflammatory M2 macrophages",
+  "quote_location": "Discussion, inflammation",
+  "finding_ok": false,
+  "finding": "Whole-transcriptome analysis of thigh subcutaneous tissue (lipedema stages I-III, n=29, vs hypertrophied tissue, n=4) found upregulated inflammation genes including CD163 and CD209, described by the authors as markers of anti-inflammatory M2 macrophages and upregulated in stages II and III independent of obesity; very small control group.",
+  "reason": "the article labels only CD163/CD209 as M2 markers, not TREM2, C1Q or MRC1"
+ },
+ {
+  "ref": "DOI:10.1055/a-0767-6842",
+  "claim": "SCR-LIP-000643",
+  "i": 2,
+  "quote": "Zum anderen führen pathologische Östrogen-Rezeptor-alpha/beta Verteilungsmuster im weißen Fettgewebe zu gesteigerter Lipogenese und verminderter Lipolyse in den betroffenen Bereichen",
+  "quote_location": "Pathogenese (German full text)",
+  "finding_ok": true,
+  "reason": "16% familial aggregation and estrogen-regulated polygenic disorder also stated"
+ },
+ {
+  "ref": "DOI:10.3390/life11121402",
+  "claim": "SCR-LIP-000662",
+  "i": 0,
+  "quote": "Herein, we reported a subject diagnosed with lipedema who, with only KD nutritional intervention, achieved a signiﬁcant weight loss (−41 Kg), with a net decrease in body circumferences, and also reporting an improvement in pain, and therefore in the overall quality of life.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "finding": "Single case report: one woman with lipedema kept a ketogenic diet as sole intervention for 22 months, losing 41 kg with decreased body circumferences, improved pain and quality of life, and decreased basal insulin without negative effects on renal or hepatic function; n=1.",
+  "reason": "finding omitted that this is a single case (n=1)"
+ },
+ {
+  "ref": "DOI:10.9734/bjmmr/2015/13894",
+  "claim": "SCR-LIP-000688",
+  "i": 4,
+  "quote": "The term \"lipedema\" was first used by Allen and Hines in 1940 who describe a syndrome of \"fat legs and orthostatic edema\" [1].",
+  "quote_location": "Introduction",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1016/j.soard.2021.12.027",
+  "claim": "SCR-LIP-000720",
+  "i": 0,
+  "quote": "Lipedema cannot be cured by bariatric surgery, and although the patients in this study lost an average of more than 50 kg of weight, they displayed no improvement in the pain symptoms typical of lipedema.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "VAS 7.3 vs 7.9 (P=.28) and BMI 50 to 32 in Results"
+ }
+]

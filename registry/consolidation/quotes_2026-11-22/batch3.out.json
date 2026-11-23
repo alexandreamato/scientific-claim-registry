@@ -1,0 +1,266 @@
+[
+ {
+  "ref": "DOI:10.1002/oby.24281",
+  "claim": "SCR-LIP-000581",
+  "i": 3,
+  "quote": "Only adipocytes from lipedema-affected areas show increased accumulation of CD68+ macrophages similar to patients with obesity. Collectively, this study illustrates how vascular pathology potentially impacts lipedema adipose tissue independent of the presence of obesity",
+  "quote_location": "Commentary, main text",
+  "finding_ok": true,
+  "reason": "Commentary on Michelini et al. 2025; finding matches"
+ },
+ {
+  "ref": "DOI:10.1002/oby.24281",
+  "claim": "SCR-LIP-000640",
+  "i": 1,
+  "quote": "Using transmission electron microscopy, this group also discovered severe structural dysfunction described by degeneration of the endothelial cell barrier and adipocyte protrusions into the capillary lumen only in lipedema-affected adipose tissue.",
+  "quote_location": "Commentary, main text",
+  "finding_ok": true,
+  "reason": "Commentary summarising Michelini et al.; all elements present"
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.202101982",
+  "claim": "SCR-LIP-000587",
+  "i": 1,
+  "quote": "In this study, we observed that the prevalence of lipedema in the population of Brazilian women is 12.3%. We estimate, conservatively, that 8.8 million adult Brazilian women aged 18 to 69 years may have symptoms suggestive of a diagnosis of lipedema.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "12.3% ± 4%, cut-off 12 (Table 1) and 8.8 million all in article"
+ },
+ {
+  "ref": "DOI:10.3390/endocrines6020024",
+  "claim": "SCR-LIP-000592",
+  "i": 7,
+  "quote": "Although lipedema is most frequently diagnosed in women of reproductive age, around 20% of cases are identified during menopause [25]. Furthermore, approximately 67% of women with lipedema experience symptom exacerbation upon the onset of menopause",
+  "quote_location": "Section 3.1",
+  "finding_ok": true,
+  "reason": "Matches"
+ },
+ {
+  "ref": "DOI:10.3233/ch-238103",
+  "claim": "SCR-LIP-000599",
+  "i": 0,
+  "quote": "UMA evaluation revealed that most lipedema patients showed grade 3 (n = 13) or grade 2 (n = 8) flow. In the healthy group five participants showed grade 1, three participants grade 2 and three participants grade 3 flow",
+  "quote_location": "Results",
+  "finding_ok": false,
+  "finding": "Prospective cross-sectional study of 25 women with lipedema and healthy controls (10 in Methods, 11 in Results): Ultra Micro Angiography showed grade 3 (n=13) or grade 2 (n=8) subcutaneous flow in most lipedema patients, versus grade 1 in 5, grade 2 in 3 and grade 3 in 3 of the 11 controls; UMA was superior to color Doppler for depicting microvasculature; analysis was descriptive, grading subjective, no statistical comparison reported.",
+  "reason": "Control count inconsistent in article (10 vs 11); 6/11 controls also had grade 2-3, no test reported | verifier fix: Original omitted that 6/11 controls also had grade 2-3 flow."
+ },
+ {
+  "ref": "DOI:10.7759/cureus.35570",
+  "claim": "SCR-LIP-000612",
+  "i": 0,
+  "quote": "Of the lipedema group, 100 (77%) were ASRS positive, and 30 (23%) were ASRS negative. In the group without lipedema, 121 (54%) were ASRS positive, and 103 (46%) were ASRS negative, with a relative risk of 1.424 (p<0.0001).",
+  "quote_location": "Abstract, Results (Europe PMC)",
+  "finding_ok": false,
+  "finding": "Questionnaire study of 354 female volunteers (lipedema screening questionnaire plus ASRS-18): 100 of 130 (77%) with lipedema symptoms were ASRS-positive for ADHD versus 121 of 224 (54%) without lipedema (relative risk 1.424, p<0.0001); self-reported screening, unadjusted comparison.",
+  "reason": "Abstract only: 76.9%, the 95% CI and the score correlation are not verifiable in the source | verifier fix: 'Cross-sectional online' is not stated in the abstract; design wording reduced to what is reported."
+ },
+ {
+  "ref": "DOI:10.3389/fcell.2025.1691161",
+  "claim": "SCR-LIP-000627",
+  "i": 2,
+  "quote": "Despite elevated BMI, diabetes prevalence is low (5%) and dyslipidemia (7%), with studies showing 48% greater insulin sensitivity in obese lipedema patients",
+  "quote_location": "Section 3.4.1 Metabolic characteristics",
+  "finding_ok": true,
+  "reason": "HbA1c 5.55% vs 6.73% and M2 predominance also in article"
+ },
+ {
+  "ref": "DOI:10.1007/s00105-023-05189-4",
+  "claim": "SCR-LIP-000637",
+  "i": 1,
+  "quote": "Systemisch prävalente Entzündung sollte zudem zu sensorischen Veränderungen auch an anderen Orten jenseits der betroffenen Beine führen, was bei Lipödem nicht beobachtbar ist. Dies lässt eine generalisierte systemische Entzündung als Haupttreiber von Lipödemschmerz als unwahrscheinlich erscheinen.",
+  "quote_location": "Entzündung (Inflammation section)",
+  "finding_ok": false,
+  "finding": "Narrative review (German): inflammatory hyperalgesia usually involves mechanical and heat stimuli, but QST showed no heat hyperalgesia and no sensory changes occur outside the affected legs, making generalized systemic inflammation unlikely as the main driver of lipedema pain; inflammation confined to deep lipedema fat cannot be fully excluded, and pain appears refractory to common analgesics such as anti-inflammatories, with no evidence of substantial opioid effect.",
+  "reason": "Corticosteroids not mentioned; article says deep local inflammation cannot be excluded, not that it is favoured"
+ },
+ {
+  "ref": "DOI:10.1159/000342073",
+  "claim": "SCR-LIP-000642",
+  "i": 1,
+  "quote": "At the age of 24 years she started taking oral contraceptives and noted worse swelling and pain in the lower limbs. She was advised to suspend the use of the contraceptives and to start using a transdermal lymphatic system drug (topical) and to do physical exercise which partially improved the symptoms.",
+  "quote_location": "Case Report",
+  "finding_ok": false,
+  "finding": "Case report of a 54-year-old woman with lipo-lymphedema and a family characteristic of 'fat legs': she noted worse lower-limb swelling and pain after starting oral contraceptives at 24; after stopping them and starting a topical lymphatic drug and exercise, symptoms partially improved. Single recalled case.",
+  "reason": "Partial improvement followed stopping contraceptives plus topical drug and exercise, not stopping alone"
+ },
+ {
+  "ref": "DOI:10.1007/7140.2006.00006",
+  "claim": "SCR-LIP-000651",
+  "i": 1,
+  "quote": "Eighteen patients suffered from spontaneous pain before surgery; whereas 2 of them did not experience any change, 6 of them showed complete disappearance, and 10 showed an improvement in this symptom following liposuction.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "28 treated, 21 re-evaluated at mean 12.2 months"
+ },
+ {
+  "ref": "DOI:10.1007/7140.2006.00006",
+  "claim": "SCR-LIP-000690",
+  "i": 1,
+  "quote": "In July 2002, preliminary results concerning the effective surgical therapy of lipedema by tumescent liposuction were reported during the 20th World Congress of Dermatology in Paris",
+  "quote_location": "Introduction",
+  "finding_ok": true,
+  "reason": "Matches"
+ },
+ {
+  "ref": "DOI:10.1007/7140.2006.00006",
+  "claim": "SCR-LIP-000731",
+  "i": 4,
+  "quote": "Results: All showed great improvement, with normalization of body proportions.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "finding": "Case series of 28 women with stage I-II lipedema (21 re-evaluated at mean 12.2 months): all showed great improvement with normalization of body proportions after tumescent liposuction (mean 3,017 mL removed per session); no circumference or volume measurements were reported.",
+  "reason": "'Definitive correction' not stated; outcome was photographic/subjective, no limb measurements"
+ },
+ {
+  "ref": "DOI:10.56238/levv16n53-097",
+  "claim": "SCR-LIP-000651",
+  "i": 12,
+  "quote": "Surgical strategies, particularly tumescent, power-assisted, and water-jet–assisted liposuction, provide substantial and often sustained improvements in pain, mobility, and quality of life, positioning them as definitive treatments for patients with persistent or advanced disease.",
+  "quote_location": "Conclusion",
+  "finding_ok": false,
+  "finding": "Systematic review (narrative synthesis of recent clinical studies; no pooled patient total reported): tumescent, power-assisted and water-assisted liposuction were reported to give substantial, often sustained improvements in pain and function; it cites a meta-analysis of over 1,200 patients (Mortada et al.) in which all techniques reduced pain, and early LIPLEG RCT results of greater pain reduction with surgery within six months. Included studies are heterogeneous and mostly uncontrolled.",
+  "reason": ">1200 patients belongs to the cited Mortada meta-analysis, not the review; '20 studies' not stated"
+ },
+ {
+  "ref": "DOI:10.56238/levv16n53-097",
+  "claim": "SCR-LIP-000652",
+  "i": 5,
+  "quote": "Patients demonstrated significant and sustained improvements in HRQoL, mobility, and pain scores, although results varied by disease stage and baseline symptom severity.",
+  "quote_location": "Results (Malcolm et al.)",
+  "finding_ok": false,
+  "finding": "Systematic review (narrative synthesis of recent clinical studies; no pooled patient total reported): liposuction cohorts reported sustained improvements in HRQoL, mobility and pain (e.g., 76 women followed to 36 months), and early LIPLEG RCT results showed greater pain reduction and improved mobility with surgery within six months; the >1,200-patient figure refers to a cited meta-analysis. Evidence heterogeneous.",
+  "reason": ">1200 patients misattributed to the review as a whole"
+ },
+ {
+  "ref": "DOI:10.56238/levv16n53-097",
+  "claim": "SCR-LIP-000666",
+  "i": 10,
+  "quote": "Standard-setting efforts, including national consensus statements and dermatology society guidelines, recommend a stepped care approach beginning with conservative modalities and proceeding to surgery when appropriate, coupled with perioperative compression strategies.",
+  "quote_location": "Introduction",
+  "finding_ok": false,
+  "finding": "Systematic review (narrative synthesis of recent clinical studies; no pooled patient total reported): reports that consensus statements and guidelines, including the 2024 S2k guideline, recommend stepped care beginning with conservative modalities (compression, exercise, pneumatic compression, nutritional strategies) before surgery; synthesized studies report reduced pain, circumference and edema with conservative care.",
+  "reason": ">1200 patients misattributed; ketogenic/low-carb data limited to one cited cohort"
+ },
+ {
+  "ref": "DOI:10.56238/levv16n53-097",
+  "claim": "SCR-LIP-000750",
+  "i": 1,
+  "quote": "The combined approach resulted in significantly greater reductions in pain, limb circumference, and subcutaneous tissue thickness, with benefits persisting through a threemonth follow-up.",
+  "quote_location": "Results (Czerwińska et al.)",
+  "finding_ok": false,
+  "finding": "Systematic review (narrative synthesis of recent clinical studies; no pooled patient total reported): conservative interventions (compression, structured exercise, pneumatic compression) consistently reduced pain, limb circumference and edema; in a cited controlled trial of 60 patients, compression plus exercise reduced pain and circumference more than exercise alone.",
+  "reason": ">1200 patients misattributed to the review as a whole"
+ },
+ {
+  "ref": "DOI:10.5999/aps.2017.44.4.324",
+  "claim": "SCR-LIP-000657",
+  "i": 0,
+  "quote": "An analysis of the different stages of the disease also indicated that better and more sustainable results could be achieved if patients were treated in earlier stages.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "Numbers match Table 1 (7.20→4.28, 8.38→5.16, CDT 20.48→13.90) and 1 erysipelas in 72 procedures"
+ },
+ {
+  "ref": "DOI:10.2147/dmso.s377720",
+  "claim": "SCR-LIP-000659",
+  "i": 0,
+  "quote": "The LCHF diet contributed to reduction of body weight (−8.2 ± 4.1 kg vs −2.1 ± 1.0 kg; p < 0.0001), body fat (−6.4 ± 3.2 kg vs 1.6 ± 0.8 kg; p < 0.0001), waist (−7.8 ± 3.9 cm vs −2.3 ± 1.1 cm; p < 0.0001), hips (−7.4 ± 3.7 cm vs −2.5 ± 1.3 cm; p < 0.0001), thighs and calves' circumferences compared with the MFMC diet.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "Both diets had a 15-25% energy deficit; numbers match"
+ },
+ {
+  "ref": "DOI:10.1016/j.cdnut.2025.104571",
+  "claim": "SCR-LIP-000663",
+  "i": 1,
+  "quote": "A reduction in macrophage inflammatory protein-1ß, tumor necrosis factor-α, and hsCRP was seen in the LCD group only, despite no significant differences between groups. No associations were found between changes in pain and changes in cytokines and fibrosis-associated markers.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "70 women, 8 weeks; ketosis association also null (Results)"
+ },
+ {
+  "ref": "DOI:10.1007/s11936-025-01126-x",
+  "claim": "SCR-LIP-000667",
+  "i": 4,
+  "quote": "If patients experience persistent symptoms affecting QOL despite the use of conservative measures, liposuction may be considered for pain relief and improved mobility. Importantly, this is not curative, and lipedema adipose tissue can recur.",
+  "quote_location": "Liposuction section",
+  "finding_ok": true,
+  "reason": "Matches"
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2023.05.056",
+  "claim": "SCR-LIP-000675",
+  "i": 4,
+  "quote": "Lymphoscintigraphy can be useful in the differential diagnosis of edema, allowing the exclusion of clear lymphatic dysfunction. Patients suffering from lipedema have an abnormal lymphoscintigraphic pattern, with a slowing of the lymphatic flow.",
+  "quote_location": "Lymphoscintigraphy section",
+  "finding_ok": true,
+  "reason": "Asymmetry and Van de Pas symmetric function after liposuction in same paragraph"
+ },
+ {
+  "ref": "DOI:10.1177/02683555261418968",
+  "claim": "SCR-LIP-000686",
+  "i": 0,
+  "quote": "However, the magnitude of improvement was greater in CVI alone (median reduction: 13.5 [19.5 to 5.0]) than in CVI plus lipedema (4.0 [7.0 to 1.5]; p = .012).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "finding": "Prospective cohort of 48 patients (32 CVI alone, 16 CVI plus lipedema): baseline CIVIQ-20 was worse with lipedema (median 61.0 vs 46.0, p=.001) and improvement 3 months after endothermal ablation was smaller (4.0 vs 13.5 points, p=.012); lipedema status independently predicted worse postoperative CIVIQ-20. Paresthesia was numerically more frequent with lipedema (25.0% vs 18.8% at 1 month; p>.05). Small sample, 3-month follow-up; lipedema-specific symptoms were not measured as a separate outcome.",
+  "reason": "Paresthesia difference not significant; 'lipedema symptoms unchanged' only in title, not measured"
+ },
+ {
+  "ref": "DOI:10.3390/women6030050",
+  "claim": "SCR-LIP-000692",
+  "i": 5,
+  "quote": "For PHQ-9, women with lipedema showed higher scores than controls (9.9 ± 5.5 vs. 4.4 ± 3.1; p < 0.001).",
+  "quote_location": "Results, Mental Health",
+  "finding_ok": true,
+  "reason": "77 vs 32 women; abstract states all p<0.001"
+ },
+ {
+  "ref": "DOI:10.3390/women6030050",
+  "claim": "SCR-LIP-000758",
+  "i": 0,
+  "quote": "Compared with controls, participants reported lower body satisfaction and more body image-related distress experiences throughout life.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "Group comparison (all p<0.001) is in Abstract; abstract sentence has a line-break hyphen ('dis- tress') so Discussion sentence used"
+ },
+ {
+  "ref": "DOI:10.3390/women6030050",
+  "claim": "SCR-LIP-000787",
+  "i": 1,
+  "quote": "depressive symptoms, disordered eating attitudes, and pain, together with lower psychological well-being, life satisfaction, and psychological flexibility (all p < 0.001). Within the lipedema group, PHQ-9 scores were significantly predicted by M.U.S. scores, maladaptive cognitions, and pain intensity (VAS)",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "Matches"
+ },
+ {
+  "ref": "DOI:10.1111/dth.14364",
+  "claim": "SCR-LIP-000700",
+  "i": 4,
+  "quote": "Contrary to the abovementioned studies regarding CDT, none of the patients who received CDT demonstrated reduction in pain, whereas 15 of the patients treated by tumescent liposuction showed pain reduction and 9 became pain free.",
+  "quote_location": "Treatment of Lipedema-Associated Pain",
+  "finding_ok": false,
+  "finding": "Narrative review citing an open study of 24 patients initially treated with CDT, 18 of whom also had tumescent liposuction: none on CDT alone had pain reduction, versus 15 with pain reduction and 9 pain-free after liposuction; it notes no controlled trial of CDT in lipedema, while a 38-patient study found improved pain over 5 days with manual lymph drainage, pneumatic compression and bandaging.",
+  "reason": "'Only' the pneumatic compression study reducing pain is not stated by the article"
+ },
+ {
+  "ref": "DOI:10.1097/psn.0000000000000245",
+  "claim": "SCR-LIP-000719",
+  "i": 4,
+  "quote": "Although it is thought that bariatric surgery may help lipedema, Fife et al. (2010) suggest that patients with lipedema do not respond well to this procedure.",
+  "quote_location": "Treatment section",
+  "finding_ok": false,
+  "finding": "Nursing review states that, although bariatric surgery is thought to help, Fife et al. (2010) suggest patients with lipedema do not respond well to it; it adds that lipedema fat resists diet and exercise, with weight lost from unaffected areas. No original data.",
+  "reason": "'Caloric restriction or malabsorptive procedures' not in article; it says 'diet and exercise' and 'do not respond well'"
+ },
+ {
+  "ref": "DOI:10.1038/s44324-025-00093-y",
+  "claim": "SCR-LIP-000724",
+  "i": 1,
+  "quote": "Recent studies suggest a family history of lipedema is quite common, with estimates ranging from 30% to 89",
+  "quote_location": "Genetics",
+  "finding_ok": true,
+  "reason": "Quote ends before '%', which the markdown fused into a citation link ('89[%16]'); polygenic stated in same section"
+ }
+]

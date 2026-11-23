@@ -1,0 +1,337 @@
+[
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000666",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000690",
+  "i": 4,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1016/j.jdmv.2023.06.002",
+  "claim": "SCR-LIP-000680",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1111/dth.14364",
+  "claim": "SCR-LIP-000669",
+  "i": 4,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28720",
+  "claim": "SCR-LIP-000737",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1177/02683555251357094",
+  "claim": "SCR-LIP-000638",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1097/psn.0000000000000316",
+  "claim": "SCR-LIP-000710",
+  "i": 10,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.202301832",
+  "claim": "SCR-LIP-000578",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.202301832",
+  "claim": "SCR-LIP-000587",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.202301832",
+  "claim": "SCR-LIP-000600",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.202301832",
+  "claim": "SCR-LIP-000665",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.202301832",
+  "claim": "SCR-LIP-000672",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.202301832",
+  "claim": "SCR-LIP-000770",
+  "i": 0,
+  "verdict": "fix",
+  "reason": "Source attributes lipolymphedema to chronic inflammation, not lymphatic overload; mechanism differs from the proposition, so refines, not supporting.",
+  "finding": "Brazilian Delphi consensus (Phase 3) agreed that lipolymphedema is a complication of lipedema due to chronic inflammation (3.95/5, level B) and that lymph stasis is more evident and frequent in advanced stages (4.36/5, level C); it provides no cohort data on conversion.",
+  "stance": "refines"
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines13123049",
+  "claim": "SCR-LIP-000606",
+  "i": 4,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines13123049",
+  "claim": "SCR-LIP-000613",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines13123049",
+  "claim": "SCR-LIP-000769",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1186/s12905-022-02022-3",
+  "claim": "SCR-LIP-000691",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1186/s12905-022-02022-3",
+  "claim": "SCR-LIP-000785",
+  "i": 7,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1007/s00330-022-09047-0",
+  "claim": "SCR-LIP-000713",
+  "i": 2,
+  "verdict": "fix",
+  "reason": "Method paper; differences only illustrated in 3 example patients, no discrimination tested; authors only say it 'may assist' diagnosis. Context, not supporting.",
+  "finding": "Retrospective method study of 45 patients (36 lymphedema, 9 lipedema) with 3D DIXON MR-lymphangiography: a deep learning pipeline segmented subcutaneous and subfascial tissue with test Dice 0.989 and 0.994; differences in volume, distribution and symmetry were only illustrated in three example patients (no swelling, lipedema, asymmetric lymphedema), without diagnostic accuracy testing.",
+  "stance": "context"
+ },
+ {
+  "ref": "DOI:10.1007/s00330-022-09047-0",
+  "claim": "SCR-LIP-000738",
+  "i": 2,
+  "verdict": "rejected",
+  "reason": "No BMI-matched/obese controls and no discrimination analysis; segmentation method paper does not bear on the proposition."
+ },
+ {
+  "ref": "DOI:10.1007/s00330-022-09047-0",
+  "claim": "SCR-LIP-000743",
+  "i": 2,
+  "verdict": "rejected",
+  "reason": "Uses DIXON water images only for tissue-volume segmentation; no analysis of subcutaneous fluid or lymphatic vessel patterns, nothing on lipo-lymphedema."
+ },
+ {
+  "ref": "DOI:10.1055/a-2334-9260",
+  "claim": "SCR-LIP-000651",
+  "i": 13,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1055/a-2334-9260",
+  "claim": "SCR-LIP-000656",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.3389/fphys.2023.1099555",
+  "claim": "SCR-LIP-000716",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.3389/fphys.2023.1099555",
+  "claim": "SCR-LIP-000741",
+  "i": 1,
+  "verdict": "fix",
+  "reason": "Study compared lipedema with overweight/obesity (not lymphedema); bears on specificity only indirectly, so refines.",
+  "finding": "Lymphoscintigraphy did not differentiate lipedema from age- and leg-volume-matched overweight/obesity (51 vs 31 women without clinical lymphedema): normal scans 17% vs 3.2%, dermal backflow 5.9% vs 9.7%, mean score 1.686 vs 2.323 (all NS).",
+  "stance": "refines"
+ },
+ {
+  "ref": "DOI:10.29011/2574-7754.102581",
+  "claim": "SCR-LIP-000639",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1111/j.1758-8111.2012.00045.x",
+  "claim": "SCR-LIP-000602",
+  "i": 13,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1111/j.1758-8111.2012.00045.x",
+  "claim": "SCR-LIP-000666",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.7759/cureus.55906",
+  "claim": "SCR-LIP-000736",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1038/s41431-022-01231-6",
+  "claim": "SCR-LIP-000760",
+  "i": 4,
+  "verdict": "fix",
+  "reason": "GWAS reports no steroid-hormone-pathway locus; only nominal age-at-menopause correlation, so it does not support the proposition; context.",
+  "finding": "UK Biobank GWAS of an inferred lipedema phenotype: 18 genome-wide significant loci (SNP heritability 5.13%); significant genetic correlations with body fat and leptin, and only a nominally significant negative correlation with age at menopause; no steroid-hormone pathway locus is reported.",
+  "stance": "context"
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000005436",
+  "claim": "SCR-LIP-000679",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.20944/preprints202605.1114.v1",
+  "claim": "SCR-LIP-000612",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1007/s13679-025-00642-y",
+  "claim": "SCR-LIP-000659",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1590/1806-9282.20240801",
+  "claim": "SCR-LIP-000755",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.1111/obr.13953",
+  "claim": "SCR-LIP-000648",
+  "i": 2,
+  "verdict": "fix",
+  "reason": "Imprecise: the Michelini study sequenced 162 patients and identified 305 potentially associated genes, not 305 genes sequenced in 162 patients.",
+  "finding": "Narrative review re-reporting an AKR1C1 mutation (progesterone reduction) in a familial lipedema case and, from a different study, a PIT1 mutation (transcription factor for GH, prolactin and TSH-beta); it also cites a UK Biobank GWAS of an inferred phenotype with 18 risk loci and a genomic sequencing study of 162 patients that identified 305 potentially associated genes."
+ },
+ {
+  "ref": "DOI:10.1111/obr.13953",
+  "claim": "SCR-LIP-000760",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.3390/jcm14207195",
+  "claim": "SCR-LIP-000620",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.3390/jcm14207195",
+  "claim": "SCR-LIP-000776",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.3390/jcm11102836",
+  "claim": "SCR-LIP-000694",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.3390/jcm11102836",
+  "claim": "SCR-LIP-000781",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.3390/jcm11102836",
+  "claim": "SCR-LIP-000785",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.7759/cureus.87332",
+  "claim": "SCR-LIP-000622",
+  "i": 2,
+  "verdict": "rejected",
+  "reason": "One HLA-DQ2/DQ8-positive man in a case series of five men does not bear on HLA-DQ haplotype frequency in women with lipedema vs the general population."
+ },
+ {
+  "ref": "DOI:10.12659/AJCR.934406",
+  "claim": "SCR-LIP-000669",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "Numbers, attribution and stance checked against the source."
+ },
+ {
+  "ref": "DOI:10.12659/AJCR.934406",
+  "claim": "SCR-LIP-000749",
+  "i": 5,
+  "verdict": "fix",
+  "reason": "Case 5 had no QuASiL follow-up reported (only erysipelas/stasis dermatitis resolution), so 'improved QuASiL scores' did not hold for all five; volumes come from cases 1, 3 and 4.",
+  "finding": "Report of five women with lipedema (stages 1-4) managed non-surgically with anti-inflammatory diet (low-carbohydrate or ketogenic in some), aquatic exercise, manual lymphatic drainage and antioxidant herbal medicines (case 5 also received measures for erysipelas and lymphedema): QuASiL scores improved in cases 1-4, and lower-limb volume fell where measured (1,230.54 mL at 8 months, 1,920.2 mL at 5 months and 10,739.90 mL at 11 months, in three cases); uncontrolled, with multiple co-interventions."
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.202101982",
+  "claim": "SCR-LIP-000615",
+  "i": 0,
+  "verdict": "fix",
+  "reason": "Test was a bivariate chi-square (z score), not multivariable adjustment, so the proposition is not tested; context.",
+  "finding": "Brazilian online screening study (n=253): hypothyroidism was self-reported by 19.4% of women meeting the lipedema criterion vs 10.36% of those not meeting it, classified as independent of the diagnosis (chi-square z score, p=0.141); the authors compare with 31.6% in a Polish and 11.7% in a Dutch cohort.",
+  "stance": "context"
+ },
+ {
+  "ref": "DOI:10.1080/07399332.2026.2720245",
+  "claim": "SCR-LIP-000767",
+  "i": 1,
+  "verdict": "fix",
+  "reason": "Relevant: the 'Questionnaire and Screening Model for Lipedema' (Amato et al. 2020) is the QuASiL; the out-row rejection as a different instrument was mistaken. Finding reworded to the source's instrument name.",
+  "finding": "Cross-sectional study of 395 Turkish women using the Questionnaire and Screening Model for Lipedema (Amato et al. 2020, the QuASiL; Turkish validity and reliability study by Ergin 2023): Cronbach's alpha was 0.84 in this sample versus an internal reliability coefficient of 0.587 in the Turkish validation; 15.4% had a high probability of lipedema."
+ }
+]

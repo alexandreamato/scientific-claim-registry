@@ -1,0 +1,434 @@
+[
+ {
+  "ref": "DOI:10.3390/ijms23126621",
+  "title": "Current Mechanistic Understandings of Lymphedema and Lipedema: Tales of Fluid, Fat, and Fibrosis",
+  "markdown": "/Users/alexandreamato/lipedema/Comorbidades/markdown/Bailey_2022_Current Mechanistic Understandings of Lymphedema and Lipedema Tales of.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_3390_ijms23126621.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Comorbidades/fichas/Bailey_2022_Current Mechanistic Understandings of Lymphedema and Lipedema Tales of.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000581",
+    "i": 4,
+    "statement": "Lipedema adipose tissue is reported to show histological and molecular features that differ from control tissue of similar body mass and from lymphedema.",
+    "stance": "supporting",
+    "finding": "Review: lipedema lacks the T-cell signature of lymphedema, shows fibrotic extracellular matrix and elevated VEGF-C without altered lymphatic architecture; the two diverge in time course, regulators and genetics.",
+    "old_quote": "AUSÊNCIA da assinatura T cell do linfedema. ECM fibrótica identificada em 2 coortes independentes (Felmerer 2020; Suga 2009). VEGF-C elevado SEM alterações na arquitetura linfática (Felmerer 2020) — contraste direto com linfedema"
+   },
+   {
+    "claim": "SCR-LIP-000590",
+    "i": 3,
+    "statement": "Lipedema is reported almost exclusively in women.",
+    "stance": "supporting",
+    "finding": "Narrative review: lipedema is almost exclusively found in women and typically begins during periods of hormonal change (puberty, pregnancy, menopause).",
+    "old_quote": "Lipedema: quase exclusivo de mulheres, início em períodos de mudança hormonal (puberdade, gravidez, menopausa)"
+   },
+   {
+    "claim": "SCR-LIP-000592",
+    "i": 13,
+    "statement": "Lipedema onset or worsening is frequently reported at female hormonal transitions, especially puberty, and also pregnancy and menopause.",
+    "stance": "supporting",
+    "finding": "Comparative review states lipedema is almost exclusively found in women and typically begins during puberty, pregnancy or menopause.",
+    "old_quote": "Lipedema: quase exclusivo de mulheres, início em períodos de mudança hormonal (puberdade, gravidez, menopausa)"
+   },
+   {
+    "claim": "SCR-LIP-000675",
+    "i": 3,
+    "statement": "Lymphatic transport abnormalities are frequently detected by imaging in lipedema, with severity varying between studies.",
+    "stance": "supporting",
+    "finding": "Review cites impaired lymphatic transport in lipedema and describes fluid as a late element (fat, fibrosis, inflammation, then fluid), reverse of lymphedema.",
+    "old_quote": "Transporte linfático comprometido no lipedema (5 estudos citados) — evidência clínica de doença linfática"
+   },
+   {
+    "claim": "SCR-LIP-000771",
+    "i": 3,
+    "statement": "Lymphatic transport abnormalities are reported in many women with lipedema and are usually mild; whether they worsen with stage remains uncertain.",
+    "stance": "context",
+    "finding": "Review cites impaired lymphatic transport in lipedema but notes it lacks the T-cell inflammatory signature and lymphatic architectural changes of lymphedema, with fluid arising late.",
+    "old_quote": "Transporte linfático comprometido no lipedema (5 estudos citados) — evidência clínica de doença linfática"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2023.05.056",
+  "title": "Lipedema: What we don’t know",
+  "markdown": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/markdown/R._2023_Lipedema What we don't know.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/fichas/R._2023_Lipedema What we don't know.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000596",
+    "i": 1,
+    "statement": "Increased subcutaneous thickness on ultrasound is associated with lipedema and may discriminate affected limbs from non-lipedema limbs using site-specific cutoffs.",
+    "stance": "context",
+    "finding": "Narrative review cites proposed ultrasound cutoffs (11.7 mm pre-tibial, 17.9 mm anterior thigh, 8.4 mm lateral leg) while noting no standardized objective imaging diagnosis exists.",
+    "old_quote": "Diagnóstico de imagem: ultrassom de alta resolução diferencia lipedema (espessura subcutânea aumentada) de linfedema (espessura dérmica aumentada + ecogenicidade reduzida); cut-offs propostos por Amato et al.: subcutânea 11,7 mm pré-tibial, 17,9 mm coxa anterior, 8,4 mm lateral da perna"
+   },
+   {
+    "claim": "SCR-LIP-000605",
+    "i": 3,
+    "statement": "Prevalence estimates suggest lipedema is common among women, far exceeding recorded diagnoses, although estimates vary widely.",
+    "stance": "supporting",
+    "finding": "Review cites prevalence of up to 39% in a German population sample, calling lipedema significantly underdiagnosed.",
+    "old_quote": "prevalência estimada em até 39% na população geral alemã (Lipedema-3 trial) — doença significativamente subdiagnosticada"
+   },
+   {
+    "claim": "SCR-LIP-000708",
+    "i": 2,
+    "statement": "Imaging and body-composition measures are proposed as diagnostic adjuncts, but their diagnostic performance and reliability remain insufficiently established.",
+    "stance": "supporting",
+    "finding": "Review lists proposed cut-offs (pretibial ultrasound thickness 11.7 mm, DXA leg/total fat 0.383) and identifies absence of an objective, easy imaging test as a critical gap.",
+    "old_quote": "apresentação clínica (tipos I-V, estágios I-IV)"
+   },
+   {
+    "claim": "SCR-LIP-000711",
+    "i": 5,
+    "statement": "DXA regional fat indices, such as leg fat relative to total fat or a low trunk-to-leg fat ratio, may help discriminate lipedema from controls.",
+    "stance": "context",
+    "finding": "Narrative review cites DXA differentiation via leg-fat/total-fat index (cutoff 0.383) and BMI-adjusted leg fat (cutoff 0.46), noting no easy objective imaging test exists.",
+    "old_quote": "Diagnóstico de imagem: ultrassom de alta resolução diferencia lipedema (espessura subcutânea aumentada) de linfedema (espessura dérmica aumentada + ecogenicidade reduzida)"
+   },
+   {
+    "claim": "SCR-LIP-000718",
+    "i": 2,
+    "statement": "The overall diagnostic performance of imaging for lipedema remains limited, with inconsistent protocols and no single validated objective test.",
+    "stance": "supporting",
+    "finding": "Review lists ultrasound, DXA (cutoffs 0.383 and 0.46), MR lymphangiography (beaded dilated lymphatics) and lymphoscintigraphy (delayed flow, asymmetry) features, but notes no easy objective diagnostic imaging test exists.",
+    "old_quote": "Diagnóstico de imagem: ultrassom de alta resolução diferencia lipedema (espessura subcutânea aumentada) de linfedema (espessura dérmica aumentada + ecogenicidade reduzida)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1159/000527138",
+  "title": "Body Composition Assessment by Dual-Energy X-Ray Absorptiometry: A Useful Tool for the Diagnosis of Lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Giacomo_2022_Body Composition Assessment by Dual-Energy X-Ray Absorptiometry A Usef.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1159_000527138.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Giacomo_2022_Body Composition Assessment by Dual-Energy X-Ray Absorptiometry A Usef.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000596",
+    "i": 6,
+    "statement": "Increased subcutaneous thickness on ultrasound is associated with lipedema and may discriminate affected limbs from non-lipedema limbs using site-specific cutoffs.",
+    "stance": "context",
+    "finding": "DXA study cites subcutaneous ultrasound AUC of 0.91 for lipedema diagnosis as comparison to its own DXA index (AUC 0.90).",
+    "old_quote": "ultrassom subcutâneo AUC=0,91 (Amato et al. 2021)"
+   },
+   {
+    "claim": "SCR-LIP-000607",
+    "i": 1,
+    "statement": "Ultrasound, body-composition and lymphatic imaging measures are reported to discriminate lipedema from controls or related conditions.",
+    "stance": "supporting",
+    "finding": "DXA leg fat/total fat index distinguished lipedema from controls: AUC 0.90, sensitivity 0.95, specificity 0.73 at cutoff 0.383, across BMI strata.",
+    "old_quote": "Leg FM/total FM (índice principal): AUC=0,90 (IC95% 0,86–0,94), melhor índice de Youden (0,68), sensibilidade=0,95, especificidade=0,73 para ponto de corte=0,383 — valores <0,383 permitem excluir lipedema com razoável grau de certeza"
+   },
+   {
+    "claim": "SCR-LIP-000708",
+    "i": 3,
+    "statement": "Imaging and body-composition measures are proposed as diagnostic adjuncts, but their diagnostic performance and reliability remain insufficiently established.",
+    "stance": "refines",
+    "finding": "DXA leg fat/total fat index distinguished lipedema from controls with AUC 0.90, sensitivity 0.95, specificity 0.73 at cut-off 0.383, across BMI strata.",
+    "old_quote": "Leg FM/total FM (índice principal): AUC=0,90 (IC95% 0,86–0,94), melhor índice de Youden (0,68), sensibilidade=0,95, especificidade=0,73 para ponto de corte=0,383 — valores <0,383 permitem excluir lipedema com razoável grau de certeza"
+   },
+   {
+    "claim": "SCR-LIP-000711",
+    "i": 0,
+    "statement": "DXA regional fat indices, such as leg fat relative to total fat or a low trunk-to-leg fat ratio, may help discriminate lipedema from controls.",
+    "stance": "supporting",
+    "finding": "Leg fat mass/total fat mass index distinguished lipedema from controls with AUC 0.90 (sensitivity 0.95, specificity 0.73 at cutoff 0.383) across BMI strata; lean mass and bone density did not differ.",
+    "old_quote": "Leg FM/total FM (índice principal): AUC=0,90 (IC95% 0,86–0,94), melhor índice de Youden (0,68), sensibilidade=0,95, especificidade=0,73 para ponto de corte=0,383 — valores <0,383 permitem excluir lipedema com razoável grau de certeza"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1371/journal.pone.0274867",
+  "title": "Investigation of clinical characteristics and genome associations in the ‘UK Lipoedema’ cohort",
+  "markdown": "/Users/alexandreamato/lipedema/Literatura Complementar/markdown/Grigoriadis_0_Investigation.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1371_journal_pone_0274867.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Literatura Complementar/fichas/Grigoriadis_0_Investigation.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000592",
+    "i": 11,
+    "statement": "Lipedema onset or worsening is frequently reported at female hormonal transitions, especially puberty, and also pregnancy and menopause.",
+    "stance": "supporting",
+    "finding": "In a rigorously defined UK cohort (n=130), onset was frequently associated with hormonal changes (puberty, pregnancy, menopause).",
+    "old_quote": "Início frequentemente associado a mudanças hormonais (puberdade, gestação, menopausa)"
+   },
+   {
+    "claim": "SCR-LIP-000646",
+    "i": 1,
+    "statement": "Genome-wide studies suggest common genetic variants may contribute modestly to lipedema susceptibility.",
+    "stance": "supporting",
+    "finding": "In a rigorously defined cohort (n=130), onset often followed hormonal changes; first dedicated GWAS found a suggestive locus upstream of LHFPL6 (OR 2.01, P 4x10^-6), replicated independently.",
+    "old_quote": "Início frequentemente associado a mudanças hormonais (puberdade, gestação, menopausa)"
+   },
+   {
+    "claim": "SCR-LIP-000726",
+    "i": 1,
+    "statement": "Common genetic variants at loci linked to body fat distribution are associated with lipedema phenotypes in genome-wide studies.",
+    "stance": "refines",
+    "finding": "GWAS of a UK lipedema cohort (n=130): top SNP rs1409440 upstream of LHFPL6 (OR 2.01, P=4e-6), suggestive but not genome-wide significant; independent replication support.",
+    "old_quote": "SNP top: rs1409440 (OR_meta 2,01; P_meta 4 × 10⁻⁶) — significância sugestiva (não genome-wide significativa, P<5×10⁻⁸), localizado upstream de LHFPL6 (Lipoma HMGIC Fusion Partner-Like 6)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.21037/atm-24-165",
+  "title": "Outcomes of liposuction techniques for management of lipedema: a case series and narrative review",
+  "markdown": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/markdown/Ciudad_2024_liposuction_outcomes_case_series_review.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_21037_atm_24_165.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/fichas/Ciudad_2024_liposuction_outcomes_case_series_review.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000651",
+    "i": 6,
+    "statement": "Liposuction for lipedema is associated with reduced pain and other symptoms compared with preoperative status, mainly in uncontrolled studies.",
+    "stance": "supporting",
+    "finding": "Case series of 24 (TLAL, VASER, WAL): pain VAS fell from 7.10 to 2.00 and edema from 8.50 to 2.10 over a median 19 months. Complications 12.5%, none major.",
+    "old_quote": "Taxa de complicações: seroma 4,2% (n=1), infecção 4,2% (n=1) e epidermólise 4,2% (n=1); total 12,5% (3/24); sem complicações maiores, sem internações não programadas, sem mortalidade"
+   },
+   {
+    "claim": "SCR-LIP-000656",
+    "i": 7,
+    "statement": "Major complications after liposuction for lipedema are uncommon, while minor complications such as seroma and hematoma occur more often.",
+    "stance": "supporting",
+    "finding": "In 24 patients (TLAL, VASER or WAL), complications 12.5% (seroma, infection, epidermolysis, one each), none major, no mortality; pain VAS fell from 7.10 to 2.00 over median 19 months.",
+    "old_quote": "Taxa de complicações: seroma 4,2% (n=1), infecção 4,2% (n=1) e epidermólise 4,2% (n=1); total 12,5% (3/24); sem complicações maiores, sem internações não programadas, sem mortalidade"
+   },
+   {
+    "claim": "SCR-LIP-000734",
+    "i": 0,
+    "statement": "Benefits of liposuction for lipedema appear greater in earlier disease stages than in advanced stages.",
+    "stance": "supporting",
+    "finding": "In 24 patients plus review, pain VAS 7.10 to 2.00 and edema 8.50 to 2.10, benefits sustained up to 12 years; stage I-II reduced CDT needs more than stage III (50% vs 16.7%, p=0.0019); framed as symptom management, not cure.",
+    "old_quote": "A lipoaspiração demonstrou ser alternativa segura e eficaz quando a terapia conservadora falha no tratamento do lipedema. Todas as técnicas utilizadas tiveram impacto positivo em desfechos clínicos e relatados pelo paciente, com benefícios mantidos ao longo do tempo."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2024.02.048",
+  "title": "Quality of life following liposuction for lipoedema: a prospective outcome study",
+  "markdown": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/markdown/Kloppel_2024_quality_life_liposuction_lipoedema.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/fichas/Kloppel_2024_quality_life_liposuction_lipoedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000698",
+    "i": 0,
+    "statement": "Anxiety, depressive symptoms and quality-of-life satisfaction may improve after liposuction for lipedema.",
+    "stance": "supporting",
+    "finding": "After power-assisted liposuction, PHQ-4 fell from 4.47 to 2.10 (p<0.001), anxiety 2.47 to 0.93, depression 2.00 to 1.17; FLZM health satisfaction 45.77 to 88.00 and self-esteem improved.",
+    "old_quote": "PHQ-4: escore total caiu de 4,47 (T0, depressão leve, significativamente acima da norma de 1,76; p<0,001) para 2,10 (T1, indistinguível da norma; p=0,516); p<0,001 na comparação intra-grupo. Subescala ansiedade: 2,47 → 0,93 (p<0,001); subescala depressão: 2,00 → 1,17 (p=0,026)"
+   },
+   {
+    "claim": "SCR-LIP-000783",
+    "i": 0,
+    "statement": "Liposuction for lipedema is associated with improved health-related quality of life and psychological symptoms, although not always to normative levels.",
+    "stance": "supporting",
+    "finding": "After power-assisted liposuction, PHQ-4 fell from 4.47 to 2.10 (p<0.001), indistinguishable from norm; FLZM health satisfaction 45.77 to 88.00; self-esteem improved.",
+    "old_quote": "PHQ-4: escore total caiu de 4,47 (T0, depressão leve, significativamente acima da norma de 1,76; p<0,001) para 2,10 (T1, indistinguível da norma; p=0,516); p<0,001 na comparação intra-grupo. Subescala ansiedade: 2,47 → 0,93 (p<0,001); subescala depressão: 2,00 → 1,17 (p=0,026)"
+   },
+   {
+    "claim": "SCR-LIP-000792",
+    "i": 0,
+    "statement": "Depressive and anxiety symptoms may decrease after liposuction for lipedema.",
+    "stance": "supporting",
+    "finding": "In a prospective single-arm study, PHQ-4 fell from 4.47 (above norm of 1.76) to 2.10 after power-assisted liposuction (p<0.001); anxiety 2.47 to 0.93 and depression 2.00 to 1.17; self-esteem also improved.",
+    "old_quote": "PHQ-4: escore total caiu de 4,47 (T0, depressão leve, significativamente acima da norma de 1,76; p<0,001) para 2,10 (T1, indistinguível da norma; p=0,516); p<0,001 na comparação intra-grupo. Subescala ansiedade: 2,47 → 0,93 (p<0,001); subescala depressão: 2,00 → 1,17 (p=0,026)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2019.0011",
+  "title": "Lipedema and Dercum's Disease: A New Application of Bioimpedance",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Rachelle_2019_Lipedema and dercum's disease A new application of bioimpedance.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1089_lrb_2019_0011.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Rachelle_2019_Lipedema and dercum's disease A new application of bioimpedance.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000607",
+    "i": 2,
+    "statement": "Ultrasound, body-composition and lymphatic imaging measures are reported to discriminate lipedema from controls or related conditions.",
+    "stance": "supporting",
+    "finding": "Bioimpedance spectroscopy distinguished lipedema from Dercum's disease (leg/arm ratio, p<0.001) and stage 1 lipedema from matched controls (p=0.01).",
+    "old_quote": "Medidas regionais de bioimpedância diferenciam lipedema de doença de Dercum (razão perna/braço menor em lipedema, p<0,001) e identificam estágio 1 de lipedema vs controles pareados (p=0,01)."
+   },
+   {
+    "claim": "SCR-LIP-000708",
+    "i": 4,
+    "statement": "Imaging and body-composition measures are proposed as diagnostic adjuncts, but their diagnostic performance and reliability remain insufficiently established.",
+    "stance": "refines",
+    "finding": "Bioimpedance spectroscopy distinguished lipedema from Dercum's disease (p<0.001) and stage 1 lipedema from matched controls (p=0.01); leg extracellular water rose with stage.",
+    "old_quote": "Medidas regionais de bioimpedância diferenciam lipedema de doença de Dercum (razão perna/braço menor em lipedema, p<0,001) e identificam estágio 1 de lipedema vs controles pareados (p=0,01)."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.7759/cureus.55260",
+  "title": "Efficacy of Liposuction in the Treatment of Lipedema: A Meta-Analysis",
+  "markdown": "/Users/alexandreamato/lipedema/Pessoal/markdown/amato_2024_liposuction-meta-analysis.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_7759_cureus_55260.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Pessoal/fichas/amato_2024_liposuction-meta-analysis.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000651",
+    "i": 0,
+    "statement": "Liposuction for lipedema is associated with reduced pain and other symptoms compared with preoperative status, mainly in uncontrolled studies.",
+    "stance": "supporting",
+    "finding": "Meta-analysis of 7 before-after studies (n=451): pooled spontaneous pain MD 3.41 (95% CI 1.92–4.90), with reductions in edema, bruising and mobility impairment. Heterogeneity was high, and about 51% still needed conservative therapy.",
+    "old_quote": "Dor espontânea: redução significativa MD 3,41 (IC 95% 1,92–4,90; p<0,00001)"
+   },
+   {
+    "claim": "SCR-LIP-000655",
+    "i": 2,
+    "statement": "The need for ongoing decongestive therapy is reported to decline after liposuction, though many patients continue some conservative therapy.",
+    "stance": "refines",
+    "finding": "Meta-analysis (451 patients): about 51% still needed conservative therapy after surgery; in one study MLD fell from 88.9% to 39.7% and compression from 95.2% to 31.7%.",
+    "old_quote": "Necessidade de terapia conservadora pós-op: ~51% dos pacientes mantêm necessidade (4 estudos); Witte: MLD 88,9% → 39,7%, compressão 95,2% → 31,7%"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1007/s11136-022-03216-w",
+  "title": "Stages of lipoedema: experiences of physical and mental health and health care",
+  "markdown": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/markdown/Chantelle_2023_Stages of lipoedema experiences of physical and mental health and health care.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/fichas/Chantelle_2023_Stages of lipoedema experiences of physical and mental health and health care.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000696",
+    "i": 0,
+    "statement": "Depression and psychological burden may be greater in more advanced lipedema stages, although this is not consistently found.",
+    "stance": "supporting",
+    "finding": "Self-reported stage 3-4 associated with more depression (48.3% vs 34.8%, p<0.001), social isolation and life dissatisfaction; inferiority feelings high across all stages.",
+    "old_quote": "Depressão: Estágio 3–4 = 48,3% vs Estágio 1–2 = 34,8% (χ²=22,78, p<0,001)"
+   },
+   {
+    "claim": "SCR-LIP-000781",
+    "i": 0,
+    "statement": "Findings are inconsistent on whether quality-of-life and psychological burden worsen with more advanced lipedema stage.",
+    "stance": "supporting",
+    "finding": "Stage 3-4 vs 1-2: depression 48.3% vs 34.8% (p<0.001), staying home 64.3% vs 44.4%, life dissatisfaction 35.7% vs 22.0%; inferiority feelings high across stages.",
+    "old_quote": "Depressão: Estágio 3–4 = 48,3% vs Estágio 1–2 = 34,8% (χ²=22,78, p<0,001)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.5603/aa.2018.0020",
+  "title": "Lipedema: a clinical entity",
+  "markdown": "/Users/alexandreamato/lipedema/Literatura Complementar/markdown/Łyszczak_2018_clinical.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Literatura Complementar/fichas/Łyszczak_2018_clinical.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000606",
+    "i": 2,
+    "statement": "Screening questionnaires and simple clinical-criteria algorithms are reported to discriminate lipedema from non-lipedema or lymphedema with good accuracy.",
+    "stance": "supporting",
+    "finding": "Review: clinical criteria (bilateral symmetric leg fat, negative Stemmer, no pitting) suffice in most cases; lymphoscintigraphy and ultrasound reserved for doubtful cases; prevalence up to 17% in some series.",
+    "old_quote": "O diagnóstico diferencial entre lipedema e linfedema deve ser exaustivo e precoce; critérios clínicos são suficientes na maioria dos casos"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.5772/intechopen.95837",
+  "title": "The Association of HLA-DQ2 with Celiac Disease",
+  "markdown": "/Users/alexandreamato/lipedema/Comorbidades/markdown/Gualandris_2021_HLADQ2Celiac.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Comorbidades/fichas/Gualandris_2021_HLADQ2Celiac.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000626",
+    "i": 0,
+    "statement": "The main celiac-associated HLA-DQ haplotype is the principal genetic risk determinant for celiac disease, through presentation of gliadin peptides to helper T cells.",
+    "stance": "supporting",
+    "finding": "Review describes HLA-DQ2 as the main genetic risk determinant for celiac disease, with DQ2 presentation of gliadin to CD4+ T cells central to its pathogenesis; lipedema is not discussed.",
+    "old_quote": "HLA-DQ2 é o principal determinante genético de risco para celíaca. Apresentação de gliadina por DQ2 a células T CD4+ central na patogênese."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1177/15578585261454779",
+  "title": "Inflammatory Markers in Lipedema: A Comparative Analysis of Neutrophil-to-Lymphocyte Ratio, Platelet-to-Lymphocyte Ratio, and Mean Platelet Volume",
+  "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/CagliyanTurk_2026_Inflammatory.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Fisiopatologia/fichas/CagliyanTurk_2026_Inflammatory.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000636",
+    "i": 0,
+    "statement": "Systemic inflammatory markers are inconsistently elevated in lipedema.",
+    "stance": "supporting",
+    "finding": "Platelet count, CRP, NLR and PLR higher in lipedema than controls (p<0.05), not explained by BMI; MPV and PDW did not differ.",
+    "old_quote": "Marcadores hematológicos de inflamação sistêmica de baixo grau — NLR, PLR e PCR — estão elevados no lipedema em comparação com controles, apoiando um componente inflamatório na doença."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1097/dss.0000000000002019",
+  "title": "Prevention of Progression of Lipedema with Liposuction Using Tumescent Local Anesthesia: Results of an International Consensus Conference",
+  "markdown": "/Users/alexandreamato/lipedema/Revisões e Guidelines/markdown/Matthias_2020_Prevention of Progression of Lipedema with Liposuction Using Tumescent.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Revisões e Guidelines/fichas/Matthias_2020_Prevention of Progression of Lipedema with Liposuction Using Tumescent.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000654",
+    "i": 1,
+    "statement": "Improvements after liposuction for lipedema are reported to persist for years without clinically relevant deterioration.",
+    "stance": "context",
+    "finding": "Consensus review citing the Baumgartner cohort (n=85): sustained symptom improvement at 8 years, with lymphoscintigraphy showing no significant lymphatic damage. The review concludes liposuction may prevent progression.",
+    "old_quote": "A lipoaspiração poupadora de linfático com anestesia tumescente local é atualmente o único tratamento efetivo para o lipedema. Pode prevenir progressão da doença, é segura, preserva a integridade linfática"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1016/j.jdrv.2026.04.003",
+  "title": "Treatment Strategies for Lipedema: A Scoping Review on liposuction, compression therapy, bariatric surgery and pharmacological treatment",
+  "markdown": "/Users/alexandreamato/lipedema/Revisões e Guidelines/markdown/Holm_2026_treatment_strategies_lipedema.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Revisões e Guidelines/fichas/Holm_2026_treatment_strategies_lipedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000670",
+    "i": 2,
+    "statement": "No clinical study has evaluated gestrinone in lipedema, so its use as a lipedema treatment lacks direct clinical evidence.",
+    "stance": "supporting",
+    "finding": "Scoping review of lipedema treatments found zero eligible pharmacological studies; gestrinone was not among the evaluated or proposed drug therapies.",
+    "old_quote": "TRATAMENTO FARMACOLÓGICO (0 estudos elegíveis): NENHUMA evidência primária dentro do escopo da busca."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.3390/life15091397",
+  "title": "New Characterization of Lipedema Stages: Focus on Pain, Water, Fat and Skeletal Muscle",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Sara_2025_New Characterization of Lipedema Stages Focus on Pain, Water, Fat and .md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_3390_life15091397.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Sara_2025_New Characterization of Lipedema Stages Focus on Pain, Water, Fat and .json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000707",
+    "i": 1,
+    "statement": "Current lipedema staging systems are considered insufficient, and modified or additional classifications have been proposed.",
+    "stance": "supporting",
+    "finding": "Proposes intermediate stages 1.5 and 2.5; BMI increased linearly with stage (r2=0.5628), body water and hypothermia rose with stage, L-Dex elevated only at stage 3, pain present in 70% at stage 1.",
+    "old_quote": "Os estágios intermediários se encaixam precisamente no contínuo, sustentando sua adição"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.25259/jcis_121_2026",
+  "title": "Lymphoscintigraphic patterns in lymphedema with normal body mass index, obesity-induced lymphedema, phlebolymphedema, and lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Oh_2026_Lymphoscintigraphic.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Oh_2026_Lymphoscintigraphic.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000740",
+    "i": 2,
+    "statement": "Lymphoscintigraphy in lipedema is frequently normal, and dermal backflow, a hallmark of lymphedema, is rare.",
+    "stance": "supporting",
+    "finding": "In a lipedema patient (BMI 35.7), early bilateral tracer drainage without transport delay, dermal reflux or obstruction, versus reduced transport and dermal reflux in lymphedema cases.",
+    "old_quote": "Caso 4 (lipedema, IMC 35,7): drenagem precoce bilateral do traçador, sem atraso de transporte nem refluxo dérmico, sem sinal de obstrução linfática; os autores concluem que o conjunto é 'mais consistente com lipedema'."
+   }
+  ]
+ }
+]

@@ -1,0 +1,434 @@
+[
+ {
+  "ref": "DOI:10.1371/journal.pone.0319099",
+  "title": "Clinical characteristics, comorbidities, and correlation with advanced lipedema stages: A retrospective study from a Swiss referral centre",
+  "markdown": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/markdown/Luta_2025_Clinical.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1371_journal_pone_0319099.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/fichas/Luta_2025_Clinical.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000593",
+    "i": 1,
+    "statement": "A positive family history is frequently reported among people with lipedema, though reported frequencies vary widely.",
+    "stance": "supporting",
+    "finding": "In 381 Swiss referral women (mean age 41.9), 49.9% reported family history, 62.2% adolescent onset, 92.1% had comorbidities.",
+    "old_quote": "idade média 41,9±12,5 anos; IMC médio 30,6±8,3 kg/m²"
+   },
+   {
+    "claim": "SCR-LIP-000617",
+    "i": 1,
+    "statement": "Pain is reported by most people with lipedema and is more frequent and more disabling than in matched comparison groups.",
+    "stance": "supporting",
+    "finding": "In 381 lipedema patients, pain was reported by 87.9% (BPI>=7 in 14.2%) and high fatigue by 56.1%; fibromyalgia not separately quantified.",
+    "old_quote": "Sintomas mais prevalentes: dor 87,9%, desproporcionalidade 82,2%, hematomas fáceis 77,7%, peso/pesadez 76%"
+   },
+   {
+    "claim": "SCR-LIP-000679",
+    "i": 0,
+    "statement": "Varicose veins, telangiectasias and chronic venous disease are reported in a variable and sometimes large proportion of people with lipedema.",
+    "stance": "supporting",
+    "finding": "In a Swiss referral cohort of 381 lipedema patients, chronic vascular disease was the dominant comorbidity (86.2%), predominantly chronic venous disease; comorbidity burden rose with stage univariately but not after adjustment for age and BMI.",
+    "old_quote": "doença vascular crônica 86,2% (dominante)"
+   },
+   {
+    "claim": "SCR-LIP-000696",
+    "i": 1,
+    "statement": "Depression and psychological burden may be greater in more advanced lipedema stages, although this is not consistently found.",
+    "stance": "contradicting",
+    "finding": "In 239 Swiss patients, anxiety 64.4%, depression 23.4% and low SF-36 PCS/MCS in about two-thirds, with no significant difference across stages (p>0.5).",
+    "old_quote": "Burden psicossocial elevado (n=239): ansiedade (HADS≥8) 64,4%; depressão (HADS≥8) 23,4%; fadiga alta (FSS≥4) 56,1%; dor alta (BPI≥7) 14,2%; QV baixa: PCS-SF36 em 71,5%, MCS-SF36 em 67,4% — NENHUM desses parâmetros diferiu significativamente entre estágios (p>0,5)"
+   },
+   {
+    "claim": "SCR-LIP-000706",
+    "i": 0,
+    "statement": "Morphological lipedema stage correlates poorly with symptom burden and lymphatic function, so it may not be a valid measure of severity.",
+    "stance": "supporting",
+    "finding": "In 381 Swiss patients, advanced stage correlated with age and BMI, but HADS, BPI, FSS and SF-36 scores did not differ between stages (p>0.5).",
+    "old_quote": "QV baixa: PCS-SF36 em 71,5%, MCS-SF36 em 67,4% — NENHUM desses parâmetros diferiu significativamente entre estágios (p>0,5), revelando dissociação entre morfologia e sintomas"
+   },
+   {
+    "claim": "SCR-LIP-000781",
+    "i": 2,
+    "statement": "Findings are inconsistent on whether quality-of-life and psychological burden worsen with more advanced lipedema stage.",
+    "stance": "refines",
+    "finding": "In 239 patients, anxiety 64.4%, depression 23.4%, low PCS-SF36 71.5% and MCS-SF36 67.4%, with none of these differing significantly across disease stages (p>0.5).",
+    "old_quote": "Burden psicossocial elevado (n=239): ansiedade (HADS≥8) 64,4%; depressão (HADS≥8) 23,4%; fadiga alta (FSS≥4) 56,1%; dor alta (BPI≥7) 14,2%; QV baixa: PCS-SF36 em 71,5%, MCS-SF36 em 67,4% — NENHUM desses parâmetros diferiu significativamente entre estágios (p>0,5)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2024.0117",
+  "title": "The Comparative Evaluation of Depression, Life Satisfaction, and Quality of Life Between Female Patients with Lipedema and Lymphedema",
+  "markdown": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/markdown/Yaman_2025_depression_QoL_lipedema_vs_lymphedema.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1089_lrb_2024_0117.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/fichas/Yaman_2025_depression_QoL_lipedema_vs_lymphedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000677",
+    "i": 2,
+    "statement": "Functional impairment in lipedema appears to worsen with advancing stage and lipolymphedema, though quantitative data are limited.",
+    "stance": "refines",
+    "finding": "In 37 lipedema vs 36 lymphedema women, functional status (LEFS) was significantly worse in lymphedema (0.4455 vs 0.6250, p=0.001); in lipedema BMI correlated with functional impairment.",
+    "old_quote": "Funcionalidade (LEFS): SIGNIFICATIVAMENTE PIOR no linfedema — 0,4455 vs 0,6250 (p = 0,001)"
+   },
+   {
+    "claim": "SCR-LIP-000692",
+    "i": 4,
+    "statement": "Depressive symptoms are frequently reported in lipedema, more often than in population controls.",
+    "stance": "supporting",
+    "finding": "37 women with lipedema had moderate depression (PHQ-9 10.4) and impaired QoL comparable to lymphedema; disease duration correlated with PHQ-9.",
+    "old_quote": "Funcionalidade (LEFS): SIGNIFICATIVAMENTE PIOR no linfedema — 0,4455 vs 0,6250 (p = 0,001)"
+   },
+   {
+    "claim": "SCR-LIP-000775",
+    "i": 0,
+    "statement": "Body mass index may be associated with the degree of functional impairment within lipedema.",
+    "stance": "supporting",
+    "finding": "37 lipedema vs 36 lymphedema women: functional status (LEFS) worse in lymphedema (0.4455 vs 0.6250, p=0.001); within lipedema, BMI correlated with functional impairment.",
+    "old_quote": "Funcionalidade (LEFS): SIGNIFICATIVAMENTE PIOR no linfedema — 0,4455 vs 0,6250 (p = 0,001)"
+   },
+   {
+    "claim": "SCR-LIP-000784",
+    "i": 1,
+    "statement": "Lipedema and lymphedema may differ in disease-specific quality-of-life profile, with lipedema reported worse on symptom, appearance and mood domains.",
+    "stance": "contradicting",
+    "finding": "37 lipedema vs 36 lymphedema women: depression (PHQ-9 10.4) and global QoL (LYMQOL-Leg) comparable; lymphedema had worse function (LEFS) and life satisfaction.",
+    "old_quote": "Funcionalidade (LEFS): SIGNIFICATIVAMENTE PIOR no linfedema — 0,4455 vs 0,6250 (p = 0,001)"
+   },
+   {
+    "claim": "SCR-LIP-000785",
+    "i": 4,
+    "statement": "Depressive symptoms are frequently reported in women with lipedema, often reaching moderate or greater severity on screening instruments.",
+    "stance": "supporting",
+    "finding": "In 37 women with lipedema, mean PHQ-9 was 10.4 (moderate), with quality of life impairment comparable to 36 lymphedema patients; disease duration correlated with PHQ-9.",
+    "old_quote": "Funcionalidade (LEFS): SIGNIFICATIVAMENTE PIOR no linfedema — 0,4455 vs 0,6250 (p = 0,001)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1007/s40519-019-00703-x",
+  "title": "The effect of lipedema on health-related quality of life and psychological status: a narrative review of the literature",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Nuha_2019_The effect of lipedema on health-related quality of life and psycholog.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Nuha_2019_The effect of lipedema on health-related quality of life and psycholog.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000694",
+    "i": 2,
+    "statement": "Lower quality of life in lipedema is associated with psychological factors such as depression, appearance-related distress, stigma and low psychological flexibility.",
+    "stance": "supporting",
+    "finding": "Narrative review: anxiety/depression in 42.0%; HRQoL inversely correlated with symptom severity (r=-0.651), depression (r=-0.750) and appearance distress (r=-0.654).",
+    "old_quote": "Ansiedade/depressão em 42,0% (1,2% extremamente) DUDEK 2019 (n=328, online, WHOQOL-BREF): maior coorte de QoL no lipedema. HRQOL inversamente correlacionada com: severidade de sintomas (r=-0,651), depressão (r=-0,750), distress de aparência (r=-0,654)"
+   },
+   {
+    "claim": "SCR-LIP-000758",
+    "i": 1,
+    "statement": "Lipedema is associated with more depressive symptoms, psychological distress and body image dissatisfaction, and these are linked to lower quality of life.",
+    "stance": "supporting",
+    "finding": "Narrative review of four cross-sectional studies: anxiety/depression in 42.0%; HRQoL inversely correlated with symptom severity (r=-0.651), depression (r=-0.750) and appearance distress (r=-0.654); causal inference not possible.",
+    "old_quote": "Ansiedade/depressão em 42,0% (1,2% extremamente) DUDEK 2019 (n=328, online, WHOQOL-BREF): maior coorte de QoL no lipedema. HRQOL inversamente correlacionada com: severidade de sintomas (r=-0,651), depressão (r=-0,750), distress de aparência (r=-0,654)"
+   },
+   {
+    "claim": "SCR-LIP-000779",
+    "i": 3,
+    "statement": "Depressive and anxiety symptoms are frequently reported in people with lipedema, though evidence on whether they exceed those in women with comparable obesity is inconsistent.",
+    "stance": "context",
+    "finding": "Narrative review: anxiety/depression in 42.0%; HRQoL inversely correlated with symptom severity (r=-0.651), depression (r=-0.750) and appearance distress (r=-0.654) in the largest cohort.",
+    "old_quote": "Ansiedade/depressão em 42,0% (1,2% extremamente) DUDEK 2019 (n=328, online, WHOQOL-BREF): maior coorte de QoL no lipedema. HRQOL inversamente correlacionada com: severidade de sintomas (r=-0,651), depressão (r=-0,750), distress de aparência (r=-0,654)"
+   },
+   {
+    "claim": "SCR-LIP-000790",
+    "i": 1,
+    "statement": "Depressive symptoms and appearance-related distress are associated with lower quality of life in lipedema.",
+    "stance": "supporting",
+    "finding": "Narrative review of four cross-sectional studies: anxiety/depression in 42.0%; HRQoL inversely correlated with depression (r=-0.750), symptom severity (r=-0.651) and appearance distress (r=-0.654).",
+    "old_quote": "Ansiedade/depressão em 42,0% (1,2% extremamente) DUDEK 2019 (n=328, online, WHOQOL-BREF): maior coorte de QoL no lipedema. HRQOL inversamente correlacionada com: severidade de sintomas (r=-0,651), depressão (r=-0,750), distress de aparência (r=-0,654)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.23736/s0392-9590.25.05207-1",
+  "title": "Building evidence for diagnosis of lipedema: using a classification and regression tree (CART) algorithm to differentiate lipedema from lymphedema patients",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Forner-Cordero_2025_CART_lipedema_lymphedema.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Forner-Cordero_2025_CART_lipedema_lymphedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000606",
+    "i": 1,
+    "statement": "Screening questionnaires and simple clinical-criteria algorithms are reported to discriminate lipedema from non-lipedema or lymphedema with good accuracy.",
+    "stance": "supporting",
+    "finding": "Prospective cohort (138 lipedema, 111 lymphedema): CART with bruising, disproportion and spared feet classified lipedema vs lymphedema with 100% accuracy; onset-to-diagnosis 25.5 vs 12.1 years (p<0.0001).",
+    "old_quote": "Tempo do início ao diagnóstico marcadamente maior em lipedema: 25,5 anos vs 12,1 anos em linfedema (p<0,0001) — confirma atraso diagnóstico crônico."
+   },
+   {
+    "claim": "SCR-LIP-000762",
+    "i": 0,
+    "statement": "Lipedema is typically diagnosed many years after symptom onset.",
+    "stance": "supporting",
+    "finding": "Prospective cohort of 138 lipedema and 111 lymphedema patients: median onset-to-diagnosis 25.5 vs 12.1 years (p<0.0001); a three-variable tree (bruising, disproportion, spared feet) classified them with 100% accuracy.",
+    "old_quote": "Tempo do início ao diagnóstico marcadamente maior em lipedema: 25,5 anos vs 12,1 anos em linfedema (p<0,0001) — confirma atraso diagnóstico crônico."
+   },
+   {
+    "claim": "SCR-LIP-000769",
+    "i": 0,
+    "statement": "Structured clinical criteria or sign-based algorithms may help separate lipedema from lymphedema, but their validation is limited.",
+    "stance": "supporting",
+    "finding": "In 138 lipedema and 111 lymphedema patients, a CART model using bruising, disproportion and spared feet classified with 100% accuracy (internal derivation); onset-to-diagnosis 25.5 vs 12.1 years.",
+    "old_quote": "Tempo do início ao diagnóstico marcadamente maior em lipedema: 25,5 anos vs 12,1 anos em linfedema (p<0,0001) — confirma atraso diagnóstico crônico."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.23736/s0392-9590.21.04604-6",
+  "title": "Update in the management of lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Revisões e Guidelines/markdown/FornerCordero_2021_update_management_lipedema.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Revisões e Guidelines/fichas/FornerCordero_2021_update_management_lipedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000676",
+    "i": 4,
+    "statement": "Lymphatic dysfunction in lipedema may be more pronounced in severe disease or with longer disease duration.",
+    "stance": "refines",
+    "finding": "Review reports abnormal lymphoscintigraphic patterns and impaired lymphatic transport already in early lipedema stages.",
+    "old_quote": "transporte linfático prejudicado em estágios precoces"
+   },
+   {
+    "claim": "SCR-LIP-000771",
+    "i": 2,
+    "statement": "Lymphatic transport abnormalities are reported in many women with lipedema and are usually mild; whether they worsen with stage remains uncertain.",
+    "stance": "supporting",
+    "finding": "Review reports abnormal lymphoscintigraphic patterns and impaired lymphatic transport already in early stages, without quantifying progression to lymphedema.",
+    "old_quote": "transporte linfático prejudicado em estágios precoces"
+   },
+   {
+    "claim": "SCR-LIP-000773",
+    "i": 2,
+    "statement": "Lipedema is associated with reduced lower-limb strength, function and mobility compared with women without lipedema.",
+    "stance": "context",
+    "finding": "Non-systematic review mentions impaired functional parameters in lipedema but does not measure functional disability outcomes.",
+    "old_quote": "transporte linfático prejudicado em estágios precoces"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1024/0301-1526.37.1.39",
+  "title": "Lymphoedema and lipoedema of the extremities",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Lymphoedema_lipoedema_extremities.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Lymphoedema_lipoedema_extremities.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000582",
+    "i": 3,
+    "statement": "Lymphatic imaging shows patterns in lipedema that differ from lymphedema.",
+    "stance": "supporting",
+    "finding": "Lymphoscintigraphy in 15 lipedema vs 15 primary lymphedema: inguinal nodes absent in 14/15 lymphedema vs 1/15 lipedema (p<0.001); colloid half-life 230 vs 121 min; weight loss spares limb fat.",
+    "old_quote": "ausência de visualização de linfonodos inguinais em 14/15 casos de linfedema e apenas 1/15 de lipedema (p<0,001); meia-vida do colóide maior no membro patológico de linfedema (230±92 vs. 121±36 min, p<0,01)"
+   },
+   {
+    "claim": "SCR-LIP-000675",
+    "i": 2,
+    "statement": "Lymphatic transport abnormalities are frequently detected by imaging in lipedema, with severity varying between studies.",
+    "stance": "refines",
+    "finding": "Inguinal nodes were absent in 14/15 lymphedema vs 1/15 lipedema cases (p<0.001); colloid half-life longer in lymphedema (230 vs 121 min, p<0.01), a milder pattern in lipedema.",
+    "old_quote": "ausência de visualização de linfonodos inguinais em 14/15 casos de linfedema e apenas 1/15 de lipedema (p<0,001); meia-vida do colóide maior no membro patológico de linfedema (230±92 vs. 121±36 min, p<0,01)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.200049",
+  "title": "Tradução, adaptação cultural e validação do questionário de avaliação sintomática do lipedema (QuASiL)",
+  "markdown": "/Users/alexandreamato/lipedema/Pessoal/markdown/amato_2020_quasil-validation.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Pessoal/fichas/amato_2020_quasil-validation.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000606",
+    "i": 3,
+    "statement": "Screening questionnaires and simple clinical-criteria algorithms are reported to discriminate lipedema from non-lipedema or lymphedema with good accuracy.",
+    "stance": "context",
+    "finding": "QuASiL symptom questionnaire translated and validated (n=154) with 96.4% comprehension; symptom intensity correlated with limb volume by segmental bioimpedance.",
+    "old_quote": "QuASiL — instrumento para quantificar sintomas e monitorar evolução terapêutica em pacientes brasileiras"
+   },
+   {
+    "claim": "SCR-LIP-000767",
+    "i": 0,
+    "statement": "The QuASiL questionnaire has shown acceptable comprehension, convergent validity and internal consistency in some populations, although reliability has varied between studies.",
+    "stance": "supporting",
+    "finding": "Brazilian Portuguese QuASiL was translated, culturally adapted and validated, with 96.4% comprehension and symptom-intensity scores correlating with limb volume by segmental bioimpedance.",
+    "old_quote": "QuASiL — instrumento para quantificar sintomas e monitorar evolução terapêutica em pacientes brasileiras"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.4081/vl.2026.15495",
+  "title": "From rare familial mutations to multifactorial disease: aldo-keto reductase 1C enzymes as a central biological pathway in lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Genética/markdown/Vainberg_2026_AKR1C_enzymes_central_biological_pathway_lipedema.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Genética/fichas/Vainberg_2026_AKR1C_enzymes_central_biological_pathway_lipedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000648",
+    "i": 1,
+    "statement": "Rare variants in hormone-metabolism genes such as AKR1C1 have been reported in isolated lipedema families, but replication is lacking.",
+    "stance": "context",
+    "finding": "Review re-reporting AKR1C1 L213Q segregating across three generations and proposing AKR1C enzymes, AKR1C2 variants and regulatory polymorphisms as a steroid-metabolism pathway in gluteofemoral fat.",
+    "old_quote": "Variante AKR1C1 p.Leu213Gln (L213Q) — descrita por Michelini et al. — segrega com lipedema em 3 gerações"
+   },
+   {
+    "claim": "SCR-LIP-000760",
+    "i": 1,
+    "statement": "Genetic findings in lipedema include variants and loci in hormone-related pathways, notably steroid hormone metabolism.",
+    "stance": "supporting",
+    "finding": "Review proposes AKR1C1-4 enzymes as a pathway linking rare familial mutations and common regulatory polymorphisms to lipedema via altered steroid hormone metabolism in gluteofemoral adipose tissue.",
+    "old_quote": "Variante AKR1C1 p.Leu213Gln (L213Q) — descrita por Michelini et al. — segrega com lipedema em 3 gerações"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1007/s11136-015-1080-x",
+  "title": "Quality of life in women with lipoedema: a contextual behavioral approach",
+  "markdown": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/markdown/Joanna_2016_Quality of life in women with lipoedema a contextual behavioral approa.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/fichas/Joanna_2016_Quality of life in women with lipoedema a contextual behavioral approa.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000694",
+    "i": 4,
+    "statement": "Lower quality of life in lipedema is associated with psychological factors such as depression, appearance-related distress, stigma and low psychological flexibility.",
+    "stance": "supporting",
+    "finding": "In 112 women, symptom severity explained 13.9% of QoL variance; psychological flexibility (beta 0.26) and social connectedness (beta 0.37) raised it to 44.4%.",
+    "old_quote": "Passo 1 (severidade de sintomas) explicou 13,9% da variância (F(1,110)=17,69; p<0,001). Adição de AAQ-II e SCS-R aumentou ΔR²=30,5%, totalizando R²=44,4% (F(3;108)=28,74; p<0,001)."
+   },
+   {
+    "claim": "SCR-LIP-000791",
+    "i": 0,
+    "statement": "Psychosocial factors such as stigma, social connectedness and psychological flexibility are associated with quality of life in lipedema beyond symptom severity.",
+    "stance": "supporting",
+    "finding": "In 112 women, symptom severity explained 13.9% of QoL variance; psychological flexibility (AAQ-II β=0.26) and social connectedness (β=0.37) raised explained variance to 44.4%.",
+    "old_quote": "Passo 1 (severidade de sintomas) explicou 13,9% da variância (F(1,110)=17,69; p<0,001). Adição de AAQ-II e SCS-R aumentou ΔR²=30,5%, totalizando R²=44,4% (F(3;108)=28,74; p<0,001)."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.4236/jbise.2026.195015",
+  "title": "A Review of Microvascular Dysfunction in Lipedema: Dissociation between Histopathology and Doppler Ultrasound",
+  "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/Vargas_2026_Microvascular_Lipedema.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Fisiopatologia/fichas/Vargas_2026_Microvascular_Lipedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000599",
+    "i": 1,
+    "statement": "Ultrasound techniques beyond conventional imaging, such as microvascular imaging and elastography, may detect vascular and stiffness alterations in lipedema tissue.",
+    "stance": "refines",
+    "finding": "Review of 7 studies: conventional Doppler does not detect lipedema microvascular changes and mainly excludes macrovascular disease; the single UMA study (n=35) lacks histopathological validation and reproducibility.",
+    "old_quote": "Kempa et al. 2024 (n=35): UMA® detectou maior número de vasos subcutâneos em lipedema vs. controles — promissora mas estudo único, sem validação histopatológica, sem reprodutibilidade"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.7759/cureus.41594",
+  "title": "Assessing the Prevalence of HLA-DQ2 and HLA-DQ8 in Lipedema Patients and the Potential Benefits of a Gluten-Free Diet",
+  "markdown": "/Users/alexandreamato/lipedema/Pessoal/markdown/amato_2023_hla-dq2-celiac.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_7759_cureus_41594.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Pessoal/fichas/amato_2023_hla-dq2-celiac.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000622",
+    "i": 0,
+    "statement": "Celiac-associated HLA-DQ risk haplotypes are reported more frequently in women with lipedema than in the general population, with a small effect size.",
+    "stance": "supporting",
+    "finding": "In 95 women with lipedema, HLA-DQ2 47.4% vs 41.2%, HLA-DQ8 22.1% vs 11.3%, any HLA 61.1% vs 53.7%, both 7.4% vs 1.2% versus a Brazilian population comparator (p<0.0001), but contingency coefficient near zero.",
+    "old_quote": "Comparação com população geral brasileira mostrou diferenças estatisticamente significativas (χ²=26,128; gl=3; p<0,0001): HLA-DQ2 47,37% vs 41,20%, HLA-DQ8 22,11% vs 11,30%, qualquer HLA 61,05% vs 53,70%, ambos HLAs 7,37% vs 1,2% — coeficiente de contingência muito próximo de zero indicando tamanho "
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1016/j.metabol.2025.156191",
+  "title": "Defining lipedema's molecular hallmarks by multi-omics approach for disease prediction in women",
+  "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/Straub_2025_Defining.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1016_j_metabol_2025_156191.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Fisiopatologia/fichas/Straub_2025_Defining.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000635",
+    "i": 0,
+    "statement": "Some molecular profiling suggests local inflammatory pathways are downregulated in lipedema tissue, favouring metabolic over classical inflammatory mechanisms.",
+    "stance": "supporting",
+    "finding": "Multi-omics showed downregulated immune effector, innate immune and inflammatory response pathways with upregulated oxidative phosphorylation and mitochondrial pathways; minimal systemic inflammation; altered sphingolipids, glutamic acid and glutathione.",
+    "old_quote": "convergência das vias UPREGULADAS ('cellular respiration', 'oxidative phosphorylation', 'mitochondrial organization') e das DOWNREGULADAS ('immune effector process', 'leukocyte mediated immunity', 'innate immune response', 'inflammatory response')"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1177/0268355520949775",
+  "title": "Improvements in patients with lipedema 4, 8 and 12 years after liposuction",
+  "markdown": null,
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1177_0268355520949775.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/fichas/Axel_2020_Improvements in patients with lipedema 4, 8 and 12 years after liposuc.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000654",
+    "i": 0,
+    "statement": "Improvements after liposuction for lipedema are reported to persist for years without clinically relevant deterioration.",
+    "stance": "supporting",
+    "finding": "Prospective cohort of 60 stage I–II patients: improvements in pain, edema, bruising, mobility and QoL (d=1.04–2.18) persisted at 12 years. 27% needed no conservative therapy.",
+    "old_quote": "As melhorias em todos os parâmetros de lipedema persistem por 12 anos sem piora clinicamente relevante. A manutenção da taxa de 27% de pacientes sem necessidade de qualquer tratamento conservador corrobora a durabilidade do efeito."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1007/3-540-28043-x_86",
+  "title": "Liposuction of Lipedema",
+  "markdown": null,
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/fichas/Cornely_2006_Liposuction.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000667",
+    "i": 2,
+    "statement": "Liposuction is recommended by many guidelines for selected patients with persistent symptoms despite conservative care, although some restrict it to research settings.",
+    "stance": "supporting",
+    "finding": "Chapter presents tumescent liposuction as effective for symptomatic lipedema refractory to conservative treatment.",
+    "old_quote": "A lipoaspiração tumescente é apresentada como tratamento efetivo para lipedema sintomático refratário ao tratamento conservador"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1002/oby.22597",
+  "title": "Lipedema: A Call to Action!",
+  "markdown": "/Users/alexandreamato/lipedema/Revisões e Guidelines/markdown/Giacomo_2019_Lipedema A Call to Action.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1002_oby_22597.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Revisões e Guidelines/fichas/Giacomo_2019_Lipedema A Call to Action.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000705",
+    "i": 1,
+    "statement": "Lipedema is commonly classified by anatomical type of fat distribution and by morphological stage of skin and tissue change.",
+    "stance": "supporting",
+    "finding": "Review describes 5 types by fat distribution and 4 stages (stage IV lipolymphedema with positive Stemmer); only 46.2% of surveyed vascular consultants recognized the disease.",
+    "old_quote": "5 tipos por distribuição (I: quadril/nádegas; II: quadril até joelho; III: quadril até tornozelo; IV: ~80% das mulheres têm também braços; V: panturrilha apenas — raro); 4 estágios (I: pele lisa, hipodermis aumentada; II: nódulos palpáveis peau d'orange; III: pregas/reentrâncias com massas deformant"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1007/s00266-026-06238-8",
+  "title": "Upper-Extremity Lipedema: Effects of Liposuction on Shoulder Mobility and Function",
+  "markdown": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/markdown/Bruno_2026_Upper.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/fichas/Bruno_2026_Upper.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000731",
+    "i": 2,
+    "statement": "Liposuction for lipedema is associated with reduced limb circumference and volume compared with preoperative status.",
+    "stance": "supporting",
+    "finding": "In upper-extremity lipedema, circumferential arm liposuction reduced arm circumference and improved shoulder abduction from 132.4° to 154.7° at 6 months (p<0.001).",
+    "old_quote": "Foram registrados também incapacidade pelo QuickDASH, dor, sensação de peso e circunferência do braço."
+   }
+  ]
+ }
+]

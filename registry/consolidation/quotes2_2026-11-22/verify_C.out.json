@@ -1,0 +1,393 @@
+[
+ {
+  "ref": "DOI:10.1097/00006534-199411000-00014",
+  "claim": "SCR-LIP-000580",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1097/00006534-199411000-00014",
+  "claim": "SCR-LIP-000589",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1097/00006534-199411000-00014",
+  "claim": "SCR-LIP-000673",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1097/00006534-199411000-00014",
+  "claim": "SCR-LIP-000688",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1097/00006534-199411000-00014",
+  "claim": "SCR-LIP-000744",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1097/00006534-199411000-00014",
+  "claim": "SCR-LIP-000770",
+  "i": 10,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1016/j.mehy.2014.08.011",
+  "claim": "SCR-LIP-000639",
+  "i": 3,
+  "verdict": "fix",
+  "stance": "context",
+  "finding": "Hypothesis review proposing that estrogen-involved inflammation of peripheral nerves and sympathetic innervation abnormalities of subcutaneous adipose tissue may cause neuropathy in lipedema; it cites a shock wave therapy study reporting raised serum malondialdehyde and plasma protein carbonyls. No original data.",
+  "reason": "Finding grounded, but a hypothesis review with no data does not show neuropathic features are 'frequently reported'; context"
+ },
+ {
+  "ref": "DOI:10.1016/j.mehy.2014.08.011",
+  "claim": "SCR-LIP-000643",
+  "i": 6,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1016/j.mehy.2014.08.011",
+  "claim": "SCR-LIP-000645",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1016/j.mehy.2014.08.011",
+  "claim": "SCR-LIP-000761",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1177/0268355516639421",
+  "claim": "SCR-LIP-000704",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1007/s13679-024-00579-8",
+  "claim": "SCR-LIP-000668",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1007/s13679-024-00579-8",
+  "claim": "SCR-LIP-000749",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1007/s13679-024-00579-8",
+  "claim": "SCR-LIP-000757",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1055/a-2183-7414",
+  "claim": "SCR-LIP-000644",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1055/a-2183-7414",
+  "claim": "SCR-LIP-000729",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1016/j.jpsychores.2025.112306",
+  "claim": "SCR-LIP-000692",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.4172/2161-1173.1000133",
+  "claim": "SCR-LIP-000651",
+  "i": 20,
+  "verdict": "rejected",
+  "reason": "Only a passing mention of lipedema in the conclusion; no lipedema outcome data, does not bear on the proposition"
+ },
+ {
+  "ref": "DOI:10.12968/bjcn.2016.21.sup10.s6",
+  "claim": "SCR-LIP-000666",
+  "i": 4,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1089/lrb.2020.0019",
+  "claim": "SCR-LIP-000699",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.3390/jpm12020268",
+  "claim": "SCR-LIP-000727",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1371/journal.pone.0319099",
+  "claim": "SCR-LIP-000679",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1371/journal.pone.0319099",
+  "claim": "SCR-LIP-000706",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1007/s40519-019-00703-x",
+  "claim": "SCR-LIP-000758",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.23736/s0392-9590.25.05207-1",
+  "claim": "SCR-LIP-000762",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.23736/s0392-9590.21.04604-6",
+  "claim": "SCR-LIP-000773",
+  "i": 2,
+  "verdict": "rejected",
+  "reason": "Review only lists mobility/function as management goals; no strength or mobility comparison, does not bear on proposition"
+ },
+ {
+  "ref": "DOI:10.1024/0301-1526.37.1.39",
+  "claim": "SCR-LIP-000582",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1024/0301-1526.37.1.39",
+  "claim": "SCR-LIP-000675",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.200049",
+  "claim": "SCR-LIP-000606",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1590/1677-5449.200049",
+  "claim": "SCR-LIP-000767",
+  "i": 0,
+  "verdict": "fix",
+  "stance": "refines",
+  "finding": "Translation and validation of the Brazilian Portuguese QuASiL: 96.4% comprehension of the digital online version in 56 volunteers; in 154 vascular-clinic patients, symptom intensity correlated only weakly with limb volume by segmental bioimpedance (r = 0.186 and 0.183), so convergent validity was weak; reliability was not reported.",
+  "reason": "comprehension supports, but correlations were weak (r about 0.18) and the 96.4% was in the 56 volunteers; stance refines"
+ },
+ {
+  "ref": "DOI:10.4081/vl.2026.15495",
+  "claim": "SCR-LIP-000648",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.4081/vl.2026.15495",
+  "claim": "SCR-LIP-000760",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1177/0268355520949775",
+  "claim": "SCR-LIP-000654",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2023.05.056",
+  "claim": "SCR-LIP-000605",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1159/000527138",
+  "claim": "SCR-LIP-000711",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1371/journal.pone.0274867",
+  "claim": "SCR-LIP-000592",
+  "i": 11,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1371/journal.pone.0274867",
+  "claim": "SCR-LIP-000646",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.21037/atm-24-165",
+  "claim": "SCR-LIP-000651",
+  "i": 6,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.21037/atm-24-165",
+  "claim": "SCR-LIP-000656",
+  "i": 7,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.21037/atm-24-165",
+  "claim": "SCR-LIP-000734",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.7759/cureus.55260",
+  "claim": "SCR-LIP-000651",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.5603/aa.2018.0020",
+  "claim": "SCR-LIP-000606",
+  "i": 2,
+  "verdict": "fix",
+  "stance": "context",
+  "finding": "Narrative review: diagnosis is usually based on physical examination and history, and in most cases these suffice to distinguish lipedema from lymphedema and obesity (absent Stemmer sign, minimal pitting, symmetric fat); imaging (ultrasound, lymphoscintigraphy, CT, MRI) may aid differential diagnosis. Specialty clinics estimate 10-18% of referrals; no accuracy data are reported.",
+  "reason": "Finding grounded but reports no accuracy data, so it cannot support 'good accuracy'; context"
+ },
+ {
+  "ref": "DOI:10.5772/intechopen.95837",
+  "claim": "SCR-LIP-000626",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1177/15578585261454779",
+  "claim": "SCR-LIP-000636",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1097/dss.0000000000002019",
+  "claim": "SCR-LIP-000654",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1097/prs.0000000000006280",
+  "claim": "SCR-LIP-000614",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.36557/2674-8169.2026v8n2p869-884",
+  "claim": "SCR-LIP-000768",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1016/j.mvr.2009.01.005",
+  "claim": "SCR-LIP-000712",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1016/j.mvr.2009.01.005",
+  "claim": "SCR-LIP-000736",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1016/j.mvr.2009.01.005",
+  "claim": "SCR-LIP-000743",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1007/s10238-026-02157-9",
+  "claim": "SCR-LIP-000613",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1080/09593985.2018.1479474",
+  "claim": "SCR-LIP-000699",
+  "i": 5,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.1080/09593985.2018.1479474",
+  "claim": "SCR-LIP-000751",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.7759/cureus.95299",
+  "claim": "SCR-LIP-000609",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ },
+ {
+  "ref": "DOI:10.3390/ph17091248",
+  "claim": "SCR-LIP-000671",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "finding checked against source; numbers and attribution match"
+ }
+]

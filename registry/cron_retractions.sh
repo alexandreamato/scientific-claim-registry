@@ -78,7 +78,7 @@ else
   echo $(( (PTR + DONE) % N )) > .contra_rotation
   echo "  contradiction sweep:${SWEPT:- (none completed)}" >> "$LOG"
 fi
-[ -n "$BIB_PID" ] && { pkill -P "$BIB_PID" 2>/dev/null; kill "$BIB_PID" 2>/dev/null; }
+# bib serve stays up until after the quality audit (4), which needs the curated grades; see below.
 
 # (2b) Language-leak guard (R-SITE-16): the sweep recompiles answers, which can drift to the wrong
 # language (a bottom_line_pt in Spanish, a change_pt in English). Flag it before it ships.
@@ -119,7 +119,11 @@ else
   echo "  no changes; nothing to deploy." >> "$LOG"
 fi
 
-# (4) Quality audit (R-CLM-13 safety net) — report-only.
+# (4) Quality audit (R-CLM-13 safety net) — report-only. It needs the bib API: without it audit_quality.py falls back
+# to a heuristic and reported "clean" every week while 46 N6 papers sat above their curated ceiling (found 2026-11-22).
+if ! curl -s -m 5 http://127.0.0.1:8900/health | grep -q ok; then
+  echo "  ⚠ QUALITY AUDIT SKIPPED: bib API down, the curated-ceiling check cannot run." >> "$LOG"
+fi
 cd "$BIO/registry" || exit 1
 OVER=$(python3 audit_quality.py 2>/dev/null | sed -n 's/^=== OVER-GRADED.*(\([0-9]*\)).*/\1/p')
 if [ -n "$OVER" ] && [ "$OVER" -gt 0 ]; then
@@ -127,6 +131,17 @@ if [ -n "$OVER" ] && [ "$OVER" -gt 0 ]; then
 else
   echo "  quality audit: clean (no over-grading)." >> "$LOG"
 fi
+# R-AI-13: no evidence quote may be the curator's ficha text instead of the article (128 were, until 2026-11-22).
+QA=$(python3 audit_quotes.py 2>/dev/null | tail -1)
+case "$QA" in *": 0 quote"*) echo "  quote audit: clean." >> "$LOG" ;; *) echo "  ⚠ $QA — see audit_quotes.py." >> "$LOG" ;; esac
+# R-CLM-20/21: design caps (GRADE start) and the one-study state cap. Report only; fixing needs a recompile.
+DESIGN=$(python3 fix_grades.py 2>/dev/null | tail -2 | head -1)
+case "$DESIGN" in
+  *"would change: 0 evidence grade(s), 0 design label(s), 0 knowledge state(s)"*) echo "  design/state caps: clean." >> "$LOG" ;;
+  *) echo "  ⚠ DESIGN CAP (R-CLM-20/21): $DESIGN — run fix_grades.py --fix + recompile_agent.py prep --since regrade." >> "$LOG" ;;
+esac
+
+[ -n "$BIB_PID" ] && { pkill -P "$BIB_PID" 2>/dev/null; kill "$BIB_PID" 2>/dev/null; }
 
 # (5) Public provenance: record the week in the public repo, so the git history shows WHICH evidence
 # moved — the project's own thesis (versioned memory) demonstrated in the repository, not just

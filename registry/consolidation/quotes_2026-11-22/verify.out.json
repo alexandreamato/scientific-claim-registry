@@ -1,0 +1,353 @@
+[
+ {
+  "ref": "DOI:10.1177/1534734614554284",
+  "claim": "SCR-LIP-000579",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1177/1534734614554284",
+  "claim": "SCR-LIP-000593",
+  "i": 8,
+  "verdict": "fix",
+  "finding": "Narrative review states that, although lipedema is not currently recognized as a hereditary disease, studies suggest a positive family history in 16-64% of patients, and describes it as a distinct entity with possible X-linked dominant or sex-limited autosomal dominant inheritance.",
+  "reason": "The 16-64% family-history range IS in the article's front matter (the proposed correction wrongly said it was absent); inheritance wording grounded in the Introduction."
+ },
+ {
+  "ref": "DOI:10.1177/1534734614554284",
+  "claim": "SCR-LIP-000645",
+  "i": 6,
+  "verdict": "fix",
+  "finding": "Narrative review states that, although lipedema is not currently recognized as a hereditary disease, studies suggest a positive family history in 16-64% of patients, and describes it as a distinct entity with possible X-linked dominant or sex-limited autosomal dominant inheritance, with onset usually between the teenage years and the third decade.",
+  "reason": "The 16-64% range is in the article; original 'post-pubertal onset' replaced by the stated teenage-to-third-decade onset."
+ },
+ {
+  "ref": "DOI:10.1111/dth.12820",
+  "claim": "SCR-LIP-000651",
+  "i": 5,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.3390/jcm14010279",
+  "claim": "SCR-LIP-000657",
+  "i": 2,
+  "verdict": "rejected",
+  "reason": "Abstract compares liposuction vs conservative patients and reports decline of conservative-patient satisfaction with stage; it gives no stage-stratified liposuction benefit or durability, so it does not ground the proposition."
+ },
+ {
+  "ref": "DOI:10.3390/nu16193276",
+  "claim": "SCR-LIP-000661",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1177/0268355516639421",
+  "claim": "SCR-LIP-000665",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1177/0268355516639421",
+  "claim": "SCR-LIP-000666",
+  "i": 6,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1177/0268355516639421",
+  "claim": "SCR-LIP-000748",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1177/02683555211002340",
+  "claim": "SCR-LIP-000680",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1148/radiology.184.1.1609085",
+  "claim": "SCR-LIP-000736",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.14740/jocmr4666",
+  "claim": "SCR-LIP-000584",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1515/hmbci-2017-0076",
+  "claim": "SCR-LIP-000592",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000003553",
+  "claim": "SCR-LIP-000656",
+  "i": 5,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1093/eurpub/ckab165.304",
+  "claim": "SCR-LIP-000658",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1002/osp4.580",
+  "claim": "SCR-LIP-000661",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.26779/2786-832x.2025.2.69",
+  "claim": "SCR-LIP-000666",
+  "i": 8,
+  "verdict": "rejected",
+  "reason": "Single-patient case report of liposuction in a man; says nothing on guidelines or conservative-first care."
+ },
+ {
+  "ref": "DOI:10.26779/2786-832x.2025.2.69",
+  "claim": "SCR-LIP-000667",
+  "i": 0,
+  "verdict": "rejected",
+  "reason": "Single-patient case report; does not bear on guideline recommendations for liposuction."
+ },
+ {
+  "ref": "DOI:10.26779/2786-832x.2025.2.69",
+  "claim": "SCR-LIP-000748",
+  "i": 2,
+  "verdict": "rejected",
+  "reason": "Single-patient case report; does not bear on guideline/consensus recommendation of conservative-first therapy."
+ },
+ {
+  "ref": "DOI:10.1046/j.1365-2133.1996.d01-741.x",
+  "claim": "SCR-LIP-000681",
+  "i": 0,
+  "verdict": "fix",
+  "finding": "In 10 women with lipoedema, photoplethysmography showed only minor abnormalities of venous function in two patients, judged mild and unlikely to be a primary pathological process; small case series.",
+  "reason": "'Marginal' impairment in the article refers to lymphatic function (7 patients), not venous function; venous abnormalities were 'minor'."
+ },
+ {
+  "ref": "DOI:10.1117/12.2611240",
+  "claim": "SCR-LIP-000738",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.3233/ch-238103",
+  "claim": "SCR-LIP-000599",
+  "i": 0,
+  "verdict": "fix",
+  "finding": "Prospective cross-sectional study of 25 women with lipedema and healthy controls (10 in Methods, 11 in Results): Ultra Micro Angiography showed grade 3 (n=13) or grade 2 (n=8) subcutaneous flow in most lipedema patients, versus grade 1 in 5, grade 2 in 3 and grade 3 in 3 of the 11 controls; UMA was superior to color Doppler for depicting microvasculature; analysis was descriptive, grading subjective, no statistical comparison reported.",
+  "reason": "Original omitted that 6/11 controls also had grade 2-3 flow."
+ },
+ {
+  "ref": "DOI:10.7759/cureus.35570",
+  "claim": "SCR-LIP-000612",
+  "i": 0,
+  "verdict": "fix",
+  "finding": "Questionnaire study of 354 female volunteers (lipedema screening questionnaire plus ASRS-18): 100 of 130 (77%) with lipedema symptoms were ASRS-positive for ADHD versus 121 of 224 (54%) without lipedema (relative risk 1.424, p<0.0001); self-reported screening, unadjusted comparison.",
+  "reason": "'Cross-sectional online' is not stated in the abstract; design wording reduced to what is reported."
+ },
+ {
+  "ref": "DOI:10.1007/s00105-023-05189-4",
+  "claim": "SCR-LIP-000637",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1159/000342073",
+  "claim": "SCR-LIP-000642",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1007/7140.2006.00006",
+  "claim": "SCR-LIP-000731",
+  "i": 4,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.56238/levv16n53-097",
+  "claim": "SCR-LIP-000651",
+  "i": 12,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.56238/levv16n53-097",
+  "claim": "SCR-LIP-000652",
+  "i": 5,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.56238/levv16n53-097",
+  "claim": "SCR-LIP-000666",
+  "i": 10,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.56238/levv16n53-097",
+  "claim": "SCR-LIP-000750",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1177/02683555261418968",
+  "claim": "SCR-LIP-000686",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1111/dth.14364",
+  "claim": "SCR-LIP-000700",
+  "i": 4,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1097/psn.0000000000000245",
+  "claim": "SCR-LIP-000719",
+  "i": 4,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1002/oby.23458",
+  "claim": "SCR-LIP-000582",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1002/oby.23458",
+  "claim": "SCR-LIP-000714",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1002/oby.23458",
+  "claim": "SCR-LIP-000742",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1111/j.1758-8111.2012.00045.x",
+  "claim": "SCR-LIP-000587",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.12687/phleb2431-4-2018",
+  "claim": "SCR-LIP-000596",
+  "i": 11,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.3390/ijerph20176647",
+  "claim": "SCR-LIP-000602",
+  "i": 14,
+  "verdict": "fix",
+  "finding": "Spanish survey of 1069 respondents: 32.9% (352) had no formal lipedema diagnosis; overall, 51.2% of participants required visits to three or more specialists to obtain a diagnosis; a threshold of 6 of 13 symptom criteria (based on Wolf and Herbst) was proposed. Self-reported survey.",
+  "reason": "Article gives 51.2% as 'In total' of participants without naming the 969 denominator; 'non-validated' and 'online' not stated."
+ },
+ {
+  "ref": "DOI:10.3390/ijerph20176647",
+  "claim": "SCR-LIP-000603",
+  "i": 1,
+  "verdict": "fix",
+  "finding": "Spanish survey of 1069 respondents: 32.9% lacked a formal diagnosis; among the undiagnosed participants 50.8% said they were still actively seeking a professional to diagnose them; overall 51.2% of participants required three or more specialist visits and 33.7% more than five. Self-reported survey.",
+  "reason": "Article does not state that 51.2% is restricted to the 969 included participants."
+ },
+ {
+  "ref": "DOI:10.3390/ijerph20176647",
+  "claim": "SCR-LIP-000606",
+  "i": 6,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.3390/ijerph20176647",
+  "claim": "SCR-LIP-000763",
+  "i": 1,
+  "verdict": "fix",
+  "finding": "Spanish survey of 1069 respondents: 32.9% had no formal diagnosis; among the undiagnosed participants 50.8% were still actively seeking a diagnosing professional; overall 51.2% of participants required three or more specialist visits (33.7% more than five). Self-reported survey.",
+  "reason": "Article does not state that 51.2% is restricted to the 969 included participants."
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines13030561",
+  "claim": "SCR-LIP-000628",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1111/dth.14534",
+  "claim": "SCR-LIP-000657",
+  "i": 1,
+  "verdict": "rejected",
+  "reason": "Paper gives no stage-stratified durability of liposuction benefit; the only stage comparison (BMI reduction larger in stage 3) does not support the stance, and the 'outcomes not compared by stage' caveat is itself inaccurate; early-diagnosis remark is opinion."
+ },
+ {
+  "ref": "DOI:10.1016/j.maturitas.2025.108716",
+  "claim": "SCR-LIP-000664",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1016/j.maturitas.2025.108716",
+  "claim": "SCR-LIP-000754",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.2147/ijwh.s106227",
+  "claim": "SCR-LIP-000667",
+  "i": 5,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.21037/atm-24-165",
+  "claim": "SCR-LIP-000690",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ },
+ {
+  "ref": "DOI:10.1097/psn.0000000000000316",
+  "claim": "SCR-LIP-000719",
+  "i": 6,
+  "verdict": "verified",
+  "reason": "Numbers and attributions checked against source; fits proposition"
+ }
+]

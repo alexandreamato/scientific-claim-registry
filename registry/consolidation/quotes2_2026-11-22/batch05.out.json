@@ -1,0 +1,348 @@
+[
+ {
+  "ref": "DOI:10.3390/biomedicines10123081",
+  "claim": "SCR-LIP-000581",
+  "i": 5,
+  "quote": "Research to understand the pathology of lipedema is still in its infancy, but promising markers derived from exosome, cytokine, lipidomic, and metabolomic proﬁling studies suggest a condition distinct from obesity and lymphedema.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "abstract states biomarker profiling suggests a condition distinct from obesity and lymphedema"
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines10123081",
+  "claim": "SCR-LIP-000592",
+  "i": 6,
+  "quote": "The onset of lipedema is closely associated with periods of hormonal ﬂuctuation, such as puberty, pregnancy, or menopause, which have been linked to estrogen hor- mone/receptor dysregulation.",
+  "quote_location": "Section 3, hormonal regulation",
+  "finding_ok": true,
+  "reason": "review links onset to hormonal fluctuation periods"
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines10123081",
+  "claim": "SCR-LIP-000640",
+  "i": 2,
+  "quote": "The tissue of lipedema patients has higher sodium concentrations [8], which impair the glycocalyx barrier function of ECs, making them more prone to inﬂammation [68].",
+  "quote_location": "Section 3, endothelial dysfunction",
+  "finding_ok": false,
+  "reason": "article says TIE-2 expression did not differ; recorded finding said reduced TIE-2",
+  "finding": "Narrative review reports higher sodium concentrations in lipedema tissue impairing endothelial glycocalyx barrier function, crown-like structures and macrophages, M2 (CD163+) macrophage recruitment, and, in endothelial cells exposed to lipedema conditioned media, decreased VE-cadherin and slightly decreased ZO-1 with increased permeability, while E-selectin and TIE-2 were unchanged."
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines10123081",
+  "claim": "SCR-LIP-000672",
+  "i": 3,
+  "quote": "In stage IV, lipedema is characterized by lipolymphedema (concomitant lymphedema) which develops in the presence of both lipedema and lymphedema, featuring large overhangs of fat tissue on the legs or arms, and large fat tissue extrusions on the legs that progress to lipolymphedema, thus representing a more advanced stage in most cases [2].",
+  "quote_location": "Section 2, stages; Table 1",
+  "finding_ok": true,
+  "reason": "stage IV defined by lipolymphedema; the review notes it is unclear whether lymphatic impairment is cause or result"
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines10123081",
+  "claim": "SCR-LIP-000719",
+  "i": 5,
+  "quote": "In addition, it is challenging to reduce the excessive fat in lipedema patients using conventional weight-loss techniques, such as lifestyle (diet and exercise) changes, bariatric surgery, and pharmacological interventions.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines10123081",
+  "claim": "SCR-LIP-000725",
+  "i": 4,
+  "quote": "In six families over three generations, the inheritance pattern was found to be autosomal dominant with incomplete penetrance, meaning that the pathogenic trait is not expressed in all individuals carrying the pathogenic variant [4,10].",
+  "quote_location": "Section 4, Genetic implications",
+  "finding_ok": false,
+  "reason": "'female-preferential' inheritance is not stated in the article",
+  "finding": "Narrative review: inheritance reported in 60% of patients and, in six families over three generations, an autosomal dominant pattern with incomplete penetrance; genetics seems a substantial cause, but studies involve small numbers of patients."
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines10123081",
+  "claim": "SCR-LIP-000761",
+  "i": 5,
+  "quote": "In six families over three generations, the inheritance pattern was found to be autosomal dominant with incomplete penetrance, meaning that the pathogenic trait is not expressed in all individuals carrying the pathogenic variant [4,10].",
+  "quote_location": "Section 4, Genetic implications",
+  "finding_ok": false,
+  "reason": "'female-preferential' inheritance is not stated in the article",
+  "finding": "Narrative review: inheritance reported in 60% of patients and, in six families over three generations, an autosomal dominant pattern with incomplete penetrance; genetics seems a substantial cause, but studies involve small numbers of patients."
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines10123081",
+  "claim": "SCR-LIP-000770",
+  "i": 7,
+  "quote": "In stage IV, lipedema is characterized by lipolymphedema (concomitant lymphedema) which develops in the presence of both lipedema and lymphedema, featuring large overhangs of fat tissue on the legs or arms, and large fat tissue extrusions on the legs that progress to lipolymphedema, thus representing a more advanced stage in most cases [2].",
+  "quote_location": "Section 2, stages; Table 1",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.1515/hmbci-2017-0076",
+  "claim": "SCR-LIP-000585",
+  "i": 0,
+  "quote": "In new data collected, lipedema was associated with a low risk of diabetes (2%), dyslipidemia (11.7%) and hypertension (13%) despite an obese average body mass index (BMI) of 35.3 ± 1.7 kg/m<sup>2</sup> .",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "reason": "no NHANES age-matched diabetes figure for this sample; the ~10% (10.7%) comparator belongs to a cited 160-patient study",
+  "finding": "Chart review of 46 women with lipedema (mean BMI 35.3 ± 1.7): diabetes about 2%, high total cholesterol 11.7% (vs 33.5% of females in the general population) and hypertension 13% (vs 32.4% in US women aged 40-59 of any BMI); comparisons are with national figures, not a matched control group. Lipedema fat was described as not reduced by lifestyle change."
+ },
+ {
+  "ref": "DOI:10.1515/hmbci-2017-0076",
+  "claim": "SCR-LIP-000620",
+  "i": 4,
+  "quote": "Lipedema is a foe because lifestyle change does not reduce lipedema fat, the fat is painful, can become obese, causes gait and joint abnormalities, fatigue, lymphedema and psychosocial distress. Hypermobility associated with lipedema can exacerbate joint disease and aortic disease.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "joint abnormalities and hypermobility; fatigue ~75% and hypermobility in over half come from cited studies"
+ },
+ {
+  "ref": "DOI:10.1515/hmbci-2017-0076",
+  "claim": "SCR-LIP-000628",
+  "i": 1,
+  "quote": "In new data collected, lipedema was associated with a low risk of diabetes (2%), dyslipidemia (11.7%) and hypertension (13%) despite an obese average body mass index (BMI) of 35.3 ± 1.7 kg/m<sup>2</sup> .",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "reason": "no NHANES age-matched diabetes figure for this sample; the ~10% comparator belongs to a cited study",
+  "finding": "Chart review of 46 women with lipedema (mean BMI 35.3 ± 1.7): diabetes about 2%, high total cholesterol 11.7% (vs 33.5% of females in the general population) and hypertension 13% (vs 32.4% in US women aged 40-59 of any BMI); comparisons are with national figures, not a matched control group."
+ },
+ {
+  "ref": "DOI:10.1515/hmbci-2017-0076",
+  "claim": "SCR-LIP-000721",
+  "i": 3,
+  "quote": "Lipedema fat resists loss by extreme dieting and/or over-exercise [6], [29].",
+  "quote_location": "Results, Friend item 4",
+  "finding_ok": false,
+  "reason": "the chart data did not measure fat response to diet",
+  "finding": "Narrative review with chart review of 46 women: states that lifestyle change does not reduce lipedema fat, which resists loss by extreme dieting and over-exercise; this is based on cited literature, not measured in the chart review."
+ },
+ {
+  "ref": "DOI:10.17219/acem/181146",
+  "claim": "SCR-LIP-000697",
+  "i": 0,
+  "quote": "Both groups did not differ statistically significantly in depression or anxiety symptoms. After adjusting for BMI, the differences between the study groups were observed in domestic responsibilities, participation in society and mobility.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.17219/acem/181146",
+  "claim": "SCR-LIP-000774",
+  "i": 0,
+  "quote": "Despite the higher BMI in the overweight/obesity group, the group with lipedema was more disabled in numerous domains of the WHO-DAS II questionnaire, including Life activities – domestic, work and school responsibilities and Participation in society When the influence of BMI was adjusted, a difference in the domain of Mobility was also present.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.17219/acem/181146",
+  "claim": "SCR-LIP-000779",
+  "i": 4,
+  "quote": "| BDI-II | | 11.00 (7.00, 16.00) | 1.02 | 8.00 (3.00, 14.25) | 1.17 | –1.52 | 0.130* | 1.51 | 0.132 | | HADS-A | | 9.16 ±3.59 | 0.53 | 8.10 ±3.35 | 0.52 | 1.41; 84 | 0.162** | 0.98 | 0.327 | | HADS-D | | 5.00 (3.00, 8.00) | 0.50 | 6.00 (3.00, 8.00) | 0.48 | –0.72 | 0.474* | 0.04 | 0.970 |",
+  "quote_location": "Results, Table 2",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.17219/acem/181146",
+  "claim": "SCR-LIP-000788",
+  "i": 2,
+  "quote": "| BDI-II | | 11.00 (7.00, 16.00) | 1.02 | 8.00 (3.00, 14.25) | 1.17 | –1.52 | 0.130* | 1.51 | 0.132 | | HADS-A | | 9.16 ±3.59 | 0.53 | 8.10 ±3.35 | 0.52 | 1.41; 84 | 0.162** | 0.98 | 0.327 | | HADS-D | | 5.00 (3.00, 8.00) | 0.50 | 6.00 (3.00, 8.00) | 0.48 | –0.72 | 0.474* | 0.04 | 0.970 |",
+  "quote_location": "Results, Table 2",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.26355/eurrev_201907_18292",
+  "claim": "SCR-LIP-000645",
+  "i": 4,
+  "quote": "Autosomal dominant inheritance with incomplete penetrance and sex limitation (most affected female family members) is the most likely mode of inheritance12,25. Lipedema may be differentiated into non-syndromic, syndromic and/or associated with comorbidities. To date, the gene associated with primary isolated lipedema has not been identified.",
+  "quote_location": "Results, Genetics of lipedema",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.26355/eurrev_201907_18292",
+  "claim": "SCR-LIP-000725",
+  "i": 1,
+  "quote": "Autosomal dominant inheritance with incomplete penetrance and sex limitation (most affected female family members) is the most likely mode of inheritance12,25. Lipedema may be differentiated into non-syndromic, syndromic and/or associated with comorbidities. To date, the gene associated with primary isolated lipedema has not been identified.",
+  "quote_location": "Results, Genetics of lipedema",
+  "finding_ok": false,
+  "reason": "authors call it a qualitative review, not a systematic review",
+  "finding": "Qualitative literature review (MEDLINE, PubMed, Scopus, OMIM and related databases to March 2019): autosomal dominant inheritance with incomplete penetrance and sex limitation is the most likely mode; self-reported family history in up to 64%; no gene identified for primary isolated lipedema; syndromic associations catalogued (POU1F1, NSD1, Williams-Beuren)."
+ },
+ {
+  "ref": "DOI:10.26355/eurrev_201907_18292",
+  "claim": "SCR-LIP-000761",
+  "i": 2,
+  "quote": "Autosomal dominant inheritance with incomplete penetrance and sex limitation (most affected female family members) is the most likely mode of inheritance12,25. Lipedema may be differentiated into non-syndromic, syndromic and/or associated with comorbidities. To date, the gene associated with primary isolated lipedema has not been identified.",
+  "quote_location": "Results, Genetics of lipedema",
+  "finding_ok": false,
+  "reason": "authors call it a qualitative review, not a systematic review",
+  "finding": "Qualitative literature review: autosomal dominant inheritance with incomplete penetrance and sex limitation is the most likely mode; self-reported family history in up to 64%; no gene identified for primary isolated lipedema."
+ },
+ {
+  "ref": "DOI:10.21203/rs.3.rs-2705753/v1",
+  "claim": "SCR-LIP-000695",
+  "i": 0,
+  "quote": "The results of the present study in female lipedema patients provide evidence that pain was leading entity to all aspects of mental and physical health. Specifically, remarkable negative effects of pain on physical, mental, environmental, and overall health were found.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.21203/rs.3.rs-2705753/v1",
+  "claim": "SCR-LIP-000780",
+  "i": 0,
+  "quote": "The results of the present study in female lipedema patients provide evidence that pain was leading entity to all aspects of mental and physical health. Specifically, remarkable negative effects of pain on physical, mental, environmental, and overall health were found.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.21203/rs.3.rs-2705753/v1",
+  "claim": "SCR-LIP-000789",
+  "i": 0,
+  "quote": "Both physical activity and pain were significant predictors of depression severity. Additionally, a significant linear additive effect on the line of congruence was found. With regards to incongruence effects, a mismatch of the predictor variables (i.e., high levels of pain and low levels of physical activity) positively affects depression severity.",
+  "quote_location": "Results, depression severity (PHQ-9)",
+  "finding_ok": true,
+  "reason": "pain predicted PHQ-9 depression severity; fibromyalgia not studied"
+ },
+ {
+  "ref": "DOI:10.17116/plast.hirurgia202403186",
+  "claim": "SCR-LIP-000592",
+  "i": 8,
+  "quote": "Дебют или обострение липедемы чаще происходят в периоды гормональной перестройки (в пубертатный период, в периоды беременности и менопаузы), при некоторых видах хирургических вмешательств, сопровождающихся гормональной депривацией и увеличением массы тела пациента (таких как гистерэктомия/овариэктомия), и в другие периоды стремительного увеличения веса [13].",
+  "quote_location": "Pathogenesis section (Russian)",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.17116/plast.hirurgia202403186",
+  "claim": "SCR-LIP-000761",
+  "i": 6,
+  "quote": "A.H. Child и соавт. изучили 330 членов семей пациентов с липедемой и предположили аутосомный тип наследования в качестве основного для передачи заболевания, при этом были выявлены случаи Х-зависимого доминантного наследования [9]. Наличие семейного анамнеза у пациентов с липедемой колеблется от 16% до 64% [10].",
+  "quote_location": "Introduction (Russian)",
+  "finding_ok": false,
+  "reason": "the 16-64% figure is cited to a different reference than Child et al.",
+  "finding": "Narrative review (in Russian): lipedema described as X-linked dominant or autosomal dominant with incomplete penetrance; Child et al. (330 family members) proposed mainly autosomal inheritance with some X-linked dominant cases; family history in 16-64% of patients (separate citation)."
+ },
+ {
+  "ref": "DOI:10.3390/ijms231810313",
+  "claim": "SCR-LIP-000619",
+  "i": 3,
+  "quote": "Mean cumulative painDETECT scores were signiﬁcantly different across lipedema stages by ANOVA (p = 0.0271; Table 2 Q5, Figure 1B). Notably, stage 3 patients had signiﬁcantly higher average scores and the only >19 (indicating neuropathic pain) respondent scores.",
+  "quote_location": "Results, Section 2.1",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.3390/ijms231810313",
+  "claim": "SCR-LIP-000639",
+  "i": 1,
+  "quote": "Lipedema abdominal skin displayed reduced Tuj-1+ neuronal cell body density, compared to healthy controls, while CGRP and NGF was signiﬁcantly elevated in Stage 3 lipedema tissues. Together, dermal neuronal cell body loss is consistent with hyper- sensitization in patients with lipedema.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "reason": "'independent of BMI' refers to a cited study, not to these data; stage 3 had much higher BMI",
+  "finding": "In women with lipedema stages 1-3 versus 23 controls, pain and von Frey hypersensitivity increased with stage (painDETECT >19 only in stage 3); lipedema abdominal skin showed reduced Tuj-1+ neuronal cell body density, with CGRP and NGF elevated in stage 3. Stage 3 patients also had markedly higher BMI (42.2 vs 26.6 in controls), so stage and adiposity are not separated."
+ },
+ {
+  "ref": "DOI:10.26890/dgym6676",
+  "claim": "SCR-LIP-000669",
+  "i": 5,
+  "quote": "While her ACWs contributed to her volume reduction, it is the combination of all of these treatments that ultimately provide quality care.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.26890/dgym6676",
+  "claim": "SCR-LIP-000749",
+  "i": 6,
+  "quote": "Successful treatment of this patient's lipo-lymphedema cannot be isolated to the use of her ACWs.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": "case is lipo-lymphedema, not pure lipedema"
+ },
+ {
+  "ref": "DOI:10.14740/jmc3806",
+  "claim": "SCR-LIP-000591",
+  "i": 1,
+  "quote": "Lipedema is less frequent in men compared to women, but the increase in weight is an aggravating factor in both sexes.",
+  "quote_location": "Abstract",
+  "finding_ok": true,
+  "reason": "the man also had secondary lymphedema after inguinal lymph node clearance and radiotherapy"
+ },
+ {
+  "ref": "DOI:10.1055/s-0037-1621766",
+  "claim": "SCR-LIP-000596",
+  "i": 7,
+  "quote": "Bei den Frauen mit Lipödem lag der durchschnittliche Wert mit rund 16 mm z.T. jenseits der doppelten Standardabweichung des Wertes der Frauen ohne Lipödem. Medial in Kniehöhe betrug der Wert bei den Frauen ohne Lipödem 14,7 ± 5 mm, bei denen mit Lipödem lag er mit 25,5 mm jenseits der doppelten Standardabweichung",
+  "quote_location": "Diskussion (German); Table 2",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.2147/jpr.s315736",
+  "claim": "SCR-LIP-000616",
+  "i": 2,
+  "quote": "More than one-third of the women with lipedema also fulfilled the ACR 2016 diagnostic criteria for fibromyalgia.",
+  "quote_location": "Discussion",
+  "finding_ok": true,
+  "reason": ""
+ },
+ {
+  "ref": "DOI:10.3389/fimmu.2022.1004609",
+  "claim": "SCR-LIP-000634",
+  "i": 0,
+  "quote": "Genes that were associated with the M2 phenotype, such as CD301, CD163L1, CD200R1, PPARGC1B and the A3 adenosine receptor were upregulated, while M1 markers such as IL1b, IL6, IL23a, IL1R1 were less expressed.",
+  "quote_location": "Discussion",
+  "finding_ok": false,
+  "reason": "'gluteofemoral' not stated; 2.58-fold refers to CD163 expression, not cell enrichment",
+  "finding": "In lipedema versus BMI- and liposuction-site-matched controls (n=5 each), stromal vascular fraction macrophages were enriched for CD206+CD163+ immunosuppressive cells; RNA sequencing of CD11b+ cells found 1171 differentially regulated genes, with M2-associated genes upregulated and M1 markers (IL1b, IL6, IL23a, IL1R1) and genes such as TNFAIP8 and TLR4 downregulated; CD163+ cells were increased in tissue (P=0.010; CD163 2.58-fold). Small sample."
+ },
+ {
+  "ref": "DOI:10.7759/cureus.99189",
+  "claim": "SCR-LIP-000642",
+  "i": 0,
+  "quote": "An interesting finding was that 15.1% of participants (n=96) reported that the onset of lipedema symptoms coincided temporally with the start of contraceptive use.",
+  "quote_location": "Discussion",
+  "finding_ok": false,
+  "reason": "only 491 of the 637 participants had a confirmed lipedema diagnosis",
+  "finding": "Cross-sectional survey of 637 Brazilian women (491, 77.1%, with a confirmed lipedema diagnosis): perceived onset at puberty 39.7%, contraceptive start 15.1%, pregnancy 11.6%, menopause 5.5%; 58.8% of 588 contraceptive users reported symptom worsening; self-report with recall and selection bias."
+ },
+ {
+  "ref": "DOI:10.1016/j.mehy.2020.110435",
+  "claim": "SCR-LIP-000661",
+  "i": 4,
+  "quote": "Pain was significantly reduced at week seven but returned to previous levels after six weeks of a diet of standard Norwegian fare, despite maintenance of weight loss.",
+  "quote_location": "Section on carbohydrate restriction and pain",
+  "finding_ok": true,
+  "reason": "hypothesis paper citing a clinical trial"
+ },
+ {
+  "ref": "DOI:10.1177/02683555261480910",
+  "claim": "SCR-LIP-000682",
+  "i": 0,
+  "quote": "In a pilot sample of 18 female patients (9 with VVD and lipedema, and 9 with VVD alone), SphVC pressures were measured intraoperatively at three anatomical levels (infragenicular, supragenicular, and pre-inguinal) under ultrasound guidance (Table 1). Interestingly, no signiﬁca cant differences were found between both groups.",
+  "quote_location": "Letter, main text; Table 1",
+  "finding_ok": true,
+  "reason": "pilot of 18 women, 9 per group"
+ },
+ {
+  "ref": "DOI:10.1007/s12262-020-02163-5",
+  "claim": "SCR-LIP-000719",
+  "i": 3,
+  "quote": "Patients with obesity-associated lipoedema minimize by diet only the regular fat especially in the lower leg area. The pathological lipoedema with a possible secondary lymphodynamic oedema remains and causes skin irritation, discomfort and pain wearing the compression elements.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "reason": "the article does not say the lipedema fat was retained 'entirely'",
+  "finding": "Case report: a 37-year-old woman lost 87 kg after sleeve gastrectomy (BMI 62.4 to 30.5 kg/m2) but permanent pain, swelling and lower-leg lipoedema with skin excess remained; she was treated with liposuction and medial thigh and dorsal lower leg lifts. Single case."
+ },
+ {
+  "ref": "DOI:10.1007/s00266-026-05957-2",
+  "claim": "SCR-LIP-000787",
+  "i": 0,
+  "quote": "HADS-Depression Score 6.50 ± 4.52 5 (6.25) 3.07 ± 4.24 1 (5.25) 0.001m HADS-Anxiety Score 7.37 ± 5.64 6 (9) 3.73 ± 4.27 2 (7) 0.017m",
+  "quote_location": "Results, Table 2",
+  "finding_ok": true,
+  "reason": ""
+ }
+]

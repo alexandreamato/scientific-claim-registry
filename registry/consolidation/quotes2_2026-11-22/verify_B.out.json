@@ -1,0 +1,391 @@
+[
+ {
+  "ref": "DOI:10.3390/biomedicines10123081",
+  "claim": "SCR-LIP-000640",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines10123081",
+  "claim": "SCR-LIP-000672",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines10123081",
+  "claim": "SCR-LIP-000725",
+  "i": 4,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.3390/biomedicines10123081",
+  "claim": "SCR-LIP-000761",
+  "i": 5,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1515/hmbci-2017-0076",
+  "claim": "SCR-LIP-000585",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1515/hmbci-2017-0076",
+  "claim": "SCR-LIP-000628",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1515/hmbci-2017-0076",
+  "claim": "SCR-LIP-000721",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.26355/eurrev_201907_18292",
+  "claim": "SCR-LIP-000725",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.26355/eurrev_201907_18292",
+  "claim": "SCR-LIP-000761",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.17116/plast.hirurgia202403186",
+  "claim": "SCR-LIP-000761",
+  "i": 6,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.3390/ijms231810313",
+  "claim": "SCR-LIP-000639",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.3389/fimmu.2022.1004609",
+  "claim": "SCR-LIP-000634",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.7759/cureus.99189",
+  "claim": "SCR-LIP-000642",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1007/s12262-020-02163-5",
+  "claim": "SCR-LIP-000719",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.3390/jpm13010098",
+  "claim": "SCR-LIP-000588",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.3390/jpm13010098",
+  "claim": "SCR-LIP-000605",
+  "i": 5,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.3390/jpm13010098",
+  "claim": "SCR-LIP-000674",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.3390/jpm13010098",
+  "claim": "SCR-LIP-000707",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1007/s13679-023-00536-x",
+  "claim": "SCR-LIP-000661",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1007/s13679-023-00536-x",
+  "claim": "SCR-LIP-000669",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.19080/oajs.2024.15.555923",
+  "claim": "SCR-LIP-000578",
+  "i": 8,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.19080/oajs.2024.15.555923",
+  "claim": "SCR-LIP-000672",
+  "i": 6,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1177/02683555261451571",
+  "claim": "SCR-LIP-000600",
+  "i": 5,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1177/02683555261451571",
+  "claim": "SCR-LIP-000665",
+  "i": 3,
+  "verdict": "rejected",
+  "reason": "Phlebology 2026 framework lists inflammation/lymphatic/adipose/ECM/rehabilitation targets, no psychosocial support or psychological assessment; not a guideline"
+ },
+ {
+  "ref": "DOI:10.3390/ijerph20031989",
+  "claim": "SCR-LIP-000677",
+  "i": 3,
+  "verdict": "fix",
+  "reason": "finding is faithful (9/53, 17%; EPHPP weak) but does not test worsening with stage; context not refines",
+  "stance": "context"
+ },
+ {
+  "ref": "DOI:10.3390/ijerph20031989",
+  "claim": "SCR-LIP-000777",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1111/j.1365-2133.2010.09810.x",
+  "claim": "SCR-LIP-000597",
+  "i": 0,
+  "verdict": "fix",
+  "reason": "source: lipedema vs control dermal thickness borderline at lower leg (P=0.0497), so 'normal thickness' overstated",
+  "finding": "Blinded 20 MHz cutaneous ultrasound study (16 lymphedema patients, 8 lipedema, 8 controls): the expert correctly diagnosed all lymphedema limbs and no lipedema limb was read as lymphedema; dermal thickness was greater in lymphedema than in lipedema at all sites, whereas lipedema did not differ from controls at thigh or ankle (borderline at lower leg, P=0.0497); dermal hypoechogenicity at one or more sites in 100% of lymphedema, 12.5% of lipedema and 6.25% of controls. Small sample."
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000006288",
+  "claim": "SCR-LIP-000634",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.3390/life11121402",
+  "claim": "SCR-LIP-000662",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000006173",
+  "claim": "SCR-LIP-000593",
+  "i": 5,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000006173",
+  "claim": "SCR-LIP-000613",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1097/gox.0000000000006173",
+  "claim": "SCR-LIP-000679",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.3205/iprs000161",
+  "claim": "SCR-LIP-000590",
+  "i": 4,
+  "verdict": "fix",
+  "reason": "stage IV vs II inconsistency in source; removed stage",
+  "finding": "Case report of a 62-year-old man with idiopathic lipedema, presented as the third known idiopathic male case; in two of the three known male cases hormonal abnormalities were present (ethyltoxic liver cirrhosis in one; alcohol abuse and type 1 diabetes in this patient), which the authors take to mean the role of hormones in pathophysiology can hardly be underestimated."
+ },
+ {
+  "ref": "DOI:10.3205/iprs000161",
+  "claim": "SCR-LIP-000592",
+  "i": 14,
+  "verdict": "fix",
+  "reason": "male case does not test the proposition on female hormonal transitions; context",
+  "stance": "context",
+  "finding": "Case report of a man with idiopathic lipedema: of the three known idiopathic male cases, two had hormonal abnormalities (ethyltoxic liver cirrhosis in one; alcohol abuse and type 1 diabetes in this patient), which the authors take to mean the role of hormones can hardly be underestimated. Does not address onset at female hormonal transitions."
+ },
+ {
+  "ref": "DOI:10.3205/iprs000161",
+  "claim": "SCR-LIP-000654",
+  "i": 2,
+  "verdict": "fix",
+  "reason": "article is internally inconsistent on stage; do not assert IV alone",
+  "finding": "Case report of a 62-year-old man with lipedema (stage IV in the abstract, stage II with lipolymphedema in the case description): three well-tolerated tumescent liposuction sessions removed a little over 8,000 ml of fat, with great improvement of complaints and no recurrence at 2.5 years despite a 20 kg weight gain."
+ },
+ {
+  "ref": "DOI:10.1111/iwj.12949",
+  "claim": "SCR-LIP-000580",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2022.12.004",
+  "claim": "SCR-LIP-000665",
+  "i": 5,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2022.12.004",
+  "claim": "SCR-LIP-000748",
+  "i": 5,
+  "verdict": "fix",
+  "reason": "article does state the inadequate-response-to-conservative-measures condition via CADTH; criteria are cited from ref 9",
+  "finding": "BAAPS/BAPRAS expert consensus on liposuction for lipoedema cites the CADTH review recommending tumescent liposuction as treatment of choice for patients with suitable health profile and inadequate response to conservative and supportive measures, and notes strict selection criteria (symptoms persisting over 12 months, considerable functional disability, stable weight for 12 months, BMI <35 kg/m2) as recommended (citing another source)."
+ },
+ {
+  "ref": "DOI:10.64898/2025.12.01.25341350",
+  "claim": "SCR-LIP-000627",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.64898/2025.12.01.25341350",
+  "claim": "SCR-LIP-000747",
+  "i": 2,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.4236/jbise.2025.188026",
+  "claim": "SCR-LIP-000598",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.5772/intechopen.96402",
+  "claim": "SCR-LIP-000643",
+  "i": 5,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1007/s00266-026-05889-x",
+  "claim": "SCR-LIP-000690",
+  "i": 5,
+  "verdict": "fix",
+  "reason": "original D1 result barely bears on the proposition; added the source's statement on liposuction's place",
+  "finding": "Retrospective single-centre study of 24 women with lipedema: states liposuction remains the most effective surgical treatment and that conservative measures often do not reduce pathological fat; its series used tumescent infiltration with power-assisted liposuction, and ultrasound-measured superficial fat (D1) fell from 9.9 mm preoperatively to 6.3 mm immediately postoperatively (p<0.05), 5.8 mm at 3 months; no control group."
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28281",
+  "claim": "SCR-LIP-000582",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28281",
+  "claim": "SCR-LIP-000713",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28281",
+  "claim": "SCR-LIP-000737",
+  "i": 0,
+  "verdict": "fix",
+  "reason": "original finding did not state the lipedema edema-like signal that the proposition is about",
+  "finding": "Prospective cross-sectional 3T non-tracer MR lymphangiography study of 48 age-matched women (lipedema n=14, lipedema with lymphedema n=12, cancer treatment-related lymphedema n=8, controls n=14): lipedema showed subcutaneous hyperintensities (36% focal, 36% diffuse; no diffuse in controls) and dilated vascular signal in 36%, which the authors interpret as SAT edema present despite no clinical overt lymphedema; dilated signal was commoner in lymphedema (88%) but the OR (12.27, 95% CI 0.42-361.83) was not significant. Small groups."
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28281",
+  "claim": "SCR-LIP-000743",
+  "i": 1,
+  "verdict": "fix",
+  "reason": "finding is faithful but article found lipedema and lipedema with lymphedema similar and lymphedema ORs non-significant, so it does not support clear distinction; refines",
+  "stance": "refines"
+ },
+ {
+  "ref": "DOI:10.3390/life14030295",
+  "claim": "SCR-LIP-000692",
+  "i": 1,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.3390/life14030295",
+  "claim": "SCR-LIP-000779",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.3390/life14030295",
+  "claim": "SCR-LIP-000788",
+  "i": 0,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.1097/psn.0000000000000245",
+  "claim": "SCR-LIP-000688",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.3390/nu13020358",
+  "claim": "SCR-LIP-000617",
+  "i": 3,
+  "verdict": "rejected",
+  "reason": "four-week diet trial: change in FAS/fibromyalgia scores and EQ-5D VAS says nothing about pain frequency or severity versus matched groups"
+ },
+ {
+  "ref": "DOI:10.3389/fcell.2026.1816014",
+  "claim": "SCR-LIP-000634",
+  "i": 3,
+  "verdict": "verified",
+  "reason": "checked against source: numbers and attribution faithful, fits proposition"
+ },
+ {
+  "ref": "DOI:10.34119/bjhrv7n9-201",
+  "claim": "SCR-LIP-000720",
+  "i": 2,
+  "verdict": "fix",
+  "reason": "not every symptom in every patient; regain increase was one case",
+  "finding": "Case series of seven women with lipedema after metabolic bariatric surgery (%EWL 27.4-104.2%): authors report weight loss reduced limb volume but had limited effect on lipedema nodular fat, and that pain, sensitivity to touch, easy bruising, edema and heaviness were maintained after surgery (pain/tenderness present in 71% and heaviness in 57% of the seven); in one case weight regain increased thigh and arm volume. No comparator."
+ }
+]

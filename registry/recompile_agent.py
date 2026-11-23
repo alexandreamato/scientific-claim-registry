@@ -4,6 +4,7 @@ a Claude Code subagent writes the JSON answer, and this script applies it exactl
   python3 recompile_agent.py prep QID [QID...]       → consolidation/work/QID.answer_prompt.md
   python3 recompile_agent.py prep --since DATE QID…  → same, but NEWLY ADDED lists the findings added on/after DATE
                                                        (attach_findings.py) instead of the consolidation note
+  python3 recompile_agent.py prep --since regrade QID…  → NEWLY ADDED explains a grade recalibration (fix_grades.py)
   python3 recompile_agent.py apply QID FILE.json [model_label]   (writes questions.json + db.sync)"""
 import json, os, sys
 import loop, db
@@ -39,12 +40,28 @@ def newly_added(q, by_id, since):
     return "\n".join(lines) or "- (none under this question's propositions)"
 
 
+REGRADE = ('- (regrade) No new papers. Evidence grades were recalibrated to GRADE (R-CLM-20): observational studies, '
+           'reviews and meta-analyses of observational studies or case series now start at low, and mislabelled designs were '
+           'corrected. Propositions resting on one study are at most "emerging" (R-CLM-21). Recompile so that no sentence and '
+           'no outcome `confidence` states a certainty above the grades now shown in the evidence base; '
+           'what_changed must say that certainty was re-rated, not that evidence was added.')
+
+
+REPAIR = ('- (provenance repair) No new papers. Every evidence quote was re-taken verbatim from the article (many had been '
+          'copied from the curator\'s Portuguese summary), and about a third of the study-level findings were corrected against '
+          'the article: numbers that belonged to another study, wrong population or comparator, wrong design. A few rows that '
+          'did not bear on their proposition were removed, some stances were corrected, and grades were re-rated to GRADE '
+          '(R-CLM-20). Recompile from the findings exactly as they now stand: do not carry over any number, attribution or '
+          'certainty from the prior answer that is not in the current evidence base. what_changed must say that findings were '
+          'corrected against the source articles and certainty re-rated, not that evidence was added.')
+
+
 def prep(qid, since=None):
     qd, by_id = load()
     q = next(x for x in qd["questions"] if x["id"] == qid)
     base = [loop.claim_brief(by_id.get(l["id"], {}), l["role"]) for l in q["claims"]]
     n = sum(len(c["evidence"]) for c in base)
-    new = (newly_added(q, by_id, since) if since else
+    new = (REPAIR if since == "repair" else REGRADE if since == "regrade" else newly_added(q, by_id, since) if since else
            '- (context) The claim set was restructured: single-paper claims were '
            'consolidated into general propositions, each backed by several study-level findings (R-CLM-19). '
            'No new papers were added; recompile the answer from the propositions and their findings.')

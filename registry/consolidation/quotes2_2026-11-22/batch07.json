@@ -1,0 +1,434 @@
+[
+ {
+  "ref": "DOI:10.1097/gox.0000000000006173",
+  "title": "Characteristics and Clinical Features of Patients with Lipedema in Saudi Arabia: A Cross-sectional Comprehensive Assessment",
+  "markdown": "/Users/alexandreamato/lipedema/Literatura Complementar/markdown/Alosaimi_2024_Characteristics.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Literatura Complementar/fichas/Alosaimi_2024_Characteristics.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000589",
+    "i": 1,
+    "statement": "Lipedema is frequently identified among patients attending vein, lymphology or limb-swelling clinics.",
+    "stance": "supporting",
+    "finding": "Among 115 patients with lower-limb edema, lipedema was clinically confirmed in 71%, all women, mean age 38.6, mean BMI 30.5; 77% had no prior diagnosis.",
+    "old_quote": "Apenas 23% tinham diagnóstico prévio de lipedema (77% subdiagnosticadas)"
+   },
+   {
+    "claim": "SCR-LIP-000592",
+    "i": 5,
+    "statement": "Lipedema onset or worsening is frequently reported at female hormonal transitions, especially puberty, and also pregnancy and menopause.",
+    "stance": "supporting",
+    "finding": "In 115 patients with lower-limb edema, lipedema confirmed in 71%, all women; perceived triggers puberty 49%, pregnancy 22%, massive weight loss 22%; family history 46%.",
+    "old_quote": "Apenas 23% tinham diagnóstico prévio de lipedema (77% subdiagnosticadas)"
+   },
+   {
+    "claim": "SCR-LIP-000593",
+    "i": 5,
+    "statement": "A positive family history is frequently reported among people with lipedema, though reported frequencies vary widely.",
+    "stance": "supporting",
+    "finding": "In a Saudi cohort with clinically confirmed lipedema (71% of 115), positive family history in 46%, mainly mothers and sisters.",
+    "old_quote": "Apenas 23% tinham diagnóstico prévio de lipedema (77% subdiagnosticadas)"
+   },
+   {
+    "claim": "SCR-LIP-000602",
+    "i": 0,
+    "statement": "Lipedema is frequently reported to be underdiagnosed or misdiagnosed, most often as obesity or lymphedema.",
+    "stance": "supporting",
+    "finding": "Specialised clinic, 115 women: only 23% had a prior lipedema diagnosis; clinical diagnosis confirmed in 71% (82/115).",
+    "old_quote": "Apenas 23% tinham diagnóstico prévio de lipedema (77% subdiagnosticadas); diagnóstico clínico confirmado em 71% (82/115)"
+   },
+   {
+    "claim": "SCR-LIP-000613",
+    "i": 2,
+    "statement": "Thyroid disorders, particularly hypothyroidism, are frequently reported as comorbidities among people with lipedema.",
+    "stance": "supporting",
+    "finding": "In Saudi patients with lipedema, hypothyroidism was reported as a comorbidity in 16%, ahead of varicose veins (10%) and migraine (6%). There was no control group or adjusted analysis.",
+    "old_quote": "Comorbidades: hipotireoidismo 16%, varizes 10%, enxaqueca 6%"
+   },
+   {
+    "claim": "SCR-LIP-000679",
+    "i": 3,
+    "statement": "Varicose veins, telangiectasias and chronic venous disease are reported in a variable and sometimes large proportion of people with lipedema.",
+    "stance": "supporting",
+    "finding": "In 82 lipedema patients in Saudi Arabia, varicose veins were reported as comorbidity in 10% and seen on examination in 36%, telangiectasias in 64%; history of deep vein thrombosis (4%) and pulmonary embolism (3%) was rare.",
+    "old_quote": "telangiectasias 64%, varizes 36%"
+   },
+   {
+    "claim": "SCR-LIP-000724",
+    "i": 0,
+    "statement": "A positive family history is frequently reported in people with lipedema, with affected relatives predominantly female.",
+    "stance": "supporting",
+    "finding": "In 115 patients with lower-limb edema, lipedema confirmed in 71%; positive family history in 46%, predominantly mothers and sisters.",
+    "old_quote": "Apenas 23% tinham diagnóstico prévio de lipedema (77% subdiagnosticadas)"
+   },
+   {
+    "claim": "SCR-LIP-000763",
+    "i": 0,
+    "statement": "A substantial share of women with lipedema have no prior diagnosis, and reaching one often requires several consultations.",
+    "stance": "supporting",
+    "finding": "Of 115 women attending a specialised clinic, lipedema was clinically confirmed in 71% (82), and only 23% had a previous lipedema diagnosis.",
+    "old_quote": "Apenas 23% tinham diagnóstico prévio de lipedema (77% subdiagnosticadas); diagnóstico clínico confirmado em 71% (82/115)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.3205/iprs000161",
+  "title": "Lipedema in a male patient: report of a rare case - management and review of the literature",
+  "markdown": "/Users/alexandreamato/lipedema/Acervo Geral/markdown/Bertlich_2021_Lipedema.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_3205_iprs000161.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Acervo Geral/fichas/Bertlich_2021_Lipedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000590",
+    "i": 4,
+    "statement": "Lipedema is reported almost exclusively in women.",
+    "stance": "refines",
+    "finding": "Male case report, only the third idiopathic male case known; two of three known male cases had hepatic or endocrine disorders, suggesting a hormonal route via peripheral aromatisation of androgens.",
+    "old_quote": "a observação consistente de história hepática/hormonal anormal nos três casos idiopáticos masculinos publicados (cirrose etiltóxica, abuso de álcool, diabetes tipo I) reforça a hipótese de etiologia hormonal — possivelmente via aromatização periférica de andrógenos a estrógenos em fígado disfunciona"
+   },
+   {
+    "claim": "SCR-LIP-000592",
+    "i": 14,
+    "statement": "Lipedema onset or worsening is frequently reported at female hormonal transitions, especially puberty, and also pregnancy and menopause.",
+    "stance": "refines",
+    "finding": "Male case report: the three published idiopathic male cases had hepatic or hormonal abnormalities (alcoholic cirrhosis, alcohol abuse, type 1 diabetes), proposed to act via peripheral aromatization of androgens to estrogens.",
+    "old_quote": "a observação consistente de história hepática/hormonal anormal nos três casos idiopáticos masculinos publicados (cirrose etiltóxica, abuso de álcool, diabetes tipo I) reforça a hipótese de etiologia hormonal — possivelmente via aromatização periférica de andrógenos a estrógenos em fígado disfunciona"
+   },
+   {
+    "claim": "SCR-LIP-000654",
+    "i": 2,
+    "statement": "Improvements after liposuction for lipedema are reported to persist for years without clinically relevant deterioration.",
+    "stance": "supporting",
+    "finding": "Case report of a male stage IV patient: three uneventful tumescent sessions (8000 mL) reduced thigh volume and resolved symptoms, with no recurrence at 2.5 years despite 20 kg weight gain.",
+    "old_quote": "Três sessões de lipoaspiração tumescente sem intercorrências; 8.000 ml de gordura removida no total Redução significativa de volume e circunferência da coxa em 4 meses pós-primeira sessão Ausência de recidiva após 2,5 anos de seguimento"
+   },
+   {
+    "claim": "SCR-LIP-000731",
+    "i": 5,
+    "statement": "Liposuction for lipedema is associated with reduced limb circumference and volume compared with preoperative status.",
+    "stance": "supporting",
+    "finding": "Male stage IV lipedema case: three tumescent liposuction sessions removed ~8,000 mL, with significant thigh volume and circumference reduction at 4 months and no recurrence at 2.5 years.",
+    "old_quote": "Três sessões de lipoaspiração tumescente sem intercorrências; 8.000 ml de gordura removida no total Redução significativa de volume e circunferência da coxa em 4 meses pós-primeira sessão Ausência de recidiva após 2,5 anos de seguimento"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1111/iwj.12949",
+  "title": "Lipoedema is not lymphoedema: A review of current literature",
+  "markdown": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/markdown/Shavit_2018_Lipoedema.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/fichas/Shavit_2018_Lipoedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000580",
+    "i": 1,
+    "statement": "Foot sparing, a negative Stemmer sign, bilateral symmetry, easy bruising and painful fat help distinguish lipedema from lymphedema clinically.",
+    "stance": "supporting",
+    "finding": "Literature review: lipoedema differs from lymphoedema by negative Stemmer sign, no foot involvement, spontaneous pain and bruising, bilateral symmetry, plus distinct histopathology; proposes a diagnostic algorithm.",
+    "old_quote": "Lipoedema é distinto do linfedema: sinal de Stemmer negativo, sem envolvimento dos pés, dor e equimoses espontâneas, bilateral e simétrico"
+   },
+   {
+    "claim": "SCR-LIP-000602",
+    "i": 5,
+    "statement": "Lipedema is frequently reported to be underdiagnosed or misdiagnosed, most often as obesity or lymphedema.",
+    "stance": "supporting",
+    "finding": "Review states lipedema is globally misdiagnosed or underdiagnosed and proposes a diagnostic algorithm starting with unilateral vs bilateral presentation and Stemmer sign.",
+    "old_quote": "Algoritmo diagnóstico original proposto (Figura 3): 1º passo = unilateral vs bilateral; bilateral não-depressível sem eritema = suspeita de lipoedema vs Stemmer+ (linfedema) vs obesidade vs lipodermatoesclerose"
+   },
+   {
+    "claim": "SCR-LIP-000710",
+    "i": 6,
+    "statement": "Lipedema is frequently misdiagnosed as obesity or lymphedema.",
+    "stance": "supporting",
+    "finding": "Review stating lipoedema is globally misdiagnosed or underdiagnosed; proposes a diagnostic algorithm separating it from lymphoedema, obesity and lipodermatosclerosis.",
+    "old_quote": "Algoritmo diagnóstico original proposto (Figura 3): 1º passo = unilateral vs bilateral; bilateral não-depressível sem eritema = suspeita de lipoedema vs Stemmer+ (linfedema) vs obesidade vs lipodermatoesclerose"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1177/02683555211068953",
+  "title": "Reply letter to the editor regarding ultrasound examination for en-suite measurements in lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Alexandre_2022_Reply letter to the editor regarding ultrasound examination for en-suit.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_1177_02683555211068953.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Alexandre_2022_Reply letter to the editor regarding ultrasound examination for en-suit.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000596",
+    "i": 2,
+    "statement": "Increased subcutaneous thickness on ultrasound is associated with lipedema and may discriminate affected limbs from non-lipedema limbs using site-specific cutoffs.",
+    "stance": "context",
+    "finding": "Reply letter defends the ultrasound cutoff approach, citing mean thigh subcutaneous thickness of 20.9 mm in lipedema vs 12.67 mm in controls.",
+    "old_quote": "Medições próprias (Amato et al. 2021): espessura média do tecido subcutâneo na coxa — 20,9 mm (lipedema) vs 12,67 mm (controles)"
+   },
+   {
+    "claim": "SCR-LIP-000607",
+    "i": 5,
+    "statement": "Ultrasound, body-composition and lymphatic imaging measures are reported to discriminate lipedema from controls or related conditions.",
+    "stance": "supporting",
+    "finding": "Reply letter states lipedema is frequently underdiagnosed and defends ultrasound cutoffs; mean subcutaneous thigh thickness 20.9 mm in lipedema vs 12.67 mm in controls.",
+    "old_quote": "Medições próprias (Amato et al. 2021): espessura média do tecido subcutâneo na coxa — 20,9 mm (lipedema) vs 12,67 mm (controles)"
+   },
+   {
+    "claim": "SCR-LIP-000710",
+    "i": 11,
+    "statement": "Lipedema is frequently misdiagnosed as obesity or lymphedema.",
+    "stance": "supporting",
+    "finding": "Reply letter: lipedema is frequently underdiagnosed and confused with obesity and lymphedema; reports mean thigh subcutaneous thickness 20.9 mm in lipedema vs 12.67 mm in controls on ultrasound.",
+    "old_quote": "Medições próprias (Amato et al. 2021): espessura média do tecido subcutâneo na coxa — 20,9 mm (lipedema) vs 12,67 mm (controles)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1016/j.bjps.2022.12.004",
+  "title": "Summary document on safety and recommendations on liposuction for lipoedema: Joint British association of aesthetic plastic surgeons (BAAPS)/British association of plastic reconstructive and aesthetic surgeons (BAPRAS) expert liposuction group",
+  "markdown": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/markdown/Dancey_2022_BAA_safety_recommendations_liposuction.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/fichas/Dancey_2022_BAA_safety_recommendations_liposuction.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000665",
+    "i": 5,
+    "statement": "Guidelines and consensus statements recommend multidisciplinary lipedema care that includes psychosocial support or psychological assessment alongside physical treatment.",
+    "stance": "supporting",
+    "finding": "BAAPS/BAPRAS consensus requires a multidisciplinary team and mandatory preoperative psychological assessment before liposuction for lipoedema.",
+    "old_quote": "Critérios de seleção para lipoaspiração no lipedema: persistência de sintomas por >12 meses, incapacidade funcional considerável, peso estável por 12 meses, e IMC < 35 kg/m²"
+   },
+   {
+    "claim": "SCR-LIP-000667",
+    "i": 1,
+    "statement": "Liposuction is recommended by many guidelines for selected patients with persistent symptoms despite conservative care, although some restrict it to research settings.",
+    "stance": "supporting",
+    "finding": "BAAPS/BAPRAS consensus: liposuction only if symptoms persist >12 months, considerable functional impairment, stable weight for 12 months and BMI <35, with multidisciplinary team and preoperative psychological assessment.",
+    "old_quote": "Critérios de seleção para lipoaspiração no lipedema: persistência de sintomas por >12 meses, incapacidade funcional considerável, peso estável por 12 meses, e IMC < 35 kg/m²"
+   },
+   {
+    "claim": "SCR-LIP-000748",
+    "i": 5,
+    "statement": "Guidelines and expert consensus recommend conservative therapy as first-line lipedema management, reserving liposuction for symptoms that persist despite it.",
+    "stance": "supporting",
+    "finding": "BAAPS/BAPRAS expert consensus: conservative measures first; liposuction only with symptoms persisting >12 months, considerable functional impairment, stable weight for 12 months and BMI <35.",
+    "old_quote": "Critérios de seleção para lipoaspiração no lipedema: persistência de sintomas por >12 meses, incapacidade funcional considerável, peso estável por 12 meses, e IMC < 35 kg/m²"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1016/j.jpsychores.2026.112562",
+  "title": "A retrospective cross-sectional study comparing health-related quality-of-life in females with lipoedema and bilateral leg lymphoedema.",
+  "markdown": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/markdown/Stellmaker_2026_hrqol_lipoedema_lymphoedema.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/fichas/Stellmaker_2026_hrqol_lipoedema_lymphoedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000578",
+    "i": 9,
+    "statement": "Lipedema is a clinical entity distinct from obesity and lymphedema, although the three conditions can coexist.",
+    "stance": "refines",
+    "finding": "In 151 women, lipoedema (90) had higher LYMQOL symptom, appearance and mood burden and worse LSIDS-L neurological scores than bilateral leg lymphoedema (61), despite similar symptoms.",
+    "old_quote": "LSIDS-L — Lipedema scored worse in: sensação neurológica (2,67 ± 2,22 vs 1,88 ± 2,22; p=0,003; rB=0,29) refletindo dor alodínica/neuropática, picadas e formigamento"
+   },
+   {
+    "claim": "SCR-LIP-000784",
+    "i": 0,
+    "statement": "Lipedema and lymphedema may differ in disease-specific quality-of-life profile, with lipedema reported worse on symptom, appearance and mood domains.",
+    "stance": "supporting",
+    "finding": "In 151 women, lipoedema (n=90) had higher LYMQOL-leg burden for symptoms (p=0.003), appearance (p=0.003) and mood (p=0.011) and worse LSIDS-L neurological scores than bilateral lymphoedema (n=61).",
+    "old_quote": "LSIDS-L — Lipedema scored worse in: sensação neurológica (2,67 ± 2,22 vs 1,88 ± 2,22; p=0,003; rB=0,29) refletindo dor alodínica/neuropática, picadas e formigamento"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1016/j.remn.2018.06.008",
+  "title": "Hallazgos linfogammagráficos en pacientes con lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/FornerCordero_2018_hallazgos_linfogammagraficos_lipedema.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/FornerCordero_2018_hallazgos_linfogammagraficos_lipedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000603",
+    "i": 0,
+    "statement": "Diagnosis of lipedema is frequently delayed, often by decades after symptom onset and after multiple consultations.",
+    "stance": "supporting",
+    "finding": "83 women: symptom onset at mean 20.4 years, diagnosis at mean 46.5 years (mean delay 26.1 years); lymphoscintigraphic alterations in 47%.",
+    "old_quote": "início dos sintomas em média aos 20,4 anos, diagnóstico em média aos 46,5 anos (atraso diagnóstico de 26,1 anos)"
+   },
+   {
+    "claim": "SCR-LIP-000762",
+    "i": 1,
+    "statement": "Lipedema is typically diagnosed many years after symptom onset.",
+    "stance": "supporting",
+    "finding": "In 83 women with lipedema, symptoms began at mean age 20.4 and diagnosis came at mean age 46.5, a mean delay of 26.1 years.",
+    "old_quote": "início dos sintomas em média aos 20,4 anos, diagnóstico em média aos 46,5 anos (atraso diagnóstico de 26,1 anos)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.64898/2025.12.01.25341350",
+  "title": "The Lipedema Phenotype is Inversely Associated with Celiac Disease Autoimmunity: Testing the Immunological Shield Hypothesis in NHANES",
+  "markdown": "/Users/alexandreamato/lipedema/Pessoal/markdown/amato_2025_celiac-nhanes.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_64898_2025_12_01_25341350.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Pessoal/fichas/amato_2025_celiac-nhanes.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000627",
+    "i": 0,
+    "statement": "Lipedema and lipedema-like peripheral fat distribution may be associated with greater insulin sensitivity than comparable obesity, though findings are mixed.",
+    "stance": "supporting",
+    "finding": "In NHANES women, a DXA-defined lipedema-like phenotype (leg-to-trunk fat ratio >90th percentile, not diagnosed lipedema) had 44.2% lower median HOMA-IR (p<0.001) than other women, not obesity-matched.",
+    "old_quote": "HOMA-IR mediano 44,2% menor no fenótipo lipedema (1,35 [IQR 0,95–2,01] vs 2,42 [IQR 1,47–4,30]; p<0,001)"
+   },
+   {
+    "claim": "SCR-LIP-000747",
+    "i": 2,
+    "statement": "DXA regional fat measures are used in lipedema studies as descriptive variables or as proxy definitions of a lipedema-like phenotype.",
+    "stance": "supporting",
+    "finding": "In NHANES women, a lipedema-like phenotype defined by DXA leg-to-trunk fat ratio >90th percentile had 44.2% lower HOMA-IR (p<0.001); exploratory, unvalidated proxy.",
+    "old_quote": "HOMA-IR mediano 44,2% menor no fenótipo lipedema (1,35 [IQR 0,95–2,01] vs 2,42 [IQR 1,47–4,30]; p<0,001)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1177/02683555251410009",
+  "title": "Health-related quality of life among lipedema patients: A systematic review and meta-analysis",
+  "markdown": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/markdown/Gunay_2025_HRQoL.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Qualidade de Vida e Saúde Mental/fichas/Gunay_2025_HRQoL.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000691",
+    "i": 0,
+    "statement": "Health-related quality of life in lipedema is reduced across physical, psychological and social domains compared with population norms or healthy controls.",
+    "stance": "supporting",
+    "finding": "Meta-analysis: SF-36/RAND-36 reduced in all domains vs norms, largest deficits in energy/fatigue (43.50 vs 59.4), bodily pain (51.77 vs 77.4), role physical (51.10 vs 82.4); emotional well-being 64.19 vs 73.2.",
+    "old_quote": "Emotional well-being: 64,19 (IC 95% 59,86–68,52) vs norma 73,2 — ansiedade/depressão frequentes; I²=89,41%"
+   },
+   {
+    "claim": "SCR-LIP-000787",
+    "i": 3,
+    "statement": "Compared with healthy controls or population norms, women with lipedema report more depressive and anxiety symptoms and poorer emotional well-being.",
+    "stance": "supporting",
+    "finding": "Meta-analysis: emotional well-being 64.19 (95% CI 59.86-68.52) vs norm 73.2 in lipedema, reflecting frequent anxiety/depression; high heterogeneity (I²=89.41%).",
+    "old_quote": "Emotional well-being: 64,19 (IC 95% 59,86–68,52) vs norma 73,2 — ansiedade/depressão frequentes; I²=89,41%"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.4236/jbise.2025.188026",
+  "title": "Case Report of Painful Nodules in Lipedema: Correlation between Qualitative Ultrasonographic Classification and Histological Findings",
+  "markdown": "/Users/alexandreamato/lipedema/Pessoal/markdown/vargas_2025_nodules-case-report.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Pessoal/fichas/vargas_2025_nodules-case-report.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000598",
+    "i": 1,
+    "statement": "Qualitative ultrasound patterns of dermis and hypodermis, including septal changes and hyperechoic nodules, may classify structural tissue alterations in lipedema.",
+    "stance": "supporting",
+    "finding": "Case report: an LDHC 3 echogenic nodule with irregular borders matching a painful point correlated with histology, proposed as a 'virtual biopsy' avoiding invasive biopsy in typical cases.",
+    "old_quote": "LDHC como 'biópsia virtual': a combinação de nódulo ecogênico LDHC 3 com bordes irregulares, ausência de achados de lipoma e ponto doloroso correspondente permite dispensar biópsia invasiva em casos típicos"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1016/j.jvsv.2026.102585",
+  "title": "Association between Pain, BMI, and Clinical Characteristics in Lipoedema: Segmental Analysis Using Bioimpedance",
+  "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/Pusic_2026_Association.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Fisiopatologia/fichas/Pusic_2026_Association.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000617",
+    "i": 2,
+    "statement": "Pain is reported by most people with lipedema and is more frequent and more disabling than in matched comparison groups.",
+    "stance": "supporting",
+    "finding": "Pain was present in most women with lipedema regardless of BMI, stage or morphological type, and correlated most strongly with touch hypersensitivity and leg heaviness.",
+    "old_quote": "Pain showed the strongest associations with touch hypersensitivity and leg heaviness."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.3389/fcell.2025.1691161",
+  "title": "Lipedema and adipose tissue: current understanding, controversies, and future directions",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Rabiee_2025_Lipedema.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_3389_fcell_2025_1691161.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Rabiee_2025_Lipedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000634",
+    "i": 2,
+    "statement": "Macrophages in lipedema tissue are reported to show a predominantly alternatively activated, anti-inflammatory phenotype rather than a classical pro-inflammatory one.",
+    "stance": "supporting",
+    "finding": "Review reports M2 macrophage predominance in lipedema, contrasting with the M1 response of obesity, with stage-dependent hypertrophy and progressive fibrosis.",
+    "old_quote": "estágios avançados exibem crown-like structures de adipócitos necróticos circundados por macrófagos CD68+ e proliferação de células-tronco derivadas do tecido adiposo"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.5772/intechopen.96402",
+  "title": "Estrogen as a Contributing Factor to the Development of Lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Sara_2021_Estrogen as a Contributing Factor to the Development of Lipedema.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_5772_intechopen_96402.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/fichas/Sara_2021_Estrogen as a Contributing Factor to the Development of Lipedema.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000643",
+    "i": 5,
+    "statement": "Altered estrogen signalling in affected adipose tissue, including an imbalanced estrogen receptor pattern and local aromatase activity, is proposed as a lipedema mechanism.",
+    "stance": "supporting",
+    "finding": "Review: estrogen and its receptors (ERalpha, ERbeta, GPER) influence pathogenesis; reduced ERalpha and increased ERbeta in gluteofemoral fat parallel lipedema fat distribution.",
+    "old_quote": "Lipedema afeta ~11% das mulheres no mundo e tem início ou agravamento em janelas de flutuação hormonal (puberdade, parto, menopausa)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.3390/nu17183014",
+  "title": "Exploring the Anti-Inflammatory Potential of a Mediterranean-Style Ketogenic Diet in Women with Lipedema",
+  "markdown": "/Users/alexandreamato/lipedema/Dieta e Nutrição/markdown/Jeziorek_2025_Exploring.md",
+  "pdf": "/Users/alexandreamato/lipedema/pdfs/10_3390_nu17183014.pdf",
+  "ficha": "/Users/alexandreamato/lipedema/Dieta e Nutrição/fichas/Jeziorek_2025_Exploring.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000663",
+    "i": 0,
+    "statement": "Ketogenic or low-carbohydrate diets are associated with reduced systemic inflammatory markers in lipedema, but not clearly more than low-fat diets.",
+    "stance": "supporting",
+    "finding": "A 7-month Mediterranean-style ketogenic diet reduced hs-CRP (3.44 to 2.99, p=0.016) and IL-6 (8.93 to 8.54, p=0.034), along with weight, body fat and limb circumferences.",
+    "old_quote": "Inflamação sistêmica no lipedema: hs-CRP 3,44 -> 2,99 mg/dL, change -0,39 (p=0,016); IL-6 8,93 -> 8,54 pg/mL, change -0,33 (p=0,034)"
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1007/s00266-026-05889-x",
+  "title": "Optimizing Liposuction in Lipedema Patients: A Novel Approach with Perioperative and Intraoperative Ultrasound",
+  "markdown": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/markdown/Munoz_2026_Liposuction_ultrasound.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/fichas/Munoz_2026_Liposuction_ultrasound.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000690",
+    "i": 5,
+    "statement": "Tumescent liposuction with vibrating microcannulas emerged around the turn of the century as the main surgical treatment for lipedema, complementing decongestive therapy.",
+    "stance": "context",
+    "finding": "Perioperative and intraoperative ultrasound was used to optimize liposuction; a dermal thickness measure fell from 9.9 mm to 6.3 mm post-op (p<0.05), 5.8 mm at 3 months.",
+    "old_quote": "D1 reduziu de 9,9 mm (pré) para 6,3 mm (pós-op imediato), p<0,05, mantendo 5,8 mm aos 3 meses."
+   }
+  ]
+ },
+ {
+  "ref": "DOI:10.1007/s11695-025-08021-1",
+  "title": "Lipedema after Bariatric and Metabolic Surgery: A Scoping Review",
+  "markdown": "/Users/alexandreamato/lipedema/Comorbidades/markdown/Zevallos_2025_lipedema_bariatric_metabolic_surgery.md",
+  "pdf": null,
+  "ficha": "/Users/alexandreamato/lipedema/Comorbidades/fichas/Zevallos_2025_lipedema_bariatric_metabolic_surgery.json",
+  "rows": [
+   {
+    "claim": "SCR-LIP-000720",
+    "i": 1,
+    "statement": "Weight loss, including after bariatric surgery, may fail to relieve limb pain and other core lipedema symptoms in many patients.",
+    "stance": "context",
+    "finding": "Scoping review of 5 studies (49 patients): despite excess weight loss >70%, pain VAS rose from 7.30 to 7.92 after surgery.",
+    "old_quote": "Apesar do EWL >70%, escore VAS de dor AUMENTOU pós-operatoriamente: 7,30 (pré) → 7,92 (pós)"
+   }
+  ]
+ }
+]

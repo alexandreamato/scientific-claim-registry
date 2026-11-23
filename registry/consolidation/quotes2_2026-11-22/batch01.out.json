@@ -1,0 +1,342 @@
+[
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000593",
+  "i": 3,
+  "quote": "It has been reported that up to 60% of patients with lipedema have an affected first-degree relative with the same condition.",
+  "quote_location": "Introduction, Etiology",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000607",
+  "i": 6,
+  "quote": "Based on the findings by Amato et al. (2021), the suggested ultrasound thresholds for diagnosing lipedema were 11.7 mm for the pretibial region, 11.9 mm for the thigh, and 8.4 mm for the lateral leg, with corresponding sensitivities of 0.77---0.79 and specificities up to 0.96. These values were derived from ROC curve analysis in a single-center study of 89 women and have not yet been externally validated or standardized across centers.",
+  "quote_location": "Diagnosis, Imaging",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000617",
+  "i": 6,
+  "quote": "Additionally, pain in lipedema appears to be multifactorial. It is thought to arise from a combination of microvascular dysfunction, chronic inflammation, and increased interstitial pressure that may compress peripheral nerves.",
+  "quote_location": "Pathophysiology",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000639",
+  "i": 4,
+  "quote": "It is thought to arise from a combination of microvascular dysfunction, chronic inflammation, and increased interstitial pressure that may compress peripheral nerves. Patients often report spontaneous pain, allodynia, and tenderness, which are not fully explained by mechanical load or obesity alone. Neuroinflammatory processes and altered sympathetic nerve signaling have also been implicated in pain sensitization pathways.",
+  "quote_location": "Pathophysiology",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000643",
+  "i": 7,
+  "quote": "Furthermore, gene expression studies show increased aromatase *CYP19A1* --- the enzyme that converts androgens to estrogen --- in lipedema subcutaneous fat compared to healthy controls and even to the abdominal fat of the same patient. Additionally, estrogen has been found to induce *ZNF423*, a transcription factor also upregulated in lipedema.",
+  "quote_location": "Pathophysiology, Hormonal factors",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000645",
+  "i": 5,
+  "quote": "Based on the analyses of familial clusters, in which the most affected family members are grandmothers and mothers, an autosomal dominant inheritance pattern with incomplete penetrance (sex limitation) may be suggested. Mutations in genes like *AKR1C1* (linked to adipogenesis and progesterone levels) and *PIT1* (involved in growth and sex hormones) have been found in affected families.",
+  "quote_location": "Introduction, Etiology",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000665",
+  "i": 6,
+  "quote": "A holistic approach to lipedema treatment acknowledges the interplay between physical and psychological health. Incorporating psychological therapies alongside medical and physical interventions can lead to more comprehensive and effective management of the condition.",
+  "quote_location": "Treatment, Psychological interventions",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000666",
+  "i": 0,
+  "quote": "Therefore, the main pillars of lipedema management are conservative treatments and surgical or other nonconservative interventions.",
+  "quote_location": "Treatment",
+  "finding_ok": false,
+  "reason": "finding named WAL/PAL liposuction, which the article does not mention",
+  "finding": "Dermatology narrative review lists conservative care (combined decongestive therapy, flat-knit class II/III compression garments, anti-inflammatory diets, physical activity), off-label GLP-1/GIP receptor agonists, and tumescent liposuction for patients who do not respond sufficiently to conservative treatment; no original data."
+ },
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000683",
+  "i": 1,
+  "quote": "Concurrently, early microangiopathy and increased endothelial permeability have been identified, even in initial disease stages, marked by disrupted tight junctions and altered endothelial behavior.",
+  "quote_location": "Pathophysiology, Immune and vascular dysfunction",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000690",
+  "i": 4,
+  "quote": "For patients who do not respond sufficiently to conservative treatments, tumescent liposuction has emerged as a reliable surgical option.",
+  "quote_location": "Treatment, Tumescent liposuction",
+  "finding_ok": false,
+  "reason": "article does not mention water-jet or power-assisted liposuction",
+  "finding": "Dermatology narrative review describes tumescent liposuction, performed with a tissue- and lymph-vessel-conserving method per the German S2k guideline and followed by decongestive therapy, as a reliable surgical option for patients who do not respond sufficiently to conservative treatment; no original data."
+ },
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000708",
+  "i": 5,
+  "quote": "Based on the findings by Amato et al. (2021), the suggested ultrasound thresholds for diagnosing lipedema were 11.7 mm for the pretibial region, 11.9 mm for the thigh, and 8.4 mm for the lateral leg, with corresponding sensitivities of 0.77---0.79 and specificities up to 0.96. These values were derived from ROC curve analysis in a single-center study of 89 women and have not yet been externally validated or standardized across centers.",
+  "quote_location": "Diagnosis, Imaging",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000711",
+  "i": 1,
+  "quote": "An optimal cutoff value of 0.384 was identified as a potential indicator of lipedema, while values below 0.383 were considered useful for excluding this condition with reasonable confidence.",
+  "quote_location": "Diagnosis, Imaging (DEXA)",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000718",
+  "i": 4,
+  "quote": "An optimal cutoff value of 0.384 was identified as a potential indicator of lipedema, while values below 0.383 were considered useful for excluding this condition with reasonable confidence.",
+  "quote_location": "Diagnosis, Imaging (DEXA)",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000739",
+  "i": 0,
+  "quote": "An optimal cutoff value of 0.384 was identified as a potential indicator of lipedema, while values below 0.383 were considered useful for excluding this condition with reasonable confidence.",
+  "quote_location": "Diagnosis, Imaging (DEXA)",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000748",
+  "i": 6,
+  "quote": "For patients who do not respond sufficiently to conservative treatments, tumescent liposuction has emerged as a reliable surgical option.",
+  "quote_location": "Treatment, Tumescent liposuction",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1016/j.abd.2025.501270",
+  "claim": "SCR-LIP-000765",
+  "i": 4,
+  "quote": "Currently, there is no reliable biomarker or widely accessible diagnostic tool for lipedema; diagnosis is based primarily on clinical history and physical examination.",
+  "quote_location": "Introduction",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1007/s00266-025-05192-1",
+  "claim": "SCR-LIP-000606",
+  "i": 5,
+  "quote": "The study identified that abdominal involvement increases with the severity of lipedema, with 31% of patients with stage II lipedema and 70% of those with stage III lipedema exhibiting abdominal manifestations. The proposed diagnostic algorithm includes maximum, major, and minor criteria, such as symmetrical fat deposition, pain, and non-responsiveness to diet and exercise.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1007/s00266-025-05192-1",
+  "claim": "SCR-LIP-000707",
+  "i": 3,
+  "quote": "The study identified that abdominal involvement increases with the severity of lipedema, with 31% of patients with stage II lipedema and 70% of those with stage III lipedema exhibiting abdominal manifestations. The proposed diagnostic algorithm includes maximum, major, and minor criteria, such as symmetrical fat deposition, pain, and non-responsiveness to diet and exercise.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1007/s00266-025-05192-1",
+  "claim": "SCR-LIP-000769",
+  "i": 1,
+  "quote": "While further prospective, multicenter studies are necessary to validate these criteria and assess their broader applicability, this work represents an important step toward improving diagnostic accuracy and therapeutic outcomes for patients with abdominal lipedema.",
+  "quote_location": "Conclusion",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.3389/fgwh.2025.1629077",
+  "claim": "SCR-LIP-000692",
+  "i": 2,
+  "quote": "PHQ-9 results showed that 50.9% of participants exhibited moderate to severe depressive symptoms.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.3389/fgwh.2025.1629077",
+  "claim": "SCR-LIP-000779",
+  "i": 1,
+  "quote": "PHQ-9 results showed that 50.9% of participants exhibited moderate to severe depressive symptoms.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.3389/fgwh.2025.1629077",
+  "claim": "SCR-LIP-000785",
+  "i": 3,
+  "quote": "PHQ-9 results showed that 50.9% of participants exhibited moderate to severe depressive symptoms.",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1016/j.jdmv.2023.06.002",
+  "claim": "SCR-LIP-000589",
+  "i": 0,
+  "quote": "In this population, 7.7% (*n* = 36) of the patients had lipoedema, 3.7% (*n* = 17) lymphoedema, 3% (*n* = 14) stage 3 obesity (Table 1).",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1016/j.jdmv.2023.06.002",
+  "claim": "SCR-LIP-000680",
+  "i": 1,
+  "quote": "| Varicose vein       |             |             |             |             |            |\n| n                   | 116         | 7           | 2           | 5           | 102        |\n| %                   | 25.0        | 19.4        | 11.8        | 35.7        | 25.6       |",
+  "quote_location": "Results, Table 1 (columns: Total, Lipoedema, Lymphoedema, Obesity 3, CVI only)",
+  "finding_ok": false,
+  "reason": "the 44.4% vs 40.5% is ultrasound-detected oedema, not ankle oedema",
+  "finding": "Retrospective review of 464 women at a vein clinic for symptomatic superficial venous disorder: lipoedema in 7.7% (36); varicose veins in 19.4% of the lipoedema group vs 25.6% with CVI only, and ultrasound-detected oedema 44.4% vs 40.5%; single centre, retrospective, no statistical comparison."
+ },
+ {
+  "ref": "DOI:10.7759/cureus.88809",
+  "claim": "SCR-LIP-000612",
+  "i": 2,
+  "quote": "In this study of 354 women, the prevalence of ADHD symptoms was 76.9% in the lipedema group versus 54% without, yielding a relative risk of 1.424 (p < 0.0001), with stronger correlations in impulsivity domains, potentially reflecting evolutionary overlaps in adaptive traits turned maladaptive today.",
+  "quote_location": "Main text",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.7759/cureus.88809",
+  "claim": "SCR-LIP-000632",
+  "i": 0,
+  "quote": "The gynoid distribution of fat - concentrated in the thighs, hips, and legs - stored energy efficiently and provided climatic and cardiovascular protection, in contrast to visceral fat, more common in men",
+  "quote_location": "Main text",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1111/dth.14364",
+  "claim": "SCR-LIP-000651",
+  "i": 4,
+  "quote": "Recently, Wollina and Heinig reported 111 patients with lipedema, who did not respond to CDT, treated by microcannular tumescent liposuction. Although the median total volume of the removed fat was relatively low (4.7 L), after the treatment, the pain measured by 10-point visual analog scale was reduced from 7.8 ± 2.1 to 2.2 ± 1.3.",
+  "quote_location": "Treatment, Surgical treatment",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1111/dth.14364",
+  "claim": "SCR-LIP-000669",
+  "i": 4,
+  "quote": "Conservative treatments do not to achieve a long-lasting improvement in lipedema and cannot prevent progression of the disease. Their effect on pain is either unproven or very limited.",
+  "quote_location": "Treatment, Conservative treatment",
+  "finding_ok": false,
+  "reason": "the 8-year durability comes from a different cited study (85 patients), not the 111-patient series",
+  "finding": "Narrative pain review: conservative treatments do not achieve long-lasting improvement and their effect on pain is unproven or very limited; it cites microcannular tumescent liposuction reducing VAS pain from 7.8 to 2.2 in 111 patients (Wollina & Heinig) and, in a separate 85-patient follow-up, pain improvement maintained 8 years after liposuction."
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28720",
+  "claim": "SCR-LIP-000713",
+  "i": 3,
+  "quote": "This technique provided evidence that edema was focal in patients with lymphedema, yet more diffuse in patients with lipedema.",
+  "quote_location": "Main text",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1002/jmri.28720",
+  "claim": "SCR-LIP-000737",
+  "i": 2,
+  "quote": "On behalf of the authors of Crescenzi et al,1 where the authors provided evidence for subcutaneous adipose tissue edema in women with lipedema using a novel magnetic resonance (MR) lymphangiography approach, here we reply and provide clarification regarding the importance of fibrosis presence, topography of limb involvement, and disease duration as requested in the commentary by Baklacı and Eyigör",
+  "quote_location": "Main text",
+  "finding_ok": false,
+  "reason": "the original study imaged the calf; whole-leg imaging was only a feasibility case example",
+  "finding": "Author response without new data: non-invasive 3T MR lymphangiography (performed at the calf) showed subcutaneous adipose tissue edema in women with lipedema, more diffuse than the focal edema of lymphedema; contrast-enhanced T1 MRI can discern fibrosis and sodium MRI may quantify tissue composition."
+ },
+ {
+  "ref": "DOI:10.1177/02683555211015887",
+  "claim": "SCR-LIP-000609",
+  "i": 2,
+  "quote": "Hypermobile joints were present in 50% of women with lipedema consistent with a connective tissue disease, such as hypermobile Ehlers Danlos Syndrome.",
+  "quote_location": "Section 1, Diagnosis (1.9)",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.64898/2025.12.02.25341445",
+  "claim": "SCR-LIP-000631",
+  "i": 0,
+  "quote": "Each 1-SD increase in LTR was associated with 20% lower cancer odds (OR 0.80; 95% CI 0.67–0.95; *P*=.011). This inverse association was robust among women without obesity (OR 0.67; 95% CI 0.53–0.85; *P*=.0007)",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1177/02683555251357094",
+  "claim": "SCR-LIP-000638",
+  "i": 0,
+  "quote": "The all-region algometric measurements in Group 1 were significantly lower than those in Group 2, within BMI levels of 25–29.9 kg/m<sup>2</sup> and ≥30 kg/m<sup>2</sup>",
+  "quote_location": "Abstract, Results",
+  "finding_ok": false,
+  "reason": "p-values in Table 3 include 0.002, not all <0.001",
+  "finding": "Cross-sectional study of 35 women with lipedema vs 36 healthy controls: pressure pain thresholds (algometry) were significantly lower in lipedema in all thigh and calf regions within both BMI strata (25–29.9 and ≥30 kg/m2; p ≤ 0.002); small sample."
+ },
+ {
+  "ref": "DOI:10.1007/s00266-026-05774-7",
+  "claim": "SCR-LIP-000656",
+  "i": 2,
+  "quote": "Among 93 cases, 17 patients (18.3%) developed postoperative seroma. Higher volumes of aspirated fat (% body weight) were significantly associated with seroma formation (7.27% vs. 5.84%, p = 0.005). Concomitant minor procedures were also linked to increased seroma incidence (p = 0.035). No seromas occurred in patients treated using ultrasound-assisted liposuction. Minor complications included one infection and one hematoma (1.07%).",
+  "quote_location": "Abstract, Results",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1177/000331979504600408",
+  "claim": "SCR-LIP-000675",
+  "i": 1,
+  "quote": "The lymphoscintigraphic findings of the patients suffering from lymphedema (Table IV) were very similar to those of the patients with lipedema.",
+  "quote_location": "Results",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ },
+ {
+  "ref": "DOI:10.1097/psn.0000000000000316",
+  "claim": "SCR-LIP-000710",
+  "i": 10,
+  "quote": "Lipedema is a fat disorder that is often misdiagnosed. It was first identified at the Mayo Clinic in 1940, but medical schools do not include it in their curriculum and is therefore poorly understood.",
+  "quote_location": "Abstract",
+  "finding_ok": false,
+  "reason": "'perpetuates misdiagnosis as obesity alone' is not in the article; the 50% sentence is split across a page break in the source",
+  "finding": "Nursing review without original data: lipedema is often misdiagnosed and poorly understood because medical schools do not teach it; about 50% of people diagnosed are also overweight or obese, which makes diagnosis difficult at times."
+ },
+ {
+  "ref": "DOI:10.19251/pwod/2025.3(3)",
+  "claim": "SCR-LIP-000753",
+  "i": 2,
+  "quote": "Anti-inflammatory, low-carbohydrate, ketogenic, gluten-free and low-sodium diets have all demonstrated promise in alleviating pain, reducing fluid retention and improving body composition.",
+  "quote_location": "Conclusions",
+  "finding_ok": true,
+  "reason": "verbatim span grounds the finding"
+ }
+]
