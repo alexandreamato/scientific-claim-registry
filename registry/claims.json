@@ -1,8 +1,8 @@
 {
   "registry": "SCR-LIP",
   "version": "0.1",
-  "date": "2026-11-22",
-  "count": 748,
+  "date": "2026-11-24",
+  "count": 756,
   "claims": [
     {
       "id": "SCR-LIP-000001",
@@ -53607,13 +53607,14 @@
           "quote": "Based on our results (Table 4), we suggest a cutoff of 11.7mm for pre-tibial region thickness measurements, with better accuracy, followed by a cut off of 17.9mm for thigh and a cutoff of 8.4mm for lateral leg thickness for the diagnosis of lipedema.",
           "extraction_confidence": "high",
           "stance_in_source_claim": "supporting",
-          "finding": "In 89 women, pre-tibial subcutaneous thickness was the best single discriminator (AUC 0.91; cutoff about 11.6-11.7 mm, sensitivity 0.79, specificity 0.96); cutoffs also proposed for anterior thigh, lateral leg and medial supramalleolar sites.",
+          "finding": "In 89 women, pre-tibial dermal plus subcutaneous thickness on ultrasound was the best single discriminator (AUC 0.91; suggested cutoff 11.7 mm; right side sensitivity 0.79, specificity 0.96), followed by suggested cutoffs of 17.9 mm for the thigh and 8.4 mm for the lateral leg.",
           "from_claims": [
             "SCR-LIP-000005",
             "SCR-LIP-000006"
           ],
           "quote_from_ficha": "Região pré-tibial: melhor preditor isolado com AUC excelente — direita 0,9079 (p<0,001), esquerda 0,9092 (p<0,001); cutoff ótimo 11,6 mm (D: sens 0,79, spec 0,96)",
-          "quote_location": "Discussion; Table 4"
+          "quote_location": "Discussion; Table 4",
+          "finding_before_recheck_2026_11_24": "In 89 women, pre-tibial subcutaneous thickness was the best single discriminator (AUC 0.91; cutoff about 11.6-11.7 mm, sensitivity 0.79, specificity 0.96); cutoffs also proposed for anterior thigh, lateral leg and medial supramalleolar sites."
         },
         {
           "ref": "DOI:10.1016/j.bjps.2023.05.056",
@@ -54024,7 +54025,7 @@
         }
       ],
       "created": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000005",
@@ -54112,6 +54113,11 @@
           "date": "2026-11-23",
           "event": "evidence removed (ingestion error)",
           "detail": "DOI:10.1007/s00266-025-05192-1: abdominal lipedema ultrasound study reports echogenicity and thickened septa only; no subcutaneous thickness measurement or cutoff, so it does not bear on a thickness-based proposition"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "finding corrected against the article",
+          "detail": "DOI:10.1177/02683555211002340: re-read after the library corrected its summaries (two-pass check, consolidation/findings_recheck_2026-11-24/): All numbers verified in the PDF: n=89 (abstract/methods); Table 4 pre-tibial AUC R 0.9079 / L 0.9092, optimal cutoff R 11.6 mm with sens 0.79 / spec 0.96; Discussion 'we suggest a cutoff of 11.7mm for pre-tibial ... 17.9mm for thigh and ... 8.4mm for lateral leg'. Supramalleolar AUC only moderate (0"
         }
       ],
       "statement_pt": "O aumento da espessura subcutânea na ultrassonografia está associado ao lipedema e pode discriminar membros afetados de membros sem lipedema por meio de pontos de corte específicos para cada local.",
@@ -54252,13 +54258,45 @@
           "_prov": {
             "quote_source": "article_fulltext"
           }
+        },
+        {
+          "ref": "DOI:10.1055/a-2982-7659",
+          "stance": "refines",
+          "study_design": "expert_opinion",
+          "n": null,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Lipedema: Clinical Features, Diagnosis, and Management",
+          "authors": "Akan Begoğlu F, Öztürk G",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "In conclusion, the ultrasonographic distinction between lipedema and lymphedema relies on layer-specific differences in thickness and echogenicity rather than on a simple normal-versus-abnormal dichotomy.",
+          "finding": "Letter to the editor (no new data) arguing that ultrasound separates lipedema from lymphedema by layer-specific thickness and echogenicity (thicker subcutaneous fat with largely unaltered dermis in lipedema; dermal thickening and hypoechogenicity in lymphedema), and recommending a standardized protocol assessing dermis and subcutis separately at predefined sites.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "refines",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Letter, conclusion",
+          "note": "Expert opinion based on a non-systematic selection of small studies."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000088",
@@ -54291,6 +54329,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.1111/j.1365-2133.2010.09810.x: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13); finding corrected against the article"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1055/a-2982-7659 (refines)"
         }
       ],
       "statement_pt": "A ultrassonografia pode diferenciar o lipedema do linfedema, já que o linfedema mostra espessamento dérmico e hipoecogenicidade, enquanto o lipedema mostra principalmente alterações subcutâneas."
@@ -55135,6 +55178,38 @@
           "from_claims": [
             "SCR-LIP-000423"
           ]
+        },
+        {
+          "ref": "DOI:10.3390/cimb48101038",
+          "stance": "supporting",
+          "study_design": "review",
+          "n": 102,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Narrative Review of Pathogenetic Mechanisms and Diagnostic Biomarkers in Adipose Tissue Remodelling and Adipokine Dysregulation in Lipedema",
+          "authors": "Sierawska O, Dudzińska W",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "these results lack sufficient external validation. Consequently, biomarker panels cannot presently replace clinical assessment.",
+          "finding": "The review's own position is that, although some multicomponent adipokine models reached up to 85% accuracy in a single cohort without external validation, biomarker panels cannot presently replace clinical assessment for diagnosing lipedema.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Conclusions",
+          "note": "Narrative review; the 85% figure comes from one cited cohort without cross-validation."
         }
       ],
       "relations": [],
@@ -55147,7 +55222,7 @@
         }
       ],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000048",
@@ -55200,6 +55275,11 @@
           "date": "2026-11-22",
           "event": "grade recalibrated",
           "detail": "proposition grade low→very_low (R-CLM-11 after recalibration)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.3390/cimb48101038 (supporting)"
         }
       ],
       "statement_pt": "O diagnóstico de lipedema é principalmente clínico, baseado na história e no exame físico, porque não existe biomarcador específico nem exame de imagem confirmatório."
@@ -57720,13 +57800,45 @@
           "_prov": {
             "quote_source": "article_fulltext"
           }
+        },
+        {
+          "ref": "DOI:10.3390/cimb48101038",
+          "stance": "supporting",
+          "study_design": "review",
+          "n": 102,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Narrative Review of Pathogenetic Mechanisms and Diagnostic Biomarkers in Adipose Tissue Remodelling and Adipokine Dysregulation in Lipedema",
+          "authors": "Sierawska O, Dudzińska W",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Single adipokines are unreliable diagnostic biomarkers. Multicomponent panels may improve differentiation from obesity, but remain exploratory.",
+          "finding": "Narrative review of approximately 102 articles on adipose tissue remodelling and adipokines in lipedema; the authors conclude that single adipokines such as leptin are unreliable diagnostic biomarkers because they track total fat mass and BMI, and that multicomponent panels remain exploratory, lacking external validation.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract, Conclusions",
+          "note": "Not registered, no formal risk-of-bias assessment."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000067",
@@ -57770,6 +57882,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.1089/lrb.2024.0102: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.3390/cimb48101038 (supporting)"
         }
       ],
       "statement_pt": "Nenhuma ferramenta diagnóstica objetiva ou biomarcador para lipedema está ainda padronizado ou validado para uso clínico de rotina."
@@ -60016,13 +60133,77 @@
           "_prov": {
             "quote_source": "article_fulltext"
           }
+        },
+        {
+          "ref": "DOI:10.1177/02683555261499769",
+          "stance": "supporting",
+          "study_design": "case_control",
+          "n": 102,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Sensitization-related pain phenotypes and their clinical correlates in women with lipedema: A case–control study",
+          "authors": "Şahingöz Bakırcı E, Demir Karakılıç G",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Women with lipedema had significantly higher Pain-DETECT and CSI scores than controls, indicating greater neuropathic-like pain features and CS-related symptom burden (both p < .01).",
+          "finding": "Cross-sectional case-control study of 54 women with clinically diagnosed lipedema and 48 age- and BMI-comparable controls: median Pain-DETECT score was 16.50 versus 6.50 (p < .001), with a positive Pain-DETECT classification in 20 (37%) versus 11 (22.9%).",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract, Results; Table 2",
+          "note": "Diagnostic criteria required pain or tenderness, favouring a painful phenotype; all outcomes self-reported; control group below the calculated sample size."
+        },
+        {
+          "ref": "DOI:10.1186/s12905-026-05113-7",
+          "stance": "supporting",
+          "study_design": "cross_sectional",
+          "n": 107,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Diagnostic journey, treatment goals, and pain characteristics in women with lipedema: a cross-sectional study",
+          "authors": "Çetin Duru E, Koçyiğit BF, Yaşa Öztürk G",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "The mean DN4 score was 5.02 ± 2.38, and 71.0% (95% CI 61.8–78.8) screened positive for neuropathic pain features.",
+          "finding": "In 107 women with lipedema, 71.0% (95% CI 61.8-78.8) screened positive for neuropathic pain features on the DN4 (score of 4 or higher); DN4 score correlated with BMI (rho = 0.28) and pain intensity correlated only weakly with stage (rho = 0.21).",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract, Results",
+          "note": "DN4 is a screening instrument, not a diagnosis of neuropathic pain; no comparison group."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000404",
@@ -60062,6 +60243,16 @@
           "date": "2026-11-23",
           "event": "provenance corrected",
           "detail": "DOI:10.1177/15578585261508256: quote replaced by a verbatim span of the article (old quote was not in the article: an older library summary or a corrupted extraction; recheck of 2026-11-23, R-AI-13); stance supporting→refines (Finding faithful to abstract, but no stage-related differences in neuropathic measures, so the 'more common in advanced stages' part is not supported; stance should be refines.); finding corrected against the article"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1177/02683555261499769 (supporting)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1186/s12905-026-05113-7 (supporting)"
         }
       ],
       "statement_pt": "Características de dor neuropática são frequentemente relatadas no lipedema e podem ser mais comuns em estágios avançados."
@@ -64829,10 +65020,11 @@
           "quote": "We present a series of pedigrees and propose that lipedema is a genetic condition with either X-linked dominant inheritance or more likely, autosomal dominant inheritance with sex limitation. Lipedema appears to be a condition almost exclusively affecting females, presumably estrogen-requiring as it",
           "extraction_confidence": "high",
           "stance_in_source_claim": "supporting",
-          "finding": "In 67 probands, 14.9% had an affected first-degree relative (all female); X-linkage excluded in the largest family (lod < -2), favouring sex-limited autosomal dominant inheritance; puberty onset in 55%.",
+          "finding": "In 67 probands, 14.9% (10/67) had at least one affected first-degree relative, and all affected relatives were female; X-linkage was excluded in the largest family (lod < -2), favouring sex-limited autosomal dominant inheritance, and onset was at puberty in 55% of the 38 fully assessed probands.",
           "from_claims": [
             "SCR-LIP-000219"
-          ]
+          ],
+          "finding_before_recheck_2026_11_24": "In 67 probands, 14.9% had an affected first-degree relative (all female); X-linkage excluded in the largest family (lod < -2), favouring sex-limited autosomal dominant inheritance; puberty onset in 55%."
         },
         {
           "ref": "DOI:10.1097/prs.0000000000006280",
@@ -65083,7 +65275,7 @@
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000219",
@@ -65141,6 +65333,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.1097/prs.0000000000006280: quote removed: it was the library summary and the article text is not accessible (R-AI-13)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "finding corrected against the article",
+          "detail": "DOI:10.1002/ajmg.a.33313: re-read after the library corrected its summaries (two-pass check, consolidation/findings_recheck_2026-11-24/): Verified in Results: 'Ten of the 67 propositi had at least one first-degree relative with confirmed lipedema ... minimum familial incidence of 15%'; 'All affected family members were female first- or second-degree relatives'; family Li05 'lod scores of below -2 ... for all X chromosome markers'; Dis"
         }
       ],
       "statement_pt": "O lipedema ocorre frequentemente em famílias, em um padrão sugerido de herança autossômica dominante limitada ao sexo, com penetrância incompleta."
@@ -66409,7 +66606,7 @@
           "quote": "Pain levels and sensitivity to touch, bruising, and other discomforts significantly decreased after liposuction (all P < 0.0001).",
           "extraction_confidence": "high",
           "stance_in_source_claim": "supporting",
-          "finding": "191 women, VASER two-stage protocol: limb circumference fell 6.40 cm and symptom VAS fell from 6.04 to 3.17 (p<0.001). 89.8% were satisfied. Seroma 5.75%, skin necrosis 2.09%, transfusion 3–4%.",
+          "finding": "In 191 women treated with two-stage lymphatic-sparing VASER liposuction, mean circumference across the measured zones fell 6.40 cm and the mean questionnaire VAS fell from 6.04 to 3.17 at 12 months (p<0.001), and 89.8% were satisfied or very satisfied with the aesthetic result. Seroma occurred in 5.75% and skin necrosis in 2.09%, and the transfusion rate was reported both as 3.14% and as 4.18%.",
           "from_claims": [
             "SCR-LIP-000158"
           ],
@@ -66417,7 +66614,8 @@
           "quote_location": "Abstract, Results",
           "_prov": {
             "quote_source": "article_fulltext"
-          }
+          },
+          "finding_before_recheck_2026_11_24": "191 women, VASER two-stage protocol: limb circumference fell 6.40 cm and symptom VAS fell from 6.04 to 3.17 (p<0.001). 89.8% were satisfied. Seroma 5.75%, skin necrosis 2.09%, transfusion 3–4%."
         },
         {
           "ref": "DOI:10.1016/j.bjps.2025.06.031",
@@ -66897,6 +67095,38 @@
           "added": "2026-11-22",
           "quote_location": "Results",
           "note": "Pain score is an unvalidated 0-10 adaptation of one QuASiL item. Authors' lifestyle-modification conclusion was not tested statistically."
+        },
+        {
+          "ref": "DOI:10.1007/s00238-026-02554-z",
+          "stance": "supporting",
+          "study_design": "systematic_review",
+          "n": 8,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Clinical outcomes reported after technology-assisted lipedema surgery: a systematic review of operative platforms and disease-stage patterns",
+          "authors": "Ciudad P, Vaca B, Escandón JM, Mayer HF",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Among cohorts with extractable numeric pain scores, pain decreased from 6.47 ± 2.05 to 1.39 ± 1.66 after WAL [19], from 6.6 to 2.7 after PAL [23], and from 7.08 to 1.85 after SMiLE/hybrid surgery [21]. Absolute reductions ranged from 3.9 to 5.23 points (59–79%).",
+          "finding": "Systematic review without meta-analysis (16 reports, eight primary datasets with extractable data, all observational): pain fell from 6.47 to 1.39 after water-jet-assisted, 6.6 to 2.7 after power-assisted and 7.08 to 1.85 after SMiLE/hybrid liposuction, absolute reductions of 3.9 to 5.23 points; values were not pooled and GRADE certainty for pain was low.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Results, Descriptive outcome signals across technologies",
+          "note": "Uncontrolled before-after source studies; protocol not prospectively registered; no randomized trial included."
         }
       ],
       "relations": [],
@@ -66909,7 +67139,7 @@
         }
       ],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000030",
@@ -67031,6 +67261,16 @@
           "date": "2026-11-22",
           "event": "evidence removed (ingestion error)",
           "detail": "DOI:10.4172/2161-1173.1000133: Only a passing mention of lipedema in the conclusion; no lipedema outcome data, does not bear on the proposition"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "finding corrected against the article",
+          "detail": "DOI:10.1097/prs.0000000000012217: re-read after the library corrected its summaries (two-pass check, consolidation/findings_recheck_2026-11-24/): Verified: n=191 female (Results); Table 5 total -6.396 cm (an average over saddlebags, thighs, knees, calves, ankles, not a single limb circumference), P<0.001; Table 4 total mean VAS 6.04 to 3.17 at 12 months, P<0.001 (the total includes a cosmetic-satisfaction item, so 'questionnaire VAS' rather t"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1007/s00238-026-02554-z (supporting)"
         }
       ],
       "statement_pt": "A lipoaspiração no lipedema está associada à redução da dor e de outros sintomas em comparação com o estado pré-operatório, principalmente em estudos não controlados.",
@@ -68419,13 +68659,108 @@
           "added": "2026-11-22",
           "quote_location": "Results",
           "note": "Absence of major complications is inferred from the complete list; the paper does not explicitly report a zero rate of major events."
+        },
+        {
+          "ref": "DOI:10.1007/s00238-026-02554-z",
+          "stance": "supporting",
+          "study_design": "systematic_review",
+          "n": 8,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Clinical outcomes reported after technology-assisted lipedema surgery: a systematic review of operative platforms and disease-stage patterns",
+          "authors": "Ciudad P, Vaca B, Escandón JM, Mayer HF",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Most complications were minor or self-limited. Clinically relevant events included severe anemia requiring transfusion, deep-vein thrombosis, reintervention, and rare lymphatic or thromboembolic events [10, 11, 20, 23, 30]. Pereira et al. reported an overall complication rate of 5.5% [23]. In the Hersant UAL/VASER cohort, 4.18% required transfusion and 7.32% required a third corrective procedure [20].",
+          "finding": "Across the reviewed surgical cohorts most complications were minor; an overall complication rate of 5.5% was reported in one power-assisted cohort, and in a high-volume ultrasound-assisted (VASER) cohort 4.18% needed transfusion and 7.32% a third corrective procedure.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Results, Volume, safety, stage-specific findings, and certainty of evidence",
+          "note": "Complications were not pooled and grading was inconsistent across studies."
+        },
+        {
+          "ref": "DOI:10.1007/s00266-026-05874-4",
+          "stance": "refines",
+          "study_design": "cohort",
+          "n": 230,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "The Use of Tranexamic Acid in Liposuction for Lipedema: A Retrospective Study on 230 Procedures",
+          "authors": "Bruno A, Foti R",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Hematoma rates dropped from 12% (no TXA) to 0–6.7% (TXA), and no thromboembolic or infectious complications were observed. No TXA-treated patients required transfusions, while 6% of controls did.",
+          "finding": "In 230 staged liposuction procedures for lipedema, hematoma occurred in 12.0% of procedures without tranexamic acid versus 0-6.7% with it (p = 0.02), seroma in 2.1-3.0% across groups (p = 0.72), transfusion in 6.0% of controls versus none with tranexamic acid (p = 0.005), and no thromboembolic events at 30 days.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "refines",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract, Results",
+          "note": "Retrospective single-centre cohort with historical controls; high risk of bias."
+        },
+        {
+          "ref": "DOI:10.1007/s00266-026-05888-y",
+          "stance": "supporting",
+          "study_design": "cohort",
+          "n": 60,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Combined Ultrasound and Power-Assisted Liposuction Improves Outcomes in Lipedema: A Retrospective Study",
+          "authors": "Bruno A, Foti R",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "No cases of hematoma, skin necrosis, infection, or throm- boembolic events were observed in either group. No patient required reoperation.",
+          "finding": "Among 60 liposuctions for lipedema, complications were minor: seroma requiring aspiration in 3 of 30 PAL and 2 of 30 UAL + PAL patients and prolonged edema in 2 and 1; no hematoma, skin necrosis, infection, thromboembolic event or reoperation. Small retrospective single-centre series that excluded smokers, BMI above 35 and major comorbidities.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Results, complications"
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000246",
@@ -68510,6 +68845,21 @@
           "date": "2026-11-23",
           "event": "provenance corrected",
           "detail": "DOI:10.1007/s00266-025-05456-w: quote replaced by a verbatim span of the article (old quote was not in the article: an older library summary or a corrupted extraction; recheck of 2026-11-23, R-AI-13)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1007/s00238-026-02554-z (supporting)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1007/s00266-026-05874-4 (refines)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1007/s00266-026-05888-y (supporting)"
         }
       ],
       "statement_pt": "As complicações maiores após a lipoaspiração no lipedema são incomuns, enquanto as complicações menores, como seroma e hematoma, ocorrem com mais frequência."
@@ -68559,7 +68909,7 @@
           "quote": "An analysis of the different stages of the disease also indicated that better and more sustainable results could be achieved if patients were treated in earlier stages.",
           "extraction_confidence": "high",
           "stance_in_source_claim": "supporting",
-          "finding": "25 patients, mean 37 months: pain VAS fell from 7.2 to 4.3, QoL from 8.4 to 5.2 and CDT scores from 20.5 to 13.9 (p<0.05). Erysipelas occurred in 1/72 procedures. Benefit was better sustained in stage II than stage III.",
+          "finding": "In 25 patients followed a mean 37 months after 72 liposuctions, pain VAS fell from 7.2 to 4.3, impairment of quality of life VAS from 8.4 to 5.2 and the need-for-CDT score from 20.5 to 13.9 (p<0.05), with erysipelas after 1 of 72 procedures. Reduction in impairment and in CDT need was better sustained in stage II than in stage III.",
           "from_claims": [
             "SCR-LIP-000252"
           ],
@@ -68569,14 +68919,15 @@
             "quote_source": "article_fulltext"
           },
           "quote_from_ficha": "A lipoaspiração é um tratamento eficaz para o lipedema, promovendo melhora sustentada da qualidade de vida e redução significativa da necessidade de terapia descongestiva combinada.",
-          "quote_location": "Abstract, Results"
+          "quote_location": "Abstract, Results",
+          "finding_before_recheck_2026_11_24": "25 patients, mean 37 months: pain VAS fell from 7.2 to 4.3, QoL from 8.4 to 5.2 and CDT scores from 20.5 to 13.9 (p<0.05). Erysipelas occurred in 1/72 procedures. Benefit was better sustained in stage II than stage III."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000252",
@@ -68621,6 +68972,11 @@
           "date": "2026-11-22",
           "event": "evidence removed (ingestion error)",
           "detail": "DOI:10.1111/dth.14534: the article has no stage-stratified durability data"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "finding corrected against the article",
+          "detail": "DOI:10.5999/aps.2017.44.4.324: re-read after the library corrected its summaries (two-pass check, consolidation/findings_recheck_2026-11-24/): Verified: abstract (25 patients, 72 procedures, second follow-up mean 37 months); Table 1 spontaneous pain 7.20 to 4.28, impairment to quality of life 8.38 to 5.16, CDT score 20.48 to 13.90 (P=0.011; Bonferroni P<0.001 for complaints); one erysipelas, complication rate 1.39% (1/72); Discussion 'lipo"
         }
       ],
       "statement_pt": "Os benefícios da lipoaspiração no lipedema podem ser mais duradouros nos estágios iniciais do que nos estágios avançados da doença.",
@@ -68712,7 +69068,7 @@
         "scope": "auto-ingested from Layer 1 surveillance"
       },
       "knowledge_state": "emerging",
-      "evidence_confidence": "very_low",
+      "evidence_confidence": "low",
       "evidence": [
         {
           "title": "Tumescent liposuction for lipoedema: A systematic review of clinical effectiveness and safety",
@@ -68752,13 +69108,44 @@
           "_prov": {
             "quote_source": "article_fulltext"
           }
+        },
+        {
+          "ref": "DOI:10.1007/s00238-026-02554-z",
+          "stance": "supporting",
+          "study_design": "systematic_review",
+          "n": 8,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Clinical outcomes reported after technology-assisted lipedema surgery: a systematic review of operative platforms and disease-stage patterns",
+          "authors": "Ciudad P, Vaca B, Escandón JM, Mayer HF",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Most studies were observational, retrospective, survey-based, or non-randomized, with selection bias, recall bias, incomplete follow-up, and limited external validity [19–31].",
+          "finding": "The review judged most primary studies of lipedema surgery to have moderate to serious methodological limitations (observational, retrospective or survey-based designs with selection and recall bias and incomplete follow-up), and rated certainty low for pain, quality of life and complications and very low for volume outcomes.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Discussion, limitations"
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000477"
@@ -68784,6 +69171,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.1093/eurpub/ckab165.304: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13); finding corrected against the article"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1007/s00238-026-02554-z (supporting)"
         }
       ],
       "statement_pt": "Grande parte das evidências não randomizadas sobre a lipoaspiração no lipedema consiste em estudos de antes e depois sem controle, com risco substancial de viés."
@@ -71153,6 +71545,38 @@
           "added": "2026-11-22",
           "quote_location": "Abstract, Results",
           "note": "Downgraded to context by verifier: the paper is a review, not a guideline; its statement covers compression only, not diet, weight control or exercise as first-line care, and 'these conditions' is not lipedema-specific. Abstract only."
+        },
+        {
+          "ref": "DOI:10.1007/s15006-026-6295-y",
+          "stance": "supporting",
+          "study_design": "expert_opinion",
+          "n": null,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Lipödem und Lymphödem im Praxisalltag",
+          "authors": "Mühlberg KS",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Genau deshalb stellt die Gewichtsreduktion durch Ernährungsumstellung und körperliche Aktivität die erste therapeutische Maßnahme dar.",
+          "finding": "Expert opinion article recommends weight reduction through dietary change and physical activity as the first therapeutic measure in overweight women with suspected lipedema and raised waist-to-height ratio, with compression for pain, pneumatic compression and manual lymphatic drainage as weaker options, and liposuction when pain persists despite conservative therapy.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Scope of finding narrowed to overweight women with raised WHtR, as in the source; rest grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "„Reine“ Adipositas oder eine Kombination aus Lipödem und Adipositas?",
+          "note": "Expert opinion; no new data."
         }
       ],
       "relations": [],
@@ -71165,7 +71589,7 @@
         }
       ],
       "created": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000050",
@@ -71262,6 +71686,11 @@
           "date": "2026-11-23",
           "event": "provenance corrected",
           "detail": "DOI:10.1111/ddg.15513: quote replaced by a verbatim span of the article (old quote was not in the article: an older library summary or a corrupted extraction; recheck of 2026-11-23, R-AI-13)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1007/s15006-026-6295-y (supporting)"
         }
       ],
       "statement_pt": "Diretrizes e declarações de consenso recomendam o manejo conservador, incluindo dieta, controle de peso, exercício e compressão, como cuidado de primeira linha para o lipedema.",
@@ -72128,6 +72557,38 @@
           ],
           "quote_from_ficha": "O sucesso terapêutico depende da combinação de todos os componentes da CDT, não apenas das ACWs.",
           "quote_location": "Discussion"
+        },
+        {
+          "ref": "DOI:10.1177/02683555261503904",
+          "stance": "supporting",
+          "study_design": "cohort",
+          "n": 86,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Disease-specific quality of life improvement after conservative treatment in women with lipedema: A prospective observational study using QuASiL",
+          "authors": "Fernandes B, Sampaio SM, Castro-Ferreira R, Carvalho J",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Multimodal conservative treatment was associated with statistically and clinically significant improvements in disease-specific quality of life in women with lipedema, independent of weight loss.",
+          "finding": "In 86 women with lipedema, 6 months of multimodal conservative care was associated with improved disease-specific quality of life; weight change, baseline BMI and age did not predict improvement, while a higher baseline QuASiL score did (beta = 0.36, p = 0.011). Uncontrolled before-after design; limb volume was not the outcome.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract, Conclusions",
+          "note": "Authors call for controlled studies to establish causality."
         }
       ],
       "relations": [],
@@ -72140,7 +72601,7 @@
         }
       ],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000038",
@@ -72187,6 +72648,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.1007/s13679-023-00536-x: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13); finding corrected against the article"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1177/02683555261503904 (supporting)"
         }
       ],
       "statement_pt": "Evidências limitadas sugerem que medidas conservadoras, como dieta e terapia descongestiva, podem melhorar os sintomas no lipedema, com efeito incerto sobre o volume dos membros."
@@ -78237,9 +78703,9 @@
             "reason": "verified by verifier; quote not verbatim-grounded. All specific numbers and findings in the statement (n=5, Stage 1-2 lipedema, 6-week program, pain VAS 4.6→0.0 p=0.005, PSFS +3.8 p<0.001, skin sodium -9% p=0.059, SAT sodium -8% p=0.12, QoL",
             "date": "2026-06-10",
             "quote_grounded_against": "article",
-            "quote_grounded_by": "fix_quotes.py (deterministic substring of the article text), 2026-11-22"
+            "quote_grounded_by": "read on the rendered PDF page 4, 2026-11-24: the AdvPSSym font encodes ± as U+2013, so text extraction gives '4.6 – 1.8'"
           },
-          "quote": "Leg pain (VAS 0–10 scale) improved following treatment (pretreatment mean =  $4.6\\pm1.8$  vs. post-treatment mean =  $0.0\\pm0.0$ , p=0.005).",
+          "quote": "Leg pain (VAS 0–10 scale) improved following treatment (pretreatment mean = 4.6 ± 1.8 vs. post-treatment mean = 0.0 ± 0.0, p = 0.005).",
           "extraction_confidence": "high",
           "stance_in_source_claim": "supporting",
           "finding": "In 5 women with early-stage lipedema, a 6-week multimodal program including lymphatic drainage and compression reduced pain VAS from 4.6 to 0.0 (p=0.005), improved function and lowered tissue sodium on MRI.",
@@ -78437,13 +78903,45 @@
           "added": "2026-11-22",
           "quote_location": "Results",
           "note": "Patient-reported outcome in unblinded patients; no sham or untreated control; regression to the mean and co-interventions not separable."
+        },
+        {
+          "ref": "DOI:10.1177/02683555261503900",
+          "stance": "supporting",
+          "study_design": "case_series",
+          "n": 90,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Effects of intermittent pneumatic compression on pain in women with lipedema",
+          "authors": "Mendoza E",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Prior to IPC, the mean/median pain score was 6.5/6.0 (SD 1.56), decreasing to 3.8/4 (SD 1.55) after treatment. The mean/median reduction in pain was 2.7/3.0 points (p < 0.001).",
+          "finding": "Retrospective uncontrolled before-after analysis of 90 women with lipedema already using compression garments and manual lymphatic drainage: 10-14 days of home intermittent pneumatic compression was associated with a fall in pain from mean 6.5 to 3.8 on a 0-10 scale (mean reduction 2.7 points, p < 0.001); no patient reported worse pain.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract, Results",
+          "note": "No control group or blinding; data collected and transcribed by the device manufacturer, which partly sponsored the study, during a trial period linked to reimbursement."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000185",
@@ -78494,6 +78992,16 @@
           "date": "2026-11-23",
           "event": "provenance corrected",
           "detail": "DOI:10.1097/gox.0000000000005952: quote replaced by a verbatim span of the article (old quote was not in the article: an older library summary or a corrupted extraction; recheck of 2026-11-23, R-AI-13); stance supporting→context (CDT statement is background in a liposuction review (hedged 'can potentially'); it does not test pain reduction, so stance should be context.); finding corrected against the article"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "provenance corrected",
+          "detail": "DOI:10.1089/lrb.2021.0039: quote carried LaTeX from the old Marker markdown ('$4.6\\pm1.8$'); replaced by the text as printed on p. 4 (R-AI-13)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1177/02683555261503900 (supporting)"
         }
       ],
       "statement_pt": "A terapia conservadora descongestiva e baseada em compressão é relatada como redutora da dor no lipedema, embora as evidências de apoio sejam limitadas e inconsistentes."
@@ -79017,13 +79525,45 @@
           "added": "2026-11-22",
           "quote_location": "Results, Spontaneous bruising; Table 5",
           "note": "No comparison group, so the specificity of bruising for lipedema cannot be assessed; self-report."
+        },
+        {
+          "ref": "DOI:10.1007/s15006-026-6295-y",
+          "stance": "refines",
+          "study_design": "expert_opinion",
+          "n": null,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Lipödem und Lymphödem im Praxisalltag",
+          "authors": "Mühlberg KS",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Entgegen einer weit verbreiteten Meinung sind weder eine Neigung zu Hämatomen noch Ödeme (im Sinne von Wassereinlagerungen) Diagnosekriterien des Lipödems [1].",
+          "finding": "German continuing-education article (expert opinion, following the German guideline) states that lipedema diagnosis rests on two criteria, clear trunk-to-limb disproportion and painful limb fat, and that easy bruising and edema are not diagnostic criteria.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "refines",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Diagnostik",
+          "note": "Expert opinion without search method; restates the German guideline position."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000373",
@@ -79077,6 +79617,11 @@
           "date": "2026-11-22",
           "event": "grade recalibrated",
           "detail": "proposition grade low→very_low (R-CLM-11 after recalibration)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1007/s15006-026-6295-y (refines)"
         }
       ],
       "statement_pt": "Os critérios clínicos do lipedema comumente incluem gordura desproporcional e simétrica dos membros com preservação de mãos e pés, sensibilidade dolorosa, facilidade para formar hematomas e sinal de Stemmer negativo."
@@ -79519,13 +80064,45 @@
           "_prov": {
             "quote_source": "article_fulltext"
           }
+        },
+        {
+          "ref": "DOI:10.1177/02683555261503900",
+          "stance": "supporting",
+          "study_design": "case_series",
+          "n": 90,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Effects of intermittent pneumatic compression on pain in women with lipedema",
+          "authors": "Mendoza E",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "The (obsolete) lipedema stages did not influence pain scores or pain reduction.",
+          "finding": "Among 90 women with lipedema (5 stage I, 58 stage II, 24 stage III), baseline pain intensity did not differ by morphological stage (p = 0.752), nor did pain reduction after pneumatic compression (p = 0.946).",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract, Results",
+          "note": "Small stage I subgroup; stage taken from prescriptions; cross-sectional comparison within an uncontrolled series."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000366",
@@ -79576,6 +80153,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.3390/ijms25031599: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1177/02683555261503900 (supporting)"
         }
       ],
       "statement_pt": "O estágio morfológico do lipedema correlaciona-se mal com a carga de sintomas e com a função linfática, de modo que pode não ser uma medida válida de gravidade."
@@ -80939,13 +81521,45 @@
           "added": "2026-11-22",
           "quote_location": "Letter to the Editor, first paragraph",
           "note": "Expert/advocacy opinion only; adds no new data on misdiagnosis frequency."
+        },
+        {
+          "ref": "DOI:10.1186/s12905-026-05113-7",
+          "stance": "supporting",
+          "study_design": "cross_sectional",
+          "n": 107,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Diagnostic journey, treatment goals, and pain characteristics in women with lipedema: a cross-sectional study",
+          "authors": "Çetin Duru E, Koçyiğit BF, Yaşa Öztürk G",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Obesity and venous insufficiency were the most commonly reported previous diagnoses, affecting 61.7% (n = 66) and 53.3% (n = 57) of participants, respectively.",
+          "finding": "Before the lipedema diagnosis, 61.7% of 107 women reported having been diagnosed with obesity and 53.3% with venous insufficiency.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Results, Diagnostic journey",
+          "note": "Self-reported previous diagnoses; single centre."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000456",
@@ -81014,6 +81628,11 @@
           "date": "2026-11-23",
           "event": "provenance corrected",
           "detail": "DOI:10.1055/a-2530-5875: quote replaced by a verbatim span of the article (old quote was not in the article: an older library summary or a corrupted extraction; recheck of 2026-11-23, R-AI-13); finding corrected against the article"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1186/s12905-026-05113-7 (supporting)"
         }
       ],
       "statement_pt": "O lipedema é frequentemente diagnosticado de forma errada como obesidade ou linfedema."
@@ -83443,13 +84062,45 @@
           "_prov": {
             "quote_source": "article_fulltext"
           }
+        },
+        {
+          "ref": "DOI:10.1186/s12905-026-05113-7",
+          "stance": "supporting",
+          "study_design": "cross_sectional",
+          "n": 107,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Diagnostic journey, treatment goals, and pain characteristics in women with lipedema: a cross-sectional study",
+          "authors": "Çetin Duru E, Koçyiğit BF, Yaşa Öztürk G",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Nearly all participants (94.4%, n = 101) had attempted weight loss to reduce their symptoms, and 73.8% (n = 79) reported no reduction in the affected areas despite weight loss.",
+          "finding": "Of 107 women with lipedema, 94.4% had tried weight loss for their symptoms and 73.8% reported no reduction in the affected areas despite weight loss.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": false,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Stance changed from contradicting to supporting: the proposition says weight loss may fail to relieve symptoms, and this finding agrees with it. Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Results, Diagnostic journey",
+          "note": "Retrospective self-report without measured weight change; cross-sectional."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000207",
@@ -83499,6 +84150,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.34119/bjhrv7n9-201: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13); finding corrected against the article"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1186/s12905-026-05113-7 (supporting)"
         }
       ],
       "statement_pt": "A perda de peso, inclusive após cirurgia bariátrica, pode não aliviar a dor nos membros e outros sintomas centrais do lipedema em muitos pacientes."
@@ -85433,13 +86089,44 @@
           "from_claims": [
             "SCR-LIP-000534"
           ]
+        },
+        {
+          "ref": "DOI:10.1007/s00266-026-05888-y",
+          "stance": "supporting",
+          "study_design": "cohort",
+          "n": 60,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Combined Ultrasound and Power-Assisted Liposuction Improves Outcomes in Lipedema: A Retrospective Study",
+          "authors": "Bruno A, Foti R",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Circumferen- tial reduction was also greater in the UAL + PAL group, with decreases of 12.5 ± 1.3 cm (upper thigh), 6.3 ± 0.9 cm (knee), and 4.2 ± 0.7 cm (ankle), versus 8.2 ± 1.1 cm, 4.0 ± 0.8 cm, and 2.5 ± 0.6 cm in the PAL group, respectively (p < 0.01 for all sites).",
+          "finding": "In 60 women with stage II or III lipedema followed for 12 months, both liposuction techniques reduced limb circumference: upper thigh by 12.5 ± 1.3 cm after UAL + PAL and 8.2 ± 1.1 cm after PAL alone, with smaller reductions at knee and ankle. Retrospective, non-randomized, tape-measure outcome without blinding.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Results"
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000158",
@@ -85496,6 +86183,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.1097/prs.0000000000012217: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1007/s00266-026-05888-y (supporting)"
         }
       ],
       "statement_pt": "A lipoaspiração no lipedema está associada à redução da circunferência e do volume dos membros em comparação com o estado pré-operatório."
@@ -89379,13 +90071,77 @@
           "added": "2026-11-22",
           "quote_location": "Congress abstract, Ergebnisse",
           "note": "One-page congress abstract: no effect sizes, p values or between-group comparison, no untreated control, randomization and dropouts not described, and the declared volume outcome is not reported."
+        },
+        {
+          "ref": "DOI:10.1177/02683555261503900",
+          "stance": "supporting",
+          "study_design": "case_series",
+          "n": 90,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Effects of intermittent pneumatic compression on pain in women with lipedema",
+          "authors": "Mendoza E",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "In this cohort of patients with lipedema already receiving compression therapy and MLD the short-term intermittent pneumatic compression (IPC) use was associated with a significant reduction in self-reported pain.",
+          "finding": "In 90 women with lipedema on compression and manual lymphatic drainage, adding short-term home intermittent pneumatic compression was associated with a mean pain reduction of 2.7 points on a 0-10 scale (p < 0.001) in an uncontrolled before-after design.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract, Conclusion",
+          "note": "Uncontrolled, manufacturer-collected data with declared conflict of interest; very high risk of bias."
+        },
+        {
+          "ref": "DOI:10.1177/02683555261503904",
+          "stance": "supporting",
+          "study_design": "cohort",
+          "n": 86,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Disease-specific quality of life improvement after conservative treatment in women with lipedema: A prospective observational study using QuASiL",
+          "authors": "Fernandes B, Sampaio SM, Castro-Ferreira R, Carvalho J",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Mean QuASiL score decreased from 89.9 ± 19.6 at baseline to 74.4 ± 24.7 at 6 months",
+          "finding": "Prospective single-arm cohort of 86 women with stage I to III lipedema given 6 months of multimodal conservative treatment (manual lymphatic drainage, compression stockings, exercise advice, pharmacological therapy when indicated): the disease-specific QuASiL symptom score fell from 89.9 ± 19.6 to 74.4 ± 24.7 (Cohen's dz = 0.69), with clinically meaningful improvement in 56.0%. No control group; regression to the mean possible.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source. | Quote trimmed by the orchestrator: the extracted text has a control character (\\x01, unmapped minus glyph) inside the parenthesis; the kept part is verbatim."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract, Results",
+          "note": "QuASiL is a symptom/quality-of-life score, not a pain-only measure; treatment only partially standardized."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000316",
@@ -89430,6 +90186,16 @@
           "date": "2026-11-23",
           "event": "provenance corrected",
           "detail": "DOI:10.51731/cjht.2022.413: quote replaced by a verbatim span of the article (old quote was not in the article: an older library summary or a corrupted extraction; recheck of 2026-11-23, R-AI-13); finding corrected against the article"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1177/02683555261503900 (supporting)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1177/02683555261503904 (supporting)"
         }
       ],
       "statement_pt": "A terapia conservadora, incluindo compressão e exercício, está associada à redução da dor e de sintomas relacionados no lipedema."
@@ -89604,13 +90370,77 @@
           "from_claims": [
             "SCR-LIP-000517"
           ]
+        },
+        {
+          "ref": "DOI:10.1177/02683555261500186",
+          "stance": "refines",
+          "study_design": "review",
+          "n": 15,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Physiotherapeutic resources in lipedema: A scoping review",
+          "authors": "Rotili BC, Brandão MR, Donin CB, Lima DF, Bertolini GRF, Buzanello MR",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Primary studies were predominantly small, with sample sizes frequently below 30 participants, and several were pilot or non-randomized studies.",
+          "finding": "Scoping review (PRISMA-ScR, OSF-registered) mapping 15 records on conservative physiotherapy for lipedema, of which 9 were primary studies; the authors' own appraisal is that primary studies were mostly small, often under 30 participants, several pilot or non-randomized, with heterogeneous protocols and outcomes and scarce long-term follow-up.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "refines",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Discussion, Limitations of the evidence base",
+          "note": "Refines rather than simply supports: four of the nine primary studies charted were RCTs. No formal risk-of-bias appraisal; the review explicitly does not draw efficacy conclusions."
+        },
+        {
+          "ref": "DOI:10.9739/tjvs.2026.09.068",
+          "stance": "supporting",
+          "study_design": "review",
+          "n": 19,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Physiotherapy approaches in lipedema: A narrative review",
+          "authors": "Celik S, Sakizli Erdal E, Keser I",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "However, the evidence is limited by small sample sizes, heterogeneous intervention protocols, variable treatment durations and outcome measures, and a limited number of randomized controlled trials.",
+          "finding": "Narrative review of 19 studies of physiotherapy in women with lipedema (randomized controlled trials, pilot studies, uncontrolled clinical studies and postgraduate theses, sample sizes 5 to 405 women); the authors' own appraisal is that the evidence is limited by small samples, heterogeneous protocols and few randomized controlled trials.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-22",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "refines",
+            "verdict": "verified",
+            "reason": "Quote verbatim (Conclusion); 19 studies, 28 records, 5-405 women confirmed; review's own appraisal of evidence quality, not a restated primary result."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Conclusion",
+          "note": "Non-systematic search (PubMed, Google Scholar, Turkish thesis centre; 28 records), no risk-of-bias assessment; the upper sample size of 405 is the LIPLEG protocol, which has no published results."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-20",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000517"
@@ -89632,6 +90462,16 @@
           "date": "2026-11-20",
           "event": "created_by_consolidation",
           "detail": "general proposition consolidated from SQ-LIP-000032"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1177/02683555261500186 (refines)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.9739/tjvs.2026.09.068 (supporting)"
         }
       ],
       "statement_pt": "As evidências sobre a terapia conservadora do lipedema são predominantemente observacionais e quase experimentais, com poucos ensaios randomizados."
@@ -91512,13 +92352,45 @@
           ],
           "quote_from_ficha": "Sinais dolorosos no exame físico com prevalência >96%: dor por pressão profunda no compartimento safeno grande proximal 98,7% (1780) e distal 98,4% (1775); dor no compartimento safeno pequeno 96,4% (1738); tender points internos supracondilar 98,8% e infracondilar 99%",
           "quote_location": "Abstract, Results"
+        },
+        {
+          "ref": "DOI:10.1186/s12905-026-05113-7",
+          "stance": "supporting",
+          "study_design": "cross_sectional",
+          "n": 107,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Diagnostic journey, treatment goals, and pain characteristics in women with lipedema: a cross-sectional study",
+          "authors": "Çetin Duru E, Koçyiğit BF, Yaşa Öztürk G",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Mean intervals from symptom onset to first consultation and from first consultation to diagnosis were 10.1 ± 10.8 and 5.3 ± 7.0 years, respectively, with a total diagnostic delay of 15.4 ± 12.1 years.",
+          "finding": "Single-centre cross-sectional study of 107 Turkish women with lipedema: mean total diagnostic delay was 15.4 years (median 12), comprising 10.1 years from symptom onset to first consultation and 5.3 years from first consultation to diagnosis.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract, Results",
+          "note": "Intervals derived from recalled ages (recall bias, about one-year resolution); rehabilitation-clinic sample."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000288",
@@ -91567,6 +92439,11 @@
           "date": "2026-11-23",
           "event": "provenance corrected",
           "detail": "DOI:10.1016/j.remn.2018.06.008: quote replaced by a verbatim span of the article (old quote was not in the article: an older library summary or a corrupted extraction; recheck of 2026-11-23, R-AI-13)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1186/s12905-026-05113-7 (supporting)"
         }
       ],
       "statement_pt": "O lipedema é tipicamente diagnosticado muitos anos após o início dos sintomas."
@@ -91699,13 +92576,45 @@
           "added": "2026-11-22",
           "quote_location": "Abstract, Methods and Results; Tables 2 and 3",
           "note": "Convenience sample of a specialist clinic largely reached through internet searches, which may inflate the undiagnosed share; time to diagnosis not recorded; diagnostic criteria not described."
+        },
+        {
+          "ref": "DOI:10.1186/s12905-026-05113-7",
+          "stance": "supporting",
+          "study_design": "cross_sectional",
+          "n": 107,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Diagnostic journey, treatment goals, and pain characteristics in women with lipedema: a cross-sectional study",
+          "authors": "Çetin Duru E, Koçyiğit BF, Yaşa Öztürk G",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Participants consulted a mean of 3.7 ± 1.7 physicians before receiving a definitive diagnosis, with a median of 3 physicians (IQR, 3–4.5).",
+          "finding": "In 107 women with lipedema, a mean of 3.7 physicians (median 3) were consulted before the definitive diagnosis, which was made by physical medicine and rehabilitation specialists in 84.1%.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Results, Diagnostic journey",
+          "note": "Cross-sectional, recall-based."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000064",
@@ -91743,6 +92652,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.1097/gox.0000000000006173: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1186/s12905-026-05113-7 (supporting)"
         }
       ],
       "statement_pt": "Uma parcela substancial das mulheres com lipedema não tem diagnóstico prévio, e chegar a um diagnóstico frequentemente exige várias consultas."
@@ -92366,13 +93280,45 @@
           "_prov": {
             "quote_source": "article_fulltext"
           }
+        },
+        {
+          "ref": "DOI:10.1177/02683555261504655",
+          "stance": "refines",
+          "study_design": "validation",
+          "n": 59,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "The reliability and validity of the Turkish version of the lipedema screening questionnaire",
+          "authors": "Ergin C, Keser I, Kardiyen F, Erer D",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Test–retest reliability was excellent (ICC = 0.996, 95% CI: 0.994–0.998), while Cronbach’s alpha was 0.60. CFA findings provided mixed evidence regarding structural validity.",
+          "finding": "Turkish adaptation of the lipedema screening questionnaire in 59 women with lipedema or lipolymphedema: test-retest reliability was excellent (ICC 0.996) and correlations with LEFS, LLIS and Lymph-ICF-LL were 0.407 to 0.613, but internal consistency was low (Cronbach alpha 0.60) and factor structure was mixed; with no non-lipedema group, screening accuracy could not be assessed.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "refines",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract, Results",
+          "note": "Cases only; the authors state the findings should not be interpreted as evidence of diagnostic accuracy."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000188",
@@ -92405,6 +93351,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.1590/1677-5449.200114: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1177/02683555261504655 (refines)"
         }
       ],
       "statement_pt": "Um questionário autoaplicável de rastreamento do lipedema pode discriminar o lipedema de condições sem lipedema, embora a sensibilidade em um ponto de corte populacional seja baixa e falte validação externa."
@@ -93745,13 +94696,45 @@
           "from_claims": [
             "SCR-LIP-000565"
           ]
+        },
+        {
+          "ref": "DOI:10.1007/s15006-026-6295-y",
+          "stance": "context",
+          "study_design": "expert_opinion",
+          "n": null,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Lipödem und Lymphödem im Praxisalltag",
+          "authors": "Mühlberg KS",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Bislang gibt es jedoch keinen wissenschaftlichen Beleg dafür, dass das Lipödem einem grundsätzlich schicksalshaften Progress unterliegt. Der häufigste Grund für eine Umfangszunahme ist die Komorbidität Adipositas.",
+          "finding": "Expert opinion article states there is no scientific evidence that lipedema follows an inevitably progressive course and that comorbid obesity is the most common reason for increasing limb circumference.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": false,
+            "verifier_stance": "context",
+            "verdict": "verified",
+            "reason": "Stance changed from supporting to context: opinion without data; says no evidence of inevitable progression and obesity is commonest cause of enlargement, which does not test the proposition's claim of stable volume over years. Quote and finding grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Differenzialdiagnosen, Pitfalls",
+          "note": "Expert position without supporting data or cited cohort in the text."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-20",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000565"
@@ -93773,6 +94756,11 @@
           "date": "2026-11-20",
           "event": "created_by_consolidation",
           "detail": "general proposition consolidated from SQ-LIP-000039"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1007/s15006-026-6295-y (context)"
         }
       ],
       "statement_pt": "O volume dos membros no lipedema parece estável na maioria dos pacientes ao longo de vários anos, com a variação de volume associada a mudanças no índice de massa corporal."
@@ -93903,13 +94891,77 @@
           "_prov": {
             "quote_source": "article_fulltext"
           }
+        },
+        {
+          "ref": "DOI:10.1177/02683555261499769",
+          "stance": "supporting",
+          "study_design": "case_control",
+          "n": 102,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Sensitization-related pain phenotypes and their clinical correlates in women with lipedema: A case–control study",
+          "authors": "Şahingöz Bakırcı E, Demir Karakılıç G",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "LEFS score (median- IQR) 44.50 (22.00–58.25) 57.50 (42.25–66.75) <0.001 a",
+          "finding": "Lower Extremity Functional Scale median was 44.50 in 54 women with lipedema versus 57.50 in 48 BMI-comparable controls (p < .001); lower function was associated with higher Pain-DETECT scores in the multivariable model (|B| = 0.171, p = .015; the coefficient is negative in Table 5).",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Finding clarified: Table 5 gives a negative coefficient for LEFS (abstract prints 0.171); rest grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Table 2",
+          "note": "Cross-sectional; controls were selected without persistent pain or functional limitation."
+        },
+        {
+          "ref": "DOI:10.3390/life16111911",
+          "stance": "supporting",
+          "study_design": "cross_sectional",
+          "n": 36,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Postural Stability and Gait Characteristics in Women with Lipedema: A Cross-Sectional Comparative Study",
+          "authors": "Çiftçi B, Şirzai H, Begoğlu FA, Argunsah H",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Women with lipedema had higher Total (median 1.55° vs. 0.88°; Hedges’ g = 1.60, 95% CI 0.85–2.35), anteroposterior, and mediolateral Stability Indices (all q < 0.001).",
+          "finding": "Exploratory cross-sectional study of 17 women with stage II-III lipedema versus 19 women without lipedema: the lipedema group had poorer dynamic platform stability (Total Stability Index median 1.55 vs 0.88 degrees; Hedges' g = 1.60, 95% CI 0.85-2.35), persisting after adjustment for BMI and age and in nine BMI-matched pairs.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract",
+          "note": "Small sample; controls had lower BMI and body mass and the platform resistance was not scaled to body mass, so confounding by body size cannot be excluded; assessor not blinded."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000566",
@@ -93949,6 +95001,16 @@
           "date": "2026-11-23",
           "event": "provenance corrected",
           "detail": "DOI:10.1089/lrb.2021.0039: quote replaced by a verbatim span of the article (old quote was not in the article: an older library summary or a corrupted extraction; recheck of 2026-11-23, R-AI-13)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1177/02683555261499769 (supporting)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.3390/life16111911 (supporting)"
         }
       ],
       "statement_pt": "O lipedema está associado a menor força, função e mobilidade dos membros inferiores em comparação com mulheres sem lipedema.",
@@ -94260,13 +95322,45 @@
           "_prov": {
             "quote_source": "article_fulltext"
           }
+        },
+        {
+          "ref": "DOI:10.3390/life16111911",
+          "stance": "refines",
+          "study_design": "cross_sectional",
+          "n": 36,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Postural Stability and Gait Characteristics in Women with Lipedema: A Cross-Sectional Comparative Study",
+          "authors": "Çiftçi B, Şirzai H, Begoğlu FA, Argunsah H",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "No statistically significant differences were detected in static sway, its change after eye closure, or gait parameters equivalence was not established.",
+          "finding": "In the same comparison of 17 women with lipedema and 19 controls, instrumented treadmill gait and static sway did not differ significantly, but equivalence within the prespecified margin was not demonstrated, so the study neither shows nor excludes gait abnormalities.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "refines",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract",
+          "note": "Underpowered for gait outcomes; self-selected treadmill speed."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000568",
@@ -94294,6 +95388,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.3390/jcm14207195: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13); finding corrected against the article"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.3390/life16111911 (refines)"
         }
       ],
       "statement_pt": "Dor articular e anormalidades da marcha ou das articulações são frequentemente relatadas no lipedema, e a hipermobilidade foi descrita."
@@ -96575,13 +97674,77 @@
           ],
           "quote_from_ficha": "NENHUMA diferenca significativa entre grupos em sintomas emocionais: BDI-II mediana 11,00 (lipedema) vs 8,00 (obesidade) p=0,130; HADS-A 9,16 +/- 3,59 vs 8,10 +/- 3,35 p=0,162; HADS-D 5,00 vs 6,00 p=0,474 -- nem antes nem depois do ajuste por BMI.",
           "quote_location": "Results, Table 2"
+        },
+        {
+          "ref": "DOI:10.1177/02683555261499769",
+          "stance": "supporting",
+          "study_design": "case_control",
+          "n": 102,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Sensitization-related pain phenotypes and their clinical correlates in women with lipedema: A case–control study",
+          "authors": "Şahingöz Bakırcı E, Demir Karakılıç G",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "HADS- depression score (median- IQR) 8.00 (6.00–12.00) 5.00 (4.00–7.00) <0.001 a",
+          "finding": "Against controls with comparable BMI (median 33.73 vs 32.47 kg/m2, p = .185), women with lipedema had higher HADS depression (median 8.00 vs 5.00, p < .001) and anxiety (8.50 vs 6.00, p = .042) scores.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Table 2",
+          "note": "Controls had no persistent pain, so the difference may partly reflect pain rather than lipedema itself."
+        },
+        {
+          "ref": "DOI:10.3390/jcm15197678",
+          "stance": "supporting",
+          "study_design": "cross_sectional",
+          "n": 88,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Orthorexic Eating Tendencies and Body Shape Concern in Women with Lipedema: A Controlled Cross-Sectional Study",
+          "authors": "Doran M, Ekici Zincirci D, Güreli Şahan E",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "In the secondary analyses, participants with lipedema had higher BSQ (111.89 ± 33.26 vs. 81.20 ± 32.00), HADS-A (9.34 ± 3.48 vs. 6.66 ± 3.71), and HADS-D (7.50 ± 3.65 vs. 4.39 ± 2.64) scores than controls.",
+          "finding": "Against controls of comparable BMI (25.71 vs 24.87 kg/m2), women with lipedema (n = 44) had higher HADS anxiety (9.34 vs 6.66) and depression (7.50 vs 4.39) scores and higher body-shape concern (BSQ 111.89 vs 81.20).",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Results, 3.3",
+          "note": "Secondary outcomes without multiplicity adjustment; groups differed in marital status and education."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000169",
@@ -96620,6 +97783,16 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.3390/life14030295: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13); finding corrected against the article"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1177/02683555261499769 (supporting)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.3390/jcm15197678 (supporting)"
         }
       ],
       "statement_pt": "O excesso de sintomas depressivos e ansiosos no lipedema pode não ser totalmente explicado pela massa corporal, embora os achados em relação a grupos de peso comparável sejam inconsistentes."
@@ -98489,13 +99662,45 @@
           "added": "2026-11-22",
           "quote_location": "Abstract, Results; Table 2",
           "note": "Controls not matched for BMI (36.9 vs 25.9) or age; undiagnosed sleep apnea not screened; self-reported PSQI only; small single-centre sample."
+        },
+        {
+          "ref": "DOI:10.1177/02683555261499769",
+          "stance": "supporting",
+          "study_design": "case_control",
+          "n": 102,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Sensitization-related pain phenotypes and their clinical correlates in women with lipedema: A case–control study",
+          "authors": "Şahingöz Bakırcı E, Demir Karakılıç G",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Participants with lipedema also had poorer sleep quality according to the JSS (p = .002), a higher prevalence of poor sleep quality (p = .013), and lower EQ(5D)-3L-TTO and EQ(5D)-3L-VAS scores (p = .003 and p = .004, respectively) (Table 2).",
+          "finding": "Women with lipedema (n = 54) had worse Jenkins Sleep Scale scores (median 10.00 vs 4.00, p = .002) and lower EQ-5D-3L scores than 48 BMI-comparable controls.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Results",
+          "note": "Self-reported sleep; cross-sectional single-centre sample."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-22",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [],
       "questions_consolidated": [
@@ -98515,6 +99720,11 @@
           "date": "2026-11-22",
           "event": "evidence added",
           "detail": "finding from DOI:10.1177/02683555261499144 (supporting)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1177/02683555261499769 (supporting)"
         }
       ]
     },
@@ -98765,13 +99975,77 @@
           "added": "2026-11-22",
           "quote_location": "Abstract, Conclusions",
           "note": "Weight loss of 7.7-17.1 kg in the five completers is not attributable to tirzepatide (diet/exercise phase first; one non-drug participant; no control). Original NEW1 ('tirzepatide may reduce weight in lipedema', supporting) was not supported by this paper and was replaced by an evidence-landscape proposition."
+        },
+        {
+          "ref": "DOI:10.1002/osp4.70207",
+          "stance": "supporting",
+          "study_design": "case_series",
+          "n": 13,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "GLP-1 Receptor Agonist Therapy in Lipedema: A Clinical Observational Study",
+          "authors": "Kameh Khosh M, Hiort M, Dermietzel A, Busch L, Kückelhaus M, Hirsch T, Dahmann S",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "The small sample size and lack of a control group limit causal inference and generalizability.",
+          "finding": "This retrospective uncontrolled series of 13 patients is itself the kind of evidence the proposition describes: the authors state that the small sample size and lack of a control group limit causal inference and generalizability.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Discussion, limitations",
+          "note": "Includes one patient on tirzepatide; the rest received semaglutide or dulaglutide."
+        },
+        {
+          "ref": "DOI:10.1111/ijd.70720",
+          "stance": "supporting",
+          "study_design": "expert_opinion",
+          "n": null,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "GLP-1 and Dual GLP-1/GIP Receptor Agonists in Lipedema: A Promising Therapeutic Option Requiring Rigorous Evaluation",
+          "authors": "Litaiem N, Slouma M",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Only a few studies have been published to date exploring the use of incretin therapy in patients with lipedema.",
+          "finding": "Letter to the editor whose authors conclude that GLP-1 and dual GLP-1/GIP receptor agonists cannot currently be recommended for lipedema, since the clinical evidence is limited to a five-case series and a self-reported online survey and the mechanistic rationale is hypothesis-generating.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote replaced with the verbatim sentence that states the limited evidence base (the original quote only stated the recommendation); finding grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Letter, body",
+          "note": "Opinion letter without own data; only the authors' explicit position is attached, not the cited studies' results."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-22",
-      "updated": "2026-11-22",
+      "updated": "2026-11-24",
       "license": "CC-BY-4.0",
       "consolidated_from": [],
       "questions_consolidated": [
@@ -98791,6 +100065,573 @@
           "date": "2026-11-22",
           "event": "evidence added",
           "detail": "finding from DOI:10.3390/jcm15218643 (supporting)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1002/osp4.70207 (supporting)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1111/ijd.70720 (supporting)"
+        }
+      ]
+    },
+    {
+      "id": "SCR-LIP-000812",
+      "statement": "Incretin-based drugs such as glucagon-like peptide receptor agonists may be associated with weight loss and reduced leg pain and heaviness in lipedema.",
+      "statement_pt": "Medicamentos à base de incretinas, como os agonistas do receptor do peptídeo semelhante ao glucagon, podem estar associados a perda de peso e a menos dor e sensação de peso nas pernas no lipedema.",
+      "claim_type": "therapeutic",
+      "context": {},
+      "knowledge_state": "emerging",
+      "evidence_confidence": "very_low",
+      "evidence": [
+        {
+          "ref": "DOI:10.1002/osp4.70207",
+          "stance": "supporting",
+          "study_design": "case_series",
+          "n": 13,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "GLP-1 Receptor Agonist Therapy in Lipedema: A Clinical Observational Study",
+          "authors": "Kameh Khosh M, Hiort M, Dermietzel A, Busch L, Kückelhaus M, Hirsch T, Dahmann S",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "In 13 patients, GLP‐1 receptor agonist treatment was associated with significant reductions in the body mass index (p < 0.001) and significant perceived reduction in limb circumferences, including the upper arms, thighs, and lower legs (all p < 0.05).",
+          "finding": "Retrospective single-centre series of 13 women with stage II or III lipedema treated with GLP-1 receptor agonists (mostly semaglutide, prescribed mainly for obesity): median BMI fell from 43.3 to 37.0 kg/m2 (p < 0.001), and patient-rated pain improved in the thighs (p = 0.032) and lower legs (p = 0.030), with less heaviness in thighs (p = 0.007) and lower legs (p = 0.006). Uncontrolled, circumference and symptom changes were recalled by patients on a non-validated questionnaire.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract, Results",
+          "note": "No control group, recall bias, severe obesity (mean baseline BMI 43.1 kg/m2); eight of 13 patients reported side effects."
+        }
+      ],
+      "relations": [],
+      "gaps": "",
+      "curators": [],
+      "created": "2026-11-24",
+      "updated": "2026-11-24",
+      "license": "CC-BY-4.0",
+      "consolidated_from": [],
+      "questions_consolidated": [
+        "SQ-LIP-000033"
+      ],
+      "provenance": {
+        "method": "attach_findings (R-CLM-19)",
+        "source": "DOI:10.1002/osp4.70207"
+      },
+      "history": [
+        {
+          "date": "2026-11-24",
+          "event": "created",
+          "detail": "general proposition created for DOI:10.1002/osp4.70207 under SQ-LIP-000033"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1002/osp4.70207 (supporting)"
+        }
+      ]
+    },
+    {
+      "id": "SCR-LIP-000813",
+      "statement": "Perioperative tranexamic acid may reduce blood loss, bruising and hematoma in liposuction for lipedema without an apparent increase in thromboembolic events.",
+      "statement_pt": "O ácido tranexâmico perioperatório pode reduzir a perda sanguínea, a equimose e o hematoma na lipoaspiração do lipedema, sem aumento aparente de eventos tromboembólicos.",
+      "claim_type": "therapeutic",
+      "context": {},
+      "knowledge_state": "emerging",
+      "evidence_confidence": "very_low",
+      "evidence": [
+        {
+          "ref": "DOI:10.1007/s00266-026-05874-4",
+          "stance": "supporting",
+          "study_design": "cohort",
+          "n": 230,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "The Use of Tranexamic Acid in Liposuction for Lipedema: A Retrospective Study on 230 Procedures",
+          "authors": "Bruno A, Foti R",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Compared to the non-TXA group (n = 100), all TXA-treated subgroups demonstrated a significant reduction in estimated intraoperative blood loss,",
+          "finding": "Single-centre retrospective cohort of 230 staged liposuction procedures for lipedema: versus 100 procedures without tranexamic acid, IV (n = 45), local (n = 48) and combined (n = 37) tranexamic acid were associated with lower estimated blood loss (-38%, -60% and -55%; p < 0.001), smaller 24 h hemoglobin drop (0.9, 0.7 and 0.6 vs 1.4 g/dL; p < 0.01) and lower ecchymosis scores (1.4, 0.9 and 0.8 vs 2.0; p < 0.001), with no deep vein thrombosis or pulmonary embolism in any group at 30 days.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Results, Primary Outcomes, Estimated Intraoperative Blood Loss",
+          "note": "Non-randomised, allocation by period of institutional adoption (historical controls, temporal and selection bias); blood loss estimated semiquantitatively and ecchymosis scored unblinded by the surgical team; procedures, not patients, are the unit of analysis."
+        }
+      ],
+      "relations": [],
+      "gaps": "",
+      "curators": [],
+      "created": "2026-11-24",
+      "updated": "2026-11-24",
+      "license": "CC-BY-4.0",
+      "consolidated_from": [],
+      "questions_consolidated": [
+        "SQ-LIP-000013"
+      ],
+      "provenance": {
+        "method": "attach_findings (R-CLM-19)",
+        "source": "DOI:10.1007/s00266-026-05874-4"
+      },
+      "history": [
+        {
+          "date": "2026-11-24",
+          "event": "created",
+          "detail": "general proposition created for DOI:10.1007/s00266-026-05874-4 under SQ-LIP-000013"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1007/s00266-026-05874-4 (supporting)"
+        }
+      ]
+    },
+    {
+      "id": "SCR-LIP-000814",
+      "statement": "Adding ultrasound-assisted emulsification to power-assisted liposuction may increase fat removal and reduce early postoperative pain in lipedema compared with power-assisted liposuction alone.",
+      "statement_pt": "Associar a emulsificação por ultrassom à lipoaspiração assistida por potência pode aumentar a remoção de gordura e reduzir a dor pós-operatória precoce no lipedema, em comparação com a lipoaspiração assistida por potência isolada.",
+      "claim_type": "therapeutic",
+      "context": {},
+      "knowledge_state": "emerging",
+      "evidence_confidence": "very_low",
+      "evidence": [
+        {
+          "ref": "DOI:10.1007/s00266-026-05888-y",
+          "stance": "supporting",
+          "study_design": "cohort",
+          "n": 60,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Combined Ultrasound and Power-Assisted Liposuction Improves Outcomes in Lipedema: A Retrospective Study",
+          "authors": "Bruno A, Foti R",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "The UAL + PAL group demonstrated a signifi- cantly higher mean fat extraction volume (5,500 ± 450 mL) compared to the PAL group (4,100 ± 380 mL; p < 0.01).",
+          "finding": "Retrospective single-surgeon comparison of 60 women with stage II or III lipedema: UAL followed by PAL (n = 30) removed more fat than PAL alone (n = 30; 5,500 ± 450 vs 4,100 ± 380 mL, p < 0.01), with lower pain at 24 hours (VAS 4.5 ± 0.7 vs 6.2 ± 0.8, p < 0.01) and faster return to daily activities (9.3 vs 12.8 days). Non-randomized, unblinded, allocation criterion not described, 12-month follow-up.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract, Results",
+          "note": "Quote spans a line-break hyphen ('signifi- cantly') as printed in the source."
+        }
+      ],
+      "relations": [],
+      "gaps": "",
+      "curators": [],
+      "created": "2026-11-24",
+      "updated": "2026-11-24",
+      "license": "CC-BY-4.0",
+      "consolidated_from": [],
+      "questions_consolidated": [
+        "SQ-LIP-000013"
+      ],
+      "provenance": {
+        "method": "attach_findings (R-CLM-19)",
+        "source": "DOI:10.1007/s00266-026-05888-y"
+      },
+      "history": [
+        {
+          "date": "2026-11-24",
+          "event": "created",
+          "detail": "general proposition created for DOI:10.1007/s00266-026-05888-y under SQ-LIP-000013"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1007/s00266-026-05888-y (supporting)"
+        }
+      ]
+    },
+    {
+      "id": "SCR-LIP-000815",
+      "statement": "Knowledge about lipedema among women in the general public is reported to be limited, even where the term itself is widely recognised.",
+      "statement_pt": "O conhecimento sobre o lipedema entre mulheres da população geral é descrito como limitado, mesmo onde o termo em si é amplamente reconhecido.",
+      "claim_type": "epidemiologic",
+      "context": {},
+      "knowledge_state": "emerging",
+      "evidence_confidence": "very_low",
+      "evidence": [
+        {
+          "ref": "DOI:10.1177/02683555261464679",
+          "stance": "supporting",
+          "study_design": "cross_sectional",
+          "n": 502,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Women's awareness and knowledge of lipedema in Turkey: Findings from a nationwide online survey",
+          "authors": "Candan Z, Yücel FN, Ata E",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Despite 76.1% of participants reporting awareness of lipedema, the average knowledge score about the condition was a low-to-moderate level of knowledge.",
+          "finding": "Nationwide online cross-sectional survey of 502 Turkish women aged 18 to 65: 76.1% had heard of lipedema, but the mean knowledge score was 2.68 ± 1.51 of 6, and only 3.8% thought lipedema is sufficiently regarded within the healthcare system. Convenience sample recruited through social media, self-constructed non-validated questionnaire.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract, Results",
+          "note": "Measures public knowledge, not clinician knowledge or diagnostic delay directly."
+        }
+      ],
+      "relations": [],
+      "gaps": "",
+      "curators": [],
+      "created": "2026-11-24",
+      "updated": "2026-11-24",
+      "license": "CC-BY-4.0",
+      "consolidated_from": [],
+      "questions_consolidated": [
+        "SQ-LIP-000037"
+      ],
+      "provenance": {
+        "method": "attach_findings (R-CLM-19)",
+        "source": "DOI:10.1177/02683555261464679"
+      },
+      "history": [
+        {
+          "date": "2026-11-24",
+          "event": "created",
+          "detail": "general proposition created for DOI:10.1177/02683555261464679 under SQ-LIP-000037"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1177/02683555261464679 (supporting)"
+        }
+      ]
+    },
+    {
+      "id": "SCR-LIP-000816",
+      "statement": "Women with lipedema may report greater central sensitization-related symptom burden than women without lipedema.",
+      "statement_pt": "Mulheres com lipedema podem relatar maior carga de sintomas relacionados à sensibilização central do que mulheres sem lipedema.",
+      "claim_type": "clinical_association",
+      "context": {},
+      "knowledge_state": "emerging",
+      "evidence_confidence": "very_low",
+      "evidence": [
+        {
+          "ref": "DOI:10.1177/02683555261499769",
+          "stance": "supporting",
+          "study_design": "case_control",
+          "n": 102,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Sensitization-related pain phenotypes and their clinical correlates in women with lipedema: A case–control study",
+          "authors": "Şahingöz Bakırcı E, Demir Karakılıç G",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "CSI score (mean±SD) 49.18±18.94 36.45±17.39 0.001c",
+          "finding": "Central Sensitization Inventory score was higher in 54 women with lipedema than in 48 BMI-comparable controls (49.18 ± 18.94 vs 36.45 ± 17.39, p = .001), although the proportion scoring at least 40 did not differ significantly (p = .056); within the lipedema group, anxiety was the only independent predictor of CSI (B = 1.980, p = .002).",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Table 2",
+          "note": "Questionnaire measure of sensitization-related symptoms, not neurophysiological testing; cross-sectional."
+        }
+      ],
+      "relations": [],
+      "gaps": "",
+      "curators": [],
+      "created": "2026-11-24",
+      "updated": "2026-11-24",
+      "license": "CC-BY-4.0",
+      "consolidated_from": [],
+      "questions_consolidated": [
+        "SQ-LIP-000011"
+      ],
+      "provenance": {
+        "method": "attach_findings (R-CLM-19)",
+        "source": "DOI:10.1177/02683555261499769"
+      },
+      "history": [
+        {
+          "date": "2026-11-24",
+          "event": "created",
+          "detail": "general proposition created for DOI:10.1177/02683555261499769 under SQ-LIP-000011"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1177/02683555261499769 (supporting)"
+        }
+      ]
+    },
+    {
+      "id": "SCR-LIP-000817",
+      "statement": "The effectiveness of specific psychological interventions, such as cognitive behavioural therapy, has not been established in lipedema-specific studies.",
+      "statement_pt": "A eficácia de intervenções psicológicas específicas, como a terapia cognitivo-comportamental, não foi estabelecida em estudos específicos de lipedema.",
+      "claim_type": "therapeutic",
+      "context": {},
+      "knowledge_state": "emerging",
+      "evidence_confidence": "very_low",
+      "evidence": [
+        {
+          "ref": "DOI:10.12974/2313-1047.2026.13.08",
+          "stance": "supporting",
+          "study_design": "review",
+          "n": null,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Lipedema and Psychological Well-Being: Psychosocial Burden, Psychiatric Comorbidities, and Perspectives for Psychological Treatment",
+          "authors": "Bertolucci I",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "To date, no condition-specific intervention studies have established the efficacy of CBT, MBIs, ACT, or CFT in this population.",
+          "finding": "Narrative review (SANRA-guided, single author) of psychological burden in lipedema; its own appraisal is that no condition-specific intervention study has established the efficacy of CBT, mindfulness-based interventions, ACT or compassion-focused therapy in lipedema, so their use rests on evidence from other clinical populations.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Conclusion",
+          "note": "Non-systematic narrative review; the rest of the paper restates other studies and is not attached."
+        }
+      ],
+      "relations": [],
+      "gaps": "",
+      "curators": [],
+      "created": "2026-11-24",
+      "updated": "2026-11-24",
+      "license": "CC-BY-4.0",
+      "consolidated_from": [],
+      "questions_consolidated": [
+        "SQ-LIP-000034"
+      ],
+      "provenance": {
+        "method": "attach_findings (R-CLM-19)",
+        "source": "DOI:10.12974/2313-1047.2026.13.08"
+      },
+      "history": [
+        {
+          "date": "2026-11-24",
+          "event": "created",
+          "detail": "general proposition created for DOI:10.12974/2313-1047.2026.13.08 under SQ-LIP-000034"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.12974/2313-1047.2026.13.08 (supporting)"
+        }
+      ]
+    },
+    {
+      "id": "SCR-LIP-000818",
+      "statement": "Women with lipedema may show greater orthorexic eating tendencies than women without lipedema, in association with greater body-shape concern.",
+      "statement_pt": "Mulheres com lipedema podem apresentar mais tendências alimentares ortoréxicas do que mulheres sem lipedema, em associação com maior preocupação com a forma corporal.",
+      "claim_type": "clinical_association",
+      "context": {},
+      "knowledge_state": "emerging",
+      "evidence_confidence": "low",
+      "evidence": [
+        {
+          "ref": "DOI:10.3390/jcm15197678",
+          "stance": "supporting",
+          "study_design": "cross_sectional",
+          "n": 88,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Orthorexic Eating Tendencies and Body Shape Concern in Women with Lipedema: A Controlled Cross-Sectional Study",
+          "authors": "Doran M, Ekici Zincirci D, Güreli Şahan E",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Women with lipedema had higher DOS scores than women without lipedema (25.07 ± 6.55 vs. 20.48 ± 5.05; Cohen’s d = 0.79; p < 0.001).",
+          "finding": "Single-centre controlled cross-sectional study of 44 women with clinically diagnosed lipedema and 44 age- and BMI-comparable controls: Düsseldorf Orthorexia Scale scores were higher in lipedema (25.07 vs 20.48; mean difference 4.59, 95% CI 2.11–7.07; d = 0.79). After adjustment for body-shape concern, anxiety, depression, age and BMI, lipedema status was no longer independently associated with orthorexic tendency; body-shape concern was (B = 0.067, 95% CI 0.025 to 0.108).",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-24",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Abstract, Results",
+          "note": "Convenience controls; cross-sectional; DOS used as a continuous measure, not a diagnosis."
+        }
+      ],
+      "relations": [],
+      "gaps": "",
+      "curators": [],
+      "created": "2026-11-24",
+      "updated": "2026-11-24",
+      "license": "CC-BY-4.0",
+      "consolidated_from": [],
+      "questions_consolidated": [
+        "SQ-LIP-000034"
+      ],
+      "provenance": {
+        "method": "attach_findings (R-CLM-19)",
+        "source": "DOI:10.3390/jcm15197678"
+      },
+      "history": [
+        {
+          "date": "2026-11-24",
+          "event": "created",
+          "detail": "general proposition created for DOI:10.3390/jcm15197678 under SQ-LIP-000034"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.3390/jcm15197678 (supporting)"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "finding completed",
+          "detail": "DOI:10.3390/jcm15197678: the verified 'refines' row (association lost after adjustment) could not be added as a second row of the same paper, so it was merged into the finding"
+        }
+      ]
+    },
+    {
+      "id": "SCR-LIP-000819",
+      "statement": "Physiotherapy for lipedema is recommended to be individualized according to disease stage, predominant symptoms, lymphatic status, functional capacity and comorbidities.",
+      "statement_pt": "Recomenda-se individualizar a fisioterapia no lipedema conforme o estágio da doença, os sintomas predominantes, o estado linfático, a capacidade funcional e as comorbidades.",
+      "claim_type": "therapeutic",
+      "context": {},
+      "knowledge_state": "emerging",
+      "evidence_confidence": "very_low",
+      "evidence": [
+        {
+          "ref": "DOI:10.9739/tjvs.2026.09.068",
+          "stance": "supporting",
+          "study_design": "review",
+          "n": 19,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Physiotherapy approaches in lipedema: A narrative review",
+          "authors": "Celik S, Sakizli Erdal E, Keser I",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Therefore, physiotherapy should be individualized according to disease stage and severity, predominant symptoms, lymphatic status, functional capacity, physical activity level, and comorbidities.",
+          "finding": "Explicit position of the review authors, supported by a framework (Table 3) mapping clinical problems such as predominant pain, increased limb volume, lipolymphedema, fibrosis and reduced functional capacity to physiotherapy approaches.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "single-model (Claude Code subagent)",
+            "verifier_model": "claude-sonnet (subagent, fresh context)",
+            "primary_model": "claude-opus (subagent)",
+            "date": "2026-11-22",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "refines",
+            "verdict": "verified",
+            "reason": "Quote verbatim (Conclusion); individualisation is the authors' own explicit position, framed by Table 3; new proposition has 20 words, no digits, no twin in propositions.md."
+          },
+          "added": "2026-11-24",
+          "quote_location": "Conclusion",
+          "note": "Expert opinion within a narrative review; not tested empirically."
+        }
+      ],
+      "relations": [],
+      "gaps": "",
+      "curators": [],
+      "created": "2026-11-24",
+      "updated": "2026-11-24",
+      "license": "CC-BY-4.0",
+      "consolidated_from": [],
+      "questions_consolidated": [
+        "SQ-LIP-000015"
+      ],
+      "provenance": {
+        "method": "attach_findings (R-CLM-19)",
+        "source": "DOI:10.9739/tjvs.2026.09.068"
+      },
+      "history": [
+        {
+          "date": "2026-11-24",
+          "event": "created",
+          "detail": "general proposition created for DOI:10.9739/tjvs.2026.09.068 under SQ-LIP-000015"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.9739/tjvs.2026.09.068 (supporting)"
         }
       ]
     }

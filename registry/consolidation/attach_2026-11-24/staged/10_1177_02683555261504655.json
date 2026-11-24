@@ -1,0 +1,37 @@
+{
+ "paper": {
+  "ref": "DOI:10.1177/02683555261504655",
+  "title": "The reliability and validity of the Turkish version of the lipedema screening questionnaire",
+  "authors": "Ergin C, Keser I, Kardiyen F, Erer D",
+  "year": 2026,
+  "journal": "Phlebology",
+  "study_design": "validation",
+  "n": 59,
+  "risk_of_bias": "moderate",
+  "grade": "low"
+ },
+ "new_propositions": [],
+ "rows": [
+  {
+   "target": "SCR-LIP-000766",
+   "qid": "SQ-LIP-000038",
+   "stance": "refines",
+   "quote": "Test–retest reliability was excellent (ICC = 0.996, 95% CI: 0.994–0.998), while Cronbach’s alpha was 0.60. CFA findings provided mixed evidence regarding structural validity.",
+   "quote_location": "Abstract, Results",
+   "finding": "Turkish adaptation of the lipedema screening questionnaire in 59 women with lipedema or lipolymphedema: test-retest reliability was excellent (ICC 0.996) and correlations with LEFS, LLIS and Lymph-ICF-LL were 0.407 to 0.613, but internal consistency was low (Cronbach alpha 0.60) and factor structure was mixed; with no non-lipedema group, screening accuracy could not be assessed.",
+   "note": "Cases only; the authors state the findings should not be interpreted as evidence of diagnostic accuracy.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "refines",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "paper": {
+  "ref": "DOI:10.3390/cimb48101038",
+  "title": "Narrative Review of Pathogenetic Mechanisms and Diagnostic Biomarkers in Adipose Tissue Remodelling and Adipokine Dysregulation in Lipedema",
+  "authors": "Sierawska O, Dudzińska W",
+  "year": 2026,
+  "journal": "Curr Issues Mol Biol",
+  "study_design": "review",
+  "n": 102,
+  "risk_of_bias": "high",
+  "grade": "very_low"
+ },
+ "new_propositions": [],
+ "rows": [
+  {
+   "target": "SCR-LIP-000608",
+   "qid": "SQ-LIP-000004",
+   "stance": "supporting",
+   "quote": "Single adipokines are unreliable diagnostic biomarkers. Multicomponent panels may improve differentiation from obesity, but remain exploratory.",
+   "quote_location": "Abstract, Conclusions",
+   "finding": "Narrative review of approximately 102 articles on adipose tissue remodelling and adipokines in lipedema; the authors conclude that single adipokines such as leptin are unreliable diagnostic biomarkers because they track total fat mass and BMI, and that multicomponent panels remain exploratory, lacking external validation.",
+   "note": "Not registered, no formal risk-of-bias assessment.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  },
+  {
+   "target": "SCR-LIP-000600",
+   "qid": "SQ-LIP-000022",
+   "stance": "supporting",
+   "quote": "these results lack sufficient external validation. Consequently, biomarker panels cannot presently replace clinical assessment.",
+   "quote_location": "Conclusions",
+   "finding": "The review's own position is that, although some multicomponent adipokine models reached up to 85% accuracy in a single cohort without external validation, biomarker panels cannot presently replace clinical assessment for diagnosing lipedema.",
+   "note": "Narrative review; the 85% figure comes from one cited cohort without cross-validation.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  }
+ ]
+}

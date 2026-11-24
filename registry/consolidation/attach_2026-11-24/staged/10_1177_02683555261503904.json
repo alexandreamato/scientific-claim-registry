@@ -1,0 +1,58 @@
+{
+ "paper": {
+  "ref": "DOI:10.1177/02683555261503904",
+  "title": "Disease-specific quality of life improvement after conservative treatment in women with lipedema: A prospective observational study using QuASiL",
+  "authors": "Fernandes B, Sampaio SM, Castro-Ferreira R, Carvalho J",
+  "year": 2026,
+  "journal": "Phlebology",
+  "study_design": "cohort",
+  "n": 86,
+  "risk_of_bias": "high",
+  "grade": "very_low"
+ },
+ "new_propositions": [],
+ "rows": [
+  {
+   "target": "SCR-LIP-000750",
+   "qid": "SQ-LIP-000032",
+   "stance": "supporting",
+   "quote": "Mean QuASiL score decreased from 89.9 ± 19.6 at baseline to 74.4 ± 24.7 at 6 months",
+   "quote_location": "Abstract, Results",
+   "finding": "Prospective single-arm cohort of 86 women with stage I to III lipedema given 6 months of multimodal conservative treatment (manual lymphatic drainage, compression stockings, exercise advice, pharmacological therapy when indicated): the disease-specific QuASiL symptom score fell from 89.9 ± 19.6 to 74.4 ± 24.7 (Cohen's dz = 0.69), with clinically meaningful improvement in 56.0%. No control group; regression to the mean possible.",
+   "note": "QuASiL is a symptom/quality-of-life score, not a pain-only measure; treatment only partially standardized.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source. | Quote trimmed by the orchestrator: the extracted text has a control character (\\x01, unmapped minus glyph) inside the parenthesis; the kept part is verbatim."
+   }
+  },
+  {
+   "target": "SCR-LIP-000669",
+   "qid": "SQ-LIP-000015",
+   "stance": "supporting",
+   "quote": "Multimodal conservative treatment was associated with statistically and clinically significant improvements in disease-specific quality of life in women with lipedema, independent of weight loss.",
+   "quote_location": "Abstract, Conclusions",
+   "finding": "In 86 women with lipedema, 6 months of multimodal conservative care was associated with improved disease-specific quality of life; weight change, baseline BMI and age did not predict improvement, while a higher baseline QuASiL score did (beta = 0.36, p = 0.011). Uncontrolled before-after design; limb volume was not the outcome.",
+   "note": "Authors call for controlled studies to establish causality.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+  "paper": {
+    "ref": "DOI:10.1177/02683555261499769",
+    "title": "Sensitization-related pain phenotypes and their clinical correlates in women with lipedema: A case–control study",
+    "authors": "Şahingöz Bakırcı E, Demir Karakılıç G",
+    "year": 2026,
+    "journal": "Phlebology",
+    "study_design": "case_control",
+    "n": 102,
+    "risk_of_bias": "moderate",
+    "grade": "very_low"
+  },
+  "new_propositions": [
+    {
+      "key": "NEW1",
+      "qid": "SQ-LIP-000011",
+      "role": "supporting",
+      "statement": "Women with lipedema may report greater central sensitization-related symptom burden than women without lipedema.",
+      "statement_pt": "Mulheres com lipedema podem relatar maior carga de sintomas relacionados à sensibilização central do que mulheres sem lipedema.",
+      "claim_type": "clinical_association"
+    }
+  ],
+  "rows": [
+    {
+      "target": "SCR-LIP-000619",
+      "qid": "SQ-LIP-000008",
+      "stance": "supporting",
+      "quote": "Women with lipedema had significantly higher Pain-DETECT and CSI scores than controls, indicating greater neuropathic-like pain features and CS-related symptom burden (both p < .01).",
+      "quote_location": "Abstract, Results; Table 2",
+      "finding": "Cross-sectional case-control study of 54 women with clinically diagnosed lipedema and 48 age- and BMI-comparable controls: median Pain-DETECT score was 16.50 versus 6.50 (p < .001), with a positive Pain-DETECT classification in 20 (37%) versus 11 (22.9%).",
+      "note": "Diagnostic criteria required pain or tenderness, favouring a painful phenotype; all outcomes self-reported; control group below the calculated sample size.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    },
+    {
+      "target": "NEW1",
+      "qid": "SQ-LIP-000011",
+      "stance": "supporting",
+      "quote": "CSI score (mean±SD) 49.18±18.94 36.45±17.39 0.001c",
+      "quote_location": "Table 2",
+      "finding": "Central Sensitization Inventory score was higher in 54 women with lipedema than in 48 BMI-comparable controls (49.18 ± 18.94 vs 36.45 ± 17.39, p = .001), although the proportion scoring at least 40 did not differ significantly (p = .056); within the lipedema group, anxiety was the only independent predictor of CSI (B = 1.980, p = .002).",
+      "note": "Questionnaire measure of sensitization-related symptoms, not neurophysiological testing; cross-sectional.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    },
+    {
+      "target": "SCR-LIP-000773",
+      "qid": "SQ-LIP-000040",
+      "stance": "supporting",
+      "quote": "LEFS score (median- IQR) 44.50 (22.00–58.25) 57.50 (42.25–66.75) <0.001 a",
+      "quote_location": "Table 2",
+      "finding": "Lower Extremity Functional Scale median was 44.50 in 54 women with lipedema versus 57.50 in 48 BMI-comparable controls (p < .001); lower function was associated with higher Pain-DETECT scores in the multivariable model (|B| = 0.171, p = .015; the coefficient is negative in Table 5).",
+      "note": "Cross-sectional; controls were selected without persistent pain or functional limitation.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Finding clarified: Table 5 gives a negative coefficient for LEFS (abstract prints 0.171); rest grounded."
+      }
+    },
+    {
+      "target": "SCR-LIP-000807",
+      "qid": "SQ-LIP-000041",
+      "stance": "supporting",
+      "quote": "Participants with lipedema also had poorer sleep quality according to the JSS (p = .002), a higher prevalence of poor sleep quality (p = .013), and lower EQ(5D)-3L-TTO and EQ(5D)-3L-VAS scores (p = .003 and p = .004, respectively) (Table 2).",
+      "quote_location": "Results",
+      "finding": "Women with lipedema (n = 54) had worse Jenkins Sleep Scale scores (median 10.00 vs 4.00, p = .002) and lower EQ-5D-3L scores than 48 BMI-comparable controls.",
+      "note": "Self-reported sleep; cross-sectional single-centre sample.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    },
+    {
+      "target": "SCR-LIP-000788",
+      "qid": "SQ-LIP-000042",
+      "stance": "supporting",
+      "quote": "HADS- depression score (median- IQR) 8.00 (6.00–12.00) 5.00 (4.00–7.00) <0.001 a",
+      "quote_location": "Table 2",
+      "finding": "Against controls with comparable BMI (median 33.73 vs 32.47 kg/m2, p = .185), women with lipedema had higher HADS depression (median 8.00 vs 5.00, p < .001) and anxiety (8.50 vs 6.00, p = .042) scores.",
+      "note": "Controls had no persistent pain, so the difference may partly reflect pain rather than lipedema itself.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    }
+  ],
+  "paper_verification": "Grade lowered from low to very_low: pain-required diagnostic criteria (spectrum bias), all outcomes self-reported, controls selected without pain and below calculated sample size, overfitted regression; risk_of_bias moderate to high per library. Authors, n=102 and design confirmed."
+}

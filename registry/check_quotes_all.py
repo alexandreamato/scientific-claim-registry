@@ -10,7 +10,7 @@ staging checkers. A failing quote is also looked up in the archived markdowns (`
 
   python3 check_quotes_all.py [--out FILE]
 """
-import argparse, json, os, sqlite3, subprocess, sys, urllib.request
+import argparse, json, os, sqlite3, subprocess, sys, time, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -40,13 +40,19 @@ def epmc(ref):
     if key not in _cache:
         q = (f"EXT_ID:{ref[5:]}%20AND%20SRC:MED" if ref.upper().startswith("PMID:") else f"DOI:%22{ref}%22")
         u = f"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query={q}&resultType=core&format=json"
-        try:
-            r = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "scr-check"}),
-                                                 timeout=30))
-            _cache[key] = n(" ".join((x.get("abstractText") or "") + " " + (x.get("title") or "")
-                                     for x in r["resultList"]["result"]))
-        except Exception:
-            _cache[key] = ""
+        # Europe PMC drops requests now and then; a failed call must not read as "quote absent"
+        # (2026-11-24: 27 false fails in one run). Retry, and mark a call that never answered as None.
+        _cache[key] = None
+        for wait in (0, 3, 10, 30):
+            time.sleep(wait)
+            try:
+                r = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "scr-check"}),
+                                                     timeout=30))
+                _cache[key] = n(" ".join((x.get("abstractText") or "") + " " + (x.get("title") or "")
+                                         for x in r["resultList"]["result"]))
+                break
+            except Exception:
+                pass
     return _cache[key]
 
 
@@ -62,7 +68,8 @@ def main():
         lib.setdefault(doi, []).append((md, pdf))
     claims = json.load(open(HERE / "claims.json"))
     claims = claims if isinstance(claims, list) else claims.get("claims", claims)
-    stats = {"rows": 0, "md": 0, "pdf": 0, "epmc": 0, "fail": 0, "no_quote": 0}
+    stats = {"rows": 0, "md": 0, "pdf": 0, "epmc": 0, "md_pm_as_dash": 0, "fail": 0, "no_quote": 0,
+             "epmc_unreachable": 0}
     fails = []
     for c in claims:
         if c.get("status") in ("superseded", "retired"):
@@ -82,8 +89,19 @@ def main():
                     where = "md"; break
                 if pdf and nq in text_of(str(LIB / pdf)):
                     where = "pdf"; break
-            if not where and (doi or ref.startswith("pmid:")) and nq in epmc(doi or ref.upper()):
+            ab = epmc(doi or ref.upper()) if not where and (doi or ref.startswith("pmid:")) else ""
+            if ab and nq in ab:
                 where = "epmc"
+            if not where and "±" in nq:
+                # Some symbol fonts (AdvPSSym in Liebert PDFs, SAGE 2026) encode ± as U+2013, so the extracted
+                # text reads "4.6 – 1.8" where the page prints "4.6 ± 1.8" (checked on the rendered page).
+                # Counted apart so the number of quotes resting on this equivalence stays visible.
+                alt = nq.replace("±", "-")
+                for md, pdf in lib.get(doi, []):
+                    if (md and alt in text_of(str(LIB / md))) or (pdf and alt in text_of(str(LIB / pdf))):
+                        where = "md_pm_as_dash"; break
+            if ab is None:
+                stats["epmc_unreachable"] += 1
             if where:
                 stats[where] += 1
                 continue
@@ -97,13 +115,15 @@ def main():
                     old = p.parent / sub / p.name
                     if old.is_file() and nq in text_of(str(old)):
                         archived.append(str(old.relative_to(LIB)))
-            fails.append({"claim": c["id"], "i": i, "ref": e.get("ref"), "quote": q,
+            fails.append({"claim": c["id"], "i": i, "ref": e.get("ref"), "quote": q, "epmc_unreachable": ab is None,
                           "in_archived_markdown": archived,
                           "markdown": [md for md, _ in lib.get(doi, [])]})
     json.dump({"stats": stats, "fails": fails}, open(a.out, "w"), ensure_ascii=False, indent=1)
     print(stats)
     arch = sum(1 for f in fails if f["in_archived_markdown"])
-    print(f"failing: {len(fails)} · of which only in an archived (pre-repair) markdown: {arch}")
+    unr = sum(1 for f in fails if f["epmc_unreachable"])
+    print(f"failing: {len(fails)} · of which only in an archived (pre-repair) markdown: {arch}"
+          f" · Europe PMC never answered: {unr}")
     print("report:", a.out)
     return 1 if fails else 0
 

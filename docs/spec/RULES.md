@@ -724,6 +724,20 @@
 
 ## Changelog
 
+- **2026-11-24 (tarde)** — **Artigos novos da biblioteca (R-CLM-19).** 28 fichas criadas desde 20/11 e ausentes do SCR passaram pelo
+  fluxo de `attach_2026-11-22` (`registry/consolidation/attach_2026-11-24/`): Opus em subagente prepara pelo texto integral, `check_staged.py`
+  confere trecho literal e alvos, Sonnet em subagente com contexto limpo verifica. 9 recusados com motivo (7 fora do tema ou sem dado,
+  2 cartas/editoriais sem posição própria), 1 retido em 22/11 (DOI agora registrado) entrou; 42 linhas de 19 artigos gravadas, 8 proposições novas
+  (SCR-LIP-000812 a 819); 19 respostas recompiladas. Quatro fichas sem DOI ficaram de fora (`attach_findings` exige DOI).
+  Regra "um artigo por proposição": quando o verificador aprova duas linhas do mesmo artigo no mesmo alvo, a segunda é fundida no achado
+  da primeira, com registro no histórico (SCR-LIP-000818).
+- **2026-11-24** — **Reconferência após a resposta da biblioteca** (`~/lipedema/auditoria_scr_2026-11-23/RESPOSTA_DA_BIBLIOTECA.md`;
+  retorno em `RETORNO_DO_SCR_2026-11-24.md`). 862 trechos ativos: 0 falhas. 89 achados sob as 34 fichas que a biblioteca corrigiu:
+  26 com número fora do texto extraído, lidos contra o artigo em duas passadas (`registry/consolidation/findings_recheck_2026-11-24/`);
+  nenhum herdou erro de ficha; 4 corrigidos por imprecisão própria (SCR-LIP-000596, 645, 651, 657); 8 respostas recompiladas.
+  `check_quotes_all.py` (R-AI-13): o Europe PMC que não responde passa a ser repetido e contado como `epmc_unreachable`, nunca
+  como "trecho ausente" (27 falsas falhas numa rodada); "±" lido como "–" no texto extraído (fontes AdvPSSym/SAGE que mapeiam ± para
+  U+2013, conferido na página renderizada) vale como faixa à parte, `md_pm_as_dash`, contada no relatório.
 - **2026-11-23 (noite)** — **Reconferência de todos os trechos contra o artigo.**
   - A biblioteca refez 266 markdowns (números perdidos pelo Marker; ± e − em fontes Math Pi sem Unicode).
     `check_quotes_all.py` então conferiu os 864 trechos ativos contra markdown, PDF e resumo do Europe PMC.

@@ -1,0 +1,392 @@
+[
+ {
+  "claim": "SCR-LIP-000587",
+  "i": 0,
+  "ref": "DOI:10.1590/1677-5449.202101981",
+  "proposition": "Lipedema is estimated to affect a substantial proportion of adult women, suggesting it is a common rather than rare condition.",
+  "stance": "supporting",
+  "finding": "Validated online screening questionnaire estimated lipedema prevalence of 12.3% among adult Brazilian women, conservatively about 8.8 million women aged 18-69 with suggestive symptoms.",
+  "quote": "Nesta pesquisa, observamos que a prevalência do lipedema na população de mulheres brasileiras é de 12,3%. Estimamos, de forma conservadora, que 8,8 milhões de mulheres adultas brasileiras entre 18 e 69 anos podem ser portadoras dos sintomas sugestivos do diagnóstico de lipedema.",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Alexandre_2022_Prevalência e fatores de risco para lipedema no Brasil.md",
+    "pdf": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/Alexandre_2022_Prevalência e fatores de risco para lipedema no Brasil.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000592",
+  "i": 9,
+  "ref": "DOI:10.1097/prs.0000000000006280",
+  "proposition": "Lipedema onset or worsening is frequently reported at female hormonal transitions, especially puberty, and also pregnancy and menopause.",
+  "stance": "supporting",
+  "finding": "Survey of 209 patients: mean onset age 16±9 years, 32.5% at ages 14-18; 30.5% of premenopausal patients had sex-hormone imbalances.",
+  "quote": "Most of the participants (average age, 38.5 years) had noticed a first manifestation of the disease at the age of 16.",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Revisões e Guidelines/markdown/Anna_2019_New Insights on Lipedema The Enigmatic Disease of the Peripheral Fat.md",
+    "pdf": "/Users/alexandreamato/lipedema/Revisões e Guidelines/Anna_2019_New Insights on Lipedema The Enigmatic Disease of the Peripheral Fat.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000593",
+  "i": 4,
+  "ref": "DOI:10.1097/prs.0000000000006280",
+  "proposition": "A positive family history is frequently reported among people with lipedema, though reported frequencies vary widely.",
+  "stance": "supporting",
+  "finding": "In 209 patients, affected grandmothers 35.4%, mothers 29.7%, aunts 23.0%, sisters 14.8%; onset clustered in adolescence (mean 16 years).",
+  "quote": "",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Revisões e Guidelines/markdown/Anna_2019_New Insights on Lipedema The Enigmatic Disease of the Peripheral Fat.md",
+    "pdf": "/Users/alexandreamato/lipedema/Revisões e Guidelines/Anna_2019_New Insights on Lipedema The Enigmatic Disease of the Peripheral Fat.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000594",
+  "i": 2,
+  "ref": "DOI:10.1097/prs.0000000000006280",
+  "proposition": "Lipedema is frequently underrecognised, with diagnosis often delayed for many years after symptom onset.",
+  "stance": "supporting",
+  "finding": "In 209 German female liposuction patients, onset at mean age 16 and diagnosis took a mean of 15 years; hypothyroidism 35.9%, depression 23.0%.",
+  "quote": "Most of the participants (average age, 38.5 years) had noticed a first manifestation of the disease at the age of 16. It took a mean of 15 years to accomplish diagnosis.",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Revisões e Guidelines/markdown/Anna_2019_New Insights on Lipedema The Enigmatic Disease of the Peripheral Fat.md",
+    "pdf": "/Users/alexandreamato/lipedema/Revisões e Guidelines/Anna_2019_New Insights on Lipedema The Enigmatic Disease of the Peripheral Fat.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000596",
+  "i": 0,
+  "ref": "DOI:10.1177/02683555211002340",
+  "proposition": "Increased subcutaneous thickness on ultrasound is associated with lipedema and may discriminate affected limbs from non-lipedema limbs using site-specific cutoffs.",
+  "stance": "supporting",
+  "finding": "In 89 women, pre-tibial subcutaneous thickness was the best single discriminator (AUC 0.91; cutoff about 11.6-11.7 mm, sensitivity 0.79, specificity 0.96); cutoffs also proposed for anterior thigh, lateral leg and medial supramalleolar sites.",
+  "quote": "Based on our results (Table 4), we suggest a cutoff of 11.7mm for pre-tibial region thickness measurements, with better accuracy, followed by a cut off of 17.9mm for thigh and a cutoff of 8.4mm for lateral leg thickness for the diagnosis of lipedema.",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/amato_2021_ultrasound-criteria.md",
+    "pdf": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/Unknown_2021_Ultrasound criteria for lipedema.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000605",
+  "i": 0,
+  "ref": "DOI:10.1590/1677-5449.202101981",
+  "proposition": "Prevalence estimates suggest lipedema is common among women, far exceeding recorded diagnoses, although estimates vary widely.",
+  "stance": "supporting",
+  "finding": "Population study using a validated questionnaire (cutoff >=12, AUC 0.8615, sensitivity 0.46, specificity 0.88) estimated 12.3% prevalence in women aged 18-69, about 8.8 million women.",
+  "quote": "Nesta pesquisa, observamos que a prevalência do lipedema na população de mulheres brasileiras é de 12,3%. Estimamos, de forma conservadora, que 8,8 milhões de mulheres adultas brasileiras entre 18 e 69 anos podem ser portadoras dos sintomas sugestivos do diagnóstico de lipedema.",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Alexandre_2022_Prevalência e fatores de risco para lipedema no Brasil.md",
+    "pdf": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/Alexandre_2022_Prevalência e fatores de risco para lipedema no Brasil.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000607",
+  "i": 0,
+  "ref": "DOI:10.1177/02683555211002340",
+  "proposition": "Ultrasound, body-composition and lymphatic imaging measures are reported to discriminate lipedema from controls or related conditions.",
+  "stance": "supporting",
+  "finding": "Ultrasound in 89 participants: pretibial subcutaneous thickness AUC 0.908-0.909; cutoff ~11.7 mm (sensitivity 0.77-0.79, specificity 0.92-0.96); 81% of lipedema patients overweight/obese by BMI alone.",
+  "quote": "Based on our results (Table 4), we suggest a cutoff of 11.7mm for pre-tibial region thickness measurements, with better accuracy, followed by a cut off of 17.9mm for thigh and a cutoff of 8.4mm for lateral leg thickness for the diagnosis of lipedema.",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/amato_2021_ultrasound-criteria.md",
+    "pdf": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/Unknown_2021_Ultrasound criteria for lipedema.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000614",
+  "i": 3,
+  "ref": "DOI:10.1097/prs.0000000000006280",
+  "proposition": "Thyroid disease or hypothyroidism is reported more often in lipedema than in general-population or clinical comparison groups in unadjusted cross-sectional comparisons.",
+  "stance": "supporting",
+  "finding": "Online survey of 209 German women with lipedema who had undergone tumescent liposuction: self-reported hypothyroidism in 35.9%, described as far beyond the average prevalence in the German population; no numeric general-population comparator or control group was reported.",
+  "quote": "Hypothyroidism [n = 75 (35.9 percent) and depression [n = 48 (23.0 percent)] occurred at a frequency far beyond the average prevalence in the German population.",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Revisões e Guidelines/markdown/Anna_2019_New Insights on Lipedema The Enigmatic Disease of the Peripheral Fat.md",
+    "pdf": "/Users/alexandreamato/lipedema/Revisões e Guidelines/Anna_2019_New Insights on Lipedema The Enigmatic Disease of the Peripheral Fat.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000620",
+  "i": 5,
+  "ref": "DOI:10.1590/1677-5449.202101981",
+  "proposition": "Other chronic pain conditions, such as joint pain, arthritis and migraine, are frequently reported as comorbidities of lipedema.",
+  "stance": "supporting",
+  "finding": "In a population screening, knee pain was reported by 58.1% of screen-positive women; leg pain 90.3% vs 42.7% in screen-negative women.",
+  "quote": "Dores nos joelhos foram autorrelatadas em 58,1% das brasileiras com lipedema.",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Alexandre_2022_Prevalência e fatores de risco para lipedema no Brasil.md",
+    "pdf": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/Alexandre_2022_Prevalência e fatores de risco para lipedema no Brasil.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000633",
+  "i": 5,
+  "ref": "DOI:10.7417/CT.2023.2496",
+  "proposition": "Lipedema subcutaneous tissue shows increased immune cell infiltration, predominantly macrophages, compared with matched controls.",
+  "stance": "refines",
+  "finding": "Preliminary metabolomic study found tissue histamine about 2.2-fold higher than controls, suggesting a possible mast cell role.",
+  "quote": "Mast cells may play a role in the pathology of lipedema.",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Fisiopatologia/markdown/G._2023_Targeting Mast Cells Sodium Cromoglycate as a Possible Treatment of Li.md",
+    "pdf": "/Users/alexandreamato/lipedema/Fisiopatologia/G._2023_Targeting Mast Cells Sodium Cromoglycate as a Possible Treatment of Li.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000645",
+  "i": 0,
+  "ref": "DOI:10.1002/ajmg.a.33313",
+  "proposition": "Lipedema frequently runs in families, in a pattern suggested to be sex-limited autosomal dominant inheritance with incomplete penetrance.",
+  "stance": "supporting",
+  "finding": "In 67 probands, 14.9% had an affected first-degree relative (all female); X-linkage excluded in the largest family (lod < -2), favouring sex-limited autosomal dominant inheritance; puberty onset in 55%.",
+  "quote": "We present a series of pedigrees and propose that lipedema is a genetic condition with either X-linked dominant inheritance or more likely, autosomal dominant inheritance with sex limitation. Lipedema appears to be a condition almost exclusively affecting females, presumably estrogen-requiring as it",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Genética/markdown/Child_2010_Lipedema_an_inherited_condition.md",
+    "pdf": "/Users/alexandreamato/lipedema/Genética/Child_2010_Lipedema_an_inherited_condition.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000645",
+  "i": 1,
+  "ref": "DOI:10.1097/prs.0000000000006280",
+  "proposition": "Lipedema frequently runs in families, in a pattern suggested to be sex-limited autosomal dominant inheritance with incomplete penetrance.",
+  "stance": "supporting",
+  "finding": "Survey of 209 patients: affected grandmothers 35.4%, mothers 29.7%, aunts 23.0%, sisters 14.8%; mean onset age 16; 30.5% of premenopausal patients had sex-hormone imbalances.",
+  "quote": "",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Revisões e Guidelines/markdown/Anna_2019_New Insights on Lipedema The Enigmatic Disease of the Peripheral Fat.md",
+    "pdf": "/Users/alexandreamato/lipedema/Revisões e Guidelines/Anna_2019_New Insights on Lipedema The Enigmatic Disease of the Peripheral Fat.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000651",
+  "i": 7,
+  "ref": "DOI:10.1097/prs.0000000000012217",
+  "proposition": "Liposuction for lipedema is associated with reduced pain and other symptoms compared with preoperative status, mainly in uncontrolled studies.",
+  "stance": "supporting",
+  "finding": "191 women, VASER two-stage protocol: limb circumference fell 6.40 cm and symptom VAS fell from 6.04 to 3.17 (p<0.001). 89.8% were satisfied. Seroma 5.75%, skin necrosis 2.09%, transfusion 3–4%.",
+  "quote": "Pain levels and sensitivity to touch, bruising, and other discomforts significantly decreased after liposuction (all P < 0.0001).",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Literatura Complementar/markdown/Hersant_2025_Ultrasound.md",
+    "pdf": "/Users/alexandreamato/lipedema/Literatura Complementar/Hersant_2025_Ultrasound.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000651",
+  "i": 13,
+  "ref": "DOI:10.1055/a-2334-9260",
+  "proposition": "Liposuction for lipedema is associated with reduced pain and other symptoms compared with preoperative status, mainly in uncontrolled studies.",
+  "stance": "supporting",
+  "finding": "Systematic review of 20 non-randomized studies (1785 patients) with meta-analysis of nine: improvements after liposuction in quality of life (SMD 2.48), pain (SMD 2.04) and pressure sensitivity (SMD 2.2); seroma 0.82% and hematoma 0.71%, no mortality reported. No RCTs were included.",
+  "quote": "The meta-analysis consistently illustrated significant improvements postliposuction in patients with lipedema in areas like quality of life (SMD 2.48, p-value <0.0001; ►Fig. 2), pain (SMD 2.04, p-value <0.0001; ►Fig. 3), pressure sensitivity (SMD 2.2, p < 0.0001; ►Fig. 4),",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/markdown/Mortada_2024_Modalities.md",
+    "pdf": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/Mortada_2024_Modalities.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000652",
+  "i": 3,
+  "ref": "DOI:10.1097/sap.0000000000004124",
+  "proposition": "Liposuction for lipedema is associated with improved quality of life and mobility.",
+  "stance": "supporting",
+  "finding": "In 76 UK women followed a mean 25.3 months, all 17 items of the Lipedema Symptom Scale and all SF-36 and WHOQOL-BREF domains improved after liposuction (P<0.001).",
+  "quote": "Postoperative results also showed a highly significant improvement ( P < 0.001) across all 17 items of the Lipedema Symptom Scale.",
+  "sources": [
+   {
+    "markdown": null,
+    "pdf": null
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000656",
+  "i": 1,
+  "ref": "DOI:10.1055/a-2334-9260",
+  "proposition": "Major complications after liposuction for lipedema are uncommon, while minor complications such as seroma and hematoma occur more often.",
+  "stance": "supporting",
+  "finding": "Systematic review of 20 studies (1785 patients; meta-analysis of nine): seroma 0.82%, hematoma 0.71%, infection 0.59%, no mortality reported; QoL SMD 2.48, pain SMD 2.04. No RCTs were included; MINORS scores ranged 6-14 (mean 10).",
+  "quote": "Among the patients included in the study, a total of 14 individuals developed seroma (0.82%), 10 experienced infections (0.59%), 12 had hematoma (0.71%), 2 encountered bleeding (0.12%), 2 had skin necrosis (0.12%), and 3 developed secondary lymphedema (0.18%).",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/markdown/Mortada_2024_Modalities.md",
+    "pdf": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/Mortada_2024_Modalities.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000656",
+  "i": 10,
+  "ref": "DOI:10.1097/prs.0000000000012217",
+  "proposition": "Major complications after liposuction for lipedema are uncommon, while minor complications such as seroma and hematoma occur more often.",
+  "stance": "refines",
+  "finding": "In 191 women (VASER lymph-sparing protocol), seroma 5.75%, skin necrosis 2.09% and transfusion 3.14-4.18%; VAS symptom score fell from 6.04 to 3.17 (p<0.001), satisfaction 89.8%.",
+  "quote": "Of the 191 patients enrolled in the study, 143 (74.86%) experienced an uneventful postoperative course without complications. Eight patients (4.18%) required blood transfusions within the initial postoperative week because of severe anemia.",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Literatura Complementar/markdown/Hersant_2025_Ultrasound.md",
+    "pdf": "/Users/alexandreamato/lipedema/Literatura Complementar/Hersant_2025_Ultrasound.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000657",
+  "i": 0,
+  "ref": "DOI:10.5999/aps.2017.44.4.324",
+  "proposition": "Benefits of liposuction for lipedema may be more sustained in earlier than in advanced disease stages.",
+  "stance": "supporting",
+  "finding": "25 patients, mean 37 months: pain VAS fell from 7.2 to 4.3, QoL from 8.4 to 5.2 and CDT scores from 20.5 to 13.9 (p<0.05). Erysipelas occurred in 1/72 procedures. Benefit was better sustained in stage II than stage III.",
+  "quote": "An analysis of the different stages of the disease also indicated that better and more sustainable results could be achieved if patients were treated in earlier stages.",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/markdown/Dadras_2017_liposuction_lipedema_longitudinal.md",
+    "pdf": "/Users/alexandreamato/lipedema/Cirurgia e Lipoaspiração/Dadras_2017_liposuction_lipedema_longitudinal.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000661",
+  "i": 0,
+  "ref": "DOI:10.3390/nu16193276",
+  "proposition": "Ketogenic or low-carbohydrate diets reduce pain in women with lipedema, although the pooled effect is small.",
+  "stance": "supporting",
+  "finding": "Systematic review and meta-analysis of 7 fair-quality pre-post studies (329 women with lipedema, mean duration 15.85 weeks of a low-carbohydrate high-fat diet): pooled VAS pain from 4 studies improved significantly (MD 1.12; 95% CI 0.44-1.79; p=0.001; I2=53%), with reductions in body weight, BMI and waist/hip circumferences.",
+  "quote": "Lastly, changes in pain sensitivity were statistically significant post-intervention [MD 1.12 (95% CI, 0.44, 1.79) *p* = 0.001].",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Pessoal/markdown/amato_2024_ketogenic-meta-analysis.md",
+    "pdf": "/Users/alexandreamato/lipedema/Dieta e Nutrição/Alexandre_2024_The Efficacy of Ketogenic Diets (Low Carbohydrate; High Fat) as a Pote.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000725",
+  "i": 0,
+  "ref": "DOI:10.1002/ajmg.a.33313",
+  "proposition": "Pedigree data in lipedema are most consistent with autosomal dominant inheritance with sex limitation and reduced penetrance in males.",
+  "stance": "supporting",
+  "finding": "In 67 probands, 14.9% had an affected first-degree relative (all female); X-linkage analysis in the largest family excluded X-linked dominant inheritance (lod < -2), favouring sex-limited autosomal dominant inheritance.",
+  "quote": "We present a series of pedigrees and propose that lipedema is a genetic condition with either X-linked dominant inheritance or more likely, autosomal dominant inheritance with sex limitation. Lipedema appears to be a condition almost exclusively affecting females, presumably estrogen-requiring as it",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Genética/markdown/Child_2010_Lipedema_an_inherited_condition.md",
+    "pdf": "/Users/alexandreamato/lipedema/Genética/Child_2010_Lipedema_an_inherited_condition.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000731",
+  "i": 0,
+  "ref": "DOI:10.1097/prs.0000000000012217",
+  "proposition": "Liposuction for lipedema is associated with reduced limb circumference and volume compared with preoperative status.",
+  "stance": "supporting",
+  "finding": "In 191 women (stages 1-3), two-stage lymph-sparing VASER liposuction reduced mean total limb circumference by 6.40 cm and VAS symptom score from 6.04 to 3.17 (p<0.001).",
+  "quote": "The authors' protocol resulted in significant reductions in circumferences across all assessed regions (P < 0.001), with an average decrease of -6.396 cm (range, -9.268 to -3.523 cm).",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Literatura Complementar/markdown/Hersant_2025_Ultrasound.md",
+    "pdf": "/Users/alexandreamato/lipedema/Literatura Complementar/Hersant_2025_Ultrasound.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000758",
+  "i": 1,
+  "ref": "DOI:10.1007/s40519-019-00703-x",
+  "proposition": "Lipedema is associated with more depressive symptoms, psychological distress and body image dissatisfaction, and these are linked to lower quality of life.",
+  "stance": "supporting",
+  "finding": "Narrative review of four moderate-quality cross-sectional studies: one included study reported anxiety/depression in 42.0%, and another (n=329) found HRQoL inversely correlated with symptom severity (r=-0.651), depression (r=-0.750) and appearance-related distress (r=-0.654).",
+  "quote": "HRQOL was inversely correlated with lipedema symptoms severity, depression severity and level of appearance related distress respectively (− 0.651; − 0.750; − 0.654).",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Nuha_2019_The effect of lipedema on health-related quality of life and psycholog.md",
+    "pdf": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/Nuha_2019_The effect of lipedema on health-related quality of life and psycholog.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000761",
+  "i": 0,
+  "ref": "DOI:10.1002/ajmg.a.33313",
+  "proposition": "Pedigree-based reports suggest familial lipedema may follow autosomal dominant inheritance with sex limitation, though X-linked and polygenic models are also proposed.",
+  "stance": "supporting",
+  "finding": "Among 67 probands, 14.9% had an affected first-degree relative (all female); X-linkage analysis in the largest family excluded X-linked dominance (lod < -2), favouring sex-limited autosomal dominant inheritance.",
+  "quote": "We present a series of pedigrees and propose that lipedema is a genetic condition with either X-linked dominant inheritance or more likely, autosomal dominant inheritance with sex limitation. Lipedema appears to be a condition almost exclusively affecting females, presumably estrogen-requiring as it",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Genética/markdown/Child_2010_Lipedema_an_inherited_condition.md",
+    "pdf": "/Users/alexandreamato/lipedema/Genética/Child_2010_Lipedema_an_inherited_condition.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000765",
+  "i": 0,
+  "ref": "DOI:10.1177/02683555211002340",
+  "proposition": "Reliance on body mass index and the absence of validated objective criteria or biomarkers are reported to hinder recognition of lipedema.",
+  "stance": "supporting",
+  "finding": "In 89 participants, 81% of the lipedema group were overweight or obese by BMI alone; pretibial ultrasound thickness gave AUC about 0.91, cut-off 11.7 mm (sensitivity 0.77-0.79, specificity 0.92-0.96).",
+  "quote": "We found that 81% of the group with lipedema could be considered overweight or obese when evaluated using BMI only, regardless of body disproportion.",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/amato_2021_ultrasound-criteria.md",
+    "pdf": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/Unknown_2021_Ultrasound criteria for lipedema.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000766",
+  "i": 1,
+  "ref": "DOI:10.1590/1677-5449.202101981",
+  "proposition": "A self-administered lipedema screening questionnaire may discriminate lipedema from non-lipedema, though sensitivity at a population cut-off is low and external validation lacking.",
+  "stance": "refines",
+  "finding": "Prevalence study using the same online questionnaire at cut-off 12 points reported specificity 0.88 but sensitivity 0.46 (PPV 0.767); estimated 12.3% prevalence among Brazilian women aged 18-69.",
+  "quote": "| Sensibilidade | 0,460 | 0,318 | 0,607 | | Especificidade | 0,881 | 0,771 | 0,951 | | Valor preditivo positivo | 0,767 | 0,598 | 0,856 |",
+  "sources": [
+   {
+    "markdown": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/markdown/Alexandre_2022_Prevalência e fatores de risco para lipedema no Brasil.md",
+    "pdf": "/Users/alexandreamato/lipedema/Diagnóstico e Avaliação/Alexandre_2022_Prevalência e fatores de risco para lipedema no Brasil.pdf"
+   }
+  ]
+ },
+ {
+  "claim": "SCR-LIP-000783",
+  "i": 1,
+  "ref": "DOI:10.1097/sap.0000000000004124",
+  "proposition": "Liposuction for lipedema is associated with improved health-related quality of life and psychological symptoms, although not always to normative levels.",
+  "stance": "refines",
+  "finding": "In 76 UK women (mean follow-up 25.3 months), all SF-36 and WHOQOL-BREF domains improved (P<0.001), but physical, social and general health remained below age-matched norms.",
+  "quote": "liposuction is an effective treatment for improving HRQoL and symptoms in lipedema patients, although it may not completely restore HRQoL to normative levels",
+  "sources": [
+   {
+    "markdown": null,
+    "pdf": null
+   }
+  ]
+ }
+]

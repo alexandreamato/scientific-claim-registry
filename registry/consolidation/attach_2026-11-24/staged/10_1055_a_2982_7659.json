@@ -1,0 +1,37 @@
+{
+  "paper": {
+    "ref": "DOI:10.1055/a-2982-7659",
+    "title": "Lipedema: Clinical Features, Diagnosis, and Management",
+    "authors": "Akan Begoğlu F, Öztürk G",
+    "year": 2026,
+    "journal": "Archives of Plastic Surgery",
+    "study_design": "expert_opinion",
+    "n": null,
+    "risk_of_bias": "high",
+    "grade": "very_low"
+  },
+  "new_propositions": [],
+  "rows": [
+    {
+      "target": "SCR-LIP-000597",
+      "qid": "SQ-LIP-000003",
+      "stance": "refines",
+      "quote": "In conclusion, the ultrasonographic distinction between lipedema and lymphedema relies on layer-specific differences in thickness and echogenicity rather than on a simple normal-versus-abnormal dichotomy.",
+      "quote_location": "Letter, conclusion",
+      "finding": "Letter to the editor (no new data) arguing that ultrasound separates lipedema from lymphedema by layer-specific thickness and echogenicity (thicker subcutaneous fat with largely unaltered dermis in lipedema; dermal thickening and hypoechogenicity in lymphedema), and recommending a standardized protocol assessing dermis and subcutis separately at predefined sites.",
+      "note": "Expert opinion based on a non-systematic selection of small studies.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "refines",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    }
+  ]
+}

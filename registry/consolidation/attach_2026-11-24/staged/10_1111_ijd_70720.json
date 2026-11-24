@@ -1,0 +1,37 @@
+{
+  "paper": {
+    "ref": "DOI:10.1111/ijd.70720",
+    "title": "GLP-1 and Dual GLP-1/GIP Receptor Agonists in Lipedema: A Promising Therapeutic Option Requiring Rigorous Evaluation",
+    "authors": "Litaiem N, Slouma M",
+    "year": 2026,
+    "journal": "Int J Dermatol",
+    "study_design": "expert_opinion",
+    "n": null,
+    "risk_of_bias": "high",
+    "grade": "very_low"
+  },
+  "new_propositions": [],
+  "rows": [
+    {
+      "target": "SCR-LIP-000811",
+      "qid": "SQ-LIP-000033",
+      "stance": "supporting",
+      "quote": "Only a few studies have been published to date exploring the use of incretin therapy in patients with lipedema.",
+      "quote_location": "Letter, body",
+      "finding": "Letter to the editor whose authors conclude that GLP-1 and dual GLP-1/GIP receptor agonists cannot currently be recommended for lipedema, since the clinical evidence is limited to a five-case series and a self-reported online survey and the mechanistic rationale is hypothesis-generating.",
+      "note": "Opinion letter without own data; only the authors' explicit position is attached, not the cited studies' results.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Quote replaced with the verbatim sentence that states the limited evidence base (the original quote only stated the recommendation); finding grounded."
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+ "paper": {
+  "ref": "DOI:10.1177/02683555261503900",
+  "title": "Effects of intermittent pneumatic compression on pain in women with lipedema",
+  "authors": "Mendoza E",
+  "year": 2026,
+  "journal": "Phlebology",
+  "study_design": "case_series",
+  "n": 90,
+  "risk_of_bias": "high",
+  "grade": "very_low"
+ },
+ "new_propositions": [],
+ "rows": [
+  {
+   "target": "SCR-LIP-000700",
+   "qid": "SQ-LIP-000021",
+   "stance": "supporting",
+   "quote": "Prior to IPC, the mean/median pain score was 6.5/6.0 (SD 1.56), decreasing to 3.8/4 (SD 1.55) after treatment. The mean/median reduction in pain was 2.7/3.0 points (p < 0.001).",
+   "quote_location": "Abstract, Results",
+   "finding": "Retrospective uncontrolled before-after analysis of 90 women with lipedema already using compression garments and manual lymphatic drainage: 10-14 days of home intermittent pneumatic compression was associated with a fall in pain from mean 6.5 to 3.8 on a 0-10 scale (mean reduction 2.7 points, p < 0.001); no patient reported worse pain.",
+   "note": "No control group or blinding; data collected and transcribed by the device manufacturer, which partly sponsored the study, during a trial period linked to reimbursement.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  },
+  {
+   "target": "SCR-LIP-000750",
+   "qid": "SQ-LIP-000032",
+   "stance": "supporting",
+   "quote": "In this cohort of patients with lipedema already receiving compression therapy and MLD the short-term intermittent pneumatic compression (IPC) use was associated with a significant reduction in self-reported pain.",
+   "quote_location": "Abstract, Conclusion",
+   "finding": "In 90 women with lipedema on compression and manual lymphatic drainage, adding short-term home intermittent pneumatic compression was associated with a mean pain reduction of 2.7 points on a 0-10 scale (p < 0.001) in an uncontrolled before-after design.",
+   "note": "Uncontrolled, manufacturer-collected data with declared conflict of interest; very high risk of bias.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  },
+  {
+   "target": "SCR-LIP-000706",
+   "qid": "SQ-LIP-000022",
+   "stance": "supporting",
+   "quote": "The (obsolete) lipedema stages did not influence pain scores or pain reduction.",
+   "quote_location": "Abstract, Results",
+   "finding": "Among 90 women with lipedema (5 stage I, 58 stage II, 24 stage III), baseline pain intensity did not differ by morphological stage (p = 0.752), nor did pain reduction after pneumatic compression (p = 0.946).",
+   "note": "Small stage I subgroup; stage taken from prescriptions; cross-sectional comparison within an uncontrolled series.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  }
+ ]
+}

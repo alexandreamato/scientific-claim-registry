@@ -1,0 +1,46 @@
+{
+ "paper": {
+  "ref": "DOI:10.12974/2313-1047.2026.13.08",
+  "title": "Lipedema and Psychological Well-Being: Psychosocial Burden, Psychiatric Comorbidities, and Perspectives for Psychological Treatment",
+  "authors": "Bertolucci I",
+  "year": 2026,
+  "journal": "J Psychol Psychother Res",
+  "study_design": "review",
+  "n": null,
+  "risk_of_bias": "high",
+  "grade": "very_low"
+ },
+ "new_propositions": [
+  {
+   "key": "NEW1",
+   "qid": "SQ-LIP-000034",
+   "role": "refines",
+   "statement": "The effectiveness of specific psychological interventions, such as cognitive behavioural therapy, has not been established in lipedema-specific studies.",
+   "statement_pt": "A eficácia de intervenções psicológicas específicas, como a terapia cognitivo-comportamental, não foi estabelecida em estudos específicos de lipedema.",
+   "claim_type": "therapeutic"
+  }
+ ],
+ "rows": [
+  {
+   "target": "NEW1",
+   "qid": "SQ-LIP-000034",
+   "stance": "supporting",
+   "quote": "To date, no condition-specific intervention studies have established the efficacy of CBT, MBIs, ACT, or CFT in this population.",
+   "quote_location": "Conclusion",
+   "finding": "Narrative review (SANRA-guided, single author) of psychological burden in lipedema; its own appraisal is that no condition-specific intervention study has established the efficacy of CBT, mindfulness-based interventions, ACT or compassion-focused therapy in lipedema, so their use rests on evidence from other clinical populations.",
+   "note": "Non-systematic narrative review; the rest of the paper restates other studies and is not attached.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  }
+ ]
+}

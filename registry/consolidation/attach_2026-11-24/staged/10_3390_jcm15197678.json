@@ -1,0 +1,88 @@
+{
+ "paper": {
+  "ref": "DOI:10.3390/jcm15197678",
+  "title": "Orthorexic Eating Tendencies and Body Shape Concern in Women with Lipedema: A Controlled Cross-Sectional Study",
+  "authors": "Doran M, Ekici Zincirci D, Güreli Şahan E",
+  "year": 2026,
+  "journal": "Journal of Clinical Medicine",
+  "study_design": "cross_sectional",
+  "n": 88,
+  "risk_of_bias": "moderate",
+  "grade": "low"
+ },
+ "new_propositions": [
+  {
+   "key": "NEW1",
+   "qid": "SQ-LIP-000034",
+   "role": "supporting",
+   "statement": "Women with lipedema may show greater orthorexic eating tendencies than women without lipedema, in association with greater body-shape concern.",
+   "statement_pt": "Mulheres com lipedema podem apresentar mais tendências alimentares ortoréxicas do que mulheres sem lipedema, em associação com maior preocupação com a forma corporal.",
+   "claim_type": "clinical_association"
+  }
+ ],
+ "rows": [
+  {
+   "target": "NEW1",
+   "qid": "SQ-LIP-000034",
+   "stance": "supporting",
+   "quote": "Women with lipedema had higher DOS scores than women without lipedema (25.07 ± 6.55 vs. 20.48 ± 5.05; Cohen’s d = 0.79; p < 0.001).",
+   "quote_location": "Abstract, Results",
+   "finding": "Single-centre controlled cross-sectional study of 44 women with clinically diagnosed lipedema and 44 age- and BMI-comparable controls: Düsseldorf Orthorexia Scale scores were higher in lipedema (25.07 vs 20.48; mean difference 4.59, 95% CI 2.11–7.07; d = 0.79).",
+   "note": "Convenience controls; cross-sectional; DOS used as a continuous measure, not a diagnosis.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  },
+  {
+   "target": "NEW1",
+   "qid": "SQ-LIP-000034",
+   "stance": "refines",
+   "quote": "In the multivariable model, which included group status, age, BMI, BSQ, HADS-A, and HADS-D scores, BSQ score was independently associated with DOS score (B = 0.067; 95% CI 0.025–0.108; p = 0.002), whereas group status and the other covariates were not.",
+   "quote_location": "Abstract, Results",
+   "finding": "After adjustment for body-shape concern, anxiety, depression, age and BMI, lipedema status was no longer independently associated with orthorexic tendency; body-shape concern (BSQ) was (B = 0.067, 95% CI 0.025–0.108; adjusted R2 0.234).",
+   "note": "BSQ and DOS were measured at the same time, so the direction of the association cannot be established.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "refines",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  },
+  {
+   "target": "SCR-LIP-000788",
+   "qid": "SQ-LIP-000042",
+   "stance": "supporting",
+   "quote": "In the secondary analyses, participants with lipedema had higher BSQ (111.89 ± 33.26 vs. 81.20 ± 32.00), HADS-A (9.34 ± 3.48 vs. 6.66 ± 3.71), and HADS-D (7.50 ± 3.65 vs. 4.39 ± 2.64) scores than controls.",
+   "quote_location": "Results, 3.3",
+   "finding": "Against controls of comparable BMI (25.71 vs 24.87 kg/m2), women with lipedema (n = 44) had higher HADS anxiety (9.34 vs 6.66) and depression (7.50 vs 4.39) scores and higher body-shape concern (BSQ 111.89 vs 81.20).",
+   "note": "Secondary outcomes without multiplicity adjustment; groups differed in marital status and education.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  }
+ ]
+}

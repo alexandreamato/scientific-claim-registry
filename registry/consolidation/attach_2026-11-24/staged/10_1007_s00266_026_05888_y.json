@@ -1,0 +1,86 @@
+{
+  "paper": {
+    "ref": "DOI:10.1007/s00266-026-05888-y",
+    "title": "Combined Ultrasound and Power-Assisted Liposuction Improves Outcomes in Lipedema: A Retrospective Study",
+    "authors": "Bruno A, Foti R",
+    "year": 2026,
+    "journal": "Aesthetic Plast Surg",
+    "study_design": "cohort",
+    "n": 60,
+    "risk_of_bias": "high",
+    "grade": "very_low"
+  },
+  "new_propositions": [
+    {
+      "key": "NEW1",
+      "qid": "SQ-LIP-000013",
+      "role": "refines",
+      "statement": "Adding ultrasound-assisted emulsification to power-assisted liposuction may increase fat removal and reduce early postoperative pain in lipedema compared with power-assisted liposuction alone.",
+      "statement_pt": "Associar a emulsificação por ultrassom à lipoaspiração assistida por potência pode aumentar a remoção de gordura e reduzir a dor pós-operatória precoce no lipedema, em comparação com a lipoaspiração assistida por potência isolada.",
+      "claim_type": "therapeutic"
+    }
+  ],
+  "rows": [
+    {
+      "target": "NEW1",
+      "qid": "SQ-LIP-000013",
+      "stance": "supporting",
+      "quote": "The UAL + PAL group demonstrated a signifi- cantly higher mean fat extraction volume (5,500 ± 450 mL) compared to the PAL group (4,100 ± 380 mL; p < 0.01).",
+      "quote_location": "Abstract, Results",
+      "finding": "Retrospective single-surgeon comparison of 60 women with stage II or III lipedema: UAL followed by PAL (n = 30) removed more fat than PAL alone (n = 30; 5,500 ± 450 vs 4,100 ± 380 mL, p < 0.01), with lower pain at 24 hours (VAS 4.5 ± 0.7 vs 6.2 ± 0.8, p < 0.01) and faster return to daily activities (9.3 vs 12.8 days). Non-randomized, unblinded, allocation criterion not described, 12-month follow-up.",
+      "note": "Quote spans a line-break hyphen ('signifi- cantly') as printed in the source.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    },
+    {
+      "target": "SCR-LIP-000731",
+      "qid": "SQ-LIP-000027",
+      "stance": "supporting",
+      "quote": "Circumferen- tial reduction was also greater in the UAL + PAL group, with decreases of 12.5 ± 1.3 cm (upper thigh), 6.3 ± 0.9 cm (knee), and 4.2 ± 0.7 cm (ankle), versus 8.2 ± 1.1 cm, 4.0 ± 0.8 cm, and 2.5 ± 0.6 cm in the PAL group, respectively (p < 0.01 for all sites).",
+      "quote_location": "Results",
+      "finding": "In 60 women with stage II or III lipedema followed for 12 months, both liposuction techniques reduced limb circumference: upper thigh by 12.5 ± 1.3 cm after UAL + PAL and 8.2 ± 1.1 cm after PAL alone, with smaller reductions at knee and ankle. Retrospective, non-randomized, tape-measure outcome without blinding.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    },
+    {
+      "target": "SCR-LIP-000656",
+      "qid": "SQ-LIP-000013",
+      "stance": "supporting",
+      "quote": "No cases of hematoma, skin necrosis, infection, or throm- boembolic events were observed in either group. No patient required reoperation.",
+      "quote_location": "Results, complications",
+      "finding": "Among 60 liposuctions for lipedema, complications were minor: seroma requiring aspiration in 3 of 30 PAL and 2 of 30 UAL + PAL patients and prolonged edema in 2 and 1; no hematoma, skin necrosis, infection, thromboembolic event or reoperation. Small retrospective single-centre series that excluded smokers, BMI above 35 and major comorbidities.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    }
+  ]
+}

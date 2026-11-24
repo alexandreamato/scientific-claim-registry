@@ -1,0 +1,58 @@
+{
+ "paper": {
+  "ref": "DOI:10.3390/life16111911",
+  "title": "Postural Stability and Gait Characteristics in Women with Lipedema: A Cross-Sectional Comparative Study",
+  "authors": "Çiftçi B, Şirzai H, Begoğlu FA, Argunsah H",
+  "year": 2026,
+  "journal": "Life (Basel)",
+  "study_design": "cross_sectional",
+  "n": 36,
+  "risk_of_bias": "high",
+  "grade": "very_low"
+ },
+ "new_propositions": [],
+ "rows": [
+  {
+   "target": "SCR-LIP-000773",
+   "qid": "SQ-LIP-000040",
+   "stance": "supporting",
+   "quote": "Women with lipedema had higher Total (median 1.55° vs. 0.88°; Hedges’ g = 1.60, 95% CI 0.85–2.35), anteroposterior, and mediolateral Stability Indices (all q < 0.001).",
+   "quote_location": "Abstract",
+   "finding": "Exploratory cross-sectional study of 17 women with stage II-III lipedema versus 19 women without lipedema: the lipedema group had poorer dynamic platform stability (Total Stability Index median 1.55 vs 0.88 degrees; Hedges' g = 1.60, 95% CI 0.85-2.35), persisting after adjustment for BMI and age and in nine BMI-matched pairs.",
+   "note": "Small sample; controls had lower BMI and body mass and the platform resistance was not scaled to body mass, so confounding by body size cannot be excluded; assessor not blinded.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  },
+  {
+   "target": "SCR-LIP-000776",
+   "qid": "SQ-LIP-000040",
+   "stance": "refines",
+   "quote": "No statistically significant differences were detected in static sway, its change after eye closure, or gait parameters equivalence was not established.",
+   "quote_location": "Abstract",
+   "finding": "In the same comparison of 17 women with lipedema and 19 controls, instrumented treadmill gait and static sway did not differ significantly, but equivalence within the prespecified margin was not demonstrated, so the study neither shows nor excludes gait abnormalities.",
+   "note": "Underpowered for gait outcomes; self-selected treadmill speed.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "refines",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  }
+ ]
+}

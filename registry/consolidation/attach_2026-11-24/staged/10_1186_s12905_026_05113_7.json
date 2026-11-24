@@ -1,0 +1,121 @@
+{
+ "paper": {
+  "ref": "DOI:10.1186/s12905-026-05113-7",
+  "title": "Diagnostic journey, treatment goals, and pain characteristics in women with lipedema: a cross-sectional study",
+  "authors": "Çetin Duru E, Koçyiğit BF, Yaşa Öztürk G",
+  "year": 2026,
+  "journal": "BMC Womens Health",
+  "study_design": "cross_sectional",
+  "n": 107,
+  "risk_of_bias": "moderate",
+  "grade": "low"
+ },
+ "new_propositions": [],
+ "rows": [
+  {
+   "target": "SCR-LIP-000762",
+   "qid": "SQ-LIP-000037",
+   "stance": "supporting",
+   "quote": "Mean intervals from symptom onset to first consultation and from first consultation to diagnosis were 10.1 ± 10.8 and 5.3 ± 7.0 years, respectively, with a total diagnostic delay of 15.4 ± 12.1 years.",
+   "quote_location": "Abstract, Results",
+   "finding": "Single-centre cross-sectional study of 107 Turkish women with lipedema: mean total diagnostic delay was 15.4 years (median 12), comprising 10.1 years from symptom onset to first consultation and 5.3 years from first consultation to diagnosis.",
+   "note": "Intervals derived from recalled ages (recall bias, about one-year resolution); rehabilitation-clinic sample.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  },
+  {
+   "target": "SCR-LIP-000763",
+   "qid": "SQ-LIP-000037",
+   "stance": "supporting",
+   "quote": "Participants consulted a mean of 3.7 ± 1.7 physicians before receiving a definitive diagnosis, with a median of 3 physicians (IQR, 3–4.5).",
+   "quote_location": "Results, Diagnostic journey",
+   "finding": "In 107 women with lipedema, a mean of 3.7 physicians (median 3) were consulted before the definitive diagnosis, which was made by physical medicine and rehabilitation specialists in 84.1%.",
+   "note": "Cross-sectional, recall-based.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  },
+  {
+   "target": "SCR-LIP-000710",
+   "qid": "SQ-LIP-000037",
+   "stance": "supporting",
+   "quote": "Obesity and venous insufficiency were the most commonly reported previous diagnoses, affecting 61.7% (n = 66) and 53.3% (n = 57) of participants, respectively.",
+   "quote_location": "Results, Diagnostic journey",
+   "finding": "Before the lipedema diagnosis, 61.7% of 107 women reported having been diagnosed with obesity and 53.3% with venous insufficiency.",
+   "note": "Self-reported previous diagnoses; single centre.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  },
+  {
+   "target": "SCR-LIP-000720",
+   "qid": "SQ-LIP-000024",
+   "stance": "supporting",
+   "quote": "Nearly all participants (94.4%, n = 101) had attempted weight loss to reduce their symptoms, and 73.8% (n = 79) reported no reduction in the affected areas despite weight loss.",
+   "quote_location": "Results, Diagnostic journey",
+   "finding": "Of 107 women with lipedema, 94.4% had tried weight loss for their symptoms and 73.8% reported no reduction in the affected areas despite weight loss.",
+   "note": "Retrospective self-report without measured weight change; cross-sectional.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": false,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Stance changed from contradicting to supporting: the proposition says weight loss may fail to relieve symptoms, and this finding agrees with it. Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  },
+  {
+   "target": "SCR-LIP-000619",
+   "qid": "SQ-LIP-000008",
+   "stance": "supporting",
+   "quote": "The mean DN4 score was 5.02 ± 2.38, and 71.0% (95% CI 61.8–78.8) screened positive for neuropathic pain features.",
+   "quote_location": "Abstract, Results",
+   "finding": "In 107 women with lipedema, 71.0% (95% CI 61.8-78.8) screened positive for neuropathic pain features on the DN4 (score of 4 or higher); DN4 score correlated with BMI (rho = 0.28) and pain intensity correlated only weakly with stage (rho = 0.21).",
+   "note": "DN4 is a screening instrument, not a diagnosis of neuropathic pain; no comparison group.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "supporting",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  }
+ ]
+}

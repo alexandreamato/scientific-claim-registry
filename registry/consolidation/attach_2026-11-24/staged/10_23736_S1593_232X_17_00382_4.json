@@ -1,0 +1,16 @@
+{
+ "paper": {
+  "ref": "DOI:10.23736/S1593-232X.17.00382-4",
+  "title": "Preliminary experience with a multicomponent nutraceutical (melilotus, rutin and bromelain) on phlebolymphedema of the lower limbs",
+  "authors": "Campana F, Urso SU, Paccasassi S, Dimitrova G, Colucci R, Cavezzi A",
+  "year": 2017,
+  "journal": null,
+  "study_design": "case_series",
+  "n": 97,
+  "risk_of_bias": "high",
+  "grade": "very_low"
+ },
+ "new_propositions": [],
+ "rows": [],
+ "skip_reason": "Not about lipedema: uncontrolled study of a nutraceutical in venous-lymphatic insufficiency/phlebolymphedema; lipedema is not mentioned."
+}

@@ -1,0 +1,708 @@
+[
+  {
+    "claim": "SCR-LIP-000587",
+    "i": 0,
+    "ref": "DOI:10.1590/1677-5449.202101981",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "12.3%",
+        "where_or_derivation": "Abstract and Table 1 (cutoff 12: 12,3% (31)); Discussion '12,3%'"
+      },
+      {
+        "value": "8.8 million",
+        "where_or_derivation": "Discussion/Conclusion: 'em torno de 8,8 milhões de mulheres entre 18 e 69 anos'"
+      },
+      {
+        "value": "18-69",
+        "where_or_derivation": "Discussion: 'entre 18 e 69 anos'"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000592",
+    "i": 9,
+    "ref": "DOI:10.1097/prs.0000000000006280",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "209",
+        "where_or_derivation": "Abstract/Methods: 209 patients"
+      },
+      {
+        "value": "16",
+        "where_or_derivation": "Results: mean ± SD onset age 16 ± 9 years (Fig. 1)"
+      },
+      {
+        "value": "32.5%",
+        "where_or_derivation": "Results: n=68 (32,5%) first symptoms at 14 to 18 years (PT translation)"
+      },
+      {
+        "value": "30.5%",
+        "where_or_derivation": "Results/Fig. 9: 51 (30,5%) of premenopausal respondents (n=167) had sex-hormone imbalances"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000593",
+    "i": 4,
+    "ref": "DOI:10.1097/prs.0000000000006280",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "209",
+        "where_or_derivation": "Methods"
+      },
+      {
+        "value": "35.4/29.7/23.0/14.8%",
+        "where_or_derivation": "Results/Fig. 3: grandmothers 74 (35,4%), mothers 62 (29,7%), aunts 48 (23,0%), sisters 31 (14,8%)"
+      },
+      {
+        "value": "16",
+        "where_or_derivation": "mean onset 16 ± 9 years"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000594",
+    "i": 2,
+    "ref": "DOI:10.1097/prs.0000000000006280",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "209",
+        "where_or_derivation": "Abstract/Methods: 209 patients"
+      },
+      {
+        "value": "16",
+        "where_or_derivation": "Results: mean ± SD onset age 16 ± 9 years (Fig. 1)"
+      },
+      {
+        "value": "15 years",
+        "where_or_derivation": "Abstract/Results: mean years to diagnosis 15 ± 10"
+      },
+      {
+        "value": "35.9% / 23.0%",
+        "where_or_derivation": "Abstract: hypothyroidism n=75 (35,9%), depression n=48 (23,0%)"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000596",
+    "i": 0,
+    "ref": "DOI:10.1177/02683555211002340",
+    "verdict": "fix",
+    "numbers": [
+      {
+        "value": "0.908-0.909 / 0.91",
+        "where_or_derivation": "Table 4: pre-tibial AUC R 0.9079, L 0.9092 (0.91 rounded)"
+      },
+      {
+        "value": "11.7 mm",
+        "where_or_derivation": "Discussion: 'we suggest a cutoff of 11.7mm for pre-tibial region'; Table 4 optimal cutoffs R 11.6, L 11.8"
+      },
+      {
+        "value": "sens 0.77-0.79, spec 0.92-0.96",
+        "where_or_derivation": "Table 4: R 0.79/0.96, L 0.77/0.92"
+      },
+      {
+        "value": "89",
+        "where_or_derivation": "Methods: 89 female patients"
+      }
+    ],
+    "finding_fixed": "In 89 women, pre-tibial tissue thickness was the best single discriminator (AUC 0.91; suggested cutoff 11.7 mm; right side sensitivity 0.79, specificity 0.96), followed by suggested cutoffs of 17.9 mm for the thigh and 8.4 mm for the lateral leg.",
+    "reason": "Paper recommends cutoffs only for pre-tibial, thigh and lateral leg; the supramalleolar site had only moderate AUC (0.77-0.79) and was not proposed. Sensitivity 0.79/specificity 0.96 belong to the right-side 11.6 mm cutoff, so the pairing is made explicit."
+  },
+  {
+    "claim": "SCR-LIP-000605",
+    "i": 0,
+    "ref": "DOI:10.1590/1677-5449.202101981",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "12.3%",
+        "where_or_derivation": "Abstract and Table 1 (cutoff 12: 12,3% (31)); Discussion '12,3%'"
+      },
+      {
+        "value": "8.8 million",
+        "where_or_derivation": "Discussion/Conclusion: 'em torno de 8,8 milhões de mulheres entre 18 e 69 anos'"
+      },
+      {
+        "value": "18-69",
+        "where_or_derivation": "Discussion: 'entre 18 e 69 anos'"
+      },
+      {
+        "value": "cutoff 12",
+        "where_or_derivation": "Methods: 'nota de corte de 12'; Table 1"
+      },
+      {
+        "value": "AUC 0.8615",
+        "where_or_derivation": "Methods: 'área abaixo da curva de 0,8615'"
+      },
+      {
+        "value": "sens 0.46 / spec 0.88",
+        "where_or_derivation": "Table 1 row 12 (0,46 / 0,880); Table 2 (0,460 / 0,881)"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000607",
+    "i": 0,
+    "ref": "DOI:10.1177/02683555211002340",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "0.908-0.909 / 0.91",
+        "where_or_derivation": "Table 4: pre-tibial AUC R 0.9079, L 0.9092 (0.91 rounded)"
+      },
+      {
+        "value": "11.7 mm",
+        "where_or_derivation": "Discussion: 'we suggest a cutoff of 11.7mm for pre-tibial region'; Table 4 optimal cutoffs R 11.6, L 11.8"
+      },
+      {
+        "value": "sens 0.77-0.79, spec 0.92-0.96",
+        "where_or_derivation": "Table 4: R 0.79/0.96, L 0.77/0.92"
+      },
+      {
+        "value": "89",
+        "where_or_derivation": "Methods: 89 female patients"
+      },
+      {
+        "value": "81%",
+        "where_or_derivation": "Discussion: '81% of the group with lipedema could be considered overweight or obese when evaluated using BMI only'"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000614",
+    "i": 3,
+    "ref": "DOI:10.1097/prs.0000000000006280",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "209",
+        "where_or_derivation": "Methods"
+      },
+      {
+        "value": "35.9%",
+        "where_or_derivation": "Abstract/Results: hypothyroidism n=75 (35,9%), 'far beyond the average prevalence in the German population'"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000620",
+    "i": 5,
+    "ref": "DOI:10.1590/1677-5449.202101981",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "58.1%",
+        "where_or_derivation": "Table 5 'Dor no joelho' 58,10% (18) in women with diagnostic criteria; Discussion"
+      },
+      {
+        "value": "90.3% vs 42.7%",
+        "where_or_derivation": "Table 5 'Dor nas pernas' 90,30% (28) with criteria vs 42,70% (95) without criteria"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000633",
+    "i": 5,
+    "ref": "DOI:10.7417/CT.2023.2496",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "2.2-fold",
+        "where_or_derivation": "Table 2 (44 patients vs 18 controls): histamine 3.00 ± 0.61 vs 1.38 ± 0.26 pg/mg; 3.00/1.38 = 2.17"
+      }
+    ],
+    "reason": "2.2-fold derived from Table 2 (3.00 vs 1.38 pg/mg, 44 patients vs 18 controls)."
+  },
+  {
+    "claim": "SCR-LIP-000645",
+    "i": 0,
+    "ref": "DOI:10.1002/ajmg.a.33313",
+    "verdict": "fix",
+    "numbers": [
+      {
+        "value": "67",
+        "where_or_derivation": "Results: 67 propositi"
+      },
+      {
+        "value": "14.9%",
+        "where_or_derivation": "10/67 = 14.9% (paper: 'minimum familial incidence of 15% with (10/67)')"
+      },
+      {
+        "value": "lod < -2",
+        "where_or_derivation": "Results: 'lod scores of below -2 were returned for all X chromosome markers' (family Li05)"
+      },
+      {
+        "value": "all female",
+        "where_or_derivation": "'All affected family members were female first- or second-degree relatives'"
+      },
+      {
+        "value": "55%",
+        "where_or_derivation": "Results (i): onset during puberty in 21 cases (55%) of the 38 propositi with complete information, not of all 67"
+      }
+    ],
+    "finding_fixed": "In 67 probands, 14.9% had an affected first-degree relative (all affected relatives female); X-linkage was excluded in the largest family (lod < -2), favouring sex-limited autosomal dominant inheritance; onset at puberty in 55% of the 38 fully assessed probands.",
+    "reason": "The 55% is 21/38 propositi with complete information, not of all 67 probands."
+  },
+  {
+    "claim": "SCR-LIP-000645",
+    "i": 1,
+    "ref": "DOI:10.1097/prs.0000000000006280",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "209",
+        "where_or_derivation": "Methods"
+      },
+      {
+        "value": "35.4/29.7/23.0/14.8%",
+        "where_or_derivation": "Fig. 3 / Results"
+      },
+      {
+        "value": "16",
+        "where_or_derivation": "mean onset 16 ± 9"
+      },
+      {
+        "value": "30.5%",
+        "where_or_derivation": "Fig. 9: 51/167 premenopausal"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000651",
+    "i": 7,
+    "ref": "DOI:10.1097/prs.0000000000012217",
+    "verdict": "fix",
+    "numbers": [
+      {
+        "value": "191",
+        "where_or_derivation": "Methods/Results: 191 female patients"
+      },
+      {
+        "value": "6.40 cm",
+        "where_or_derivation": "Abstract/Table 5: mean total decrease -6.396 cm"
+      },
+      {
+        "value": "6.04 -> 3.17",
+        "where_or_derivation": "Table 4 total mean VAS 6.04 ± 3.06 -> 3.17 ± 2.35, P<0.001"
+      },
+      {
+        "value": "89.8%",
+        "where_or_derivation": "Results: 52.23% very satisfied + 37.58% satisfied = 89.81%"
+      },
+      {
+        "value": "5.75%",
+        "where_or_derivation": "Table 6: seroma 11 (5.75)"
+      },
+      {
+        "value": "2.09%",
+        "where_or_derivation": "Table 6: cutaneous necrosis 4 (2.09)"
+      },
+      {
+        "value": "3.14% / 4.18%",
+        "where_or_derivation": "Results: transfusion rate stated both as 4.18% (8/191) and 3.14% (6/191); Table 6 severe anemia 8 (4.18)"
+      }
+    ],
+    "finding_fixed": "191 women, VASER two-stage protocol: mean limb circumference fell 6.40 cm and symptom VAS fell from 6.04 to 3.17 (p<0.001). 89.8% were satisfied or very satisfied. Seroma 5.75%, skin necrosis 2.09%; transfusion was reported as 3.14% and as 4.18%.",
+    "reason": "Numbers all traceable, but the prose used an en dash ('3–4%'); replaced with the two figures the paper actually reports (it is internally inconsistent: 6/191 and 8/191)."
+  },
+  {
+    "claim": "SCR-LIP-000651",
+    "i": 13,
+    "ref": "DOI:10.1055/a-2334-9260",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "20 studies",
+        "where_or_derivation": "Abstract: 20 met inclusion criteria (14 prospective, 3 retrospective, 2 case series, 1 cross-sectional)"
+      },
+      {
+        "value": "1785",
+        "where_or_derivation": "Results/Discussion: total 1,785 patients"
+      },
+      {
+        "value": "nine",
+        "where_or_derivation": "Abstract: meta-analysis of nine articles"
+      },
+      {
+        "value": "SMD 2.48 / 2.04 / 2.2",
+        "where_or_derivation": "Results: QoL SMD 2.48, pain SMD 2.04, pressure sensitivity SMD 2.2"
+      },
+      {
+        "value": "0.82% seroma, 0.71% hematoma, 0.59% infection",
+        "where_or_derivation": "Results: 14 seroma (0.82%), 10 infections (0.59%), 12 hematoma (0.71%)"
+      },
+      {
+        "value": "no mortality",
+        "where_or_derivation": "Abstract: 'no instances of shock, recurrence, or mortality were reported'"
+      },
+      {
+        "value": "no RCTs",
+        "where_or_derivation": "Results: 'no randomized clinical' trials"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000652",
+    "i": 3,
+    "ref": "DOI:10.1097/sap.0000000000004124",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "76",
+        "where_or_derivation": "Europe PMC abstract: 76 women"
+      },
+      {
+        "value": "25.3 months",
+        "where_or_derivation": "abstract: mean follow-up 25.3 ± 23.2 months"
+      },
+      {
+        "value": "17 items, P<0.001",
+        "where_or_derivation": "abstract: all 17 items of Lipedema Symptom Scale P<0.001; all SF-36 and WHOQOL-BREF domains P<0.001"
+      }
+    ],
+    "reason": "No local text; all numbers confirmed in the Europe PMC abstract."
+  },
+  {
+    "claim": "SCR-LIP-000656",
+    "i": 1,
+    "ref": "DOI:10.1055/a-2334-9260",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "20 studies",
+        "where_or_derivation": "Abstract: 20 met inclusion criteria (14 prospective, 3 retrospective, 2 case series, 1 cross-sectional)"
+      },
+      {
+        "value": "1785",
+        "where_or_derivation": "Results/Discussion: total 1,785 patients"
+      },
+      {
+        "value": "nine",
+        "where_or_derivation": "Abstract: meta-analysis of nine articles"
+      },
+      {
+        "value": "SMD 2.48 / 2.04 / 2.2",
+        "where_or_derivation": "Results: QoL SMD 2.48, pain SMD 2.04, pressure sensitivity SMD 2.2"
+      },
+      {
+        "value": "0.82% seroma, 0.71% hematoma, 0.59% infection",
+        "where_or_derivation": "Results: 14 seroma (0.82%), 10 infections (0.59%), 12 hematoma (0.71%)"
+      },
+      {
+        "value": "no mortality",
+        "where_or_derivation": "Abstract: 'no instances of shock, recurrence, or mortality were reported'"
+      },
+      {
+        "value": "no RCTs",
+        "where_or_derivation": "Results: 'no randomized clinical' trials"
+      },
+      {
+        "value": "MINORS 6-14, mean 10",
+        "where_or_derivation": "Results: 'Total scores varied from 6 to 14, averaging 10' (Discussion also gives mean 9.7)"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000656",
+    "i": 10,
+    "ref": "DOI:10.1097/prs.0000000000012217",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "191",
+        "where_or_derivation": "Methods/Results: 191 female patients"
+      },
+      {
+        "value": "6.40 cm",
+        "where_or_derivation": "Abstract/Table 5: mean total decrease -6.396 cm"
+      },
+      {
+        "value": "6.04 -> 3.17",
+        "where_or_derivation": "Table 4 total mean VAS 6.04 ± 3.06 -> 3.17 ± 2.35, P<0.001"
+      },
+      {
+        "value": "89.8%",
+        "where_or_derivation": "Results: 52.23% very satisfied + 37.58% satisfied = 89.81%"
+      },
+      {
+        "value": "5.75%",
+        "where_or_derivation": "Table 6: seroma 11 (5.75)"
+      },
+      {
+        "value": "2.09%",
+        "where_or_derivation": "Table 6: cutaneous necrosis 4 (2.09)"
+      },
+      {
+        "value": "3.14% / 4.18%",
+        "where_or_derivation": "Results: transfusion rate stated both as 4.18% (8/191) and 3.14% (6/191); Table 6 severe anemia 8 (4.18)"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma). Paper reports transfusion both as 3.14% and 4.18%; the range reflects that."
+  },
+  {
+    "claim": "SCR-LIP-000657",
+    "i": 0,
+    "ref": "DOI:10.5999/aps.2017.44.4.324",
+    "verdict": "fix",
+    "numbers": [
+      {
+        "value": "25",
+        "where_or_derivation": "Abstract: 25 patients, 72 procedures"
+      },
+      {
+        "value": "37 months",
+        "where_or_derivation": "Abstract: second follow-up mean 37 months"
+      },
+      {
+        "value": "7.2 -> 4.3",
+        "where_or_derivation": "Table 1 spontaneous pain 7.20 preop -> 4.28 postop 2"
+      },
+      {
+        "value": "8.4 -> 5.2",
+        "where_or_derivation": "Table 1 impairment to quality of life 8.38 -> 5.16 (a VAS of impairment, higher = worse)"
+      },
+      {
+        "value": "20.5 -> 13.9",
+        "where_or_derivation": "Table 1/Results CDT score 20.48 -> 13.90 (P = 0.011)"
+      },
+      {
+        "value": "1/72",
+        "where_or_derivation": "Results: one erysipelas among 72 liposuctions (1.39%)"
+      },
+      {
+        "value": "p<0.05",
+        "where_or_derivation": "Bonferroni P<0.001 for complaints; CDT P=0.011"
+      }
+    ],
+    "finding_fixed": "25 patients, mean 37 months: pain VAS fell from 7.2 to 4.3, impairment of quality of life from 8.4 to 5.2 and CDT scores from 20.5 to 13.9 (p<0.05). Erysipelas occurred in 1/72 procedures. Benefit was better sustained in stage II than stage III.",
+    "reason": "Numbers correct, but 8.4 to 5.2 is a VAS of impairment to quality of life (higher = worse); 'QoL from 8.4 to 5.2' reads as a worsening of quality of life."
+  },
+  {
+    "claim": "SCR-LIP-000661",
+    "i": 0,
+    "ref": "DOI:10.3390/nu16193276",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "7 studies",
+        "where_or_derivation": "Abstract/Results"
+      },
+      {
+        "value": "329",
+        "where_or_derivation": "Abstract: 329 female participants (Results section says 325; internal inconsistency of the paper)"
+      },
+      {
+        "value": "15.85 weeks",
+        "where_or_derivation": "Abstract/Results"
+      },
+      {
+        "value": "MD 1.12; 0.44-1.79; p=0.001",
+        "where_or_derivation": "Abstract and Section 3.4"
+      },
+      {
+        "value": "4 studies",
+        "where_or_derivation": "Section 3.4: VAS in four studies"
+      },
+      {
+        "value": "I2=53%",
+        "where_or_derivation": "Section 3.4: p=0.09, I2=53%"
+      },
+      {
+        "value": "fair",
+        "where_or_derivation": "All seven fair on Newcastle-Ottawa"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma). Note: abstract gives 329 participants, Results gives 325 (paper's own inconsistency)."
+  },
+  {
+    "claim": "SCR-LIP-000725",
+    "i": 0,
+    "ref": "DOI:10.1002/ajmg.a.33313",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "67",
+        "where_or_derivation": "Results: 67 propositi"
+      },
+      {
+        "value": "14.9%",
+        "where_or_derivation": "10/67 = 14.9% (paper: 'minimum familial incidence of 15% with (10/67)')"
+      },
+      {
+        "value": "lod < -2",
+        "where_or_derivation": "Results: 'lod scores of below -2 were returned for all X chromosome markers' (family Li05)"
+      },
+      {
+        "value": "all female",
+        "where_or_derivation": "'All affected family members were female first- or second-degree relatives'"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000731",
+    "i": 0,
+    "ref": "DOI:10.1097/prs.0000000000012217",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "191",
+        "where_or_derivation": "Methods/Results: 191 female patients"
+      },
+      {
+        "value": "6.40 cm",
+        "where_or_derivation": "Abstract/Table 5: mean total decrease -6.396 cm"
+      },
+      {
+        "value": "6.04 -> 3.17",
+        "where_or_derivation": "Table 4 total mean VAS 6.04 ± 3.06 -> 3.17 ± 2.35, P<0.001"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000758",
+    "i": 1,
+    "ref": "DOI:10.1007/s40519-019-00703-x",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "four studies",
+        "where_or_derivation": "Abstract/Methods: four observational cross-sectional studies, moderate quality (NOS)"
+      },
+      {
+        "value": "42.0%",
+        "where_or_derivation": "Results: Romeijn et al.: 'Anxiety or depression was mentioned in 42.0%'"
+      },
+      {
+        "value": "n=329",
+        "where_or_derivation": "Results: Dudek et al. 2018: 329 participants"
+      },
+      {
+        "value": "r = -0.651/-0.750/-0.654",
+        "where_or_derivation": "Results: Dudek et al. correlations"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000761",
+    "i": 0,
+    "ref": "DOI:10.1002/ajmg.a.33313",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "67",
+        "where_or_derivation": "Results: 67 propositi"
+      },
+      {
+        "value": "14.9%",
+        "where_or_derivation": "10/67 = 14.9% (paper: 'minimum familial incidence of 15% with (10/67)')"
+      },
+      {
+        "value": "lod < -2",
+        "where_or_derivation": "Results: 'lod scores of below -2 were returned for all X chromosome markers' (family Li05)"
+      },
+      {
+        "value": "all female",
+        "where_or_derivation": "'All affected family members were female first- or second-degree relatives'"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000765",
+    "i": 0,
+    "ref": "DOI:10.1177/02683555211002340",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "0.908-0.909 / 0.91",
+        "where_or_derivation": "Table 4: pre-tibial AUC R 0.9079, L 0.9092 (0.91 rounded)"
+      },
+      {
+        "value": "11.7 mm",
+        "where_or_derivation": "Discussion: 'we suggest a cutoff of 11.7mm for pre-tibial region'; Table 4 optimal cutoffs R 11.6, L 11.8"
+      },
+      {
+        "value": "sens 0.77-0.79, spec 0.92-0.96",
+        "where_or_derivation": "Table 4: R 0.79/0.96, L 0.77/0.92"
+      },
+      {
+        "value": "89",
+        "where_or_derivation": "Methods: 89 female patients"
+      },
+      {
+        "value": "81%",
+        "where_or_derivation": "Discussion"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000766",
+    "i": 1,
+    "ref": "DOI:10.1590/1677-5449.202101981",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "cutoff 12",
+        "where_or_derivation": "Methods/Table 1"
+      },
+      {
+        "value": "0.88 / 0.46",
+        "where_or_derivation": "Table 2 specificity 0,881, sensitivity 0,460"
+      },
+      {
+        "value": "PPV 0.767",
+        "where_or_derivation": "Table 2 valor preditivo positivo 0,767"
+      },
+      {
+        "value": "12.3%, 18-69",
+        "where_or_derivation": "Table 1; Discussion"
+      }
+    ],
+    "reason": "Every number located in the article or derived from it (rounding/translation/decimal comma)."
+  },
+  {
+    "claim": "SCR-LIP-000783",
+    "i": 1,
+    "ref": "DOI:10.1097/sap.0000000000004124",
+    "verdict": "ok",
+    "numbers": [
+      {
+        "value": "76",
+        "where_or_derivation": "abstract"
+      },
+      {
+        "value": "25.3 months",
+        "where_or_derivation": "abstract"
+      },
+      {
+        "value": "P<0.001",
+        "where_or_derivation": "abstract: all SF-36 and WHOQOL-BREF domains improved"
+      },
+      {
+        "value": "below norms",
+        "where_or_derivation": "abstract: postoperative SF-36 remained lower than age-matched norms in physical functioning, social functioning, general health"
+      }
+    ],
+    "reason": "No local text; all numbers confirmed in the Europe PMC abstract."
+  }
+]

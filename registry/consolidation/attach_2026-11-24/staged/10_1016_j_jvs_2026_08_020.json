@@ -1,0 +1,16 @@
+{
+  "paper": {
+    "ref": "DOI:10.1016/j.jvs.2026.08.020",
+    "title": "Sex differences in peripheral artery disease detection during community-based screening in underserved populations through the CHAMPIONS program",
+    "authors": "Tun G, Tiu MD, Hiramoto JS, Gomez-Sanchez CM, Gonzalez Hinojosa MD, Dosanjh M, et al",
+    "year": 2026,
+    "journal": "J Vasc Surg",
+    "study_design": "cross_sectional",
+    "n": 736,
+    "risk_of_bias": "moderate",
+    "grade": "low"
+  },
+  "new_propositions": [],
+  "rows": [],
+  "skip_reason": "Not about lipedema: community screening for peripheral artery disease by toe-brachial index; the word lipedema does not appear in the full text."
+}

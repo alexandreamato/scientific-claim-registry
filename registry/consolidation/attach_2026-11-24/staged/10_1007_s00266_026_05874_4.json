@@ -1,0 +1,67 @@
+{
+  "paper": {
+    "ref": "DOI:10.1007/s00266-026-05874-4",
+    "title": "The Use of Tranexamic Acid in Liposuction for Lipedema: A Retrospective Study on 230 Procedures",
+    "authors": "Bruno A, Foti R",
+    "year": 2026,
+    "journal": "Aesthetic Plast Surg",
+    "study_design": "cohort",
+    "n": 230,
+    "risk_of_bias": "high",
+    "grade": "very_low"
+  },
+  "new_propositions": [
+    {
+      "key": "NEW1",
+      "qid": "SQ-LIP-000013",
+      "role": "refines",
+      "statement": "Perioperative tranexamic acid may reduce blood loss, bruising and hematoma in liposuction for lipedema without an apparent increase in thromboembolic events.",
+      "statement_pt": "O ácido tranexâmico perioperatório pode reduzir a perda sanguínea, a equimose e o hematoma na lipoaspiração do lipedema, sem aumento aparente de eventos tromboembólicos.",
+      "claim_type": "therapeutic"
+    }
+  ],
+  "rows": [
+    {
+      "target": "NEW1",
+      "qid": "SQ-LIP-000013",
+      "stance": "supporting",
+      "quote": "Compared to the non-TXA group (n = 100), all TXA-treated subgroups demonstrated a significant reduction in estimated intraoperative blood loss,",
+      "quote_location": "Results, Primary Outcomes, Estimated Intraoperative Blood Loss",
+      "finding": "Single-centre retrospective cohort of 230 staged liposuction procedures for lipedema: versus 100 procedures without tranexamic acid, IV (n = 45), local (n = 48) and combined (n = 37) tranexamic acid were associated with lower estimated blood loss (-38%, -60% and -55%; p < 0.001), smaller 24 h hemoglobin drop (0.9, 0.7 and 0.6 vs 1.4 g/dL; p < 0.01) and lower ecchymosis scores (1.4, 0.9 and 0.8 vs 2.0; p < 0.001), with no deep vein thrombosis or pulmonary embolism in any group at 30 days.",
+      "note": "Non-randomised, allocation by period of institutional adoption (historical controls, temporal and selection bias); blood loss estimated semiquantitatively and ecchymosis scored unblinded by the surgical team; procedures, not patients, are the unit of analysis.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    },
+    {
+      "target": "SCR-LIP-000656",
+      "qid": "SQ-LIP-000013",
+      "stance": "refines",
+      "quote": "Hematoma rates dropped from 12% (no TXA) to 0–6.7% (TXA), and no thromboembolic or infectious complications were observed. No TXA-treated patients required transfusions, while 6% of controls did.",
+      "quote_location": "Abstract, Results",
+      "finding": "In 230 staged liposuction procedures for lipedema, hematoma occurred in 12.0% of procedures without tranexamic acid versus 0-6.7% with it (p = 0.02), seroma in 2.1-3.0% across groups (p = 0.72), transfusion in 6.0% of controls versus none with tranexamic acid (p = 0.005), and no thromboembolic events at 30 days.",
+      "note": "Retrospective single-centre cohort with historical controls; high risk of bias.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "refines",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "paper": {
+    "ref": "DOI:10.1002/osp4.70207",
+    "title": "GLP-1 Receptor Agonist Therapy in Lipedema: A Clinical Observational Study",
+    "authors": "Kameh Khosh M, Hiort M, Dermietzel A, Busch L, Kückelhaus M, Hirsch T, Dahmann S",
+    "year": 2026,
+    "journal": "Obes Sci Pract",
+    "study_design": "case_series",
+    "n": 13,
+    "risk_of_bias": "high",
+    "grade": "very_low"
+  },
+  "new_propositions": [
+    {
+      "key": "NEW1",
+      "qid": "SQ-LIP-000033",
+      "role": "supporting",
+      "statement": "Incretin-based drugs such as glucagon-like peptide receptor agonists may be associated with weight loss and reduced leg pain and heaviness in lipedema.",
+      "statement_pt": "Medicamentos à base de incretinas, como os agonistas do receptor do peptídeo semelhante ao glucagon, podem estar associados a perda de peso e a menos dor e sensação de peso nas pernas no lipedema.",
+      "claim_type": "therapeutic"
+    }
+  ],
+  "rows": [
+    {
+      "target": "NEW1",
+      "qid": "SQ-LIP-000033",
+      "stance": "supporting",
+      "quote": "In 13 patients, GLP‐1 receptor agonist treatment was associated with significant reductions in the body mass index (p < 0.001) and significant perceived reduction in limb circumferences, including the upper arms, thighs, and lower legs (all p < 0.05).",
+      "quote_location": "Abstract, Results",
+      "finding": "Retrospective single-centre series of 13 women with stage II or III lipedema treated with GLP-1 receptor agonists (mostly semaglutide, prescribed mainly for obesity): median BMI fell from 43.3 to 37.0 kg/m2 (p < 0.001), and patient-rated pain improved in the thighs (p = 0.032) and lower legs (p = 0.030), with less heaviness in thighs (p = 0.007) and lower legs (p = 0.006). Uncontrolled, circumference and symptom changes were recalled by patients on a non-validated questionnaire.",
+      "note": "No control group, recall bias, severe obesity (mean baseline BMI 43.1 kg/m2); eight of 13 patients reported side effects.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    },
+    {
+      "target": "SCR-LIP-000811",
+      "qid": "SQ-LIP-000033",
+      "stance": "supporting",
+      "quote": "The small sample size and lack of a control group limit causal inference and generalizability.",
+      "quote_location": "Discussion, limitations",
+      "finding": "This retrospective uncontrolled series of 13 patients is itself the kind of evidence the proposition describes: the authors state that the small sample size and lack of a control group limit causal inference and generalizability.",
+      "note": "Includes one patient on tirzepatide; the rest received semaglutide or dulaglutide.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    }
+  ]
+}

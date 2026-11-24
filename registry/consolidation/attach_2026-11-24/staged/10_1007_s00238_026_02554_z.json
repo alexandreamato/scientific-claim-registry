@@ -1,0 +1,78 @@
+{
+  "paper": {
+    "ref": "DOI:10.1007/s00238-026-02554-z",
+    "title": "Clinical outcomes reported after technology-assisted lipedema surgery: a systematic review of operative platforms and disease-stage patterns",
+    "authors": "Ciudad P, Vaca B, Escandón JM, Mayer HF",
+    "year": 2026,
+    "journal": "European Journal of Plastic Surgery",
+    "study_design": "systematic_review",
+    "n": 8,
+    "risk_of_bias": "moderate",
+    "grade": "low"
+  },
+  "new_propositions": [],
+  "rows": [
+    {
+      "target": "SCR-LIP-000651",
+      "qid": "SQ-LIP-000013",
+      "stance": "supporting",
+      "quote": "Among cohorts with extractable numeric pain scores, pain decreased from 6.47 ± 2.05 to 1.39 ± 1.66 after WAL [19], from 6.6 to 2.7 after PAL [23], and from 7.08 to 1.85 after SMiLE/hybrid surgery [21]. Absolute reductions ranged from 3.9 to 5.23 points (59–79%).",
+      "quote_location": "Results, Descriptive outcome signals across technologies",
+      "finding": "Systematic review without meta-analysis (16 reports, eight primary datasets with extractable data, all observational): pain fell from 6.47 to 1.39 after water-jet-assisted, 6.6 to 2.7 after power-assisted and 7.08 to 1.85 after SMiLE/hybrid liposuction, absolute reductions of 3.9 to 5.23 points; values were not pooled and GRADE certainty for pain was low.",
+      "note": "Uncontrolled before-after source studies; protocol not prospectively registered; no randomized trial included.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    },
+    {
+      "target": "SCR-LIP-000656",
+      "qid": "SQ-LIP-000013",
+      "stance": "supporting",
+      "quote": "Most complications were minor or self-limited. Clinically relevant events included severe anemia requiring transfusion, deep-vein thrombosis, reintervention, and rare lymphatic or thromboembolic events [10, 11, 20, 23, 30]. Pereira et al. reported an overall complication rate of 5.5% [23]. In the Hersant UAL/VASER cohort, 4.18% required transfusion and 7.32% required a third corrective procedure [20].",
+      "quote_location": "Results, Volume, safety, stage-specific findings, and certainty of evidence",
+      "finding": "Across the reviewed surgical cohorts most complications were minor; an overall complication rate of 5.5% was reported in one power-assisted cohort, and in a high-volume ultrasound-assisted (VASER) cohort 4.18% needed transfusion and 7.32% a third corrective procedure.",
+      "note": "Complications were not pooled and grading was inconsistent across studies.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    },
+    {
+      "target": "SCR-LIP-000658",
+      "qid": "SQ-LIP-000013",
+      "stance": "supporting",
+      "quote": "Most studies were observational, retrospective, survey-based, or non-randomized, with selection bias, recall bias, incomplete follow-up, and limited external validity [19–31].",
+      "quote_location": "Discussion, limitations",
+      "finding": "The review judged most primary studies of lipedema surgery to have moderate to serious methodological limitations (observational, retrospective or survey-based designs with selection and recall bias and incomplete follow-up), and rated certainty low for pain, quality of life and complications and very low for volume outcomes.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    }
+  ]
+}

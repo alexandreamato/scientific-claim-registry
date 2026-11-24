@@ -1,0 +1,79 @@
+{
+  "paper": {
+    "ref": "DOI:10.1007/s15006-026-6295-y",
+    "title": "Lipödem und Lymphödem im Praxisalltag",
+    "authors": "Mühlberg KS",
+    "year": 2026,
+    "journal": "MMW Fortschr Med",
+    "study_design": "expert_opinion",
+    "n": null,
+    "risk_of_bias": "high",
+    "grade": "very_low"
+  },
+  "new_propositions": [],
+  "rows": [
+    {
+      "target": "SCR-LIP-000704",
+      "qid": "SQ-LIP-000022",
+      "stance": "refines",
+      "quote": "Entgegen einer weit verbreiteten Meinung sind weder eine Neigung zu Hämatomen noch Ödeme (im Sinne von Wassereinlagerungen) Diagnosekriterien des Lipödems [1].",
+      "quote_location": "Diagnostik",
+      "finding": "German continuing-education article (expert opinion, following the German guideline) states that lipedema diagnosis rests on two criteria, clear trunk-to-limb disproportion and painful limb fat, and that easy bruising and edema are not diagnostic criteria.",
+      "note": "Expert opinion without search method; restates the German guideline position.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "refines",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    },
+    {
+      "target": "SCR-LIP-000666",
+      "qid": "SQ-LIP-000015",
+      "stance": "supporting",
+      "quote": "Genau deshalb stellt die Gewichtsreduktion durch Ernährungsumstellung und körperliche Aktivität die erste therapeutische Maßnahme dar.",
+      "quote_location": "„Reine“ Adipositas oder eine Kombination aus Lipödem und Adipositas?",
+      "finding": "Expert opinion article recommends weight reduction through dietary change and physical activity as the first therapeutic measure in overweight women with suspected lipedema and raised waist-to-height ratio, with compression for pain, pneumatic compression and manual lymphatic drainage as weaker options, and liposuction when pain persists despite conservative therapy.",
+      "note": "Expert opinion; no new data.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Scope of finding narrowed to overweight women with raised WHtR, as in the source; rest grounded."
+      }
+    },
+    {
+      "target": "SCR-LIP-000772",
+      "qid": "SQ-LIP-000039",
+      "stance": "context",
+      "quote": "Bislang gibt es jedoch keinen wissenschaftlichen Beleg dafür, dass das Lipödem einem grundsätzlich schicksalshaften Progress unterliegt. Der häufigste Grund für eine Umfangszunahme ist die Komorbidität Adipositas.",
+      "quote_location": "Differenzialdiagnosen, Pitfalls",
+      "finding": "Expert opinion article states there is no scientific evidence that lipedema follows an inevitably progressive course and that comorbid obesity is the most common reason for increasing limb circumference.",
+      "note": "Expert position without supporting data or cited cohort in the text.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": false,
+        "verifier_stance": "context",
+        "verdict": "verified",
+        "reason": "Stance changed from supporting to context: opinion without data; says no evidence of inevitable progression and obesity is commonest cause of enlargement, which does not test the proposition's claim of stable volume over years. Quote and finding grounded."
+      }
+    }
+  ]
+}

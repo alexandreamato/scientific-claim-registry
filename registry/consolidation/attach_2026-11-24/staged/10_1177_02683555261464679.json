@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "ref": "DOI:10.1177/02683555261464679",
+    "title": "Women's awareness and knowledge of lipedema in Turkey: Findings from a nationwide online survey",
+    "authors": "Candan Z, Yücel FN, Ata E",
+    "year": 2026,
+    "journal": "Phlebology",
+    "study_design": "cross_sectional",
+    "n": 502,
+    "risk_of_bias": "high",
+    "grade": "very_low"
+  },
+  "new_propositions": [
+    {
+      "key": "NEW1",
+      "qid": "SQ-LIP-000037",
+      "role": "supporting",
+      "statement": "Knowledge about lipedema among women in the general public is reported to be limited, even where the term itself is widely recognised.",
+      "statement_pt": "O conhecimento sobre o lipedema entre mulheres da população geral é descrito como limitado, mesmo onde o termo em si é amplamente reconhecido.",
+      "claim_type": "epidemiologic"
+    }
+  ],
+  "rows": [
+    {
+      "target": "NEW1",
+      "qid": "SQ-LIP-000037",
+      "stance": "supporting",
+      "quote": "Despite 76.1% of participants reporting awareness of lipedema, the average knowledge score about the condition was a low-to-moderate level of knowledge.",
+      "quote_location": "Abstract, Results",
+      "finding": "Nationwide online cross-sectional survey of 502 Turkish women aged 18 to 65: 76.1% had heard of lipedema, but the mean knowledge score was 2.68 ± 1.51 of 6, and only 3.8% thought lipedema is sufficiently regarded within the healthcare system. Convenience sample recruited through social media, self-constructed non-validated questionnaire.",
+      "note": "Measures public knowledge, not clinician knowledge or diagnostic delay directly.",
+      "verification": {
+        "method": "single-model (Claude Code subagent)",
+        "verifier_model": "claude-sonnet (subagent, fresh context)",
+        "primary_model": "claude-opus (subagent)",
+        "date": "2026-11-24",
+        "quote_grounded": true,
+        "faithful": true,
+        "stance_agreed": true,
+        "verifier_stance": "supporting",
+        "verdict": "verified",
+        "reason": "Checked quote, numbers, stance and fit against the article text; all grounded."
+      }
+    }
+  ]
+}

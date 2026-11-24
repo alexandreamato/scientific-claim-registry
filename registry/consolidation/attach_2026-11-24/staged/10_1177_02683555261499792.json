@@ -1,0 +1,16 @@
+{
+  "paper": {
+    "ref": "DOI:10.1177/02683555261499792",
+    "title": "LipoVena AI framework: A physician-centered artificial intelligence-assisted approach for longitudinal assessment in lipedema and chronic venous disorders",
+    "authors": "Hendesi F, Nazem A",
+    "year": 2026,
+    "journal": "Phlebology",
+    "study_design": "case_series",
+    "n": 32,
+    "risk_of_bias": "high",
+    "grade": "very_low"
+  },
+  "new_propositions": [],
+  "rows": [],
+  "skip_reason": "Conceptual AI framework (no model implemented) illustrated with a selected retrospective series of 32 women with mixed venous and lipedema phenotypes (7 lipedema), assessed by unblinded qualitative photo review at one month; no lipedema-specific quantitative result that tests any proposition."
+}

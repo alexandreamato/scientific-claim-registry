@@ -1,0 +1,37 @@
+{
+ "paper": {
+  "ref": "DOI:10.1177/02683555261500186",
+  "title": "Physiotherapeutic resources in lipedema: A scoping review",
+  "authors": "Rotili BC, Brandão MR, Donin CB, Lima DF, Bertolini GRF, Buzanello MR",
+  "year": 2026,
+  "journal": "Phlebology",
+  "study_design": "review",
+  "n": 15,
+  "risk_of_bias": "high",
+  "grade": "very_low"
+ },
+ "new_propositions": [],
+ "rows": [
+  {
+   "target": "SCR-LIP-000752",
+   "qid": "SQ-LIP-000032",
+   "stance": "refines",
+   "quote": "Primary studies were predominantly small, with sample sizes frequently below 30 participants, and several were pilot or non-randomized studies.",
+   "quote_location": "Discussion, Limitations of the evidence base",
+   "finding": "Scoping review (PRISMA-ScR, OSF-registered) mapping 15 records on conservative physiotherapy for lipedema, of which 9 were primary studies; the authors' own appraisal is that primary studies were mostly small, often under 30 participants, several pilot or non-randomized, with heterogeneous protocols and outcomes and scarce long-term follow-up.",
+   "note": "Refines rather than simply supports: four of the nine primary studies charted were RCTs. No formal risk-of-bias appraisal; the review explicitly does not draw efficacy conclusions.",
+   "verification": {
+    "method": "single-model (Claude Code subagent)",
+    "verifier_model": "claude-sonnet (subagent, fresh context)",
+    "primary_model": "claude-opus (subagent)",
+    "date": "2026-11-24",
+    "quote_grounded": true,
+    "faithful": true,
+    "stance_agreed": true,
+    "verifier_stance": "refines",
+    "verdict": "verified",
+    "reason": "Quote verbatim in article text; numbers and attribution checked against the source."
+   }
+  }
+ ]
+}
