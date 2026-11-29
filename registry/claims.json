@@ -1,7 +1,7 @@
 {
   "registry": "SCR-LIP",
   "version": "0.1",
-  "date": "2026-11-24",
+  "date": "2026-11-29",
   "count": 756,
   "claims": [
     {
@@ -52520,13 +52520,45 @@
           "added": "2026-11-22",
           "quote_location": "Results, Onset of lipedema; Table 4",
           "note": "Cross-sectional self-report subject to recall bias; supports puberty onset but gives little support for pregnancy or menopause."
+        },
+        {
+          "ref": "DOI:10.3390/cimb48090892",
+          "stance": "supporting",
+          "study_design": "narrative_review",
+          "n": null,
+          "risk_of_bias": "high",
+          "year": 2026,
+          "title": "Molecular Distinctions, Diagnosis, and Mechanism-Based Therapies in Lipedema and Obesity",
+          "authors": "Güney YE, Demiralay SÇ, Keser İ",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "These processes help explain why lipedema symptoms often become more\nsevere during periods of hormonal change such as puberty, pregnancy and menopause.",
+          "finding": "Narrative review (148 publications, no systematic search or quality appraisal) states that lipedema is frequently sensitive to hormonal changes and that symptoms often worsen at puberty, pregnancy and menopause. Restates existing literature; hypothesis-generating with high risk of bias.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-11-29",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote found verbatim on page 4. This is the review's own explanatory conclusion with no citation marker. Finding correctly describes a narrative review synthesis with high risk of bias. Fits SCR-LIP-000592 and SQ-LIP-000035."
+          },
+          "added": "2026-11-29",
+          "quote_location": "Section 3, Clinical Overview and Epidemiology",
+          "note": "Narrative review; authors note many pathways require confirmation in human studies."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-11-29",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000076",
@@ -52648,6 +52680,11 @@
           "date": "2026-11-23",
           "event": "provenance corrected",
           "detail": "DOI:10.1111/dth.14534: quote replaced by a verbatim span of the article (old quote was not in the article: an older library summary or a corrupted extraction; recheck of 2026-11-23, R-AI-13); finding corrected against the article"
+        },
+        {
+          "date": "2026-11-29",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.3390/cimb48090892 (supporting)"
         }
       ],
       "statement_pt": "O início ou o agravamento do lipedema é frequentemente relatado nas transições hormonais femininas, especialmente na puberdade, e também na gravidez e na menopausa."
