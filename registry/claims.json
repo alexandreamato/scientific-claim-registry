@@ -1,7 +1,7 @@
 {
   "registry": "SCR-LIP",
   "version": "0.1",
-  "date": "2026-11-29",
+  "date": "2026-12-20",
   "count": 756,
   "claims": [
     {
@@ -53109,13 +53109,45 @@
           ],
           "quote_from_ficha": "Consenso sobre fisiopatologia: aprovadas afirmações sobre componente hereditário, inflamação crônica, fatores hormonais (puberdade, gestação, menopausa), aumento de fluido extracelular, distribuição desproporcional de TAS e ausência de relação causal com obesidade",
           "quote_location": "Discussion, Etiology, pathogenesis, and pathophysiology"
+        },
+        {
+          "ref": "DOI:10.1055/a-2183-7414",
+          "stance": "supporting",
+          "study_design": "systematic_review",
+          "n": null,
+          "risk_of_bias": "moderate",
+          "year": 2023,
+          "title": "Searching for Evidence: A Systematic Review of the Pathology of Lipoedema",
+          "authors": "Funke S, Kuhlmann C, Taha S, Fuchs B, Wiggenhauser PS, Giunta RE",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Die familiäre Häufung der Erkrankung ist in der Literatur gut belegt und bestätigt sich regelmäßig im klinischen Kontakt mit Betroffenen \"Lipödem-Familien\" [68, 76, 85].",
+          "finding": "This PRISMA systematic review (53 included pathology studies, 1940–April 2023) concludes that familial clustering of lipedema is well documented in the literature and regularly confirmed in clinical contact with affected 'lipedema families'. Narrative-review synthesis without pooled frequency data.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote found verbatim in Diskussion. Finding correctly characterises the review's own synthesis that familial clustering is well documented. Supports SCR-LIP-000593 on family history frequency."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Diskussion",
+          "note": "Review synthesis of cited studies, not primary data."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-12-20",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000081",
@@ -53204,6 +53236,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.3390/ijms25031599: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13)"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1055/a-2183-7414 (supporting)"
         }
       ],
       "statement_pt": "Uma história familiar positiva é frequentemente relatada entre pessoas com lipedema, embora as frequências relatadas variem amplamente."
@@ -56794,13 +56831,76 @@
           "from_claims": [
             "SCR-LIP-000281"
           ]
+        },
+        {
+          "ref": "DOI:10.5603/aa.2018.0020",
+          "stance": "supporting",
+          "study_design": "narrative_review",
+          "n": null,
+          "risk_of_bias": "high",
+          "year": 2018,
+          "title": "Lipedema: a clinical entity",
+          "authors": "Łyszczak P, Szuba A",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Surely, there is a significant underestimate due to the failure of referral by physicians and common misdiagnosis.",
+          "finding": "Narrative review states that recorded lipedema diagnoses are a significant underestimate owing to failure of referral by physicians and common misdiagnosis; no original prevalence data (narrative review, high risk of bias).",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Trimmed quote to the review's own sentence only, removing the citation-bearing sentence per EXTRACT rule 7. The remaining sentence is verbatim and is the review's own inference. Finding updated to remove the '11%' figure derived from the cited study."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Epidemiology"
+        },
+        {
+          "ref": "DOI:10.1136/bcr-2013-009538",
+          "stance": "supporting",
+          "study_design": "case_report",
+          "n": 1,
+          "risk_of_bias": "high",
+          "year": 2013,
+          "title": "An under-diagnosed cause of leg swelling",
+          "authors": "Goodliffe JM, Ormerod JOM, Beale A, Ramcharitar S",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "The true incidence of the condition is not entirely clear and figures in the literature on the subject show wide variability, possibly owing to the infrequent recognition of the condition.",
+          "finding": "The report notes that lipoedema incidence figures vary widely, attributed to infrequent recognition. Narrative statement in a single case report.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": false,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote is verbatim and faithful, but SCR-LIP-000765 specifically concerns BMI reliance and absence of validated criteria/biomarkers, which the quote does not mention. Better target is SCR-LIP-000605 (prevalence estimates vary widely, exceeding recorded diagnoses), which directly matches the quote about wide variability in incidence figures owing to infrequent recognition."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Discussion",
+          "note": "Addresses under-recognition rather than BMI/biomarker reliance specifically; context-level support."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-12-20",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000275",
@@ -56862,6 +56962,16 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.1016/j.bjps.2023.05.056: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13); finding corrected against the article"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.5603/aa.2018.0020 (supporting)"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1136/bcr-2013-009538 (supporting)"
         }
       ],
       "statement_pt": "As estimativas de prevalência sugerem que o lipedema é comum entre as mulheres, excedendo em muito os diagnósticos registrados, embora as estimativas variem amplamente."
@@ -58106,13 +58216,45 @@
           ],
           "quote_from_ficha": "Tipos de lipedema (I 17,6%, II 23,5%, III 58,8%) e estágios (1: 23,5%, 2: 47,1%, 3: 29,4%, 4: 0%) compatíveis com dados epidemiológicos prévios em lipedema com hipermobilidade",
           "quote_location": "Discussion"
+        },
+        {
+          "ref": "DOI:10.3390/jcm14207195",
+          "stance": "supporting",
+          "study_design": "cross_sectional",
+          "n": 716,
+          "risk_of_bias": "high",
+          "year": 2025,
+          "title": "Lipedema and Hypermobility Spectrum Disorders Sharing Pathophysiology: A Cross-Sectional Observational Study",
+          "authors": "Fiengo E, Sbarbati A",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Among the lipedema patients, 44% reported joint hypermobility and 60% recalled being hypermobile during childhood.",
+          "finding": "Cross-sectional online survey of self-reported lipedema (n=670) and lymphedema (n=46) women; 44% of lipedema patients reported hypermobile body areas and ~60% recalled being hypermobile children. Self-reported diagnosis, non-validated questionnaire, descriptive statistics only, no healthy control.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote found verbatim in Abstract/Results; numbers and limitations correctly reported; fits SCR-LIP-000609 (frequency of joint hypermobility in lipedema)."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Abstract, Results",
+          "note": "High risk of bias: self-reported diagnosis, social-media recruitment, no inferential testing."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-12-20",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000056",
@@ -58162,6 +58304,11 @@
           "date": "2026-11-23",
           "event": "provenance corrected",
           "detail": "DOI:10.1177/02683555211015887: quote replaced by a verbatim span of the article (old quote was not in the article: an older library summary or a corrupted extraction; recheck of 2026-11-23, R-AI-13)"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.3390/jcm14207195 (supporting)"
         }
       ],
       "statement_pt": "A hipermobilidade articular é frequentemente relatada entre mulheres com lipedema."
@@ -58744,13 +58891,45 @@
           "_prov": {
             "quote_source": "article_fulltext"
           }
+        },
+        {
+          "ref": "DOI:10.3390/jcm14207195",
+          "stance": "supporting",
+          "study_design": "cross_sectional",
+          "n": 716,
+          "risk_of_bias": "high",
+          "year": 2025,
+          "title": "Lipedema and Hypermobility Spectrum Disorders Sharing Pathophysiology: A Cross-Sectional Observational Study",
+          "authors": "Fiengo E, Sbarbati A",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "In adulthood, 24.4% of patients with lipedema reported thyroid problems (including nodules, hypothyroidism, thyroiditis, or thyroidectomy) compared with 14.89% of patients with lymphedema.",
+          "finding": "Cross-sectional survey; 24.4% of lipedema respondents (n=670) reported thyroid disorders (nodules, hypothyroidism, thyroiditis or thyroidectomy) versus 14.89% of lymphedema respondents (n=46). Self-reported diagnosis, descriptive comparison only.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote found verbatim in Results; numbers match source; limitations correctly stated; fits SCR-LIP-000613 (thyroid disorders frequently reported in lipedema)."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Results",
+          "note": "Self-reported, no inferential testing; comparison group much smaller."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-12-20",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000135",
@@ -58793,6 +58972,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.1007/s10238-026-02157-9: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13); finding corrected against the article"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.3390/jcm14207195 (supporting)"
         }
       ],
       "statement_pt": "Doenças da tireoide, particularmente o hipotireoidismo, são frequentemente relatadas como comorbidades entre pessoas com lipedema."
@@ -65762,13 +65946,45 @@
           "from_claims": [
             "SCR-LIP-000225"
           ]
+        },
+        {
+          "ref": "DOI:10.1055/a-2183-7414",
+          "stance": "supporting",
+          "study_design": "systematic_review",
+          "n": null,
+          "risk_of_bias": "moderate",
+          "year": 2023,
+          "title": "Searching for Evidence: A Systematic Review of the Pathology of Lipoedema",
+          "authors": "Funke S, Kuhlmann C, Taha S, Fuchs B, Wiggenhauser PS, Giunta RE",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Angesichts des bisherigen Mangels an Nachweisen für ein einzelnes penetrantes Lipödem-Gen, ist es denkbar, dass mehrere einzelne genetische Varianten im gesamten Genom mit dem Lipödem-Phänotyp bei erwachsenen Frauen assoziiert sind.",
+          "finding": "The review concludes that, given the ongoing lack of evidence for a single penetrant lipedema gene, multiple individual genetic variants across the genome are plausibly associated with the lipedema phenotype in adult women. Review synthesis across heterogeneous small genetic studies.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote found verbatim in Diskussion. The review's own conclusion that no single penetrant lipedema gene has been identified and multiple variants are plausible directly supports SCR-LIP-000647 on genetic heterogeneity."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Diskussion",
+          "note": "Review opinion/synthesis."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-12-20",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000215",
@@ -65798,6 +66014,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.1089/lrb.2024.29161.editorial: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13)"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1055/a-2183-7414 (supporting)"
         }
       ],
       "statement_pt": "O lipedema pode ser geneticamente heterogêneo, sem um único gene causal compartilhado entre as famílias afetadas."
@@ -81590,13 +81811,109 @@
           "added": "2026-11-24",
           "quote_location": "Results, Diagnostic journey",
           "note": "Self-reported previous diagnoses; single centre."
+        },
+        {
+          "ref": "DOI:10.5603/aa.2018.0020",
+          "stance": "supporting",
+          "study_design": "narrative_review",
+          "n": null,
+          "risk_of_bias": "high",
+          "year": 2018,
+          "title": "Lipedema: a clinical entity",
+          "authors": "Łyszczak P, Szuba A",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "The condition is frequently misdiagnosed as lymphedema or mistreated as obesity.",
+          "finding": "Narrative review stating that lipedema is frequently misdiagnosed as lymphedema or mistreated as obesity; authorial position without original patient data (narrative review, high risk of bias).",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote found verbatim in Abstract; review's own position; fits SCR-LIP-000710."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Abstract",
+          "note": "Review's own stance, not a primary study result."
+        },
+        {
+          "ref": "DOI:10.1136/bcr-2013-009538",
+          "stance": "supporting",
+          "study_design": "case_report",
+          "n": 1,
+          "risk_of_bias": "high",
+          "year": 2013,
+          "title": "An under-diagnosed cause of leg swelling",
+          "authors": "Goodliffe JM, Ormerod JOM, Beale A, Ramcharitar S",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "A grossly obese woman was wrongly diagnosed throughout her adult life of having lymphoedema. Her condition was subsequently confirmed as lipoedema, an entirely different condition, which is noted in medical text books but is seldom taught to medical students or to general practitioners.",
+          "finding": "Single case report of a 38-year-old obese woman with bilateral leg swelling since puberty, misdiagnosed as lymphoedema throughout her adult life until lipoedema was confirmed in hospital. Uncontrolled single case.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in Summary; finding accurately describes the misdiagnosis case; SCR-LIP-000710 (misdiagnosed as obesity or lymphedema) is the right target; single-case limitation noted."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Summary",
+          "note": "Single case report; illustrative only."
+        },
+        {
+          "ref": "DOI:10.7748/ns.29.45.25.s23",
+          "stance": "supporting",
+          "study_design": "expert_opinion",
+          "n": null,
+          "risk_of_bias": "high",
+          "year": 2015,
+          "title": "Women wait decades for an accurate diagnosis of lipoedema",
+          "authors": "Mason MC",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "'They are told they are obese and to lose weight. This causes huge distress as lipoedema does not respond to weight loss, so women blame themselves for their problem and feel very alone with it.'",
+          "finding": "Opinion piece: a lymphology nurse specialist reports women with lipoedema are frequently misdiagnosed as obese and told to lose weight. Anecdotal expert testimony, no quantitative data.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote found verbatim in the source as Denise Hardy's direct statement; correctly characterised as expert anecdote supporting misdiagnosis as obesity; fits SCR-LIP-000710 and SQ-LIP-000037."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Quote from Denise Hardy, clinical nurse specialist",
+          "note": "Expert anecdote, not systematic data."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-24",
+      "updated": "2026-12-20",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000456",
@@ -81670,6 +81987,21 @@
           "date": "2026-11-24",
           "event": "evidence added",
           "detail": "finding from DOI:10.1186/s12905-026-05113-7 (supporting)"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.5603/aa.2018.0020 (supporting)"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1136/bcr-2013-009538 (supporting)"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.7748/ns.29.45.25.s23 (supporting)"
         }
       ],
       "statement_pt": "O lipedema é frequentemente diagnosticado de forma errada como obesidade ou linfedema."
@@ -92182,13 +92514,45 @@
           "_prov": {
             "quote_source": "article_fulltext"
           }
+        },
+        {
+          "ref": "DOI:10.1055/a-2183-7414",
+          "stance": "refines",
+          "study_design": "systematic_review",
+          "n": null,
+          "risk_of_bias": "moderate",
+          "year": 2023,
+          "title": "Searching for Evidence: A Systematic Review of the Pathology of Lipoedema",
+          "authors": "Funke S, Kuhlmann C, Taha S, Fuchs B, Wiggenhauser PS, Giunta RE",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Die Analyse der Stammbäume zeigte Muster einer X-chromosomal-dominanten oder autosomal-dominante Vererbung mit Geschlechtsbeschränkung. Der autosomal-dominante Erbgang wurde bei genauerer Untersuchung als der Wahrscheinlichere dargestellt.",
+          "finding": "The review summarises Child et al.'s pedigree analysis of 330 persons (67 affected probands, all female) in which pedigrees showed patterns of X-linked dominant or autosomal dominant inheritance with sex limitation, the autosomal dominant mode judged more likely. Reflects a single cited pedigree study.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "refines",
+            "verdict": "verified",
+            "reason": "Quote found verbatim in Vererbung und Geschlechterverteilung section. Numbers (330 persons, 67 probands, all female) confirmed in source. Refines SCR-LIP-000761 by specifying both X-linked dominant and autosomal dominant patterns were seen, with autosomal dominant judged more likely. Systematic review reporting included study results — rule 7 does not apply."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Ergebnisse, Vererbung und Geschlechterverteilung",
+          "note": "This finding is a citation of Child et al. (2010), reported within the review's inheritance section."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-12-20",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000219",
@@ -92246,6 +92610,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.1016/j.mehy.2014.08.011: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13); finding corrected against the article"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1055/a-2183-7414 (refines)"
         }
       ],
       "statement_pt": "Relatos baseados em heredogramas sugerem que o lipedema familiar pode seguir herança autossômica dominante com limitação ao sexo, embora modelos ligados ao X e poligênicos também sejam propostos."
@@ -92421,13 +92790,77 @@
           "added": "2026-11-24",
           "quote_location": "Abstract, Results",
           "note": "Intervals derived from recalled ages (recall bias, about one-year resolution); rehabilitation-clinic sample."
+        },
+        {
+          "ref": "DOI:10.1136/bcr-2013-009538",
+          "stance": "supporting",
+          "study_design": "case_report",
+          "n": 1,
+          "risk_of_bias": "high",
+          "year": 2013,
+          "title": "An under-diagnosed cause of leg swelling",
+          "authors": "Goodliffe JM, Ormerod JOM, Beale A, Ramcharitar S",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "She reported that her legs had been abnormally large, disproportionate to the rest of her body, since around the time of puberty but had become increasingly large with time.",
+          "finding": "In this single case, leg disproportion present since puberty was only correctly diagnosed as lipoedema when the patient was 38 and hospitalised after a fall, implying roughly two decades of delay. Single case.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in Case Presentation; inferred ~two decades of delay is reasonable and the note flags it as inferred; SCR-LIP-000762 (diagnosed many years after symptom onset) fits well."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Case presentation",
+          "note": "Delay inferred from narrative, not explicitly quantified."
+        },
+        {
+          "ref": "DOI:10.7748/ns.29.45.25.s23",
+          "stance": "supporting",
+          "study_design": "expert_opinion",
+          "n": null,
+          "risk_of_bias": "high",
+          "year": 2015,
+          "title": "Women wait decades for an accurate diagnosis of lipoedema",
+          "authors": "Mason MC",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Women with lipoedema live with the condition for an average of 30 years before being diagnosed, according to a survey in 2014.",
+          "finding": "Journalistic piece citing a 2014 Lipoedema UK charity survey of 240 patients, reporting women lived an average of 30 years with lipoedema before diagnosis. Opinion article reporting an unpublished convenience survey.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote appears verbatim as the article's opening bold sentence; finding correctly describes the journalistic piece reporting the 2014 Lipoedema UK survey of 240 patients with a 30-year average diagnostic delay; fits SCR-LIP-000762 and SQ-LIP-000037."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Opening / lead paragraph",
+          "note": "Survey data reported second-hand; not primary peer-reviewed research."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-24",
+      "updated": "2026-12-20",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000288",
@@ -92481,6 +92914,16 @@
           "date": "2026-11-24",
           "event": "evidence added",
           "detail": "finding from DOI:10.1186/s12905-026-05113-7 (supporting)"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1136/bcr-2013-009538 (supporting)"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.7748/ns.29.45.25.s23 (supporting)"
         }
       ],
       "statement_pt": "O lipedema é tipicamente diagnosticado muitos anos após o início dos sintomas."
@@ -92645,13 +93088,44 @@
           "added": "2026-11-24",
           "quote_location": "Results, Diagnostic journey",
           "note": "Cross-sectional, recall-based."
+        },
+        {
+          "ref": "DOI:10.5603/aa.2018.0020",
+          "stance": "supporting",
+          "study_design": "narrative_review",
+          "n": null,
+          "risk_of_bias": "high",
+          "year": 2018,
+          "title": "Lipedema: a clinical entity",
+          "authors": "Łyszczak P, Szuba A",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Many patients will find the simple acknowledgement of their complaints relieving since they often have been lengthily misdiagnosed as obese or mistreated as lymphedema.",
+          "finding": "Narrative review notes patients are often lengthily misdiagnosed before an accurate lipedema diagnosis is reached; no original data (narrative review).",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote found verbatim in Treatment section; review's own framing of lengthy misdiagnosis; fits SCR-LIP-000763."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Treatment"
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-24",
+      "updated": "2026-12-20",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000064",
@@ -92694,6 +93168,11 @@
           "date": "2026-11-24",
           "event": "evidence added",
           "detail": "finding from DOI:10.1186/s12905-026-05113-7 (supporting)"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.5603/aa.2018.0020 (supporting)"
         }
       ],
       "statement_pt": "Uma parcela substancial das mulheres com lipedema não tem diagnóstico prévio, e chegar a um diagnóstico frequentemente exige várias consultas."
@@ -92860,13 +93339,108 @@
           "added": "2026-11-22",
           "quote_location": "Letter to the Editor, fourth paragraph",
           "note": "Opinion piece without data; uncited author position. The diet/exercise-resistance statement in the letter is cited to another paper and is not attached here."
+        },
+        {
+          "ref": "DOI:10.5603/aa.2018.0020",
+          "stance": "supporting",
+          "study_design": "narrative_review",
+          "n": null,
+          "risk_of_bias": "high",
+          "year": 2018,
+          "title": "Lipedema: a clinical entity",
+          "authors": "Łyszczak P, Szuba A",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "The aim of this review is to increase the awareness and knowledge of lipedema among physicians resulting in optimizing management and care of patients with this condition.",
+          "finding": "Review attributes under-recognition of lipedema to low physician awareness and calls for actions to promote awareness among medical professionals (narrative review, no original data).",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote found verbatim in Conclusion. Finding slightly extends the quote, but the Introduction ('increase the awareness and knowledge of lipedema among physicians') makes the implication of low awareness explicit in the review's own voice. Fixed quote to one that more directly grounds the finding."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Conclusion"
+        },
+        {
+          "ref": "DOI:10.1136/bcr-2013-009538",
+          "stance": "supporting",
+          "study_design": "case_report",
+          "n": 1,
+          "risk_of_bias": "high",
+          "year": 2013,
+          "title": "An under-diagnosed cause of leg swelling",
+          "authors": "Goodliffe JM, Ormerod JOM, Beale A, Ramcharitar S",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "This condition is rarely diagnosed and there are only a few reports in the literature. This is because there is a lack of knowledge but also by the fact the ultrasound diagnostic test was only recently reported.",
+          "finding": "Authors of this case report attribute rare diagnosis of lipoedema to lack of clinician knowledge and the condition being seldom taught to students and general practitioners. Opinion within a single case report.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote verbatim in Background; finding correctly attributes rare diagnosis to lack of clinician knowledge and the condition being seldom taught; SCR-LIP-000764 (low clinician awareness contributes to under-recognition) is the right target."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Background",
+          "note": "Expert assertion within a case report."
+        },
+        {
+          "ref": "DOI:10.7748/ns.29.45.25.s23",
+          "stance": "supporting",
+          "study_design": "expert_opinion",
+          "n": null,
+          "risk_of_bias": "high",
+          "year": 2015,
+          "title": "Women wait decades for an accurate diagnosis of lipoedema",
+          "authors": "Mason MC",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "'All nurses need to be aware of lipoedema and to diagnose it as early as possible to manage it and stop it progressing,' says Ms Hardy.",
+          "finding": "Opinion piece calling for greater nurse awareness of lipoedema to enable earlier diagnosis, implying current clinician awareness is low. Expert opinion without supporting data.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote found verbatim; the call for nurse awareness implies current awareness is low, supporting SCR-LIP-000764; fits SQ-LIP-000037. Correctly flagged as expert opinion without measured data."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Symptoms section, Hardy quote",
+          "note": "Expert call to action, not measured awareness data."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-12-20",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000064",
@@ -92910,6 +93484,21 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.1177/02683555251332998: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13)"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.5603/aa.2018.0020 (supporting)"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.1136/bcr-2013-009538 (supporting)"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.7748/ns.29.45.25.s23 (supporting)"
         }
       ],
       "statement_pt": "A baixa conscientização e o baixo conhecimento dos clínicos sobre o lipedema são relatados como contribuintes para seu subreconhecimento."
@@ -93155,6 +93744,38 @@
           ],
           "quote_from_ficha": "Fenótipo ginoide pode simular lipedema — ausência de triagem sistemática compromete a interpretabilidade dos dados de dor-inflamação",
           "quote_location": "Discussion, synthesis axis 3 (article in Portuguese)"
+        },
+        {
+          "ref": "DOI:10.5603/aa.2018.0020",
+          "stance": "supporting",
+          "study_design": "narrative_review",
+          "n": null,
+          "risk_of_bias": "high",
+          "year": 2018,
+          "title": "Lipedema: a clinical entity",
+          "authors": "Łyszczak P, Szuba A",
+          "grade": "very_low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "BMI might not be useful since it takes total weight into consideration but not the disproportionate distribution of the fatty tissue.",
+          "finding": "Review argues BMI is of limited use for recognising lipedema because it ignores disproportionate fat distribution, and notes there are no blood/urine biomarkers (narrative review, high risk of bias).",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-20",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote found verbatim in Differential diagnosis section; review's own position on BMI limitation. Source also separately states 'There are no blood or urine biomarkers for lipedema,' supporting the full finding. Fits SCR-LIP-000765."
+          },
+          "added": "2026-12-20",
+          "quote_location": "Differential diagnosis",
+          "note": "The review separately states 'There are no blood or urine biomarkers for lipedema.'"
         }
       ],
       "relations": [],
@@ -93167,7 +93788,7 @@
         }
       ],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-12-20",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000007",
@@ -93218,6 +93839,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.36557/2674-8169.2026v8n2p869-884: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13)"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.5603/aa.2018.0020 (supporting)"
         }
       ],
       "statement_pt": "A dependência do índice de massa corporal e a ausência de critérios objetivos validados ou de biomarcadores são relatadas como obstáculos ao reconhecimento do lipedema."
