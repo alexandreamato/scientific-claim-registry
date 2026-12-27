@@ -8689,7 +8689,7 @@
       "major_uncertainty_pt": "Nenhuma ferramenta de triagem de lipedema foi validada externamente contra um diagnóstico de referência em uma população independente com grupo de comparação não-lipedema apropriado; a acurácia e a confiabilidade relatadas variam amplamente entre as adaptações, e a verdadeira sensibilidade, especificidade e valor preditivo em populações gerais permanecem desconhecidos.",
       "version": "1.7",
       "created": "2026-06-02",
-      "updated": "2026-11-24",
+      "updated": "2026-12-27",
       "history": [
         {
           "version": "1.7",
@@ -8775,6 +8775,10 @@
         {
           "id": "SCR-LIP-000602",
           "role": "context"
+        },
+        {
+          "id": "SCR-LIP-000820",
+          "role": "supporting"
         }
       ],
       "related": [

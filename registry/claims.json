@@ -1,8 +1,8 @@
 {
   "registry": "SCR-LIP",
   "version": "0.1",
-  "date": "2026-12-20",
-  "count": 756,
+  "date": "2026-12-27",
+  "count": 757,
   "claims": [
     {
       "id": "SCR-LIP-000001",
@@ -93975,13 +93975,45 @@
           "added": "2026-11-24",
           "quote_location": "Abstract, Results",
           "note": "Cases only; the authors state the findings should not be interpreted as evidence of diagnostic accuracy."
+        },
+        {
+          "ref": "DOI:10.5606/tftrd.2026.17048",
+          "stance": "refines",
+          "study_design": "validation",
+          "n": 101,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Validation and reliability of the Turkish version of the lipedema screening questionnaire",
+          "authors": "Mansız-Kaplan B, Yaman A",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "In ROC analysis, the questionnaire demonstrated excellent discriminative ability, with an area under the curve of 0.970 (95% confidence interval: 0.942–0.999; p<0.001). The optimal cut-off score was 8.5, corresponding to 90.4% sensitivity and 91.8% specificity.",
+          "finding": "Case-control validation study (n=101: 52 clinically diagnosed lipedema patients, 49 healthy female volunteers) of the Turkish version of the Amato LSQ. ROC AUC 0.970 (95% CI 0.942–0.999); optimal cut-off 8.5 gave 90.4% sensitivity and 91.8% specificity. High sensitivity contrasts with the low population-cut-off sensitivity noted in earlier reports; limitations: no BMI matching between groups and reference diagnosis by clinical judgement without an objective gold standard.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-27",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "refines",
+            "verdict": "verified",
+            "reason": "Quote found verbatim in Abstract and p.4; all numbers correct; stance 'refines' is appropriate because the study shows high sensitivity (90.4%) at the optimal cut-off, nuancing the proposition's note about low population-cut-off sensitivity; limitations (no BMI matching, clinical reference standard) are stated."
+          },
+          "added": "2026-12-27",
+          "quote_location": "Abstract / Results",
+          "note": "Groups not BMI-matched; several LSQ items relate to fat distribution/weight gain, which may inflate scores in the lipedema group."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-24",
+      "updated": "2026-12-27",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000188",
@@ -94019,6 +94051,11 @@
           "date": "2026-11-24",
           "event": "evidence added",
           "detail": "finding from DOI:10.1177/02683555261504655 (refines)"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.5606/tftrd.2026.17048 (refines)"
         }
       ],
       "statement_pt": "Um questionário autoaplicável de rastreamento do lipedema pode discriminar o lipedema de condições sem lipedema, embora a sensibilidade em um ponto de corte populacional seja baixa e falte validação externa."
@@ -94260,13 +94297,45 @@
           ],
           "quote_from_ficha": "Fenótipo ginoide pode simular lipedema — ausência de triagem sistemática compromete a interpretabilidade dos dados de dor-inflamação",
           "quote_location": "Abstract (English), Conclusions"
+        },
+        {
+          "ref": "DOI:10.5606/tftrd.2026.17048",
+          "stance": "context",
+          "study_design": "validation",
+          "n": 101,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Validation and reliability of the Turkish version of the lipedema screening questionnaire",
+          "authors": "Mansız-Kaplan B, Yaman A",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "The findings indicate that the questionnaire is a practical and easy-to-administer tool that can be used for preliminary screening of individuals at risk for lipedema and support that the Turkish version of the LSQ is a valid and reliable screening instrument.",
+          "finding": "The authors position the validated Turkish LSQ as a preliminary screening tool for at-risk individuals to increase diagnostic awareness and support earlier referral, not as a stand-alone diagnostic test (diagnosis remains clinical).",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-27",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "context",
+            "verdict": "verified",
+            "reason": "Quote found verbatim in Conclusion (p.6); finding accurately represents the authors' framing of the tool as preliminary screening only; 'context' stance is appropriate for SCR-LIP-000768."
+          },
+          "added": "2026-12-27",
+          "quote_location": "Conclusion",
+          "note": "Validation study; frames the tool as screening only."
         }
       ],
       "relations": [],
       "gaps": "",
       "curators": [],
       "created": "2026-11-20",
-      "updated": "2026-11-22",
+      "updated": "2026-12-27",
       "license": "CC-BY-4.0",
       "consolidated_from": [
         "SCR-LIP-000564",
@@ -94299,6 +94368,11 @@
           "date": "2026-11-22",
           "event": "provenance corrected",
           "detail": "DOI:10.36557/2674-8169.2026v8n2p869-884: quote replaced by a verbatim span of the article (was the Portuguese library summary, R-AI-13)"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.5606/tftrd.2026.17048 (context)"
         }
       ],
       "statement_pt": "Questionários de rastreamento podem sinalizar lipedema provável entre mulheres sem diagnóstico, mas por si sós não estabelecem o diagnóstico."
@@ -101295,6 +101369,75 @@
           "date": "2026-11-24",
           "event": "evidence added",
           "detail": "finding from DOI:10.9739/tjvs.2026.09.068 (supporting)"
+        }
+      ]
+    },
+    {
+      "id": "SCR-LIP-000820",
+      "statement": "Cross-cultural adaptations of a lipedema screening questionnaire are reported to retain good internal consistency and construct validity in new language populations.",
+      "statement_pt": "Adaptações transculturais de um questionário de rastreio de lipedema são relatadas como mantendo boa consistência interna e validade de construto em novas populações linguísticas.",
+      "claim_type": "diagnostic",
+      "context": {},
+      "knowledge_state": "emerging",
+      "evidence_confidence": "low",
+      "evidence": [
+        {
+          "ref": "DOI:10.5606/tftrd.2026.17048",
+          "stance": "supporting",
+          "study_design": "validation",
+          "n": 101,
+          "risk_of_bias": "moderate",
+          "year": 2026,
+          "title": "Validation and reliability of the Turkish version of the lipedema screening questionnaire",
+          "authors": "Mansız-Kaplan B, Yaman A",
+          "grade": "low",
+          "_prov": {
+            "grade_source": "bib_curated"
+          },
+          "quote": "Our findings showed that the questionnaire had strong internal consistency (Cronbach’s alpha: 0.866) and was highly effective in distinguishing individuals with lipedema (AUC: 0.970).",
+          "finding": "Turkish cultural adaptation of the Amato LSQ showed high internal consistency (Cronbach's alpha 0.866) and a two-factor structure explaining 63.5% of variance with acceptable CFA fit (CFI 0.967, RMSEA 0.078), supporting cross-cultural construct validity. Single-centre study (n=101); no test-retest reliability assessed and no BMI matching.",
+          "extraction_confidence": "high",
+          "verification": {
+            "method": "two-model (API)",
+            "primary_model": "Claude Opus 4.8",
+            "verifier_model": "Claude Sonnet 4.6",
+            "date": "2026-12-27",
+            "quote_grounded": true,
+            "faithful": true,
+            "stance_agreed": true,
+            "verifier_stance": "supporting",
+            "verdict": "verified",
+            "reason": "Quote found verbatim in Discussion (p.5); all psychometric values grounded in source; new proposition is well-formed (≤25 words, no digits, general, no near-duplicate), stance 'supporting' is correct."
+          },
+          "added": "2026-12-27",
+          "quote_location": "Discussion",
+          "note": "Test-retest reliability not assessed; no comparison with another validated instrument."
+        }
+      ],
+      "relations": [],
+      "gaps": "",
+      "curators": [],
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "license": "CC-BY-4.0",
+      "consolidated_from": [],
+      "questions_consolidated": [
+        "SQ-LIP-000038"
+      ],
+      "provenance": {
+        "method": "attach_findings (R-CLM-19)",
+        "source": "DOI:10.5606/tftrd.2026.17048"
+      },
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "created",
+          "detail": "general proposition created for DOI:10.5606/tftrd.2026.17048 under SQ-LIP-000038"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "evidence added",
+          "detail": "finding from DOI:10.5606/tftrd.2026.17048 (supporting)"
         }
       ]
     }
